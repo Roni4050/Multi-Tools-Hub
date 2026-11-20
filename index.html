@@ -763,65 +763,65 @@
 
   <!-- Hero Section -->
   <main class="flex-1">
-    <section class="relative overflow-hidden py-20 md:py-28 lg:py-32 bg-grid-pattern border-b border-slate-200/60 dark:border-slate-800/60">
+    <section class="relative overflow-hidden py-14 md:py-20 bg-grid-pattern border-b border-slate-200/60 dark:border-slate-800/60">
       <div class="w-full px-4 sm:px-6 md:px-10 lg:px-14 xl:px-16 text-center relative z-10">
         
-        <!-- Badge -->
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-indigo-50 border border-indigo-200 text-indigo-700 dark:bg-indigo-950/70 dark:border-indigo-800 dark:text-indigo-300 mb-8 shadow-sm">
-          <i data-lucide="shield-check" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
-          <span>100% Client-Side In-Browser Processing • Zero Server Uploads</span>
+        <!-- Verified Privacy Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-slate-100/90 border border-slate-200 text-slate-700 dark:bg-slate-800/80 dark:border-slate-700/80 dark:text-slate-300 mb-6 shadow-sm">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+          <span>Client-Side Isolated Sandbox • 0 B Server Transit</span>
         </div>
 
         <!-- Headline -->
-        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight text-slate-900 dark:text-white max-w-5xl mx-auto leading-[1.15]">
-          Multi Tools Hub <span class="text-slate-400 dark:text-slate-600 font-light">–</span> <span class="bg-gradient-to-r from-indigo-600 via-violet-600 to-indigo-500 bg-clip-text text-transparent">30+ Free Online Tools</span> for Creators &amp; Professionals
+        <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-slate-900 dark:text-slate-100 max-w-5xl mx-auto leading-[1.18]">
+          Multi Tools Hub <span class="text-slate-300 dark:text-slate-700 font-light">—</span> 30+ Free Online Tools for Creators &amp; Professionals
         </h1>
         
-        <p class="mt-6 text-lg sm:text-xl md:text-2xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed">
-          Explore 30+ free online tools for creators and professionals. Edit images, manage PDFs, generate QR codes, and simplify daily tasks. Fast and private.
+        <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-normal leading-relaxed">
+          High-performance, private in-browser utility suite. Edit images, build PDFs, generate barcodes, and solve calculations with zero server transit.
         </p>
 
         <!-- Live Instant Search Bar -->
-        <div class="mt-10 w-full max-w-3xl lg:max-w-4xl mx-auto relative group">
-          <div class="relative flex items-center shadow-2xl rounded-2xl">
-            <div class="absolute left-5 text-indigo-500 dark:text-indigo-400 flex items-center pointer-events-none">
-              <i data-lucide="search" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+        <div class="mt-8 w-full max-w-2xl mx-auto relative group">
+          <div class="relative flex items-center rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 shadow-sm focus-within:border-indigo-500 focus-within:ring-2 focus-within:ring-indigo-500/20 transition-all">
+            <div class="absolute left-4 text-slate-400 dark:text-slate-500 flex items-center pointer-events-none">
+              <i data-lucide="search" class="w-5 h-5"></i>
             </div>
-            <input type="text" id="tool-search-input" autocomplete="off" spellcheck="false" placeholder="Search 30 tools (e.g., Sales Tax, VIN, PDF Merge, Safe Zone, Avery, KDP, EXIF)..." class="w-full pl-14 sm:pl-16 pr-24 py-4 sm:py-4.5 rounded-2xl border-2 border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 text-sm sm:text-base font-medium transition-all">
+            <input type="text" id="tool-search-input" autocomplete="off" spellcheck="false" placeholder="Search utilities by task or format (e.g. PDF, 2x2, SVG, VIN, Tax)..." class="w-full pl-11 pr-20 py-3 rounded-xl bg-transparent text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none text-sm font-normal">
             
             <!-- Clear Button & Keyboard Shortcut Badge -->
-            <div class="absolute right-4 flex items-center gap-2">
-              <button type="button" id="search-clear-btn" class="hidden p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Clear search">
+            <div class="absolute right-3.5 flex items-center gap-2">
+              <button type="button" id="search-clear-btn" class="hidden p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Clear search">
                 <i data-lucide="x" class="w-4 h-4"></i>
               </button>
-              <kbd class="hidden sm:inline-flex items-center px-2 py-1 text-[11px] font-semibold text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-md shadow-sm select-none">
+              <kbd class="hidden sm:inline-flex items-center px-2 py-0.5 text-[11px] font-mono text-slate-400 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded select-none">
                 Ctrl K
               </kbd>
             </div>
           </div>
 
           <!-- Dynamic Search Info Pill -->
-          <div id="search-results-info" class="hidden mt-3 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-3">
+          <div id="search-results-info" class="hidden mt-2.5 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
             <span id="search-count-text">Found 30 matching tools</span>
-            <button type="button" id="search-reset-link" class="text-indigo-600 dark:text-indigo-400 hover:underline font-semibold">Clear Filter</button>
+            <button type="button" id="search-reset-link" class="text-indigo-600 dark:text-indigo-400 hover:underline font-medium">Clear Filter</button>
           </div>
         </div>
 
         <!-- Category Filter Tabs -->
-        <div class="mt-10 flex flex-wrap items-center justify-center gap-2.5 text-sm sm:text-base font-semibold">
-          <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-indigo-600 text-white shadow-sm transition-all" data-category="all">
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-medium">
+          <button type="button" class="category-filter-btn px-4 py-2 rounded-lg bg-indigo-600 text-white shadow-sm transition-all" data-category="all">
             All Tools
           </button>
-          <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="pdf">
+          <button type="button" class="category-filter-btn px-4 py-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="pdf">
             PDF Suite
           </button>
-          <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="image">
-            Image & Vector
+          <button type="button" class="category-filter-btn px-4 py-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="image">
+            Image &amp; Vector
           </button>
-          <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="creator">
-            Creator & Print
+          <button type="button" class="category-filter-btn px-4 py-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="creator">
+            Creator &amp; Print
           </button>
-          <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="finance">
+          <button type="button" class="category-filter-btn px-4 py-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="finance">
             Finance &amp; US Standards
           </button>
         </div>
@@ -832,737 +832,694 @@
     <!-- Interactive Tools Grid Section -->
     <section class="py-12 md:py-16 w-full px-4 sm:px-6 md:px-10 lg:px-14 xl:px-16">
       
-      <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-6 xl:gap-7">
+      <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-5 xl:gap-6">
 
         <!-- Tool: All-in-One PDF Converter Studio -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="pdf" data-keywords="pdf converter studio images svg jpg png webp markdown text extract pdf-lib pdfjs rasterize">
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="pdf" data-keywords="pdf converter studio images svg jpg png webp markdown text extract pdf-lib pdfjs rasterize">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="file-cog" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/50 flex items-center justify-center">
+                <i data-lucide="file-cog" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">PDF Suite</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-100 dark:border-sky-900/40">PDF Suite</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">All-in-One PDF Converter Studio</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">All-in-One PDF Converter Studio</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Convert JPG, PNG, WebP & SVG to PDF, export PDF pages to images/SVG, and extract plain text or Markdown with zero server uploads.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">3-in-1 Studio</span>
-            <a href="tools/all-in-one-pdf-converter.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">3-in-1 Studio</span>
+            <a href="tools/all-in-one-pdf-converter.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool: US 2x2 Passport & Visa Photo Maker -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="passport photo visa 2x2 head eyes biometric 4x6 print sheet walgreens cvs walmart crop">
+        <!-- Tool: US 2x2 Passport Photo Maker -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="passport photo visa 2x2 head eyes biometric 4x6 print sheet walgreens cvs walmart crop">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="user-square" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="user-square" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator &amp; Print</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US 2x2 Passport Photo Maker</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US 2x2 Passport Photo Maker</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Align biometric eye and head guidelines to generate official 2x2" (600x600 300DPI) photos or 4x6" print sheets holding 6 photos for Walgreens/CVS.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">State Dept Standard</span>
-            <a href="tools/passport-photo-maker.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">State Dept Standard</span>
+            <a href="tools/passport-photo-maker.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool: Free PDF Invoice & Receipt Generator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="pdf" data-keywords="pdf invoice receipt generator us letter billing accounting sales tax quote client">
+        <!-- Tool: PDF Invoice & Receipt Builder -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="pdf" data-keywords="pdf invoice receipt generator us letter billing accounting sales tax quote client">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="receipt" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/50 flex items-center justify-center">
+                <i data-lucide="receipt" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">PDF Suite</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-100 dark:border-sky-900/40">PDF Suite</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">PDF Invoice &amp; Receipt Builder</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">PDF Invoice &amp; Receipt Builder</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Create professional US Letter (8.5x11 in) PDF invoices and receipts with custom branding, itemized billing, sales tax, and live instant preview.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">US Letter PDF</span>
-            <a href="tools/invoice-receipt-generator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">US Letter PDF</span>
+            <a href="tools/invoice-receipt-generator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool: Favicon & PWA App Icon Generator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="favicon generator pwa app icon 16x16 32x32 apple touch 180x180 192x192 512x512 manifest zip">
+        <!-- Tool: Favicon & PWA Icon Generator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="favicon generator pwa app icon 16x16 32x32 apple touch 180x180 192x192 512x512 manifest zip">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="sparkles" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image &amp; Vector</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Favicon &amp; PWA Icon Generator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Favicon &amp; PWA Icon Generator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Convert your logo into all standard browser and mobile app icons (16x16 up to 512x512) with site.webmanifest and 1-click ZIP download.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">All-in-One ZIP</span>
-            <a href="tools/favicon-generator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">All-in-One ZIP</span>
+            <a href="tools/favicon-generator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool: US Digital Signature & Initials Maker -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="pdf" data-keywords="digital signature initials maker transparent png svg calligraphy font draw sign contracts pdf">
+        <!-- Tool: Digital Signature & Initials Maker -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="pdf" data-keywords="digital signature initials maker transparent png svg calligraphy font draw sign contracts pdf">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="pen-tool" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/50 flex items-center justify-center">
+                <i data-lucide="pen-tool" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">PDF Suite</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-100 dark:border-sky-900/40">PDF Suite</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Digital Signature &amp; Initials Maker</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Digital Signature &amp; Initials Maker</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Draw with mouse/touch or type in cursive calligraphy fonts. Download high-resolution transparent PNG and vector SVG for online documents and PDFs.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">Transparent PNG &amp; SVG</span>
-            <a href="tools/signature-generator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Transparent PNG &amp; SVG</span>
+            <a href="tools/signature-generator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
         <!-- Tool: Etsy, eBay & Amazon Fee Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="etsy ebay amazon fba fee profit calculator e-commerce margin roi breakeven cogs shipping">
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="etsy ebay amazon fba fee profit calculator e-commerce margin roi breakeven cogs shipping">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator &amp; Print</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Etsy, eBay &amp; Amazon Fee Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Etsy, eBay &amp; Amazon Fee Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate exact platform selling commissions, transaction fees, profit margin, ROI, and break-even retail prices with 2026 fee schedules.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">2026 Fee Schedules</span>
-            <a href="tools/ecommerce-fee-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">2026 Fee Schedules</span>
+            <a href="tools/ecommerce-fee-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
         <!-- Tool: US Mortgage & Loan Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="mortgage loan calculator down payment property tax pmi home insurance piti amortization schedule csv">
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="mortgage loan calculator down payment property tax pmi home insurance piti amortization schedule csv">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="home" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="home" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator &amp; Print</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US Mortgage &amp; Loan Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US Mortgage &amp; Loan Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate monthly payments (PITI) with property taxes, home insurance, PMI, full annual amortization schedule, and instant CSV export.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">PITI + CSV Export</span>
-            <a href="tools/mortgage-loan-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">PITI + CSV Export</span>
+            <a href="tools/mortgage-loan-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 1: PDF Merger & Organizer -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="pdf" data-keywords="pdf merge combine reorder organizer document">
+        <!-- Tool: PDF Merger & Organizer -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="pdf" data-keywords="pdf merge combine reorder organizer document">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-                <i data-lucide="file-stack" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/50 flex items-center justify-center">
+                <i data-lucide="file-stack" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">PDF Suite</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-100 dark:border-sky-900/40">PDF Suite</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">PDF Merger & Organizer</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">PDF Merger & Organizer</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Combine multiple PDF documents into a single organized file with instant drag-and-drop page sorting.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">pdf-lib Client Engine</span>
-            <a href="tools/pdf-merger-organizer.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">pdf-lib Client Engine</span>
+            <a href="tools/pdf-merger-organizer.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 2: PDF Splitter & Images to PDF -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="pdf" data-keywords="pdf split extract pages images to pdf convert jpg png">
+        <!-- Tool: PDF Splitter & Images to PDF -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="pdf" data-keywords="pdf split extract pages images to pdf convert jpg png">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
-                <i data-lucide="scissors" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-600 dark:text-sky-400 border border-sky-100 dark:border-sky-900/50 flex items-center justify-center">
+                <i data-lucide="scissors" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300">PDF Suite</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-100 dark:border-sky-900/40">PDF Suite</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">PDF Splitter & Images to PDF</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">PDF Splitter & Images to PDF</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Extract custom page ranges or zip all pages individually. Plus convert multiple JPG/PNG photos into clean PDFs.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">JSZip & Canvas Embed</span>
-            <a href="tools/pdf-splitter-images.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">JSZip & Canvas Embed</span>
+            <a href="tools/pdf-splitter-images.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 3: Social Media Safe Zone Checker -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="safe zone shorts reels tiktok social media video 9:16 overlay">
+        <!-- Tool: Social Media Safe Zone Checker -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="safe zone shorts reels tiktok social media video 9:16 overlay">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-violet-50 dark:bg-violet-950/70 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                <i data-lucide="crop" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="crop" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator & Print</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Social Media Safe Zone Checker</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Social Media Safe Zone Checker</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Inspect video and image frames against YouTube Shorts, Instagram Reels, and TikTok interface buttons and captions.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">9:16 Canvas Simulator</span>
-            <a href="tools/safe-zone-checker.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">9:16 Canvas Simulator</span>
+            <a href="tools/safe-zone-checker.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 4: YouTube & Reels Thumbnail Previewer -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="youtube thumbnail previewer reels dark mode ctr title test mockup">
+        <!-- Tool: YouTube Thumbnail Previewer -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="youtube thumbnail previewer reels dark mode ctr title test mockup">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-violet-50 dark:bg-violet-950/70 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                <i data-lucide="layout" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="layout" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator & Print</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">YouTube Thumbnail Previewer</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">YouTube Thumbnail Previewer</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Test your thumbnail readability, title length, and visual hierarchy across desktop and mobile YouTube feed mockups.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Live Feed Mockup</span>
-            <a href="tools/thumbnail-previewer.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Live Feed Mockup</span>
+            <a href="tools/thumbnail-previewer.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 5: Aspect Ratio & Upscale Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="aspect ratio upscale calculator megapixels 4mp microstock adobe stock shutterstock">
+        <!-- Tool: Aspect Ratio & 4MP Calculator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="aspect ratio upscale calculator megapixels 4mp microstock adobe stock shutterstock">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-violet-50 dark:bg-violet-950/70 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                <i data-lucide="calculator" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="calculator" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator & Print</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Aspect Ratio & 4MP Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Aspect Ratio & 4MP Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate exact aspect ratios, 2x/4x upscale dimensions, and verify the mandatory 4MP microstock resolution threshold.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">GCD & Stock Verification</span>
-            <a href="tools/aspect-ratio-calculator.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">GCD & Stock Verification</span>
+            <a href="tools/aspect-ratio-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
         <!-- Tool: Image Format Converter -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="image converter convert jpg jpeg png webp svg raster vector format bulk zip download">
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="image converter convert jpg jpeg png webp svg raster vector format bulk zip download">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="refresh-cw" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="refresh-cw" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image &amp; Vector</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Image Format Converter</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Image Format Converter</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Convert JPG, PNG, WEBP in bulk, embed images as SVG containers, and rasterize SVG vectors to high-DPI PNG/JPG/WEBP. Single or ZIP download.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">3-in-1 Converter</span>
-            <a href="tools/image-converter.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">3-in-1 Converter</span>
+            <a href="tools/image-converter.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 6: Bulk Image Resizer & Cropper -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="image resize crop batch bulk dimensions pixel lock aspect ratio zip">
+        <!-- Tool: Bulk Image Resizer & Cropper -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="image resize crop batch bulk dimensions pixel lock aspect ratio zip">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <i data-lucide="scaling" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="scaling" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image & Vector</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Bulk Image Resizer & Cropper</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Bulk Image Resizer & Cropper</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Resize dozens of images simultaneously to custom dimensions with aspect-ratio locks, center-cropping, and ZIP export.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">High-Speed Canvas Pipeline</span>
-            <a href="tools/bulk-image-resizer.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">High-Speed Canvas Pipeline</span>
+            <a href="tools/bulk-image-resizer.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 7: Bulk WebP Converter -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="bulk webp converter convert png jpg image compression savings">
+        <!-- Tool: Bulk WebP & Image Converter -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="bulk webp converter convert png jpg image compression savings">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <i data-lucide="sparkles" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image & Vector</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Bulk WebP & Image Converter</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Bulk WebP & Image Converter</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Convert up to 50 images to next-gen WebP or PNG/JPEG with real-time file size savings analytics and ZIP packaging.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Instant Compression</span>
-            <a href="tools/bulk-webp-converter.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Instant Compression</span>
+            <a href="tools/bulk-webp-converter.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 8: Image Watermark & EXIF Cleaner -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="watermark exif metadata clean gps camera copyright protect microstock">
+        <!-- Tool: Image Watermark & EXIF Cleaner -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="watermark exif metadata clean gps camera copyright protect microstock">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <i data-lucide="shield-check" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image & Vector</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Image Watermark & EXIF Cleaner</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Image Watermark & EXIF Cleaner</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Strip hidden GPS coordinates and camera EXIF metadata cleanly via canvas, or apply tiled copyright watermarks for proofing.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Privacy Sanitizer</span>
-            <a href="tools/image-watermark-exif-cleaner.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Privacy Sanitizer</span>
+            <a href="tools/image-watermark-exif-cleaner.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 9: Color Palette & Hex Extractor -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="color palette extractor hex rgb hsl swatch sample dominant colors">
+        <!-- Tool: Color Palette & HEX Extractor -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="color palette extractor hex rgb hsl swatch sample dominant colors">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <i data-lucide="palette" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="palette" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image & Vector</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Color Palette & HEX Extractor</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Color Palette & HEX Extractor</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Extract 8 dominant and harmonious color swatches with one-click HEX, RGB, and HSL copying, plus seamless SVG editor link.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Pixel Sampling Engine</span>
-            <a href="tools/color-palette-extractor.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Pixel Sampling Engine</span>
+            <a href="tools/color-palette-extractor.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 10: SVG Color Changer & PNG Exporter -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="image" data-keywords="svg color changer recolor vector export png 4x high resolution">
+        <!-- Tool: SVG Color Changer & PNG Exporter -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="image" data-keywords="svg color changer recolor vector export png 4x high resolution">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <i data-lucide="feather" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 dark:bg-indigo-950/40 text-indigo-600 dark:text-indigo-400 border border-indigo-100 dark:border-indigo-900/50 flex items-center justify-center">
+                <i data-lucide="feather" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300">Image & Vector</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 border border-indigo-100 dark:border-indigo-900/40">Image & Vector</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">SVG Color Changer & PNG Exporter</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">SVG Color Changer & PNG Exporter</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Parse and recolor SVG vector graphics directly in browser. Export modified vector code or 1x, 2x, 4x high-res PNG images.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">DOMParser & Canvas</span>
-            <a href="tools/svg-color-changer.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">DOMParser & Canvas</span>
+            <a href="tools/svg-color-changer.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 11: Amazon KDP & Print Bleed Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="amazon kdp bleed calculator spine width paperback hardcover print blueprint 300dpi">
+        <!-- Tool: Amazon KDP & Print Bleed Calculator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="amazon kdp bleed calculator spine width paperback hardcover print blueprint 300dpi">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-violet-50 dark:bg-violet-950/70 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                <i data-lucide="book-open" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="book-open" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator & Print</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Amazon KDP & Print Bleed Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Amazon KDP & Print Bleed Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate exact spine width, 0.125" bleed margins, and pixel dimensions for Amazon KDP book covers with visual canvas blueprint.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Print Blueprint Canvas</span>
-            <a href="tools/kdp-bleed-calculator.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Print Blueprint Canvas</span>
+            <a href="tools/kdp-bleed-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 12: Custom QR Code Generator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="qr code generator wifi vcard url email contact high resolution png svg">
+        <!-- Tool: Custom QR Code Generator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="qr code generator wifi vcard url email contact high resolution png svg">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-violet-50 dark:bg-violet-950/70 text-violet-600 dark:text-violet-400 flex items-center justify-center">
-                <i data-lucide="qr-code" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="qr-code" class="w-5 h-5"></i>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator & Print</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Custom QR Code Generator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Custom QR Code Generator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Create crisp, custom QR codes for websites, Wi-Fi networks, vCards, and emails with custom colors and vector SVG export.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs text-slate-400 font-medium">Vector SVG & 1024px PNG</span>
-            <a href="tools/qr-code-generator.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 transition-colors">
-              Open Tool <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Vector SVG & 1024px PNG</span>
+            <a href="tools/qr-code-generator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-
-        <!-- Tool 21: US Sales Tax & Tip Split Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="us sales tax tip split calculator dining restaurant bill 50 states equal itemized percentage gratuity">
+        <!-- Tool: US Sales Tax & Tip Split Calculator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="us sales tax tip split calculator dining restaurant bill 50 states equal itemized percentage gratuity">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="calculator" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="calculator" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US Sales Tax &amp; Tip Split Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US Sales Tax &amp; Tip Split Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate exact sales taxes across all 50 states, dining tip rates (15%, 18%, 20%, 25%), and split totals equally or itemized per diner.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">50-State Tax Rates</span>
-            <a href="tools/sales-tax-tip-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">50-State Tax Rates</span>
+            <a href="tools/sales-tax-tip-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 22: US Time Zone Meeting Planner -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="us timezone meeting planner eastern central mountain pacific alaska hawaii remote work call schedule sync">
+        <!-- Tool: US Time Zone Meeting Planner -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="us timezone meeting planner eastern central mountain pacific alaska hawaii remote work call schedule sync">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="clock" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="clock" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US Time Zone Meeting Planner</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US Time Zone Meeting Planner</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Compare ET, CT, MT, PT, AKT, and HST simultaneously with live slider scrubbing, Golden Window overlap detection, and 1-click Google Calendar export.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">6 US Time Zones</span>
-            <a href="tools/us-timezone-meeting-planner.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">6 US Time Zones</span>
+            <a href="tools/us-timezone-meeting-planner.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 23: US ZIP & Area Code Lookup -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="us zip code area code format lookup validator phone telephone city state timezone directory offline">
+        <!-- Tool: US ZIP & Area Code Lookup -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="us zip code area code format lookup validator phone telephone city state timezone directory offline">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="map-pin" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US ZIP &amp; Area Code Lookup</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US ZIP &amp; Area Code Lookup</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Instant offline lookup for 300+ US telephone area codes and 5-digit USPS ZIP code prefixes with state, major cities, and time zones.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">Offline Database</span>
-            <a href="tools/us-zip-areacode-lookup.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Offline Database</span>
+            <a href="tools/us-zip-areacode-lookup.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 24: US Business Card & Letterhead Maker -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="business card letterhead maker us letter 3.5x2 inch avery 5371 10 per page print layout pdf corporate stationary">
+        <!-- Tool: US Business Card & Letterhead Maker -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="business card letterhead maker us letter 3.5x2 inch avery 5371 10 per page print layout pdf corporate stationary">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="credit-card" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="credit-card" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator &amp; Print</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US Business Card &amp; Letterhead Maker</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US Business Card &amp; Letterhead Maker</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Design standard 3.5x2" cards formatted 10-up on Avery 5371 US Letter sheets or formal letterheads with high-res vector PDF export.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">Avery 5371 &amp; PDF</span>
-            <a href="tools/business-card-letterhead-maker.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Avery 5371 &amp; PDF</span>
+            <a href="tools/business-card-letterhead-maker.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 25: College & High School Grade / Final Exam Score Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="grade calculator final exam score college high school weighted coursework target grade gpa scale 4.0">
+        <!-- Tool: Final Exam Grade Calculator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="grade calculator final exam score college high school weighted coursework target grade gpa scale 4.0">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Final Exam Grade Calculator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Final Exam Grade Calculator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate the exact score required on your final exam to achieve your target course grade, with weighted categories and US 4.0 GPA conversion.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">Weighted GPA Solver</span>
-            <a href="tools/final-grade-exam-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Weighted GPA Solver</span>
+            <a href="tools/final-grade-exam-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 26: US VIN Decoder & License Plate Guide -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="us vin decoder check digit validator nhtsa modulo 11 vehicle identification number country model year license plate format">
+        <!-- Tool: US VIN Decoder & Plate Validator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="us vin decoder check digit validator nhtsa modulo 11 vehicle identification number country model year license plate format">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="car" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="car" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">US VIN Decoder &amp; Plate Validator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">US VIN Decoder &amp; Plate Validator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Verify 17-character VINs with NHTSA Modulo 11 check digit verification, identify assembly plant &amp; model year, and view 50-state plate rules.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">NHTSA Modulo 11</span>
-            <a href="tools/us-vin-decoder-validator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">NHTSA Modulo 11</span>
+            <a href="tools/us-vin-decoder-validator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 27: US Shipping Label & Envelope Printer -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="creator" data-keywords="shipping label envelope printer 4x6 thermal pdf avery 5160 30 per sheet usps barcode tracking ebay poshmark mercari">
+        <!-- Tool: Shipping Label & Envelope Printer -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="creator" data-keywords="shipping label envelope printer 4x6 thermal pdf avery 5160 30 per sheet usps barcode tracking ebay poshmark mercari">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="printer" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-600 dark:text-amber-400 border border-amber-100 dark:border-amber-900/50 flex items-center justify-center">
+                <i data-lucide="printer" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-violet-50 dark:bg-violet-950/80 text-violet-700 dark:text-violet-300">Creator &amp; Print</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-100 dark:border-amber-900/40">Creator & Print</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Shipping Label &amp; Envelope Printer</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Shipping Label &amp; Envelope Printer</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Generate 4x6" thermal labels, Avery 5160 30-up address sheets, and #10 business envelopes with Code 128 barcodes and USPS layouts.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">4x6" &amp; Avery 5160</span>
-            <a href="tools/shipping-label-envelope-printer.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">4x6" &amp; Avery 5160</span>
+            <a href="tools/shipping-label-envelope-printer.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 28: US Lawn, Paint & Concrete DIY Estimator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="lawn paint concrete mulch diy estimator home improvement gallons cubic yards 60lb 80lb bags grass seed driveway">
+        <!-- Tool: Lawn, Paint & Concrete Estimator -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="lawn paint concrete mulch diy estimator home improvement gallons cubic yards 60lb 80lb bags grass seed driveway">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="hammer" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="hammer" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Lawn, Paint &amp; Concrete Estimator</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Lawn, Paint &amp; Concrete Estimator</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate exact gallons of paint, cubic yards of mulch &amp; topsoil, concrete bags (60/80 lb), and lawn grass seed with 10% waste buffers.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">Home DIY Suite</span>
-            <a href="tools/lawn-paint-concrete-diy-estimator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">Home DIY Suite</span>
+            <a href="tools/lawn-paint-concrete-diy-estimator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 29: US Military Time & Date Duration Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="military time 24 hour clock date duration calculator aviation nursing healthcare police business days federal holidays">
+        <!-- Tool: Military Time & Date Duration -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="military time 24 hour clock date duration calculator aviation nursing healthcare police business days federal holidays">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="calendar-clock" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="calendar-clock" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Military Time &amp; Date Duration</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Military Time &amp; Date Duration</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Convert 12-hour AM/PM to 24-hour military time with phonetic pronunciation, and calculate exact calendar durations and federal business days.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">24H &amp; Business Days</span>
-            <a href="tools/military-time-date-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">24H &amp; Business Days</span>
+            <a href="tools/military-time-date-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
 
-        <!-- Tool 30: US Real Estate Commission & Broker Split Calculator -->
-        <div class="tool-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="finance" data-keywords="real estate commission broker split calculator listing buyer agent franchise royalty desk fee 1099 self employment tax reserve">
+        <!-- Tool: Real Estate Commission Split -->
+        <div class="tool-card card-hover p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 flex flex-col justify-between" data-category="finance" data-keywords="real estate commission broker split calculator listing buyer agent franchise royalty desk fee 1099 self employment tax reserve">
           <div>
-            <div class="flex items-center justify-between mb-4">
-              <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 text-white flex items-center justify-center shadow-md shadow-indigo-500/20">
-                <i data-lucide="badge-dollar-sign" class="w-6 h-6"></i>
+            <div class="flex items-center justify-between mb-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400 border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center">
+                <i data-lucide="badge-dollar-sign" class="w-5 h-5"></i>
               </div>
-              <div class="flex items-center gap-1.5">
-                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">New</span>
-                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/80 text-blue-700 dark:text-blue-300">Finance &amp; Standards</span>
-              </div>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-100 dark:border-emerald-900/40">Finance & Standards</span>
             </div>
-            <h2 class="text-lg font-bold text-slate-900 dark:text-white">Real Estate Commission Split</h2>
-            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            <h2 class="text-base font-semibold text-slate-900 dark:text-slate-100">Real Estate Commission Split</h2>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               Calculate listing/buyer brokerage commissions, agent contract splits (60/40 up to 100%), franchise royalties, desk fees, and estimated 1099 tax reserve.
             </p>
           </div>
-          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-medium text-slate-400">1099 Net Reserve</span>
-            <a href="tools/real-estate-commission-calculator.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+          <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">1099 Net Reserve</span>
+            <a href="tools/real-estate-commission-calculator.html" class="inline-flex items-center gap-1 text-xs font-medium text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors group">
               <span>Open Tool</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
             </a>
           </div>
         </div>
@@ -1633,9 +1590,6 @@
   </main>
 
   <!-- Footer -->
-  <!-- Footer -->
-  <!-- Footer -->
-  <!-- Footer -->
   <footer class="bg-white dark:bg-slate-950 border-t border-slate-200/80 dark:border-slate-800/80 pt-16 pb-12 text-sm text-slate-600 dark:text-slate-400">
     <div class="max-w-[1720px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 xl:px-16">
       
@@ -1664,10 +1618,6 @@
             <!-- X (Twitter) -->
             <a href="https://x.com/Roni_rahman1" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on X (Twitter)" aria-label="X (Twitter)">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <!-- Threads -->
-            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 192 192" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
             </a>
             <!-- Threads -->
             <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
