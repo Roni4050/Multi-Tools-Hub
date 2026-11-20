@@ -26,10 +26,11 @@ allArticles.forEach((article, index) => {
   console.log(`[${index + 1}/${allArticles.length}] Created /blog/${article.slug}.html`);
 });
 
-// 2. Generate blog/index.html
+// 2. Generate blog/index.html AND root blog.html
 const blogIndexHtml = renderBlogIndexHtml(allArticles);
 fs.writeFileSync(path.join(BLOG_DIR, 'index.html'), blogIndexHtml, 'utf8');
-console.log(`✓ Created /blog/index.html`);
+fs.writeFileSync(path.join(__dirname, 'blog.html'), blogIndexHtml, 'utf8');
+console.log(`✓ Created /blog/index.html and /blog.html`);
 
 // 3. Mapping from tool filename to article slug for two-way interlinking
 const toolToArticleMap = {
@@ -69,17 +70,17 @@ const toolToArticleMap = {
 let indexHtml = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
 
 // Nav Blog link
-if (!indexHtml.includes('href="blog/index.html"')) {
+if (!indexHtml.includes('href="blog.html"') && !indexHtml.includes('href="blog/index.html"') && !indexHtml.includes('href="/blog"')) {
   // Insert before About in desktop nav
   indexHtml = indexHtml.replace(
     '<a href="about.html" class="px-3 py-2 rounded-lg hover:text-indigo-600',
-    '<a href="blog/index.html" class="px-3 py-2 rounded-lg hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Blog</a>\n        <a href="about.html" class="px-3 py-2 rounded-lg hover:text-indigo-600'
+    '<a href="blog.html" class="px-3 py-2 rounded-lg hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Blog</a>\n        <a href="about.html" class="px-3 py-2 rounded-lg hover:text-indigo-600'
   );
 
   // Insert into footer
   indexHtml = indexHtml.replace(
     '<a href="about.html" class="hover:underline">About</a>',
-    '<a href="blog/index.html" class="hover:underline font-semibold text-indigo-600 dark:text-indigo-400">Guides &amp; Blog</a> • <a href="about.html" class="hover:underline">About</a>'
+    '<a href="blog.html" class="hover:underline font-semibold text-indigo-600 dark:text-indigo-400">Guides &amp; Blog</a> • <a href="about.html" class="hover:underline">About</a>'
   );
 
   fs.writeFileSync(path.join(__dirname, 'index.html'), indexHtml, 'utf8');
@@ -100,16 +101,23 @@ toolFiles.forEach(toolFile => {
   const article = allArticles.find(a => a.slug === slug);
 
   // A. Add "Blog" link to nav if missing
-  if (!html.includes('href="../blog/index.html"') && !html.includes('href="blog/index.html"')) {
+  if (!html.includes('href="/blog"') && !html.includes('href="../blog/index.html"')) {
     html = html.replace(
       '<a href="../about.html"',
-      '<a href="../blog/index.html" class="px-3 py-2 rounded-lg hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Blog</a>\n        <a href="../about.html"'
+      '<a href="/blog" class="px-3 py-2 rounded-lg hover:text-indigo-600 dark:hover:text-indigo-400 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors">Blog</a>\n        <a href="../about.html"'
     );
+  } else {
+    html = html.replace('href="../blog/index.html"', 'href="/blog"');
+    html = html.replace('href="blog/index.html"', 'href="/blog"');
   }
 
   // B. Add "Related Guide" card in sidebar if not already added
-  if (article && !html.includes(`href="../blog/${slug}.html"`)) {
-    const guideCardHtml = `
+  if (article) {
+    // If old relative link exists, update to root-relative
+    html = html.replace(new RegExp(`href="\\.\\./blog/${slug}\\.html"`, 'g'), `href="/blog/${slug}"`);
+
+    if (!html.includes(`href="/blog/${slug}"`)) {
+      const guideCardHtml = `
         <!-- Related Step-by-Step Guide Card -->
         <div class="p-6 rounded-2xl bg-gradient-to-br from-indigo-50 to-violet-50 dark:from-slate-900 dark:to-indigo-950/40 border border-indigo-200/80 dark:border-indigo-800/60 shadow-sm space-y-3">
           <div class="flex items-center gap-2 text-indigo-700 dark:text-indigo-400 font-bold text-xs uppercase tracking-wider">
@@ -117,7 +125,7 @@ toolFiles.forEach(toolFile => {
             <span>Recommended Reading</span>
           </div>
           <h4 class="font-bold text-sm text-slate-900 dark:text-white leading-snug">
-            <a href="../blog/${slug}.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+            <a href="/blog/${slug}" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
               ${article.title}
             </a>
           </h4>
@@ -125,7 +133,7 @@ toolFiles.forEach(toolFile => {
             Read our complete 2026 problem-solving tutorial with step-by-step instructions, practical use cases, and expert tips.
           </p>
           <div class="pt-2">
-            <a href="../blog/${slug}.html" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
+            <a href="/blog/${slug}" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
               <span>Read Step-by-Step Guide</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
             </a>
@@ -133,17 +141,18 @@ toolFiles.forEach(toolFile => {
         </div>
 `;
 
-    // Insert before the sticky sidebar closing or before Related Tools
-    if (html.includes('<aside class="lg:col-span-4 space-y-6">')) {
-      html = html.replace(
-        '<aside class="lg:col-span-4 space-y-6">',
-        '<aside class="lg:col-span-4 space-y-6">' + guideCardHtml
-      );
-    } else if (html.includes('<aside class="lg:col-span-5 space-y-6">')) {
-      html = html.replace(
-        '<aside class="lg:col-span-5 space-y-6">',
-        '<aside class="lg:col-span-5 space-y-6">' + guideCardHtml
-      );
+      // Insert before the sticky sidebar closing or before Related Tools
+      if (html.includes('<aside class="lg:col-span-4 space-y-6">')) {
+        html = html.replace(
+          '<aside class="lg:col-span-4 space-y-6">',
+          '<aside class="lg:col-span-4 space-y-6">' + guideCardHtml
+        );
+      } else if (html.includes('<aside class="lg:col-span-5 space-y-6">')) {
+        html = html.replace(
+          '<aside class="lg:col-span-5 space-y-6">',
+          '<aside class="lg:col-span-5 space-y-6">' + guideCardHtml
+        );
+      }
     }
   }
 
@@ -158,11 +167,11 @@ let sitemap = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8');
 
 let sitemapAdditions = '';
 
-// Add /blog/index.html
-if (!sitemap.includes('https://multitools-hub.web.app/blog/index.html')) {
+// Add /blog
+if (!sitemap.includes('https://multitoolshub.dpdns.org/blog')) {
   sitemapAdditions += `  <url>
-    <loc>https://multitools-hub.web.app/blog/index.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <loc>https://multitoolshub.dpdns.org/blog</loc>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>\n`;
@@ -170,11 +179,11 @@ if (!sitemap.includes('https://multitools-hub.web.app/blog/index.html')) {
 
 // Add every article URL
 allArticles.forEach(a => {
-  const url = `https://multitools-hub.web.app/blog/${a.slug}.html`;
+  const url = `https://multitoolshub.dpdns.org/blog/${a.slug}`;
   if (!sitemap.includes(url)) {
     sitemapAdditions += `  <url>
     <loc>${url}</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>\n`;
@@ -184,7 +193,7 @@ allArticles.forEach(a => {
 if (sitemapAdditions) {
   sitemap = sitemap.replace('</urlset>', sitemapAdditions + '</urlset>');
   fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), sitemap, 'utf8');
-  console.log('✓ Updated sitemap.xml with /blog/index.html and all 20 article URLs');
+  console.log('✓ Updated sitemap.xml with /blog and all article URLs');
 }
 
 console.log('\nAll Blog Generation & Interlinking Completed Successfully!');

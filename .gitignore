@@ -1,4 +1,5 @@
-# Dependencies
+# Firebase Cache
+.firebase/
 node_modules/
 package-lock.json
 

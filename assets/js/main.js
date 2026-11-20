@@ -171,3 +171,13 @@ document.addEventListener('DOMContentLoaded', () => {
     window.lucide.createIcons();
   }
 });
+
+// Firebase & Analytics Site-Wide Auto-Init
+(function initFirebaseApp() {
+  const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/');
+  const scriptPath = isNested ? '../assets/js/firebase-init.js' : 'assets/js/firebase-init.js';
+  import(scriptPath).catch(() => {
+    import('/assets/js/firebase-init.js').catch(() => {});
+  });
+})();
+

@@ -1,0 +1,36 @@
+# ==============================================================================
+# MultiTools Hub - ads.txt Configuration Template
+# Website: https://multitoolshub.dpdns.org/
+# ==============================================================================
+#
+# INSTRUCTIONS FOR ENABLING GOOGLE ADSENSE OR OTHER AD NETWORKS:
+#
+# 1. Sign in to your Google AdSense account at: https://adsense.google.com/
+# 2. Go to "Sites" -> select "multitoolshub.dpdns.org" or check the ads.txt snippet.
+# 3. Locate your Publisher ID (format: pub-XXXXXXXXXXXXXXXX, 16 digits).
+# 4. Copy the authorized seller line provided by Google:
+#
+#    google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# 5. Open the public "ads.txt" file in your project root.
+# 6. Paste your verified line into "ads.txt" (replacing pub-XXXXXXXXXXXXXXXX with your real ID).
+# 7. Deploy to Firebase Hosting:
+#
+#    firebase deploy --only hosting
+#
+# 8. Verify the file is live at:
+#    https://multitoolshub.dpdns.org/ads.txt
+#
+# ==============================================================================
+# COMMON AD NETWORK EXAMPLES (DO NOT UNCOMMENT UNTIL YOU HAVE ACTIVE CONTRACTS):
+# ==============================================================================
+#
+# Google AdSense (Direct Publisher):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Google Ad Manager (Direct Publisher):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Other authorized reseller / partner networks can be appended below in IAB format:
+# <Domain>, <Publisher ID>, <DIRECT|RESELLER>, <Certification Authority ID>
+# ==============================================================================

@@ -1,0 +1,10 @@
+# MultiTools Hub - Authorized Digital Sellers (ads.txt)
+# Website: https://multitoolshub.dpdns.org/
+#
+# NOTICE: No advertising networks or Google AdSense publisher accounts are currently authorized.
+# This file is intentionally free of fabricated or placeholder publisher records in accordance
+# with IAB ads.txt specifications and Google AdSense verification guidelines.
+#
+# When your Google AdSense or ad network account is approved:
+# 1. Refer to ads.txt.template for instructions and format.
+# 2. Add your official publisher record below (e.g., google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0).

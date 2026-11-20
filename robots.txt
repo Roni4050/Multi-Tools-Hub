@@ -1,4 +1,28 @@
+# Robots.txt for MultiTools Hub
+# Website: https://multitoolshub.dpdns.org/
+
 User-agent: *
 Allow: /
 
-Sitemap: https://multitools-hub.web.app/sitemap.xml
+# Explicitly ensure search engine crawlers can access all client assets for rendering
+Allow: /assets/
+Allow: /assets/css/
+Allow: /assets/js/
+Allow: /assets/images/
+
+# Block internal build scripts, source code, and private config files
+Disallow: /node_modules/
+Disallow: /firebase.json
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /server.js
+Disallow: /build_blog.js
+Disallow: /blog_templates.js
+Disallow: /generate_articles_part1.js
+Disallow: /generate_articles_part2.js
+Disallow: /generate_articles_part3.js
+Disallow: /ads.txt.template
+Disallow: /README.md
+
+# Sitemap index / URL
+Sitemap: https://multitoolshub.dpdns.org/sitemap.xml
