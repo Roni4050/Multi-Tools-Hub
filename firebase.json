@@ -12,6 +12,7 @@
       "build_blog.js",
       "blog_templates.js",
       "generate_articles_*.js",
+      "scratch/**",
       "README.md",
       "ads.txt.template"
     ],

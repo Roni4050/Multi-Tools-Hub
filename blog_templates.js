@@ -101,7 +101,7 @@ function renderArticleHtml(article) {
   };
 
   return `<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XWW83V3RKS"></script>
@@ -820,91 +820,84 @@ function renderArticleHtml(article) {
       </div>
 
       <!-- 5 Clean, Dedicated Navigation Columns -->
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 py-12 border-b border-slate-200/80 dark:border-slate-800/80">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-12 border-b border-slate-200/80 dark:border-slate-800/80">
         
-        <!-- Col 1: PDF Suite (5 Tools) -->
+        <!-- Col 1: Platform & 300 Tools Suite -->
         <div>
           <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
-            <i data-lucide="file-text" class="w-3.5 h-3.5 text-indigo-500"></i>
-            <span>PDF Suite</span>
+            <i data-lucide="layers" class="w-3.5 h-3.5 text-indigo-500"></i>
+            <span>300 Online Tools</span>
           </h4>
-          <ul class="space-y-2.5 text-xs">
-            <li><a href="/tools/all-in-one-pdf-converter.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">All-in-One PDF Converter</a></li>
-            <li><a href="/tools/invoice-receipt-generator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">PDF Invoice &amp; Receipt Builder</a></li>
-            <li><a href="/tools/signature-generator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Digital Signature Maker</a></li>
-            <li><a href="/tools/pdf-merger-organizer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">PDF Merger &amp; Organizer</a></li>
-            <li><a href="/tools/pdf-splitter-images.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">PDF Splitter &amp; Images to PDF</a></li>
+          <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-3">
+            MultiTools Hub is a comprehensive client-side productivity platform supporting 300 genuinely useful utilities for creators, developers, freelancers, and businesses.
+          </p>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#tools-grid" class="hover:text-indigo-600 dark:hover:text-indigo-400 font-semibold text-indigo-600 dark:text-indigo-400 flex items-center gap-1"><span>Browse All 300 Tools</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
+            <li><a href="blog.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">300 Technical Guides &amp; Tutorials</a></li>
+            <li><a href="sitemap.xml" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">XML Sitemap (606 Endpoints)</a></li>
           </ul>
         </div>
 
-        <!-- Col 2: Image & Vector (7 Tools) -->
+        <!-- Col 2: Tool Categories (Quick Filter Directory) -->
         <div>
           <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
-            <i data-lucide="image" class="w-3.5 h-3.5 text-indigo-500"></i>
-            <span>Image &amp; Vector</span>
+            <i data-lucide="grid" class="w-3.5 h-3.5 text-indigo-500"></i>
+            <span>Tool Categories</span>
           </h4>
-          <ul class="space-y-2.5 text-xs">
-            <li><a href="/tools/image-converter.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Image Format Converter</a></li>
-            <li><a href="/tools/favicon-generator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Favicon &amp; PWA Icon Generator</a></li>
-            <li><a href="/tools/bulk-image-resizer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Bulk Image Resizer</a></li>
-            <li><a href="/tools/bulk-webp-converter.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Bulk WebP Converter</a></li>
-            <li><a href="/tools/image-watermark-exif-cleaner.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">EXIF Cleaner &amp; Watermark</a></li>
-            <li><a href="/tools/color-palette-extractor.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Color Palette Extractor</a></li>
-            <li><a href="/tools/svg-color-changer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">SVG Color Changer</a></li>
+          <div class="grid grid-cols-2 gap-x-2 gap-y-2 text-xs">
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('pdf')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>PDF Suite</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('image')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Image &amp; Vector</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('creator')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Creator &amp; Print</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('finance')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Finance &amp; Tax</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('developer')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Developer &amp; Code</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('seo')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>SEO &amp; Webmaster</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('converters')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Unit Converters</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('text')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Text &amp; Content</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('health')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Health &amp; Fitness</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('productivity')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Productivity</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('usa-lifestyle')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>US Lifestyle</span></a>
+            <a href="#tools-grid" onclick="window.filterByCategory && window.filterByCategory('global')" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors flex items-center gap-1"><span>Global Trade</span></a>
+          </div>
+        </div>
+
+        <!-- Col 3: Privacy & Security Architecture -->
+        <div>
+          <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-indigo-500"></i>
+            <span>Privacy &amp; Security</span>
+          </h4>
+          <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-400">
+            <li class="flex items-start gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5 flex-shrink-0"></span>
+              <span><strong>100% Client-Side:</strong> All data is processed entirely in your web browser.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5 flex-shrink-0"></span>
+              <span><strong>0 Bytes Transit:</strong> Files and text inputs are never uploaded to remote cloud servers.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5 flex-shrink-0"></span>
+              <span><strong>Offline Capable:</strong> Fully operational even without an active internet connection.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mt-1.5 flex-shrink-0"></span>
+              <span><strong>No Account Needed:</strong> Zero logins, cookies, tracking, or hidden paywalls.</span>
+            </li>
           </ul>
         </div>
 
-        <!-- Col 3: Creator & Print (8 Tools) -->
+        <!-- Col 4: Company & Legal -->
         <div>
           <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
-            <i data-lucide="printer" class="w-3.5 h-3.5 text-indigo-500"></i>
-            <span>Creator &amp; Print</span>
-          </h4>
-          <ul class="space-y-2.5 text-xs">
-            <li><a href="/tools/passport-photo-maker.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">US 2x2 Passport Photo Maker</a></li>
-            <li><a href="/tools/business-card-letterhead-maker.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">US Business Card &amp; Letterhead</a></li>
-            <li><a href="/tools/shipping-label-envelope-printer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Shipping Label &amp; Envelope Printer</a></li>
-            <li><a href="/tools/kdp-bleed-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Amazon KDP Bleed Calculator</a></li>
-            <li><a href="/tools/safe-zone-checker.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Safe Zone Checker</a></li>
-            <li><a href="/tools/thumbnail-previewer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Thumbnail Previewer</a></li>
-            <li><a href="/tools/aspect-ratio-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Aspect Ratio &amp; 4MP Checker</a></li>
-            <li><a href="/tools/qr-code-generator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Custom QR Code Generator</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Finance & US Standards (10 Tools) -->
-        <div>
-          <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
-            <i data-lucide="calculator" class="w-3.5 h-3.5 text-indigo-500"></i>
-            <span>Finance &amp; Standards</span>
-          </h4>
-          <ul class="space-y-2.5 text-xs">
-            <li><a href="/tools/sales-tax-tip-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Sales Tax &amp; Tip Split</a></li>
-            <li><a href="/tools/mortgage-loan-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">US Mortgage &amp; Loan Calculator</a></li>
-            <li><a href="/tools/ecommerce-fee-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Etsy, eBay &amp; Amazon Fee Calculator</a></li>
-            <li><a href="/tools/real-estate-commission-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Real Estate Commission Split</a></li>
-            <li><a href="/tools/us-timezone-meeting-planner.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">US Time Zone Planner</a></li>
-            <li><a href="/tools/us-zip-areacode-lookup.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">ZIP &amp; Area Code Lookup</a></li>
-            <li><a href="/tools/us-vin-decoder-validator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">US VIN Decoder &amp; Validator</a></li>
-            <li><a href="/tools/lawn-paint-concrete-diy-estimator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Lawn, Paint &amp; Concrete DIY</a></li>
-            <li><a href="/tools/military-time-date-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Military Time &amp; Date Calculator</a></li>
-            <li><a href="/tools/final-grade-exam-calculator.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Final Exam Grade Calculator</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 5: Company & Legal (Dedicated, Clean Column!) -->
-        <div>
-          <h4 class="font-bold text-slate-900 dark:text-white text-xs uppercase tracking-wider mb-4 flex items-center gap-1.5">
-            <i data-lucide="shield" class="w-3.5 h-3.5 text-indigo-500"></i>
+            <i data-lucide="scale" class="w-3.5 h-3.5 text-indigo-500"></i>
             <span>Company &amp; Legal</span>
           </h4>
           <ul class="space-y-2.5 text-xs">
-            <li><a href="/blog" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Blog &amp; Technical Guides</a></li>
-            <li><a href="/about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">About MultiTools Hub</a></li>
-            <li><a href="/contact.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact Support</a></li>
-            <li><a href="/privacy-policy.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Privacy Policy</a></li>
-            <li><a href="/terms.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Terms of Service</a></li>
-            <li><a href="/disclaimer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Legal Disclaimer</a></li>
+            <li><a href="about.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">About MultiTools Hub</a></li>
+            <li><a href="contact.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact &amp; Feedback</a></li>
+            <li><a href="privacy.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Privacy Policy</a></li>
+            <li><a href="terms.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Terms of Service</a></li>
+            <li><a href="disclaimer.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Legal Disclaimer</a></li>
           </ul>
         </div>
 
@@ -939,7 +932,7 @@ function renderArticleHtml(article) {
 // Blog Hub Page (blog/index.html) Template
 function renderBlogIndexHtml(articles) {
   const articleCardsHtml = articles.map(a => `
-    <article class="blog-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="${a.categorySlug}">
+    <article class="blog-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="${a.categorySlug}" data-keywords="${((a.title||'') + ' ' + (a.description||'') + ' ' + (a.category||'') + ' ' + (a.slug||'')).toLowerCase().replace(/"/g, '')}">
       <div class="space-y-3">
         <div class="flex items-center justify-between">
           <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
@@ -968,7 +961,7 @@ function renderBlogIndexHtml(articles) {
   `).join('');
 
   return `<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="dark scroll-smooth">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XWW83V3RKS"></script>
@@ -1408,22 +1401,57 @@ function renderBlogIndexHtml(articles) {
         Practical, in-depth step-by-step guides for creators, microstock contributors, self-publishers, freelancers, and developers.
       </p>
 
+      <!-- Instant Live Search Bar -->
+      <div class="mt-8 max-w-xl mx-auto px-4">
+        <div class="relative flex items-center">
+          <i data-lucide="search" class="w-5 h-5 text-slate-400 absolute left-4 pointer-events-none"></i>
+          <input type="text" id="blog-search-input" placeholder="Search 300 tutorials & guides (e.g. PDF, Tax, JSON, QR, Health)..." class="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 shadow-sm transition-all">
+        </div>
+      </div>
+
       <!-- Category Filter Tabs -->
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-2 text-sm font-medium">
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-2 text-xs sm:text-sm font-medium px-4">
         <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-indigo-600 text-white shadow-sm transition-all" data-category="all">
           All ${articles.length} Guides
         </button>
         <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="pdf">
-          PDF Guides
+          PDF Suite
         </button>
         <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="image">
-          Image &amp; Design
+          Image &amp; Vector
         </button>
         <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="creator">
           Creator &amp; Print
         </button>
         <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="finance">
-          Finance &amp; US Standards
+          Finance &amp; Tax
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="developer">
+          Developer &amp; Security
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="seo">
+          SEO &amp; Webmaster
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="text">
+          Text &amp; Content
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="converters">
+          Unit Converters
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="health">
+          Health &amp; Fitness
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="productivity">
+          Productivity &amp; Code
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="usa-lifestyle">
+          USA Education &amp; Life
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="global">
+          Global Trade &amp; Travel
+        </button>
+        <button type="button" class="category-filter-btn px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:border-indigo-400 transition-all" data-category="utility">
+          General Utilities
         </button>
       </div>
     </div>
@@ -1601,6 +1629,30 @@ function renderBlogIndexHtml(articles) {
     document.addEventListener('DOMContentLoaded', () => {
       const filterBtns = document.querySelectorAll('.category-filter-btn');
       const cards = document.querySelectorAll('.blog-card');
+      const searchInput = document.getElementById('blog-search-input');
+
+      let currentCategory = 'all';
+      let currentQuery = '';
+
+      function filterBlogCards() {
+        const queryTerms = currentQuery ? currentQuery.split(/\s+/).filter(Boolean) : [];
+        cards.forEach(card => {
+          const cardCat = card.getAttribute('data-category') || '';
+          const cardKeywords = (card.getAttribute('data-keywords') || '') + ' ' + (card.innerText || card.textContent || '').toLowerCase();
+          
+          const matchesCat = (currentCategory === 'all') || (cardCat === currentCategory);
+          let matchesQuery = true;
+          if (queryTerms.length > 0) {
+            matchesQuery = queryTerms.every(term => cardKeywords.includes(term));
+          }
+
+          if (matchesCat && matchesQuery) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
 
       filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1611,17 +1663,17 @@ function renderBlogIndexHtml(articles) {
           btn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
           btn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-600', 'dark:text-slate-300');
 
-          const cat = btn.getAttribute('data-category');
-          cards.forEach(card => {
-            const cardCat = card.getAttribute('data-category');
-            if (cat === 'all' || cardCat === cat) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
-          });
+          currentCategory = btn.getAttribute('data-category');
+          filterBlogCards();
         });
       });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          currentQuery = e.target.value.toLowerCase().trim();
+          filterBlogCards();
+        });
+      }
     });
   </script>
 </body>

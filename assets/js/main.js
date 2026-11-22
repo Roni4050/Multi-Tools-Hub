@@ -3,23 +3,21 @@
  * Handles Theme Toggle, Navigation, Toast Notifications, and Common Utilities
  */
 
-// Theme Management
+// Permanent Dark Mode Enforcement
 (function initTheme() {
-  const savedTheme = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  
-  if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
-    document.documentElement.classList.add('dark');
-  } else {
-    document.documentElement.classList.remove('dark');
-  }
+  document.documentElement.classList.add('dark');
+  try {
+    localStorage.setItem('theme', 'dark');
+  } catch (e) {}
 })();
 
 window.toggleTheme = function () {
-  const isDark = document.documentElement.classList.toggle('dark');
-  localStorage.setItem('theme', isDark ? 'dark' : 'light');
-  if (window.lucide) {
-    window.lucide.createIcons();
+  document.documentElement.classList.add('dark');
+  try {
+    localStorage.setItem('theme', 'dark');
+  } catch (e) {}
+  if (window.showToast) {
+    window.showToast('Dark Mode is permanently enabled for optimal experience', 'info');
   }
 };
 
@@ -174,10 +172,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
 // Firebase & Analytics Site-Wide Auto-Init
 (function initFirebaseApp() {
-  const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/');
-  const scriptPath = isNested ? '../assets/js/firebase-init.js' : 'assets/js/firebase-init.js';
-  import(scriptPath).catch(() => {
-    import('/assets/js/firebase-init.js').catch(() => {});
+  import('/assets/js/firebase-init.js').catch(() => {
+    const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/');
+    const scriptPath = isNested ? '../assets/js/firebase-init.js' : './assets/js/firebase-init.js';
+    import(scriptPath).catch(() => {});
   });
 })();
 
