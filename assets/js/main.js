@@ -3,12 +3,36 @@
  * Handles Theme Toggle, Navigation, Toast Notifications, and Common Utilities
  */
 
-// Permanent Dark Mode Enforcement
-(function initTheme() {
-  document.documentElement.classList.add('dark');
-  try {
-    localStorage.setItem('theme', 'dark');
-  } catch (e) {}
+// Permanent Dark Mode Enforcement - MultiTools Hub is 100% Dark Mode Only
+(function enforcePermanentDarkMode() {
+  function lockDark() {
+    if (!document.documentElement.classList.contains('dark')) {
+      document.documentElement.classList.add('dark');
+    }
+    document.documentElement.setAttribute('data-theme', 'dark');
+    document.documentElement.style.colorScheme = 'dark';
+    try {
+      localStorage.setItem('theme', 'dark');
+    } catch (e) {}
+  }
+
+  // Immediate execution
+  lockDark();
+
+  // Guard against any external scripts or classes being altered
+  if (typeof MutationObserver !== 'undefined') {
+    const observer = new MutationObserver(() => {
+      if (!document.documentElement.classList.contains('dark')) {
+        document.documentElement.classList.add('dark');
+      }
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  }
+
+  // Re-verify on DOMContentLoaded
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', lockDark);
+  }
 })();
 
 window.toggleTheme = function () {
@@ -16,9 +40,6 @@ window.toggleTheme = function () {
   try {
     localStorage.setItem('theme', 'dark');
   } catch (e) {}
-  if (window.showToast) {
-    window.showToast('Dark Mode is permanently enabled for optimal experience', 'info');
-  }
 };
 
 // Toast Notification System
