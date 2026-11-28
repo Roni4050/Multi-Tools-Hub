@@ -1152,18 +1152,18 @@
       if (isMultiple) {
         if (resFilename) resFilename.textContent = 'Batch Conversion Complete';
         if (resSize) {
-          resSize.innerHTML = `<span class="text-emerald-400 font-semibold">${successful.length} files ready</span> <span class="mx-2 text-slate-500">&bull;</span> <span class="font-mono">${formatBytes(totalBytes)}</span>`;
+          resSize.innerHTML = `<span class="text-emerald-400 font-semibold">${successful.length} files ready</span> <span class="mx-1.5 text-slate-500">&bull;</span> <span class="font-mono text-slate-300">${formatBytes(totalBytes)}</span>`;
         }
         if (dlBtn) dlBtn.classList.add('hidden');
         if (dlZipBtn) {
           dlZipBtn.classList.remove('hidden');
-          dlZipBtn.className = 'w-full sm:w-auto px-5 py-3 sm:px-7 sm:py-3.5 rounded-xl text-xs sm:text-base font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 sm:gap-2.5 transition-all cursor-pointer';
-          dlZipBtn.innerHTML = `<i data-lucide="archive" class="w-4 h-4 sm:w-5 sm:h-5"></i><span>Download All as ZIP (${successful.length})</span>`;
+          dlZipBtn.className = 'w-full sm:w-auto px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-2 transition-all cursor-pointer';
+          dlZipBtn.innerHTML = `<i data-lucide="archive" class="w-4 h-4"></i><span>Download All as ZIP (${successful.length})</span>`;
           dlZipBtn.onclick = async () => {
             try {
               dlZipBtn.disabled = true;
               const origHtml = dlZipBtn.innerHTML;
-              dlZipBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 sm:w-5 sm:h-5 animate-spin"></i><span>Packaging ZIP (${successful.length})...</span>`;
+              dlZipBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Packaging ZIP (${successful.length})...</span>`;
               if (window.lucide) window.lucide.createIcons();
 
               const jszip = await ensureJSZip();
@@ -1189,18 +1189,18 @@
 
         if (convList) {
           convList.innerHTML = successful.map((item, idx) => `
-            <div class="flex items-center justify-between gap-2.5 sm:gap-4 p-3.5 sm:p-5 rounded-xl sm:rounded-2xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/70 text-sm transition-all shadow-sm">
-              <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 pr-2">
-                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
-                  <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            <div class="flex items-center justify-between gap-3 p-3 sm:p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 text-xs transition-colors">
+              <div class="flex items-center gap-2.5 min-w-0 pr-2">
+                <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="check" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-xs sm:text-base font-bold text-white truncate">${escapeXml(item.result.filename)}</p>
-                  <p class="text-[11px] sm:text-sm text-slate-400 font-mono mt-0.5">${formatBytes(item.result.blob.size)}</p>
+                  <p class="text-xs sm:text-sm font-semibold text-slate-100 truncate">${escapeXml(item.result.filename)}</p>
+                  <p class="text-[11px] text-slate-400 font-mono mt-0.5">${formatBytes(item.result.blob.size)}</p>
                 </div>
               </div>
-              <button type="button" class="download-row-btn px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs sm:text-sm shadow-md shadow-indigo-600/25 flex items-center gap-1.5 sm:gap-2 transition-all flex-shrink-0 cursor-pointer" data-idx="${idx}">
-                <i data-lucide="download" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+              <button type="button" class="download-row-btn px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-xs shadow-sm flex items-center gap-1.5 transition-colors flex-shrink-0 cursor-pointer" data-idx="${idx}">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
                 <span>Download</span>
               </button>
             </div>
@@ -1223,7 +1223,7 @@
         if (resSize) resSize.textContent = `${formatBytes(single.result.blob.size)} • Ready to download`;
         if (dlBtn) {
           dlBtn.classList.remove('hidden');
-          dlBtn.className = 'w-full sm:w-auto px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all cursor-pointer';
+          dlBtn.className = 'w-full sm:w-auto px-4 py-2 sm:px-4.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-1.5 transition-all cursor-pointer';
           dlBtn.onclick = () => downloadBlob(single.result.blob, single.result.filename);
         }
         if (dlZipBtn) dlZipBtn.classList.add('hidden');

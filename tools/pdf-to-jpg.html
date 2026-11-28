@@ -1040,49 +1040,36 @@
           </div>
         </div>
 
-                                <!-- Result Card -->
-        <div id="result-section" class="hidden p-4 sm:p-8 rounded-2xl bg-slate-900/80 dark:bg-slate-900/90 border border-slate-700/80 dark:border-slate-800 space-y-6">
-          <!-- Top Header / Action Bar (Prominent Front & Top - Responsive on Web & Phone) -->
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
-            <div class="flex items-center gap-3 sm:gap-4 min-w-0">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl sm:rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
-                <i data-lucide="check-circle" class="w-5 h-5 sm:w-7 sm:h-7"></i>
+                                        <!-- Result Card -->
+        <div id="result-section" class="hidden p-5 sm:p-6 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-4">
+          <!-- Top Header / Action Bar -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-800/80">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
               </div>
               <div class="min-w-0">
-                <h3 id="result-filename" class="text-base sm:text-xl font-bold text-white truncate">Batch Conversion Complete</h3>
-                <p id="result-size" class="text-xs sm:text-sm text-slate-400 mt-0.5">Download ready</p>
+                <h3 id="result-filename" class="text-sm sm:text-base font-bold text-slate-100 truncate">Batch Conversion Complete</h3>
+                <p id="result-size" class="text-xs text-slate-400 mt-0.5">Download ready</p>
               </div>
             </div>
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
-              <button type="button" id="download-btn" class="w-full sm:w-auto px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all cursor-pointer">
-                <i data-lucide="download" class="w-4 h-4"></i>
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full sm:w-auto">
+              <button type="button" id="download-btn" class="w-full sm:w-auto px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
                 <span>Download</span>
               </button>
-              <button type="button" id="download-zip-btn" class="w-full sm:w-auto px-5 py-3 sm:px-7 sm:py-3.5 rounded-xl text-xs sm:text-base font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 sm:gap-2.5 transition-all cursor-pointer">
-                <i data-lucide="archive" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              <button type="button" id="download-zip-btn" class="w-full sm:w-auto px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all cursor-pointer">
+                <i data-lucide="archive" class="w-4 h-4"></i>
                 <span>Download All as ZIP</span>
               </button>
             </div>
           </div>
 
-          <!-- Converted Files List (Full Width Below Top Action Bar) -->
-          <div id="converted-files-list" class="space-y-3"></div>
+          <!-- Converted Files List -->
+          <div id="converted-files-list" class="space-y-2"></div>
         </div>
-            <div class="flex items-center gap-3">
-              <button type="button" id="download-btn" class="px-6 py-3 rounded-xl text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 flex items-center gap-2 transition-all cursor-pointer">
-                <i data-lucide="download" class="w-4 h-4"></i>
-                <span>Download</span>
-              </button>
-              <button type="button" id="download-zip-btn" class="px-6 py-3.5 sm:px-7 sm:py-3.5 rounded-xl text-sm sm:text-base font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-600/30 flex items-center gap-2.5 transition-all cursor-pointer">
-                <i data-lucide="archive" class="w-5 h-5"></i>
-                <span>Download All as ZIP</span>
-              </button>
-            </div>
-          </div>
 
-          <!-- Converted Files List (Full Width Below Top Action Bar) -->
-          <div id="converted-files-list" class="space-y-3"></div>
-        </div>
+
 
         <!-- Page Thumbnail Previews -->
         <div id="preview-container" class="hidden"></div>
@@ -1332,6 +1319,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/tools/pdf-suite-engine.js?v=2.7"></script>
+  <script src="../assets/js/tools/pdf-suite-engine.js?v=2.8"></script>
 </body>
 </html>
