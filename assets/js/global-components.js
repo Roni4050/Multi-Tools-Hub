@@ -258,21 +258,21 @@
 
       return `
         <div class="gmm-trigger relative" data-menu-id="${menu.id}">
-          <button type="button" class="gmm-btn flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 xl:py-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/5 text-[13px] xl:text-sm font-semibold transition-all duration-150" aria-expanded="false" aria-haspopup="true">
-            <i data-lucide="${menu.icon}" class="w-4 h-4 ${menu.color}"></i>
-            <span>${menu.label} <span class="font-mono text-slate-500 font-normal text-xs">(${menu.count})</span></span>
-            <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-500 gmm-chevron transition-transform duration-200"></i>
+          <button type="button" class="gmm-btn flex items-center gap-1.5 px-2 xl:px-2.5 py-1 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 text-xs xl:text-[13px] font-semibold transition-all duration-150" aria-expanded="false" aria-haspopup="true">
+            <i data-lucide="${menu.icon}" class="w-3.5 h-3.5 ${menu.color}"></i>
+            <span>${menu.label} <span class="font-mono text-slate-500 font-normal text-[11px]">(${menu.count})</span></span>
+            <i data-lucide="chevron-down" class="w-3 h-3 text-slate-500 gmm-chevron transition-transform duration-200"></i>
           </button>
 
-          <div class="gmm-panel absolute ${alignClass} top-full pt-2 opacity-0 invisible scale-[0.98] translate-y-1 transition-all duration-200 z-[200]">
-            <div class="${menu.width} max-w-[calc(100vw-2rem)] gmm-card p-5 rounded-2xl">
-              <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/5">
-                <div class="flex items-center gap-2.5">
-                  <i data-lucide="${menu.icon}" class="w-4 h-4 ${menu.color}"></i>
-                  <span class="text-sm font-semibold text-white">${menu.label}</span>
-                  <span class="gmm-badge px-2 py-0.5 text-[10px] font-mono font-semibold rounded-md">${menu.count} Tools</span>
+          <div class="gmm-panel absolute ${alignClass} top-full pt-1.5 opacity-0 invisible scale-[0.98] translate-y-1 transition-all duration-200 z-[200]">
+            <div class="${menu.width} max-w-[calc(100vw-2rem)] gmm-card p-4 rounded-xl">
+              <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-white/5">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="${menu.icon}" class="w-3.5 h-3.5 ${menu.color}"></i>
+                  <span class="text-xs sm:text-sm font-semibold text-white">${menu.label}</span>
+                  <span class="gmm-badge px-1.5 py-0.5 text-[9px] font-mono font-semibold rounded">${menu.count} Tools</span>
                 </div>
-                <span class="text-xs text-slate-500 font-mono">${menu.isCategoryMenu ? '11 Suites' : menu.tagline}</span>
+                <span class="text-[11px] text-slate-500 font-mono">${menu.isCategoryMenu ? '11 Suites' : menu.tagline}</span>
               </div>
               ${itemsHTML}
               ${footerHTML}
@@ -373,61 +373,61 @@
 
   <!-- ── Main Nav Bar ── -->
   <div class="gh-nav-bar">
-    <div class="gh-nav-inner w-full max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 h-[68px] flex items-center justify-between gap-4">
+    <div class="gh-nav-inner w-full max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 h-[54px] flex items-center justify-between gap-3">
 
       <!-- Brand Lockup -->
-      <a href="${ROOT}index.html" class="gh-logo flex items-center gap-3 flex-shrink-0 group" aria-label="MultiTools Hub — Home">
-        <div class="gh-logo-icon w-10 h-10 rounded-xl flex items-center justify-center text-white relative overflow-hidden flex-shrink-0">
-          <i data-lucide="layers" class="w-5 h-5 relative z-10"></i>
+      <a href="${ROOT}index.html" class="gh-logo flex items-center gap-2.5 flex-shrink-0 group" aria-label="MultiTools Hub — Home">
+        <div class="gh-logo-icon w-8 h-8 rounded-lg flex items-center justify-center text-white relative overflow-hidden flex-shrink-0">
+          <i data-lucide="layers" class="w-4 h-4 relative z-10"></i>
         </div>
-        <div class="flex items-center gap-2.5">
-          <span class="text-[17px] font-bold tracking-tight text-white group-hover:text-indigo-300 transition-colors duration-150">MultiTools Hub</span>
-          <span class="gh-tool-badge hidden sm:inline-flex items-center px-2 py-0.5 text-[10px] font-mono font-semibold rounded-md">363 Tools</span>
+        <div class="flex items-center gap-2">
+          <span class="text-[15px] font-bold tracking-tight text-white group-hover:text-indigo-300 transition-colors duration-150">MultiTools Hub</span>
+          <span class="gh-tool-badge hidden sm:inline-flex items-center px-1.5 py-0.5 text-[9px] font-mono font-semibold rounded">363 Tools</span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="gh-nav-desktop hidden lg:flex items-center gap-0.5 xl:gap-1 text-[13px] xl:text-sm font-semibold text-slate-300" aria-label="Main Navigation">
+      <nav class="gh-nav-desktop hidden lg:flex items-center gap-0.5 xl:gap-1 text-xs xl:text-[13px] font-semibold text-slate-300" aria-label="Main Navigation">
 
-        <a href="${ROOT}index.html" class="gh-nav-link px-2.5 xl:px-3 py-1.5 xl:py-2 rounded-xl transition-all duration-150">
+        <a href="${ROOT}index.html" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
           Home
         </a>
 
         ${buildDesktopMegaMenus()}
 
-        <a href="${BLOG_HREF}" class="gh-nav-link px-2.5 xl:px-3 py-1.5 xl:py-2 rounded-xl transition-all duration-150">
+        <a href="${BLOG_HREF}" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
           Blog
         </a>
-        <a href="${ROOT}about" class="gh-nav-link px-2.5 xl:px-3 py-1.5 xl:py-2 rounded-xl transition-all duration-150">
+        <a href="${ROOT}about" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
           About
         </a>
-        <a href="${ROOT}contact" class="gh-nav-link px-2.5 xl:px-3 py-1.5 xl:py-2 rounded-xl transition-all duration-150">
+        <a href="${ROOT}contact" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
           Contact
         </a>
       </nav>
 
       <!-- Right-side Controls -->
-      <div class="flex items-center gap-2.5 flex-shrink-0">
+      <div class="flex items-center gap-2 flex-shrink-0">
 
         <!-- Bookmarks -->
-        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn flex items-center gap-2 text-sm transition-all duration-150" title="Saved bookmarks">
-          <i data-lucide="bookmark" class="w-4 h-4 text-amber-400"></i>
+        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn flex items-center gap-1.5 text-xs transition-all duration-150" title="Saved bookmarks">
+          <i data-lucide="bookmark" class="w-3.5 h-3.5 text-amber-400"></i>
           <span class="hidden md:inline font-semibold text-slate-300">Saved</span>
-          <span class="saved-tools-count-badge gh-bookmark-count px-1.5 py-0.5 text-[10px] font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
+          <span class="saved-tools-count-badge gh-bookmark-count px-1.5 py-0.2 text-[9px] font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
         </button>
 
         <!-- GitHub -->
         <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer"
-           class="hidden sm:inline-flex gh-ctrl-btn items-center gap-2 text-sm font-semibold transition-all duration-150" title="GitHub Repository">
-          <svg class="w-4 h-4 fill-current text-slate-400" viewBox="0 0 24 24" aria-hidden="true">
+           class="hidden sm:inline-flex gh-ctrl-btn items-center gap-1.5 text-xs font-semibold transition-all duration-150" title="GitHub Repository">
+          <svg class="w-3.5 h-3.5 fill-current text-slate-400" viewBox="0 0 24 24" aria-hidden="true">
             <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
           </svg>
           <span class="text-slate-300">GitHub</span>
         </a>
 
         <!-- Mobile Hamburger -->
-        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn p-2 transition-all duration-150" title="Open Menu" aria-label="Open navigation menu" aria-expanded="false">
-          <i data-lucide="menu" class="w-5 h-5 text-slate-300"></i>
+        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn p-1.5 transition-all duration-150" title="Open Menu" aria-label="Open navigation menu" aria-expanded="false">
+          <i data-lucide="menu" class="w-4 h-4 text-slate-300"></i>
         </button>
 
       </div>
