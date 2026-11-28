@@ -247,6 +247,54 @@ main.py-14 {
   border-radius: 0.75rem !important;
 }
 
+/* ─────────────────────────────────────────────────────────────
+   SIDE SPACING OPTIMIZATION & FULL PAGE VIEW (MultiTools Hub)
+───────────────────────────────────────────────────────────── */
+/* 1. Reduce excessive side margins so the tool fills the page comfortably */
+main.max-w-\[1720px\],
+main.max-w-\[1760px\],
+main[data-pdf-tool] {
+  max-width: 1840px !important;
+  width: 100% !important;
+  padding-left: clamp(1rem, 2vw, 2rem) !important;
+  padding-right: clamp(1rem, 2vw, 2rem) !important;
+}
+
+/* Tool gets full prominence while sidebar stays lean */
+@media (min-width: 1024px) {
+  .grid.lg\:grid-cols-3 {
+    grid-template-columns: minmax(0, 1fr) 320px !important;
+    gap: 1.5rem !important;
+  }
+}
+
+/* 2. Full Page View Mode (when toggled on click) */
+body.full-page-mode main {
+  max-width: 100% !important;
+  padding-left: clamp(0.75rem, 1.5vw, 1.25rem) !important;
+  padding-right: clamp(0.75rem, 1.5vw, 1.25rem) !important;
+}
+
+body.full-page-mode .grid.lg\:grid-cols-3 {
+  display: block !important;
+}
+
+body.full-page-mode .grid.lg\:grid-cols-3 > .lg\:col-span-2 {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+body.full-page-mode .grid.lg\:grid-cols-3 > aside,
+body.full-page-mode .grid.lg\:grid-cols-3 > .space-y-6:nth-child(2),
+body.full-page-mode .grid.lg\:grid-cols-3 > div:not(.lg\:col-span-2) {
+  display: none !important;
+}
+
+#full-page-toggle-btn {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
 /* Subtle workbench intermediate surface */
 .bg-slate-850 {
   background-color: #131929;
