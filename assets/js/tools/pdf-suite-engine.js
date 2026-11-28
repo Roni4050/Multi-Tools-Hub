@@ -1157,12 +1157,13 @@
         if (dlBtn) dlBtn.classList.add('hidden');
         if (dlZipBtn) {
           dlZipBtn.classList.remove('hidden');
-          dlZipBtn.innerHTML = `<i data-lucide="archive" class="w-5 h-5"></i><span>Download All as ZIP (${successful.length})</span>`;
+          dlZipBtn.className = 'w-full sm:w-auto px-5 py-3 sm:px-7 sm:py-3.5 rounded-xl text-xs sm:text-base font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 sm:gap-2.5 transition-all cursor-pointer';
+          dlZipBtn.innerHTML = `<i data-lucide="archive" class="w-4 h-4 sm:w-5 sm:h-5"></i><span>Download All as ZIP (${successful.length})</span>`;
           dlZipBtn.onclick = async () => {
             try {
               dlZipBtn.disabled = true;
               const origHtml = dlZipBtn.innerHTML;
-              dlZipBtn.innerHTML = `<i data-lucide="loader-2" class="w-5 h-5 animate-spin"></i><span>Packaging ZIP (${successful.length})...</span>`;
+              dlZipBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 sm:w-5 sm:h-5 animate-spin"></i><span>Packaging ZIP (${successful.length})...</span>`;
               if (window.lucide) window.lucide.createIcons();
 
               const jszip = await ensureJSZip();
@@ -1188,18 +1189,18 @@
 
         if (convList) {
           convList.innerHTML = successful.map((item, idx) => `
-            <div class="flex items-center justify-between p-4 sm:p-5 rounded-2xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/70 text-sm transition-all shadow-sm">
-              <div class="flex items-center gap-3.5 min-w-0 pr-3">
-                <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
-                  <i data-lucide="check" class="w-5 h-5"></i>
+            <div class="flex items-center justify-between gap-2.5 sm:gap-4 p-3.5 sm:p-5 rounded-xl sm:rounded-2xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/70 text-sm transition-all shadow-sm">
+              <div class="flex items-center gap-2.5 sm:gap-3.5 min-w-0 pr-2">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg sm:rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                  <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5"></i>
                 </div>
                 <div class="min-w-0">
-                  <p class="text-sm sm:text-base font-bold text-white truncate">${escapeXml(item.result.filename)}</p>
-                  <p class="text-xs sm:text-sm text-slate-400 font-mono mt-0.5">${formatBytes(item.result.blob.size)}</p>
+                  <p class="text-xs sm:text-base font-bold text-white truncate">${escapeXml(item.result.filename)}</p>
+                  <p class="text-[11px] sm:text-sm text-slate-400 font-mono mt-0.5">${formatBytes(item.result.blob.size)}</p>
                 </div>
               </div>
-              <button type="button" class="download-row-btn px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs sm:text-sm shadow-md shadow-indigo-600/25 flex items-center gap-2 transition-all flex-shrink-0 cursor-pointer" data-idx="${idx}">
-                <i data-lucide="download" class="w-4 h-4"></i>
+              <button type="button" class="download-row-btn px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs sm:text-sm shadow-md shadow-indigo-600/25 flex items-center gap-1.5 sm:gap-2 transition-all flex-shrink-0 cursor-pointer" data-idx="${idx}">
+                <i data-lucide="download" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
                 <span>Download</span>
               </button>
             </div>
@@ -1222,6 +1223,7 @@
         if (resSize) resSize.textContent = `${formatBytes(single.result.blob.size)} • Ready to download`;
         if (dlBtn) {
           dlBtn.classList.remove('hidden');
+          dlBtn.className = 'w-full sm:w-auto px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-md shadow-emerald-600/20 flex items-center justify-center gap-2 transition-all cursor-pointer';
           dlBtn.onclick = () => downloadBlob(single.result.blob, single.result.filename);
         }
         if (dlZipBtn) dlZipBtn.classList.add('hidden');
