@@ -1,0 +1,7 @@
+Issue ID,Severity,Category,Target URL / Component,Description,Status,Resolution / Mitigation
+"AUD-001","Low","Legacy Redirect","/tools/jwt-debugger-decoder","Redirect destination pointed to non-existent jwt-debugger-inspector","RESOLVED","Updated destination to /tools/jwt-payload-decoder in HTML and firebase.json"
+"AUD-002","Low","JSON-LD Formatting","3 tool files (duplicate-word-finder, etc.)","Pre-existing unescaped quotes in description field","RESOLVED","Sanitized and re-serialized schema with JSON.stringify"
+"AUD-003","Medium","On-Page Structure","258 blog guide articles","Template bug rendered ""undefined"" in intro and omitted <h1>","RESOLVED","Replaced with styled hero section containing keyword-rich <h1> and technical intro"
+"AUD-004","Medium","Heading Hierarchy","20 legacy tools","Legacy tools omitted top-level <h1> heading","RESOLVED","Standardized with high-converting header badges, <h1>, and intro section"
+"AUD-005","Low","Keyword Cannibalization","6 tool keyword pairs","Cross-tool secondary keyword intent overlap","RESOLVED","Differentiated intents (e.g. weighted grade vs final grade exam; wifi QR vs general QR)"
+"AUD-006","Info","Production Readiness","Entire Website (733 URLs)","Pre-deployment independent validation and safety rollback copy","RESOLVED","Full rollback archive preserved in backup_pre_seo/, 0 critical issues remaining"

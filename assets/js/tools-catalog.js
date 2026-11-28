@@ -1,38 +1,22 @@
 /**
- * MultiTools Hub - Centralized 300 Tools Registry
- * Total Tools: 300
+ * MultiTools Hub - Centralized Tools Registry
+ * Total Tools: 363
  */
+
+if (typeof window === 'undefined') {
+  window = {};
+}
 
 window.TOOLS_CATALOG = [
   {
-    "id": "accented-character-helper",
-    "slug": "accented-character-helper",
-    "name": "Multilingual Character & Accented Letter Helper",
-    "title": "Multilingual Character &amp; Accented Letter Helper - Quick Diacritics Copy",
-    "description": "Quick click-to-copy keyboard utility for accented vowels, umlauts, circumflexes, cedillas, tildes, and foreign punctuation marks across Spanish, French, and German.",
-    "category": "utility",
-    "keywords": "accented character helper multilingual character & accented letter helper utility",
-    "url": "tools/accented-character-helper.html"
-  },
-  {
-    "id": "add-page-numbers-bates-pdf",
-    "slug": "add-page-numbers-bates-pdf",
-    "name": "Add Page Numbers & Bates Stamp",
-    "title": "Add Page Numbers &amp; Bates Stamp to PDF - Legal &amp; Sequential Numbering",
-    "description": "Add custom header or footer page numbers, &quot;Page X of Y&quot;, or legal Bates stamping (e.g. BATES-000100) across all pages of your PDF document.",
-    "category": "pdf",
-    "keywords": "add page numbers bates pdf add page numbers & bates stamp pdf",
-    "url": "tools/add-page-numbers-bates-pdf.html"
-  },
-  {
-    "id": "add-prefix-suffix-lines",
-    "slug": "add-prefix-suffix-lines",
-    "name": "Add Prefix & Suffix to Lines",
-    "title": "Add Prefix &amp; Suffix to Lines - Batch Line Prepend / Append Tool",
-    "description": "Prepend prefixes, append suffixes, or wrap text lines in quotes, brackets, or HTML tags in bulk.",
-    "category": "utility",
-    "keywords": "add prefix suffix lines add prefix & suffix to lines utility",
-    "url": "tools/add-prefix-suffix-lines.html"
+    "id": "htaccess-redirect-generator",
+    "slug": "htaccess-redirect-generator",
+    "name": ".htaccess Redirect Rule Generator",
+    "title": ".htaccess 301/302 Redirect Rule Generator - Apache URL Rewrite",
+    "description": "Generate Apache .htaccess 301 Permanent and 302 Temporary redirects, HTTP to HTTPS enforcement, and WWW redirection rules.",
+    "category": "seo",
+    "keywords": "htaccess redirect generator .htaccess redirect rule generator seo",
+    "url": "tools/htaccess-redirect-generator.html"
   },
   {
     "id": "add-subtract-dates-calculator",
@@ -45,14 +29,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/add-subtract-dates-calculator.html"
   },
   {
-    "id": "add-watermark-pdf",
-    "slug": "add-watermark-pdf",
-    "name": "Add Watermark & Stamp to PDF",
-    "title": "Add Watermark &amp; Stamp to PDF - Text &amp; Confidentiality Marks",
-    "description": "Stamp custom text watermarks, draft notices, or confidentiality warnings across every page of your PDF with customized opacity, angle, and font size.",
-    "category": "pdf",
-    "keywords": "add watermark pdf add watermark & stamp to pdf pdf",
-    "url": "tools/add-watermark-pdf.html"
+    "id": "add-prefix-suffix-lines",
+    "slug": "add-prefix-suffix-lines",
+    "name": "Add Prefix & Suffix to Lines",
+    "title": "Add Prefix &amp; Suffix to Lines - Batch Line Prepend / Append Tool",
+    "description": "Prepend prefixes, append suffixes, or wrap text lines in quotes, brackets, or HTML tags in bulk.",
+    "category": "utility",
+    "keywords": "add prefix suffix lines add prefix & suffix to lines utility",
+    "url": "tools/add-prefix-suffix-lines.html"
   },
   {
     "id": "age-calculator",
@@ -65,14 +49,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/age-calculator.html"
   },
   {
-    "id": "all-in-one-pdf-converter",
-    "slug": "all-in-one-pdf-converter",
-    "name": "All-in-One PDF Converter Studio - Convert Images, Vectors & PDF Online Free",
-    "title": "All-in-One PDF Converter Studio - Convert Images, Vectors & PDF Online Free",
-    "description": "Convert JPG, PNG, WebP, and SVG to PDF, or convert PDF pages to high-res images (JPG, PNG, WebP, SVG) and extract plain text or Markdown. 100% private, client-side in your browser.",
-    "category": "pdf",
-    "keywords": "all in one pdf converter all-in-one pdf converter studio - convert images, vectors & pdf online free pdf",
-    "url": "tools/all-in-one-pdf-converter.html"
+    "id": "kdp-bleed-calculator",
+    "slug": "kdp-bleed-calculator",
+    "name": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint",
+    "title": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint | MultiTools Hub",
+    "description": "Calculate exact Amazon KDP cover dimensions, spine width, and 0.125-inch print bleed margins in inches and 300 DPI pixels. Interactive visual blueprint template generator.",
+    "category": "creator",
+    "keywords": "kdp bleed calculator amazon kdp & print bleed calculator - spine width & cover blueprint utility",
+    "url": "tools/kdp-bleed-calculator.html"
   },
   {
     "id": "angle-converter",
@@ -82,7 +66,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert geometric and trigonometric angles between Degrees (°), Radians (rad), Gradians (grad), and Arcminutes.",
     "category": "converters",
     "keywords": "angle converter angle converter converters",
-    "url": "tools/angle-converter.html"
+    "url": "tools/angle-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "area-converter",
@@ -92,7 +77,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert real estate, land, and room surface areas across square feet (sq ft), square meters (sq m), acres, and hectares.",
     "category": "converters",
     "keywords": "area converter area converter converters",
-    "url": "tools/area-converter.html"
+    "url": "tools/area-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "aspect-ratio-calculator",
@@ -100,7 +86,7 @@ window.TOOLS_CATALOG = [
     "name": "Aspect Ratio & 4MP Upscale Resolution Calculator",
     "title": "Aspect Ratio & 4MP Upscale Resolution Calculator",
     "description": "Calculate exact aspect ratios (16:9, 9:16, 4:5), total Megapixels, verify 4MP microstock submission thresholds (Adobe Stock, Shutterstock), and calculate upscale dimensions instantly.",
-    "category": "productivity",
+    "category": "creator",
     "keywords": "aspect ratio calculator aspect ratio & 4mp upscale resolution calculator productivity",
     "url": "tools/aspect-ratio-calculator.html"
   },
@@ -135,24 +121,71 @@ window.TOOLS_CATALOG = [
     "url": "tools/avery-5160-label-maker.html"
   },
   {
-    "id": "baby-name-initials-checker",
-    "slug": "baby-name-initials-checker",
-    "name": "US Baby Name Syllable & Initials Checker",
-    "title": "Baby Name Monogram Initials &amp; Syllable Rhythm Checker",
-    "description": "Verify baby name combinations to avoid embarrassing acronym initials, inspect monogram letter orders, and analyze phonetic syllable rhythms.",
-    "category": "usa-lifestyle",
-    "keywords": "baby name initials checker us baby name syllable & initials checker usa-lifestyle",
-    "url": "tools/baby-name-initials-checker.html"
+    "id": "avif-to-bmp",
+    "slug": "avif-to-bmp",
+    "name": "AVIF to BMP Converter",
+    "title": "AVIF to BMP Converter - Convert AVIF to BMP Online Free",
+    "description": "Convert AVIF images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "avif to bmp converter AVIF to BMP converter converters image convert batch",
+    "url": "tools/avif-to-bmp.html",
+    "subcategory": "more-formats"
   },
   {
-    "id": "baking-pan-size-converter",
-    "slug": "baking-pan-size-converter",
-    "name": "US Baking Pan Equivalent Size Converter",
-    "title": "US Baking Pan Equivalent Size &amp; Volume Converter - Cake Pan Substitutions",
-    "description": "Convert recipes between 9x13 inch rectangle, 8x8 square, and 9-inch round cake pans by calculating exact surface area and ingredient multiplier ratios.",
+    "id": "avif-to-gif",
+    "slug": "avif-to-gif",
+    "name": "AVIF to GIF Converter",
+    "title": "AVIF to GIF Converter - Convert AVIF to GIF Online Free",
+    "description": "Convert AVIF images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
     "category": "converters",
-    "keywords": "baking pan size converter us baking pan equivalent size converter converters",
-    "url": "tools/baking-pan-size-converter.html"
+    "keywords": "avif to gif converter AVIF to GIF converter converters image convert batch",
+    "url": "tools/avif-to-gif.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "avif-to-jpg",
+    "slug": "avif-to-jpg",
+    "name": "AVIF to JPG Converter",
+    "title": "AVIF to JPG Converter - Convert AVIF to JPG Online Free",
+    "description": "Convert AVIF images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "avif to jpg converter AVIF to JPG converter converters image convert batch",
+    "url": "tools/avif-to-jpg.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "avif-to-pdf",
+    "slug": "avif-to-pdf",
+    "name": "AVIF to PDF",
+    "title": "AVIF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert next-generation AVIF images into universally viewable PDF documents.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "avif to pdf avif to pdf pdf image & vector ↔ pdf .avif .pdf",
+    "url": "tools/avif-to-pdf.html"
+  },
+  {
+    "id": "avif-to-png",
+    "slug": "avif-to-png",
+    "name": "AVIF to PNG Converter",
+    "title": "AVIF to PNG Converter - Convert AVIF to PNG Online Free",
+    "description": "Convert AVIF images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "avif to png converter AVIF to PNG converter converters image convert batch",
+    "url": "tools/avif-to-png.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "avif-to-webp",
+    "slug": "avif-to-webp",
+    "name": "AVIF to WebP Converter",
+    "title": "AVIF to WebP Converter - Convert AVIF to WebP Online Free",
+    "description": "Convert AVIF images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "avif to webp converter AVIF to WebP converter converters image convert batch",
+    "url": "tools/avif-to-webp.html",
+    "subcategory": "high-demand"
   },
   {
     "id": "barcode-generator",
@@ -175,16 +208,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/base64-file-data-url-generator.html"
   },
   {
-    "id": "base64-text-encoder-decoder",
-    "slug": "base64-text-encoder-decoder",
-    "name": "Base64 Text Encoder & Decoder",
-    "title": "Base64 Text Encoder &amp; Decoder - Online Base64 UTF-8 Tool",
-    "description": "Encode plain text to Base64 or decode Base64 strings to UTF-8 with full international unicode character support.",
-    "category": "developer",
-    "keywords": "base64 text encoder decoder base64 text encoder & decoder developer",
-    "url": "tools/base64-text-encoder-decoder.html"
-  },
-  {
     "id": "base64-to-image",
     "slug": "base64-to-image",
     "name": "Base64 String to Image Decoder",
@@ -193,6 +216,16 @@ window.TOOLS_CATALOG = [
     "category": "image",
     "keywords": "base64 to image base64 string to image decoder image",
     "url": "tools/base64-to-image.html"
+  },
+  {
+    "id": "base64-text-encoder-decoder",
+    "slug": "base64-text-encoder-decoder",
+    "name": "Base64 Text Encoder & Decoder",
+    "title": "Base64 Text Encoder &amp; Decoder - Online Base64 UTF-8 Tool",
+    "description": "Encode plain text to Base64 or decode Base64 strings to UTF-8 with full international unicode character support.",
+    "category": "developer",
+    "keywords": "base64 text encoder decoder base64 text encoder & decoder developer",
+    "url": "tools/base64-text-encoder-decoder.html"
   },
   {
     "id": "binary-octal-hex-translator",
@@ -205,14 +238,60 @@ window.TOOLS_CATALOG = [
     "url": "tools/binary-octal-hex-translator.html"
   },
   {
-    "id": "bmi-calculator",
-    "slug": "bmi-calculator",
-    "name": "Body Mass Index (BMI) Calculator",
-    "title": "Body Mass Index (BMI) &amp; Ideal Weight Range Calculator - WHO Standards",
-    "description": "Calculate your BMI, category (Underweight, Normal, Overweight, Obese), and recommended healthy weight range according to WHO guidelines.",
-    "category": "health",
-    "keywords": "bmi calculator body mass index (bmi) calculator health",
-    "url": "tools/bmi-calculator.html"
+    "id": "bmp-to-avif",
+    "slug": "bmp-to-avif",
+    "name": "BMP to AVIF Converter",
+    "title": "BMP to AVIF Converter - Convert BMP to AVIF Online Free",
+    "description": "Convert BMP images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "bmp to avif converter BMP to AVIF converter converters image convert batch",
+    "url": "tools/bmp-to-avif.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "bmp-to-gif",
+    "slug": "bmp-to-gif",
+    "name": "BMP to GIF Converter",
+    "title": "BMP to GIF Converter - Convert BMP to GIF Online Free",
+    "description": "Convert BMP images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "bmp to gif converter BMP to GIF converter converters image convert batch",
+    "url": "tools/bmp-to-gif.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "bmp-to-jpg",
+    "slug": "bmp-to-jpg",
+    "name": "BMP to JPG Converter",
+    "title": "BMP to JPG Converter - Convert BMP to JPG Online Free",
+    "description": "Convert BMP images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "bmp to jpg converter BMP to JPG converter converters image convert batch",
+    "url": "tools/bmp-to-jpg.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "bmp-to-pdf",
+    "slug": "bmp-to-pdf",
+    "name": "BMP to PDF",
+    "title": "BMP to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert uncompressed Windows Bitmap (BMP) graphics into standardized PDF documents.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "bmp to pdf bmp to pdf pdf image & vector ↔ pdf .bmp .pdf",
+    "url": "tools/bmp-to-pdf.html"
+  },
+  {
+    "id": "bmp-to-tiff",
+    "slug": "bmp-to-tiff",
+    "name": "BMP to TIFF Converter",
+    "title": "BMP to TIFF Converter - Convert BMP to TIFF Online Free",
+    "description": "Convert BMP images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "bmp to tiff converter BMP to TIFF converter converters image convert batch",
+    "url": "tools/bmp-to-tiff.html",
+    "subcategory": "useful"
   },
   {
     "id": "bmr-tdee-calculator",
@@ -233,6 +312,16 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "body fat calculator body fat percentage calculator utility",
     "url": "tools/body-fat-calculator.html"
+  },
+  {
+    "id": "bmi-calculator",
+    "slug": "bmi-calculator",
+    "name": "Body Mass Index (BMI) Calculator",
+    "title": "Body Mass Index (BMI) &amp; Ideal Weight Range Calculator - WHO Standards",
+    "description": "Calculate your BMI, category (Underweight, Normal, Overweight, Obese), and recommended healthy weight range according to WHO guidelines.",
+    "category": "health",
+    "keywords": "bmi calculator body mass index (bmi) calculator health",
+    "url": "tools/bmi-calculator.html"
   },
   {
     "id": "break-even-calculator",
@@ -270,19 +359,10 @@ window.TOOLS_CATALOG = [
     "name": "Bulk WebP Converter - Compress & Convert to WebP, JPG, PNG",
     "title": "Bulk WebP Converter - Compress & Convert to WebP, JPG, PNG | MultiTools Hub",
     "description": "Convert up to 50 images to WebP, JPEG, or PNG in bulk. Real-time file size savings calculator, adjustable quality slider, and one-click ZIP download. 100% client-side.",
-    "category": "converters",
+    "category": "image",
     "keywords": "bulk webp converter bulk webp converter - compress & convert to webp, jpg, png converters",
-    "url": "tools/bulk-webp-converter.html"
-  },
-  {
-    "id": "business-card-letterhead-maker",
-    "slug": "business-card-letterhead-maker",
-    "name": "US Letterhead & Business Card Print Layout Maker (PDF)",
-    "title": "US Letterhead & Business Card Print Layout Maker (PDF) | MultiTools Hub",
-    "description": "Generate 10-up standard 3.5x2 inch US business cards on 8.5x11 inch US Letter sheets (Avery 5371 compatible) and official corporate letterhead PDFs directly in your browser.",
-    "category": "utility",
-    "keywords": "business card letterhead maker us letterhead & business card print layout maker (pdf) utility",
-    "url": "tools/business-card-letterhead-maker.html"
+    "url": "tools/bulk-webp-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "business-days-calculator",
@@ -322,7 +402,8 @@ window.TOOLS_CATALOG = [
     "description": "Inspect precise byte length across UTF-8, UTF-16, and ASCII character encodings, detect multi-byte emojis, and inspect unicode codepoints.",
     "category": "converters",
     "keywords": "char encoding byte checker character encoding & byte length checker converters",
-    "url": "tools/char-encoding-byte-checker.html"
+    "url": "tools/char-encoding-byte-checker.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "cidr-ipv4-calculator",
@@ -335,16 +416,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/cidr-ipv4-calculator.html"
   },
   {
-    "id": "clothing-shoe-ring-size-converter",
-    "slug": "clothing-shoe-ring-size-converter",
-    "name": "US Shoe, Shirt & Ring Size Converter",
-    "title": "US Shoe, Clothing &amp; Ring Size International Converter",
-    "description": "Convert US footwear to UK, EU, and Japanese CM shoe sizes, and convert finger diameter/circumference millimeters into standard US ring sizes.",
-    "category": "converters",
-    "keywords": "clothing shoe ring size converter us shoe, shirt & ring size converter converters",
-    "url": "tools/clothing-shoe-ring-size-converter.html"
-  },
-  {
     "id": "coin-flip-dice-roller",
     "slug": "coin-flip-dice-roller",
     "name": "Coin Flipper & Multi-Sided Dice Roller",
@@ -353,6 +424,16 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "coin flip dice roller coin flipper & multi-sided dice roller utility",
     "url": "tools/coin-flip-dice-roller.html"
+  },
+  {
+    "id": "final-grade-exam-calculator",
+    "slug": "final-grade-exam-calculator",
+    "name": "College & High School Final Exam Grade Calculator",
+    "title": "College & High School Final Exam Grade Calculator | MultiTools Hub",
+    "description": "Calculate what score you need on your final exam to pass or secure an A, B, or C grade. Includes weighted semester coursework grade calculator and US 4.0 GPA conversion.",
+    "category": "finance",
+    "keywords": "final grade exam calculator college & high school final exam grade calculator utility",
+    "url": "tools/final-grade-exam-calculator.html"
   },
   {
     "id": "color-blindness-simulator",
@@ -415,6 +496,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/concrete-gravel-mulch-calculator.html"
   },
   {
+    "id": "csp-header-builder",
+    "slug": "csp-header-builder",
+    "name": "Content Security Policy (CSP) Header Builder",
+    "title": "Content Security Policy (CSP) Header Builder - XSS Defense Generator",
+    "description": "Configure and generate robust HTTP Content-Security-Policy headers and HTML meta tags with directives for default-src, script-src, img-src, and frame-ancestors.",
+    "category": "developer",
+    "keywords": "csp header builder content security policy (csp) header builder developer",
+    "url": "tools/csp-header-builder.html"
+  },
+  {
     "id": "conversion-bounce-rate-calculator",
     "slug": "conversion-bounce-rate-calculator",
     "name": "Conversion Rate & Bounce Rate Calculator",
@@ -432,7 +523,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert kitchen measurements between cups, tablespoons, teaspoons, milliliters, and ounces with ingredient density lookups.",
     "category": "converters",
     "keywords": "cooking measurement converter cooking measurement converter converters",
-    "url": "tools/cooking-measurement-converter.html"
+    "url": "tools/cooking-measurement-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "cors-header-explainer",
@@ -462,7 +554,8 @@ window.TOOLS_CATALOG = [
     "description": "Set custom minute and second countdown timers with fullscreen mode and repeating Web Audio alarms.",
     "category": "converters",
     "keywords": "countdown timer alarm countdown timer with audio alarm converters",
-    "url": "tools/countdown-timer-alarm.html"
+    "url": "tools/countdown-timer-alarm.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "cron-expression-builder",
@@ -473,16 +566,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "cron expression builder cron expression builder & preview utility",
     "url": "tools/cron-expression-builder.html"
-  },
-  {
-    "id": "csp-header-builder",
-    "slug": "csp-header-builder",
-    "name": "Content Security Policy (CSP) Header Builder",
-    "title": "Content Security Policy (CSP) Header Builder - XSS Defense Generator",
-    "description": "Configure and generate robust HTTP Content-Security-Policy headers and HTML meta tags with directives for default-src, script-src, img-src, and frame-ancestors.",
-    "category": "developer",
-    "keywords": "csp header builder content security policy (csp) header builder developer",
-    "url": "tools/csp-header-builder.html"
   },
   {
     "id": "css-beautifier-minifier",
@@ -535,6 +618,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/css-flexbox-grid-helper.html"
   },
   {
+    "id": "csv-tsv-column-cleaner",
+    "slug": "csv-tsv-column-cleaner",
+    "name": "CSV / TSV Column Cleaner & Deduplicator",
+    "title": "CSV &amp; TSV Column Cleaner, Deduplicator &amp; Sanitizer",
+    "description": "Clean dirty CSV and TSV spreadsheets: trim cell whitespaces, remove empty rows, drop duplicates by primary key columns, and sanitize broken quotes.",
+    "category": "utility",
+    "keywords": "csv tsv column cleaner csv / tsv column cleaner & deduplicator utility",
+    "url": "tools/csv-tsv-column-cleaner.html"
+  },
+  {
     "id": "csv-column-extractor",
     "slug": "csv-column-extractor",
     "name": "CSV Column Extractor & Viewer",
@@ -543,16 +636,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "csv column extractor csv column extractor & viewer utility",
     "url": "tools/csv-column-extractor.html"
-  },
-  {
-    "id": "csv-json-to-pdf-report",
-    "slug": "csv-json-to-pdf-report",
-    "name": "CSV / JSON Table to PDF Report",
-    "title": "CSV / JSON Table to PDF Report - Professional Tabular Reports",
-    "description": "Convert CSV data or JSON object arrays into clean, beautifully formatted corporate PDF tabular reports with auto-aligned columns and alternating row shading.",
-    "category": "pdf",
-    "keywords": "csv json to pdf report csv / json table to pdf report pdf",
-    "url": "tools/csv-json-to-pdf-report.html"
   },
   {
     "id": "csv-to-json",
@@ -565,14 +648,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/csv-to-json.html"
   },
   {
-    "id": "csv-tsv-column-cleaner",
-    "slug": "csv-tsv-column-cleaner",
-    "name": "CSV / TSV Column Cleaner & Deduplicator",
-    "title": "CSV &amp; TSV Column Cleaner, Deduplicator &amp; Sanitizer",
-    "description": "Clean dirty CSV and TSV spreadsheets: trim cell whitespaces, remove empty rows, drop duplicates by primary key columns, and sanitize broken quotes.",
-    "category": "utility",
-    "keywords": "csv tsv column cleaner csv / tsv column cleaner & deduplicator utility",
-    "url": "tools/csv-tsv-column-cleaner.html"
+    "id": "qr-code-generator",
+    "slug": "qr-code-generator",
+    "name": "Custom QR Code Generator - Vector SVG & High-Res PNG",
+    "title": "Custom QR Code Generator - Vector SVG & High-Res PNG | MultiTools Hub",
+    "description": "Generate high-resolution QR codes for websites, Wi-Fi networks, vCards, and emails. Custom colors, error correction levels, and crisp SVG & PNG exports. 100% free.",
+    "category": "creator",
+    "keywords": "qr code generator custom qr code generator - vector svg & high-res png creator",
+    "url": "tools/qr-code-generator.html"
   },
   {
     "id": "customs-duty-calculator",
@@ -602,7 +685,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert between network bandwidth (Megabits/sec) and download file speeds (Megabytes/sec) with download time calculation.",
     "category": "converters",
     "keywords": "data transfer speed converter data transfer speed converter converters",
-    "url": "tools/data-transfer-speed-converter.html"
+    "url": "tools/data-transfer-speed-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "date-difference-calculator",
@@ -623,16 +707,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "debt snowball avalanche calculator debt payoff / snowball vs. avalanche planner utility",
     "url": "tools/debt-snowball-avalanche-calculator.html"
-  },
-  {
-    "id": "delete-pdf-pages",
-    "slug": "delete-pdf-pages",
-    "name": "Delete Specific PDF Pages",
-    "title": "Delete Specific PDF Pages - Remove Unwanted Pages Online",
-    "description": "Permanently remove unwanted, blank, or duplicate pages from any PDF file without altering original fonts, vector graphics, or formatting.",
-    "category": "pdf",
-    "keywords": "delete pdf pages delete specific pdf pages pdf",
-    "url": "tools/delete-pdf-pages.html"
   },
   {
     "id": "digital-storage-converter",
@@ -665,26 +739,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/dpi-print-dimension-calculator.html"
   },
   {
-    "id": "dst-shift-calculator",
-    "slug": "dst-shift-calculator",
-    "name": "US Daylight Saving Time Shift Calculator",
-    "title": "US Daylight Saving Time Shift Calculator - Spring Forward &amp; Fall Back Dates",
-    "description": "Find exact dates and times for US Daylight Saving Time (DST) clock changes for current and future years, with exemptions for Arizona and Hawaii.",
-    "category": "usa-lifestyle",
-    "keywords": "dst shift calculator us daylight saving time shift calculator usa-lifestyle",
-    "url": "tools/dst-shift-calculator.html"
-  },
-  {
-    "id": "dummy-user-json-generator",
-    "slug": "dummy-user-json-generator",
-    "name": "Lorem Ipsum / Dummy User JSON Generator",
-    "title": "Dummy User &amp; Mock Data JSON Generator - Realistic Mock API Records",
-    "description": "Generate customizable arrays of mock user records (ID, UUID, name, email, avatar, role, company, phone) with instant copy and JSON download.",
-    "category": "developer",
-    "keywords": "dummy user json generator lorem ipsum / dummy user json generator developer",
-    "url": "tools/dummy-user-json-generator.html"
-  },
-  {
     "id": "duplicate-word-finder",
     "slug": "duplicate-word-finder",
     "name": "Duplicate Word Finder in Paragraph",
@@ -693,16 +747,6 @@ window.TOOLS_CATALOG = [
     "category": "text",
     "keywords": "duplicate word finder duplicate word finder in paragraph text",
     "url": "tools/duplicate-word-finder.html"
-  },
-  {
-    "id": "ecommerce-fee-calculator",
-    "slug": "ecommerce-fee-calculator",
-    "name": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA)",
-    "title": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA) | MultiTools Hub",
-    "description": "Calculate accurate 2026 Etsy, eBay, and Amazon FBA selling fees, net profit margin, return on investment (ROI), and break-even price. 100% free, realtime, client-side.",
-    "category": "utility",
-    "keywords": "ecommerce fee calculator etsy, ebay & amazon fba fee & profit calculator (usa) utility",
-    "url": "tools/ecommerce-fee-calculator.html"
   },
   {
     "id": "electricity-cost-calculator",
@@ -732,17 +776,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert energy and heat quantities between Joules (J), kilojoules (kJ), Calories (kcal), Kilowatt-hours (kWh), and British Thermal Units (BTU).",
     "category": "converters",
     "keywords": "energy converter energy & heat converter converters",
-    "url": "tools/energy-converter.html"
-  },
-  {
-    "id": "estimate-quote-builder-pdf",
-    "slug": "estimate-quote-builder-pdf",
-    "name": "Estimate / Quote Builder (PDF)",
-    "title": "Estimate / Quote Builder (PDF) - Professional Contractor Quotes",
-    "description": "Build professional cost estimates, freelance quotations, and proposals with line items, tax calculations, discounts, and instant PDF download.",
-    "category": "pdf",
-    "keywords": "estimate quote builder pdf estimate / quote builder (pdf) pdf",
-    "url": "tools/estimate-quote-builder-pdf.html"
+    "url": "tools/energy-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "etsy-title-tag-checker",
@@ -753,6 +788,16 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "etsy title tag checker etsy listing title & tag character checker utility",
     "url": "tools/etsy-title-tag-checker.html"
+  },
+  {
+    "id": "ecommerce-fee-calculator",
+    "slug": "ecommerce-fee-calculator",
+    "name": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA)",
+    "title": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA) | MultiTools Hub",
+    "description": "Calculate accurate 2026 Etsy, eBay, and Amazon FBA selling fees, net profit margin, return on investment (ROI), and break-even price. 100% free, realtime, client-side.",
+    "category": "finance",
+    "keywords": "ecommerce fee calculator etsy, ebay & amazon fba fee & profit calculator (usa) utility",
+    "url": "tools/ecommerce-fee-calculator.html"
   },
   {
     "id": "event-ticket-rsvp-maker",
@@ -775,16 +820,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/extract-emails-from-text.html"
   },
   {
-    "id": "extract-pdf-images",
-    "slug": "extract-pdf-images",
-    "name": "Extract Embedded Images from PDF",
-    "title": "Extract Embedded Images from PDF - Download Images in ZIP",
-    "description": "Extract all embedded graphics, photos, and raster illustrations from PDF documents in high resolution, and download them as individual PNGs or a single ZIP.",
-    "category": "pdf",
-    "keywords": "extract pdf images extract embedded images from pdf pdf",
-    "url": "tools/extract-pdf-images.html"
-  },
-  {
     "id": "extract-phone-numbers",
     "slug": "extract-phone-numbers",
     "name": "Extract Phone Numbers from Text",
@@ -793,16 +828,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "extract phone numbers extract phone numbers from text utility",
     "url": "tools/extract-phone-numbers.html"
-  },
-  {
-    "id": "extract-text-markdown-pdf",
-    "slug": "extract-text-markdown-pdf",
-    "name": "Extract Text & Markdown from PDF",
-    "title": "Extract Text &amp; Markdown from PDF - Copy &amp; Download Text",
-    "description": "Extract raw text and structured Markdown paragraphs from any PDF document without copying page-by-page or using paid OCR software.",
-    "category": "pdf",
-    "keywords": "extract text markdown pdf extract text & markdown from pdf pdf",
-    "url": "tools/extract-text-markdown-pdf.html"
   },
   {
     "id": "extract-urls-from-text",
@@ -820,19 +845,9 @@ window.TOOLS_CATALOG = [
     "name": "Favicon & PWA App Icon Generator - Package ZIP Builder",
     "title": "Favicon & PWA App Icon Generator - Package ZIP Builder | MultiTools Hub",
     "description": "Free Favicon and PWA App Icon Generator. Convert any image or logo into 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192, and 512x512 PWA icons with site.webmanifest and 1-click ZIP download.",
-    "category": "utility",
+    "category": "image",
     "keywords": "favicon generator favicon & pwa app icon generator - package zip builder utility",
     "url": "tools/favicon-generator.html"
-  },
-  {
-    "id": "final-grade-exam-calculator",
-    "slug": "final-grade-exam-calculator",
-    "name": "College & High School Final Exam Grade Calculator",
-    "title": "College & High School Final Exam Grade Calculator | MultiTools Hub",
-    "description": "Calculate what score you need on your final exam to pass or secure an A, B, or C grade. Includes weighted semester coursework grade calculator and US 4.0 GPA conversion.",
-    "category": "utility",
-    "keywords": "final grade exam calculator college & high school final exam grade calculator utility",
-    "url": "tools/final-grade-exam-calculator.html"
   },
   {
     "id": "find-and-replace-text",
@@ -845,16 +860,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/find-and-replace-text.html"
   },
   {
-    "id": "flatten-pdf-form-fields",
-    "slug": "flatten-pdf-form-fields",
-    "name": "Flatten PDF Form Fields",
-    "title": "Flatten PDF Form Fields - Make Fillable PDFs Read-Only",
-    "description": "Flatten interactive AcroForm text fields, check boxes, and digital radio buttons into static, non-editable text and lines for secure distribution.",
-    "category": "pdf",
-    "keywords": "flatten pdf form fields flatten pdf form fields pdf",
-    "url": "tools/flatten-pdf-form-fields.html"
-  },
-  {
     "id": "flight-time-jet-lag-planner",
     "slug": "flight-time-jet-lag-planner",
     "name": "Flight Time & Jet Lag Recovery Planner",
@@ -862,7 +867,8 @@ window.TOOLS_CATALOG = [
     "description": "Calculate time zone offsets, flight arrival times, and build personalized circadian light exposure, melatonin, and sleep schedules for eastward and westward long-haul flights.",
     "category": "converters",
     "keywords": "flight time jet lag planner flight time & jet lag recovery planner converters",
-    "url": "tools/flight-time-jet-lag-planner.html"
+    "url": "tools/flight-time-jet-lag-planner.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "flip-rotate-image-batch",
@@ -873,6 +879,16 @@ window.TOOLS_CATALOG = [
     "category": "image",
     "keywords": "flip rotate image batch flip & rotate image batch tool image",
     "url": "tools/flip-rotate-image-batch.html"
+  },
+  {
+    "id": "invoice-receipt-generator",
+    "slug": "invoice-receipt-generator",
+    "name": "Free PDF Invoice & Receipt Generator (US Business Standard)",
+    "title": "Free PDF Invoice & Receipt Generator (US Business Standard) | MultiTools Hub",
+    "description": "Generate professional US Letter (8.5x11 in) PDF invoices and receipts with custom branding, sales tax, discounts, and itemized rows. 100% free, private, client-side browser generation.",
+    "category": "utility",
+    "keywords": "invoice receipt generator free pdf invoice & receipt generator (us business standard) utility",
+    "url": "tools/invoice-receipt-generator.html"
   },
   {
     "id": "freelance-rate-calculator",
@@ -892,7 +908,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert vehicle fuel efficiency ratings between US Miles per Gallon (MPG), UK Imperial MPG, Liters per 100km (L/100km), and km/L.",
     "category": "converters",
     "keywords": "fuel economy converter fuel economy & gas mileage converter converters",
-    "url": "tools/fuel-economy-converter.html"
+    "url": "tools/fuel-economy-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "fuel-trip-cost-calculator",
@@ -903,6 +920,29 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "fuel trip cost calculator fuel trip cost & mpg calculator utility",
     "url": "tools/fuel-trip-cost-calculator.html"
+  },
+  {
+    "id": "gif-to-pdf",
+    "slug": "gif-to-pdf",
+    "name": "GIF to PDF",
+    "title": "GIF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert GIF images and frame stills into multi-page or single-page PDF files.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "gif to pdf gif to pdf pdf image & vector ↔ pdf .gif .pdf",
+    "url": "tools/gif-to-pdf.html"
+  },
+  {
+    "id": "gif-to-tiff",
+    "slug": "gif-to-tiff",
+    "name": "GIF to TIFF Converter",
+    "title": "GIF to TIFF Converter - Convert GIF to TIFF Online Free",
+    "description": "Convert GIF images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "gif to tiff converter GIF to TIFF converter converters image convert batch",
+    "url": "tools/gif-to-tiff.html",
+    "subcategory": "useful"
   },
   {
     "id": "gift-voucher-maker",
@@ -943,16 +983,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "gpa cgpa calculator gpa & cumulative cgpa calculator utility",
     "url": "tools/gpa-cgpa-calculator.html"
-  },
-  {
-    "id": "grade-percentage-to-letter",
-    "slug": "grade-percentage-to-letter",
-    "name": "US School Grade Percentage to Letter Grade",
-    "title": "US Grade Percentage to Letter Grade Converter - Standard &amp; High School Scales",
-    "description": "Convert percentage test marks into letter grades (A+, A, A-, B+, B, C, D, F) with GPA quality points, pass/fail thresholds, and academic honor designations.",
-    "category": "utility",
-    "keywords": "grade percentage to letter us school grade percentage to letter grade utility",
-    "url": "tools/grade-percentage-to-letter.html"
   },
   {
     "id": "gradient-css-generator",
@@ -1005,14 +1035,70 @@ window.TOOLS_CATALOG = [
     "url": "tools/hash-generator.html"
   },
   {
-    "id": "htaccess-redirect-generator",
-    "slug": "htaccess-redirect-generator",
-    "name": ".htaccess Redirect Rule Generator",
-    "title": ".htaccess 301/302 Redirect Rule Generator - Apache URL Rewrite",
-    "description": "Generate Apache .htaccess 301 Permanent and 302 Temporary redirects, HTTP to HTTPS enforcement, and WWW redirection rules.",
-    "category": "seo",
-    "keywords": "htaccess redirect generator .htaccess redirect rule generator seo",
-    "url": "tools/htaccess-redirect-generator.html"
+    "id": "heic-to-bmp",
+    "slug": "heic-to-bmp",
+    "name": "HEIC to BMP Converter",
+    "title": "HEIC to BMP Converter - Convert HEIC to BMP Online Free",
+    "description": "Convert HEIC images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "heic to bmp converter HEIC to BMP converter converters image convert batch",
+    "url": "tools/heic-to-bmp.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "heic-to-ico",
+    "slug": "heic-to-ico",
+    "name": "HEIC to ICO Converter",
+    "title": "HEIC to ICO Converter - Convert HEIC to ICO Online Free",
+    "description": "Convert HEIC images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "heic to ico converter HEIC to ICO converter converters image convert batch",
+    "url": "tools/heic-to-ico.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "heic-to-pdf",
+    "slug": "heic-to-pdf",
+    "name": "HEIC to PDF",
+    "title": "HEIC to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert Apple iPhone HEIC and HEIF photos into standard PDF documents in your browser.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "heic to pdf heic to pdf pdf image & vector ↔ pdf .heic .heif .pdf",
+    "url": "tools/heic-to-pdf.html"
+  },
+  {
+    "id": "heic-to-tiff",
+    "slug": "heic-to-tiff",
+    "name": "HEIC to TIFF Converter",
+    "title": "HEIC to TIFF Converter - Convert HEIC to TIFF Online Free",
+    "description": "Convert HEIC images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "heic to tiff converter HEIC to TIFF converter converters image convert batch",
+    "url": "tools/heic-to-tiff.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "heic-to-webp",
+    "slug": "heic-to-webp",
+    "name": "HEIC to WebP Converter",
+    "title": "HEIC to WebP Converter - Convert HEIC to WebP Online Free",
+    "description": "Convert HEIC images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "heic to webp converter HEIC to WebP converter converters image convert batch",
+    "url": "tools/heic-to-webp.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "us-weighted-high-school-gpa-calculator",
+    "slug": "us-weighted-high-school-gpa-calculator",
+    "name": "High School Weighted vs. Unweighted GPA Calculator",
+    "title": "High School Weighted vs. Unweighted GPA Calculator - AP &amp; Honors Bumps",
+    "description": "Calculate your high school GPA on both unweighted (4.0) and weighted (5.0) scales with automatic course rigor bumps for Honors (+0.5) and AP/IB classes (+1.0).",
+    "category": "utility",
+    "keywords": "us weighted high school gpa calculator high school weighted vs. unweighted gpa calculator utility",
+    "url": "tools/us-weighted-high-school-gpa-calculator.html"
   },
   {
     "id": "html-beautifier-minifier",
@@ -1055,23 +1141,15 @@ window.TOOLS_CATALOG = [
     "url": "tools/html-table-generator.html"
   },
   {
-    "id": "html-tag-stripper",
-    "slug": "html-tag-stripper",
-    "name": "Strip HTML Tags to Plain Text",
-    "title": "Strip HTML Tags to Plain Text - Online HTML Cleaner &amp; Tag Remover",
-    "description": "Strip all HTML markup tags, scripts, and CSS styling from formatted web pages, extracting pure unformatted text.",
-    "category": "utility",
-    "keywords": "html tag stripper strip html tags to plain text utility",
-    "url": "tools/html-tag-stripper.html"
-  },
-  {
     "id": "html-to-pdf",
     "slug": "html-to-pdf",
-    "name": "HTML / Rich Text to PDF",
-    "title": "HTML / Rich Text to PDF - Convert HTML Code to PDF",
-    "description": "Convert raw HTML markup, styled tables, CSS layouts, and rich text into clean, printable, downloadable PDF documents.",
+    "name": "HTML to PDF",
+    "title": "HTML to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert HTML webpages, styled markup, and CSS into standardized PDF documents.",
     "category": "pdf",
-    "keywords": "html to pdf html / rich text to pdf pdf",
+    "subcategory": "web-feed-pdf",
+    "subcatName": "Web & Feed ↔ PDF",
+    "keywords": "html to pdf html to pdf pdf web & feed ↔ pdf .html .htm .pdf",
     "url": "tools/html-to-pdf.html"
   },
   {
@@ -1105,6 +1183,30 @@ window.TOOLS_CATALOG = [
     "url": "tools/iban-swift-validator.html"
   },
   {
+    "id": "ico-to-pdf",
+    "slug": "ico-to-pdf",
+    "name": "ICO to PDF",
+    "title": "ICO to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert Windows icon (ICO) files and app favicons into printable PDF format.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "ico to pdf ico to pdf pdf image & vector ↔ pdf .ico .pdf",
+    "url": "tools/ico-to-pdf.html"
+  },
+  {
+    "id": "ics-to-pdf",
+    "slug": "ics-to-pdf",
+    "name": "ICS to PDF",
+    "title": "ICS to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert iCalendar (.ics) meeting invites, event agendas, and schedules into PDF.",
+    "category": "pdf",
+    "subcategory": "web-feed-pdf",
+    "subcatName": "Web & Feed ↔ PDF",
+    "keywords": "ics to pdf ics to pdf pdf web & feed ↔ pdf .ics .pdf",
+    "url": "tools/ics-to-pdf.html"
+  },
+  {
     "id": "ideal-body-weight-calculator",
     "slug": "ideal-body-weight-calculator",
     "name": "Ideal Body Weight Calculator",
@@ -1135,16 +1237,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/image-border-frame.html"
   },
   {
-    "id": "image-converter",
-    "slug": "image-converter",
-    "name": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter",
-    "title": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter | MultiTools Hub",
-    "description": "Convert images between JPG, PNG, WEBP formats in bulk. Embed raster images as scalable SVG, or rasterize SVG vectors to high-DPI PNG/JPG at 1x, 2x, or 3x. 100% client-side, zero uploads.",
-    "category": "image",
-    "keywords": "image converter image format converter - jpg, png, webp, svg bulk converter image",
-    "url": "tools/image-converter.html"
-  },
-  {
     "id": "image-cropper",
     "slug": "image-cropper",
     "name": "Image Cropper (Social & Custom Ratios)",
@@ -1153,6 +1245,16 @@ window.TOOLS_CATALOG = [
     "category": "image",
     "keywords": "image cropper image cropper (social & custom ratios) image",
     "url": "tools/image-cropper.html"
+  },
+  {
+    "id": "image-converter",
+    "slug": "image-converter",
+    "name": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter",
+    "title": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter | MultiTools Hub",
+    "description": "Convert images between JPG, PNG, WEBP formats in bulk. Embed raster images as scalable SVG, or rasterize SVG vectors to high-DPI PNG/JPG at 1x, 2x, or 3x. 100% client-side, zero uploads.",
+    "category": "image",
+    "keywords": "image converter image format converter - jpg, png, webp, svg bulk converter image",
+    "url": "tools/image-converter.html"
   },
   {
     "id": "image-to-ascii-art",
@@ -1205,16 +1307,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/inflation-calculator.html"
   },
   {
-    "id": "instagram-caption-spacer",
-    "slug": "instagram-caption-spacer",
-    "name": "Instagram Caption Line-Break & Spacer Tool",
-    "title": "Instagram Caption Line-Break &amp; Spacer Tool - Clean Spacing",
-    "description": "Insert clean invisible spacing characters into Instagram captions to prevent paragraphs from collapsing into an unreadable wall of text.",
-    "category": "creator",
-    "keywords": "instagram caption spacer instagram caption line-break & spacer tool creator",
-    "url": "tools/instagram-caption-spacer.html"
-  },
-  {
     "id": "instagram-grid-splitter",
     "slug": "instagram-grid-splitter",
     "name": "Instagram 3x3 / 3x4 Grid Splitter",
@@ -1225,14 +1317,45 @@ window.TOOLS_CATALOG = [
     "url": "tools/instagram-grid-splitter.html"
   },
   {
-    "id": "invoice-receipt-generator",
-    "slug": "invoice-receipt-generator",
-    "name": "Free PDF Invoice & Receipt Generator (US Business Standard)",
-    "title": "Free PDF Invoice & Receipt Generator (US Business Standard) | MultiTools Hub",
-    "description": "Generate professional US Letter (8.5x11 in) PDF invoices and receipts with custom branding, sales tax, discounts, and itemized rows. 100% free, private, client-side browser generation.",
+    "id": "instagram-caption-spacer",
+    "slug": "instagram-caption-spacer",
+    "name": "Instagram Caption Line-Break & Spacer Tool",
+    "title": "Instagram Caption Line-Break &amp; Spacer Tool - Clean Spacing",
+    "description": "Insert clean invisible spacing characters into Instagram captions to prevent paragraphs from collapsing into an unreadable wall of text.",
+    "category": "creator",
+    "keywords": "instagram caption spacer instagram caption line-break & spacer tool creator",
+    "url": "tools/instagram-caption-spacer.html"
+  },
+  {
+    "id": "paper-size-converter",
+    "slug": "paper-size-converter",
+    "name": "International Paper Size Converter",
+    "title": "International Paper Size Converter - ISO 216 (A4, A3) &amp; US Standards",
+    "description": "Convert standard paper dimensions between ISO 216 series (A0 to A8, B, C envelopes) and North American sizes (Letter, Legal, Tabloid) in mm, inches, and 300 DPI pixels.",
+    "category": "converters",
+    "keywords": "paper size converter international paper size converter converters",
+    "url": "tools/paper-size-converter.html",
+    "subcategory": "unit-currency"
+  },
+  {
+    "id": "plug-voltage-guide",
+    "slug": "plug-voltage-guide",
+    "name": "International Plug & Voltage Guide",
+    "title": "International Electrical Plug &amp; Voltage Directory - Types A to N",
+    "description": "Look up electrical plug types (A through N), mains voltages (110V vs 220-240V), and frequencies (50Hz vs 60Hz) for over 50 popular travel destinations.",
+    "category": "global",
+    "keywords": "plug voltage guide international plug & voltage guide global",
+    "url": "tools/plug-voltage-guide.html"
+  },
+  {
+    "id": "travel-budget-planner",
+    "slug": "travel-budget-planner",
+    "name": "International Roaming & Travel Budget Planner",
+    "title": "International Travel Budget &amp; eSIM Roaming Planner",
+    "description": "Calculate international trip budgets: daily hotel lodging, food, sightseeing, local transit, eSIM roaming mobile data costs, and emergency cushions.",
     "category": "utility",
-    "keywords": "invoice receipt generator free pdf invoice & receipt generator (us business standard) utility",
-    "url": "tools/invoice-receipt-generator.html"
+    "keywords": "travel budget planner international roaming & travel budget planner utility",
+    "url": "tools/travel-budget-planner.html"
   },
   {
     "id": "iso-country-code-lookup",
@@ -1255,6 +1378,105 @@ window.TOOLS_CATALOG = [
     "url": "tools/js-beautifier-minifier.html"
   },
   {
+    "id": "jpg-to-avif",
+    "slug": "jpg-to-avif",
+    "name": "JPG to AVIF Converter",
+    "title": "JPG to AVIF Converter - Convert JPG to AVIF Online Free",
+    "description": "Convert JPG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to avif converter JPG to AVIF converter converters image convert batch",
+    "url": "tools/jpg-to-avif.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "jpg-to-bmp",
+    "slug": "jpg-to-bmp",
+    "name": "JPG to BMP Converter",
+    "title": "JPG to BMP Converter - Convert JPG to BMP Online Free",
+    "description": "Convert JPG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to bmp converter JPG to BMP converter converters image convert batch",
+    "url": "tools/jpg-to-bmp.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "jpg-to-gif",
+    "slug": "jpg-to-gif",
+    "name": "JPG to GIF Converter",
+    "title": "JPG to GIF Converter - Convert JPG to GIF Online Free",
+    "description": "Convert JPG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to gif converter JPG to GIF converter converters image convert batch",
+    "url": "tools/jpg-to-gif.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "jpg-to-ico",
+    "slug": "jpg-to-ico",
+    "name": "JPG to ICO Converter",
+    "title": "JPG to ICO Converter - Convert JPG to ICO Online Free",
+    "description": "Convert JPG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to ico converter JPG to ICO converter converters image convert batch",
+    "url": "tools/jpg-to-ico.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "jpg-to-pdf",
+    "slug": "jpg-to-pdf",
+    "name": "JPG to PDF",
+    "title": "JPG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert JPG/JPEG photos and scans into clean PDF documents with custom page sizing and margins.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "jpg to pdf jpg to pdf pdf image & vector ↔ pdf .jpg .jpeg .pdf",
+    "url": "tools/jpg-to-pdf.html"
+  },
+  {
+    "id": "jpg-to-png",
+    "slug": "jpg-to-png",
+    "name": "JPG to PNG Converter",
+    "title": "JPG to PNG Converter - Convert JPG to PNG Online Free",
+    "description": "Convert JPG images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to png converter JPG to PNG converter converters image convert batch",
+    "url": "tools/jpg-to-png.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "jpg-to-tiff",
+    "slug": "jpg-to-tiff",
+    "name": "JPG to TIFF Converter",
+    "title": "JPG to TIFF Converter - Convert JPG to TIFF Online Free",
+    "description": "Convert JPG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to tiff converter JPG to TIFF converter converters image convert batch",
+    "url": "tools/jpg-to-tiff.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "jpg-to-webp",
+    "slug": "jpg-to-webp",
+    "name": "JPG to WebP Converter",
+    "title": "JPG to WebP Converter - Convert JPG to WebP Online Free",
+    "description": "Convert JPG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "jpg to webp converter JPG to WebP converter converters image convert batch",
+    "url": "tools/jpg-to-webp.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "json-yaml-converter",
+    "slug": "json-yaml-converter",
+    "name": "JSON / YAML Converter",
+    "title": "JSON to YAML &amp; YAML to JSON Converter - Online Config Switcher",
+    "description": "Bidirectional converter between JSON and YAML configuration formats with nested object indentation and validation.",
+    "category": "developer",
+    "keywords": "json yaml converter json / yaml converter developer",
+    "url": "tools/json-yaml-converter.html"
+  },
+  {
     "id": "json-formatter-validator",
     "slug": "json-formatter-validator",
     "name": "JSON Formatter, Validator & Tree Viewer",
@@ -1273,16 +1495,6 @@ window.TOOLS_CATALOG = [
     "category": "developer",
     "keywords": "json key flattener json key flattener & unflattener developer",
     "url": "tools/json-key-flattener.html"
-  },
-  {
-    "id": "json-ld-schema-generator",
-    "slug": "json-ld-schema-generator",
-    "name": "JSON-LD Schema Generator",
-    "title": "JSON-LD Schema Generator - Structured Data for Article, FAQ, Product",
-    "description": "Create Google-compliant Schema.org JSON-LD structured data for WebApplications, Articles, FAQs, and Products.",
-    "category": "developer",
-    "keywords": "json ld schema generator json-ld schema generator developer",
-    "url": "tools/json-ld-schema-generator.html"
   },
   {
     "id": "json-minifier",
@@ -1315,14 +1527,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/json-to-csv.html"
   },
   {
-    "id": "json-yaml-converter",
-    "slug": "json-yaml-converter",
-    "name": "JSON / YAML Converter",
-    "title": "JSON to YAML &amp; YAML to JSON Converter - Online Config Switcher",
-    "description": "Bidirectional converter between JSON and YAML configuration formats with nested object indentation and validation.",
+    "id": "json-ld-schema-generator",
+    "slug": "json-ld-schema-generator",
+    "name": "JSON-LD Schema Generator",
+    "title": "JSON-LD Schema Generator - Structured Data for Article, FAQ, Product",
+    "description": "Create Google-compliant Schema.org JSON-LD structured data for WebApplications, Articles, FAQs, and Products.",
     "category": "developer",
-    "keywords": "json yaml converter json / yaml converter developer",
-    "url": "tools/json-yaml-converter.html"
+    "keywords": "json ld schema generator json-ld schema generator developer",
+    "url": "tools/json-ld-schema-generator.html"
   },
   {
     "id": "jwt-expiry-claim-inspector",
@@ -1343,16 +1555,6 @@ window.TOOLS_CATALOG = [
     "category": "developer",
     "keywords": "jwt payload decoder jwt payload decoder & inspector developer",
     "url": "tools/jwt-payload-decoder.html"
-  },
-  {
-    "id": "kdp-bleed-calculator",
-    "slug": "kdp-bleed-calculator",
-    "name": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint",
-    "title": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint | MultiTools Hub",
-    "description": "Calculate exact Amazon KDP cover dimensions, spine width, and 0.125-inch print bleed margins in inches and 300 DPI pixels. Interactive visual blueprint template generator.",
-    "category": "utility",
-    "keywords": "kdp bleed calculator amazon kdp & print bleed calculator - spine width & cover blueprint utility",
-    "url": "tools/kdp-bleed-calculator.html"
   },
   {
     "id": "keyboard-event-tester",
@@ -1395,24 +1597,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/keyword-permutation-generator.html"
   },
   {
-    "id": "kindergarten-cutoff-checker",
-    "slug": "kindergarten-cutoff-checker",
-    "name": "US Kindergarten & School Cut-Off Date Checker",
-    "title": "US Kindergarten &amp; Elementary Cut-Off Date Eligibility Checker",
-    "description": "Determine which academic school year your child qualifies for kindergarten entrance based on their birth date and state statutory age cut-off dates.",
-    "category": "usa-lifestyle",
-    "keywords": "kindergarten cutoff checker us kindergarten & school cut-off date checker usa-lifestyle",
-    "url": "tools/kindergarten-cutoff-checker.html"
-  },
-  {
-    "id": "lawn-paint-concrete-diy-estimator",
-    "slug": "lawn-paint-concrete-diy-estimator",
-    "name": "US Lawn, Paint, Concrete & Mulch DIY Estimator",
-    "title": "US Lawn, Paint, Concrete & Mulch DIY Estimator | MultiTools Hub",
-    "description": "Calculate accurate home improvement material quantities in standard US customary units: paint gallons, garden mulch cubic yards (2 & 3 cu ft bags), concrete slabs (60 & 80 lb bags), and grass seed.",
-    "category": "utility",
-    "keywords": "lawn paint concrete diy estimator us lawn, paint, concrete & mulch diy estimator utility",
-    "url": "tools/lawn-paint-concrete-diy-estimator.html"
+    "id": "latex-to-pdf",
+    "slug": "latex-to-pdf",
+    "name": "LaTeX to PDF",
+    "title": "LaTeX to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Compile academic LaTeX and scientific math markup text into clean PDF documents.",
+    "category": "pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "latex to pdf latex to pdf pdf text & markup ↔ pdf .tex .latex .pdf",
+    "url": "tools/latex-to-pdf.html"
   },
   {
     "id": "length-converter",
@@ -1422,7 +1616,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert between meters, kilometers, feet, inches, miles, yards, and nautical miles with high-precision calculation.",
     "category": "converters",
     "keywords": "length converter length & distance converter converters",
-    "url": "tools/length-converter.html"
+    "url": "tools/length-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "line-break-remover-joiner",
@@ -1452,17 +1647,40 @@ window.TOOLS_CATALOG = [
     "description": "Convert between USD, EUR, GBP, JPY, CAD, AUD, CHF, and INR with manual custom exchange rates, timestamp verification, and reverse calculations.",
     "category": "converters",
     "keywords": "live currency converter live / configurable currency converter converters",
-    "url": "tools/live-currency-converter.html"
+    "url": "tools/live-currency-converter.html",
+    "subcategory": "unit-currency"
   },
   {
-    "id": "local-scratchpad-notes",
-    "slug": "local-scratchpad-notes",
-    "name": "Quick Scratchpad & Local Notes Memo",
-    "title": "Quick Scratchpad &amp; Local Notes Memo - Browser Offline Scratchpad",
-    "description": "Instant, private scratchpad that autosaves text locally to browser localStorage with export and character statistics.",
-    "category": "utility",
-    "keywords": "local scratchpad notes quick scratchpad & local notes memo utility",
-    "url": "tools/local-scratchpad-notes.html"
+    "id": "storage-benchmark-viewer",
+    "slug": "storage-benchmark-viewer",
+    "name": "LocalStorage / SessionStorage Benchmark & Viewer",
+    "title": "Browser LocalStorage &amp; SessionStorage Performance Benchmark Tool",
+    "description": "Safely test and benchmark your browser’s localStorage and sessionStorage write speed, throughput (MB/sec), and inspect local origin capacity limitations.",
+    "category": "developer",
+    "keywords": "storage benchmark viewer localstorage / sessionstorage benchmark & viewer developer",
+    "url": "tools/storage-benchmark-viewer.html"
+  },
+  {
+    "id": "log-to-pdf",
+    "slug": "log-to-pdf",
+    "name": "LOG to PDF",
+    "title": "LOG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert server system logs, debug traces, and audit logs into monospaced PDF reports.",
+    "category": "pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "log to pdf log to pdf pdf text & markup ↔ pdf .log .pdf",
+    "url": "tools/log-to-pdf.html"
+  },
+  {
+    "id": "dummy-user-json-generator",
+    "slug": "dummy-user-json-generator",
+    "name": "Lorem Ipsum / Dummy User JSON Generator",
+    "title": "Dummy User &amp; Mock Data JSON Generator - Realistic Mock API Records",
+    "description": "Generate customizable arrays of mock user records (ID, UUID, name, email, avatar, role, company, phone) with instant copy and JSON download.",
+    "category": "developer",
+    "keywords": "dummy user json generator lorem ipsum / dummy user json generator developer",
+    "url": "tools/dummy-user-json-generator.html"
   },
   {
     "id": "lorem-ipsum-generator",
@@ -1517,11 +1735,13 @@ window.TOOLS_CATALOG = [
   {
     "id": "markdown-to-pdf",
     "slug": "markdown-to-pdf",
-    "name": "Markdown to Styled PDF",
-    "title": "Markdown to Styled PDF - Live Editor &amp; PDF Formatter",
-    "description": "Write or paste Markdown with headings, bullet lists, tables, bold text, and code snippets, and instantly render and export a styled PDF document.",
+    "name": "Markdown to PDF",
+    "title": "Markdown to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render GitHub Flavored Markdown (headings, lists, code, quotes) into formatted PDF.",
     "category": "pdf",
-    "keywords": "markdown to pdf markdown to styled pdf pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "markdown to pdf markdown to pdf pdf text & markup ↔ pdf .md .markdown .pdf",
     "url": "tools/markdown-to-pdf.html"
   },
   {
@@ -1545,16 +1765,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/metric-imperial-conversion-sheet.html"
   },
   {
-    "id": "military-time-date-calculator",
-    "slug": "military-time-date-calculator",
-    "name": "US Military Time (24-Hour) & Date Duration Calculator",
-    "title": "US Military Time (24-Hour) & Date Duration Calculator | MultiTools Hub",
-    "description": "Convert 12-hour AM/PM to 24-hour US military time with phonetic pronunciation, calculate exact date durations, business days excluding weekends, and add/subtract calendar dates.",
-    "category": "converters",
-    "keywords": "military time date calculator us military time (24-hour) & date duration calculator converters",
-    "url": "tools/military-time-date-calculator.html"
-  },
-  {
     "id": "morse-code-translator",
     "slug": "morse-code-translator",
     "name": "Morse Code Translator & Audio Player",
@@ -1565,24 +1775,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/morse-code-translator.html"
   },
   {
-    "id": "mortgage-loan-calculator",
-    "slug": "mortgage-loan-calculator",
-    "name": "US Mortgage & Loan Calculator - Monthly Payment & Amortization",
-    "title": "US Mortgage & Loan Calculator - Monthly Payment & Amortization | MultiTools Hub",
-    "description": "Free US Mortgage & Loan Calculator. Real-time monthly payment breakdown for Principal & Interest, Property Taxes, Homeowners Insurance, and PMI. Amortization schedule with CSV export. 100% private.",
-    "category": "finance",
-    "keywords": "mortgage loan calculator us mortgage & loan calculator - monthly payment & amortization finance",
-    "url": "tools/mortgage-loan-calculator.html"
-  },
-  {
-    "id": "moving-box-truck-estimator",
-    "slug": "moving-box-truck-estimator",
-    "name": "US Moving Box & Truck Size Estimator",
-    "title": "US Moving Box &amp; Rental Truck Estimator - U-Haul / Penske Truck Sizing",
-    "description": "Estimate required moving boxes (small, medium, wardrobe) and determine the ideal moving truck size (10ft, 15ft, 20ft, 26ft) based on bedroom count.",
-    "category": "usa-lifestyle",
-    "keywords": "moving box truck estimator us moving box & truck size estimator usa-lifestyle",
-    "url": "tools/moving-box-truck-estimator.html"
+    "id": "accented-character-helper",
+    "slug": "accented-character-helper",
+    "name": "Multilingual Character & Accented Letter Helper",
+    "title": "Multilingual Character &amp; Accented Letter Helper - Quick Diacritics Copy",
+    "description": "Quick click-to-copy keyboard utility for accented vowels, umlauts, circumflexes, cedillas, tildes, and foreign punctuation marks across Spanish, French, and German.",
+    "category": "utility",
+    "keywords": "accented character helper multilingual character & accented letter helper utility",
+    "url": "tools/accented-character-helper.html"
   },
   {
     "id": "net-worth-calculator",
@@ -1602,7 +1802,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert integer numbers between Decimal (Base 10), Binary (Base 2), Hexadecimal (Base 16), and Octal (Base 8).",
     "category": "converters",
     "keywords": "number base converter number base converter (binary, hex, dec) converters",
-    "url": "tools/number-base-converter.html"
+    "url": "tools/number-base-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "number-to-words-converter",
@@ -1625,26 +1826,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/open-graph-generator.html"
   },
   {
-    "id": "oven-temperature-converter",
-    "slug": "oven-temperature-converter",
-    "name": "US Fahrenheit to Celsius Kitchen Oven Converter",
-    "title": "US Oven Temperature Converter - Fahrenheit, Celsius, Gas Mark &amp; Fan Convection",
-    "description": "Convert baking temperatures between US Fahrenheit (°F), European Celsius (°C), UK Gas Marks, and automatically apply the -25°F convection fan adjustment.",
-    "category": "converters",
-    "keywords": "oven temperature converter us fahrenheit to celsius kitchen oven converter converters",
-    "url": "tools/oven-temperature-converter.html"
-  },
-  {
-    "id": "overtime-pay-calculator",
-    "slug": "overtime-pay-calculator",
-    "name": "US Overtime Pay & Shift Differential Calculator",
-    "title": "US Overtime Pay Calculator - FLSA Time-and-a-Half &amp; Double Time",
-    "description": "Calculate federal Fair Labor Standards Act (FLSA) overtime pay (1.5x after 40 hours per week), weekend shift differentials, and double-time holiday earnings.",
-    "category": "converters",
-    "keywords": "overtime pay calculator us overtime pay & shift differential calculator converters",
-    "url": "tools/overtime-pay-calculator.html"
-  },
-  {
     "id": "ovulation-fertile-window-calculator",
     "slug": "ovulation-fertile-window-calculator",
     "name": "Ovulation & Fertile Window Calculator",
@@ -1653,16 +1834,6 @@ window.TOOLS_CATALOG = [
     "category": "health",
     "keywords": "ovulation fertile window calculator ovulation & fertile window calculator health",
     "url": "tools/ovulation-fertile-window-calculator.html"
-  },
-  {
-    "id": "pace-distance-finish-time-calculator",
-    "slug": "pace-distance-finish-time-calculator",
-    "name": "Running Pace, Distance & Finish Time Calculator",
-    "title": "Running Pace, Distance &amp; Finish Time Calculator - 5K, 10K, Half &amp; Marathon",
-    "description": "Calculate running pace (min/mile or min/km), distance, and finish time for 5K, 10K, Half Marathon, and Full Marathon races.",
-    "category": "converters",
-    "keywords": "pace distance finish time calculator running pace, distance & finish time calculator converters",
-    "url": "tools/pace-distance-finish-time-calculator.html"
   },
   {
     "id": "paint-wallpaper-calculator",
@@ -1685,26 +1856,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/palindrome-anagram-checker.html"
   },
   {
-    "id": "paper-size-converter",
-    "slug": "paper-size-converter",
-    "name": "International Paper Size Converter",
-    "title": "International Paper Size Converter - ISO 216 (A4, A3) &amp; US Standards",
-    "description": "Convert standard paper dimensions between ISO 216 series (A0 to A8, B, C envelopes) and North American sizes (Letter, Legal, Tabloid) in mm, inches, and 300 DPI pixels.",
-    "category": "converters",
-    "keywords": "paper size converter international paper size converter converters",
-    "url": "tools/paper-size-converter.html"
-  },
-  {
-    "id": "passport-photo-maker",
-    "slug": "passport-photo-maker",
-    "name": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator",
-    "title": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator | MultiTools Hub",
-    "description": "Free US 2x2 inch Passport and Visa Photo Maker. Crop, align biometric eye & head guidelines, and download single 600x600 px (300 DPI) photos or 4x6 print sheets holding 6 photos for CVS, Walgreens, or Walmart. 100% private.",
-    "category": "image",
-    "keywords": "passport photo maker us 2x2 passport & visa photo maker - print sheet generator image",
-    "url": "tools/passport-photo-maker.html"
-  },
-  {
     "id": "password-strength-analyzer",
     "slug": "password-strength-analyzer",
     "name": "Password Strength Analyzer & Generator",
@@ -1715,64 +1866,136 @@ window.TOOLS_CATALOG = [
     "url": "tools/password-strength-analyzer.html"
   },
   {
-    "id": "pdf-merger-organizer",
-    "slug": "pdf-merger-organizer",
-    "name": "PDF Merger & Page Organizer - Free Online Tool",
-    "title": "PDF Merger & Page Organizer - Free Online Tool | MultiTools Hub",
-    "description": "Merge multiple PDF files into one document in your browser. 100% client-side privacy, reorder pages with drag and drop, zero server uploads, fast and free.",
+    "id": "pdf-to-avif",
+    "slug": "pdf-to-avif",
+    "name": "PDF to AVIF",
+    "title": "PDF to AVIF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF document pages into next-gen high-efficiency AVIF images.",
     "category": "pdf",
-    "keywords": "pdf merger organizer pdf merger & page organizer - free online tool pdf",
-    "url": "tools/pdf-merger-organizer.html"
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to avif pdf to avif pdf image & vector ↔ pdf .pdf .avif",
+    "url": "tools/pdf-to-avif.html"
   },
   {
-    "id": "pdf-metadata-editor",
-    "slug": "pdf-metadata-editor",
-    "name": "PDF Metadata Viewer & Editor",
-    "title": "PDF Metadata Viewer &amp; Editor - Title, Author &amp; Keywords",
-    "description": "Inspect, edit, or wipe PDF document metadata (Title, Author, Subject, Keywords, Creator) directly in your browser without Adobe Acrobat.",
+    "id": "pdf-to-bmp",
+    "slug": "pdf-to-bmp",
+    "name": "PDF to BMP",
+    "title": "PDF to BMP - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render PDF document pages into uncompressed 24-bit Windows Bitmap (BMP) images.",
     "category": "pdf",
-    "keywords": "pdf metadata editor pdf metadata viewer & editor pdf",
-    "url": "tools/pdf-metadata-editor.html"
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to bmp pdf to bmp pdf image & vector ↔ pdf .pdf .bmp",
+    "url": "tools/pdf-to-bmp.html"
   },
   {
-    "id": "pdf-page-rotator-extractor",
-    "slug": "pdf-page-rotator-extractor",
-    "name": "PDF Page Rotator & Extractor",
-    "title": "PDF Page Rotator &amp; Extractor - Rotate &amp; Extract PDF Pages",
-    "description": "Rotate specific PDF pages 90°, 180°, or 270° clockwise, or extract customized page ranges into an independent new PDF document.",
+    "id": "pdf-to-gif",
+    "slug": "pdf-to-gif",
+    "name": "PDF to GIF",
+    "title": "PDF to GIF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render pages of PDF files into standard GIF image files with color quantization.",
     "category": "pdf",
-    "keywords": "pdf page rotator extractor pdf page rotator & extractor pdf",
-    "url": "tools/pdf-page-rotator-extractor.html"
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to gif pdf to gif pdf image & vector ↔ pdf .pdf .gif",
+    "url": "tools/pdf-to-gif.html"
   },
   {
-    "id": "pdf-splitter-images",
-    "slug": "pdf-splitter-images",
-    "name": "PDF Splitter & Image to PDF Converter",
-    "title": "PDF Splitter & Image to PDF Converter",
-    "description": "Split PDF pages by custom range, extract all pages to ZIP, or convert JPG/PNG images to PDF. 100% client-side in your browser, completely private and free.",
+    "id": "pdf-to-ico",
+    "slug": "pdf-to-ico",
+    "name": "PDF to ICO",
+    "title": "PDF to ICO - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract PDF page graphics into multi-resolution Windows Favicon ICO files.",
     "category": "pdf",
-    "keywords": "pdf splitter images pdf splitter & image to pdf converter pdf",
-    "url": "tools/pdf-splitter-images.html"
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to ico pdf to ico pdf image & vector ↔ pdf .pdf .ico",
+    "url": "tools/pdf-to-ico.html"
   },
   {
-    "id": "pdf-to-grayscale",
-    "slug": "pdf-to-grayscale",
-    "name": "PDF to Grayscale Converter",
-    "title": "PDF to Grayscale Converter - Convert Color PDF to B&amp;W",
-    "description": "Convert full-color PDF documents into pure monochrome grayscale in your browser to save toner, reduce file size, and prep for high-volume printing.",
+    "id": "pdf-to-jpg",
+    "slug": "pdf-to-jpg",
+    "name": "PDF to JPG",
+    "title": "PDF to JPG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract and render PDF pages into high-resolution JPG images with batch ZIP export.",
     "category": "pdf",
-    "keywords": "pdf to grayscale pdf to grayscale converter pdf",
-    "url": "tools/pdf-to-grayscale.html"
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to jpg pdf to jpg pdf image & vector ↔ pdf .pdf .jpg",
+    "url": "tools/pdf-to-jpg.html"
   },
   {
-    "id": "pet-age-in-human-years",
-    "slug": "pet-age-in-human-years",
-    "name": "US Pet Age in Human Years Calculator",
-    "title": "Pet Age in Human Years Calculator - AAHA Dog &amp; Cat Life Stage Standards",
-    "description": "Calculate your dog or cat age in human equivalent years using modern veterinary formulas (accounting for small, medium, and giant dog breed lifespans).",
-    "category": "usa-lifestyle",
-    "keywords": "pet age in human years us pet age in human years calculator usa-lifestyle",
-    "url": "tools/pet-age-in-human-years.html"
+    "id": "pdf-to-markdown",
+    "slug": "pdf-to-markdown",
+    "name": "PDF to Markdown",
+    "title": "PDF to Markdown - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF document structure and text into clean GitHub Flavored Markdown.",
+    "category": "pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "pdf to markdown pdf to markdown pdf text & markup ↔ pdf .pdf .md",
+    "url": "tools/pdf-to-markdown.html"
+  },
+  {
+    "id": "pdf-to-png",
+    "slug": "pdf-to-png",
+    "name": "PDF to PNG",
+    "title": "PDF to PNG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render high-clarity crisp PNG image graphics from any multi-page PDF document.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to png pdf to png pdf image & vector ↔ pdf .pdf .png",
+    "url": "tools/pdf-to-png.html"
+  },
+  {
+    "id": "pdf-to-srt",
+    "slug": "pdf-to-srt",
+    "name": "PDF to SRT",
+    "title": "PDF to SRT - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract timestamped subtitle lines and dialogue from PDF script documents into SRT.",
+    "category": "pdf",
+    "subcategory": "subtitle-pdf",
+    "subcatName": "Subtitle ↔ PDF",
+    "keywords": "pdf to srt pdf to srt pdf subtitle ↔ pdf .pdf .srt",
+    "url": "tools/pdf-to-srt.html"
+  },
+  {
+    "id": "pdf-to-tiff",
+    "slug": "pdf-to-tiff",
+    "name": "PDF to TIFF",
+    "title": "PDF to TIFF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into baseline uncompressed TIFF image format for printing and archival.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to tiff pdf to tiff pdf image & vector ↔ pdf .pdf .tiff",
+    "url": "tools/pdf-to-tiff.html"
+  },
+  {
+    "id": "pdf-to-txt",
+    "slug": "pdf-to-txt",
+    "name": "PDF to TXT",
+    "title": "PDF to TXT - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract pure plain text content from any PDF document with full Unicode preservation.",
+    "category": "pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "pdf to txt pdf to txt pdf text & markup ↔ pdf .pdf .txt",
+    "url": "tools/pdf-to-txt.html"
+  },
+  {
+    "id": "pdf-to-webp",
+    "slug": "pdf-to-webp",
+    "name": "PDF to WebP",
+    "title": "PDF to WebP - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into lightweight, high-performance WebP images for the web.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to webp pdf to webp pdf image & vector ↔ pdf .pdf .webp",
+    "url": "tools/pdf-to-webp.html"
   },
   {
     "id": "photo-brightness-contrast",
@@ -1805,24 +2028,93 @@ window.TOOLS_CATALOG = [
     "url": "tools/placeholder-image-url-builder.html"
   },
   {
-    "id": "plug-voltage-guide",
-    "slug": "plug-voltage-guide",
-    "name": "International Plug & Voltage Guide",
-    "title": "International Electrical Plug &amp; Voltage Directory - Types A to N",
-    "description": "Look up electrical plug types (A through N), mains voltages (110V vs 220-240V), and frequencies (50Hz vs 60Hz) for over 50 popular travel destinations.",
-    "category": "global",
-    "keywords": "plug voltage guide international plug & voltage guide global",
-    "url": "tools/plug-voltage-guide.html"
+    "id": "png-to-avif",
+    "slug": "png-to-avif",
+    "name": "PNG to AVIF Converter",
+    "title": "PNG to AVIF Converter - Convert PNG to AVIF Online Free",
+    "description": "Convert PNG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to avif converter PNG to AVIF converter converters image convert batch",
+    "url": "tools/png-to-avif.html",
+    "subcategory": "high-demand"
   },
   {
-    "id": "pod-mockup-badge-generator",
-    "slug": "pod-mockup-badge-generator",
-    "name": "Print-on-Demand Mockup Text & Badge Generator",
-    "title": "Print-on-Demand Mockup Text &amp; Badge Generator - T-Shirt Graphic Maker",
-    "description": "Design vintage circular badges, curved t-shirt text, and sticker labels with customizable slogans, stars, and transparent PNG download.",
-    "category": "utility",
-    "keywords": "pod mockup badge generator print-on-demand mockup text & badge generator utility",
-    "url": "tools/pod-mockup-badge-generator.html"
+    "id": "png-to-bmp",
+    "slug": "png-to-bmp",
+    "name": "PNG to BMP Converter",
+    "title": "PNG to BMP Converter - Convert PNG to BMP Online Free",
+    "description": "Convert PNG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to bmp converter PNG to BMP converter converters image convert batch",
+    "url": "tools/png-to-bmp.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "png-to-gif",
+    "slug": "png-to-gif",
+    "name": "PNG to GIF Converter",
+    "title": "PNG to GIF Converter - Convert PNG to GIF Online Free",
+    "description": "Convert PNG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to gif converter PNG to GIF converter converters image convert batch",
+    "url": "tools/png-to-gif.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "png-to-ico",
+    "slug": "png-to-ico",
+    "name": "PNG to ICO Converter",
+    "title": "PNG to ICO Converter - Convert PNG to ICO Online Free",
+    "description": "Convert PNG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to ico converter PNG to ICO converter converters image convert batch",
+    "url": "tools/png-to-ico.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "png-to-jpg",
+    "slug": "png-to-jpg",
+    "name": "PNG to JPG Converter",
+    "title": "PNG to JPG Converter - Convert PNG to JPG Online Free",
+    "description": "Convert PNG images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to jpg converter PNG to JPG converter converters image convert batch",
+    "url": "tools/png-to-jpg.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "png-to-pdf",
+    "slug": "png-to-pdf",
+    "name": "PNG to PDF",
+    "title": "PNG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PNG graphics with transparency preservation or custom background into PDF pages.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "png to pdf png to pdf pdf image & vector ↔ pdf .png .pdf",
+    "url": "tools/png-to-pdf.html"
+  },
+  {
+    "id": "png-to-tiff",
+    "slug": "png-to-tiff",
+    "name": "PNG to TIFF Converter",
+    "title": "PNG to TIFF Converter - Convert PNG to TIFF Online Free",
+    "description": "Convert PNG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to tiff converter PNG to TIFF converter converters image convert batch",
+    "url": "tools/png-to-tiff.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "png-to-webp",
+    "slug": "png-to-webp",
+    "name": "PNG to WebP Converter",
+    "title": "PNG to WebP Converter - Convert PNG to WebP Online Free",
+    "description": "Convert PNG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "png to webp converter PNG to WebP converter converters image convert batch",
+    "url": "tools/png-to-webp.html",
+    "subcategory": "high-demand"
   },
   {
     "id": "pomodoro-focus-timer",
@@ -1832,7 +2124,8 @@ window.TOOLS_CATALOG = [
     "description": "Boost focus and productivity with classic 25-minute Pomodoro sprints and 5-minute restorative breaks with chime audio.",
     "category": "converters",
     "keywords": "pomodoro focus timer pomodoro focus timer converters",
-    "url": "tools/pomodoro-focus-timer.html"
+    "url": "tools/pomodoro-focus-timer.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "power-converter",
@@ -1842,7 +2135,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert mechanical and electrical power ratings between Watts (W), Kilowatts (kW), Mechanical Horsepower (hp), and Metric Horsepower (PS).",
     "category": "converters",
     "keywords": "power converter power converter converters",
-    "url": "tools/power-converter.html"
+    "url": "tools/power-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "pregnancy-due-date-calculator",
@@ -1862,7 +2156,18 @@ window.TOOLS_CATALOG = [
     "description": "Convert pressure units across pounds per square inch (psi), bar, kilopascals (kPa), atmospheres (atm), and millimeters of mercury (mmHg).",
     "category": "converters",
     "keywords": "pressure converter pressure converter converters",
-    "url": "tools/pressure-converter.html"
+    "url": "tools/pressure-converter.html",
+    "subcategory": "unit-currency"
+  },
+  {
+    "id": "pod-mockup-badge-generator",
+    "slug": "pod-mockup-badge-generator",
+    "name": "Print-on-Demand Mockup Text & Badge Generator",
+    "title": "Print-on-Demand Mockup Text &amp; Badge Generator - T-Shirt Graphic Maker",
+    "description": "Design vintage circular badges, curved t-shirt text, and sticker labels with customizable slogans, stars, and transparent PNG download.",
+    "category": "utility",
+    "keywords": "pod mockup badge generator print-on-demand mockup text & badge generator utility",
+    "url": "tools/pod-mockup-badge-generator.html"
   },
   {
     "id": "privacy-policy-generator",
@@ -1892,17 +2197,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert CSS pixel units (px) to responsive REM, EM, and viewport width (VW) units with custom root base font size.",
     "category": "converters",
     "keywords": "px to rem converter px to rem / em / vw converter converters",
-    "url": "tools/px-to-rem-converter.html"
-  },
-  {
-    "id": "qr-code-generator",
-    "slug": "qr-code-generator",
-    "name": "Custom QR Code Generator - Vector SVG & High-Res PNG",
-    "title": "Custom QR Code Generator - Vector SVG & High-Res PNG | MultiTools Hub",
-    "description": "Generate high-resolution QR codes for websites, Wi-Fi networks, vCards, and emails. Custom colors, error correction levels, and crisp SVG & PNG exports. 100% free.",
-    "category": "creator",
-    "keywords": "qr code generator custom qr code generator - vector svg & high-res png creator",
-    "url": "tools/qr-code-generator.html"
+    "url": "tools/px-to-rem-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "qr-code-scanner-decoder",
@@ -1925,14 +2221,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/quick-checklist-task-scratchpad.html"
   },
   {
-    "id": "random-number-lottery-generator",
-    "slug": "random-number-lottery-generator",
-    "name": "Random Number & Lottery Generator",
-    "title": "Random Number &amp; Lottery Generator - Cryptographically True Random Numbers",
-    "description": "Generate true random numbers in any custom range (min/max), or generate lottery picks (Powerball, Mega Millions) using Web Crypto.",
+    "id": "local-scratchpad-notes",
+    "slug": "local-scratchpad-notes",
+    "name": "Quick Scratchpad & Local Notes Memo",
+    "title": "Quick Scratchpad &amp; Local Notes Memo - Browser Offline Scratchpad",
+    "description": "Instant, private scratchpad that autosaves text locally to browser localStorage with export and character statistics.",
     "category": "utility",
-    "keywords": "random number lottery generator random number & lottery generator utility",
-    "url": "tools/random-number-lottery-generator.html"
+    "keywords": "local scratchpad notes quick scratchpad & local notes memo utility",
+    "url": "tools/local-scratchpad-notes.html"
   },
   {
     "id": "random-wheel-spinner",
@@ -1945,6 +2241,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/random-wheel-spinner.html"
   },
   {
+    "id": "random-number-lottery-generator",
+    "slug": "random-number-lottery-generator",
+    "name": "Random Number & Lottery Generator",
+    "title": "Random Number &amp; Lottery Generator - Cryptographically True Random Numbers",
+    "description": "Generate true random numbers in any custom range (min/max), or generate lottery picks (Powerball, Mega Millions) using Web Crypto.",
+    "category": "utility",
+    "keywords": "random number lottery generator random number & lottery generator utility",
+    "url": "tools/random-number-lottery-generator.html"
+  },
+  {
     "id": "readability-score-checker",
     "slug": "readability-score-checker",
     "name": "Readability Score Checker (Flesch Reading Ease)",
@@ -1953,16 +2259,6 @@ window.TOOLS_CATALOG = [
     "category": "seo",
     "keywords": "readability score checker readability score checker (flesch reading ease) seo",
     "url": "tools/readability-score-checker.html"
-  },
-  {
-    "id": "real-estate-commission-calculator",
-    "slug": "real-estate-commission-calculator",
-    "name": "US Real Estate Commission & Agent Split Calculator",
-    "title": "US Real Estate Commission & Agent Split Calculator | MultiTools Hub",
-    "description": "Calculate real estate agent commission splits, listing vs buyer brokerage shares, franchise royalty fees, desk fees, and net take-home earnings after self-employment taxes.",
-    "category": "utility",
-    "keywords": "real estate commission calculator us real estate commission & agent split calculator utility",
-    "url": "tools/real-estate-commission-calculator.html"
   },
   {
     "id": "receipt-packing-slip-generator",
@@ -2035,26 +2331,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/rent-vs-buy-calculator.html"
   },
   {
-    "id": "resume-action-verb-checker",
-    "slug": "resume-action-verb-checker",
-    "name": "US Resume Action Verb & Keyword Checker",
-    "title": "Resume Action Verb &amp; Power Word Checker - ATS Impact Optimizer",
-    "description": "Scan resume bullet points for weak or passive language and replace them with high-impact action verbs across Leadership, Engineering, and Growth.",
-    "category": "usa-lifestyle",
-    "keywords": "resume action verb checker us resume action verb & keyword checker usa-lifestyle",
-    "url": "tools/resume-action-verb-checker.html"
-  },
-  {
-    "id": "resume-cv-to-pdf",
-    "slug": "resume-cv-to-pdf",
-    "name": "Simple 1-Page Resume / CV to PDF",
-    "title": "Simple 1-Page Resume / CV to PDF - Clean Professional Resume Maker",
-    "description": "Build a sleek, high-impact 1-page resume or CV with structured contact info, career summary, work history, and skills exported to PDF.",
-    "category": "pdf",
-    "keywords": "resume cv to pdf simple 1-page resume / cv to pdf pdf",
-    "url": "tools/resume-cv-to-pdf.html"
-  },
-  {
     "id": "reverse-text-flip",
     "slug": "reverse-text-flip",
     "name": "Reverse Text & Words Tool",
@@ -2063,16 +2339,6 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "reverse text flip reverse text & words tool utility",
     "url": "tools/reverse-text-flip.html"
-  },
-  {
-    "id": "road-trip-gas-cost-calculator",
-    "slug": "road-trip-gas-cost-calculator",
-    "name": "US Road Trip Gas & Rest Stop Time Estimator",
-    "title": "US Road Trip Gas &amp; Travel Time Estimator - Fuel Cost &amp; Rest Stops",
-    "description": "Calculate fuel expenses, gallons needed, driving time, and recommended rest stops for cross-country highway travel based on vehicle MPG and gas price.",
-    "category": "utility",
-    "keywords": "road trip gas cost calculator us road trip gas & rest stop time estimator utility",
-    "url": "tools/road-trip-gas-cost-calculator.html"
   },
   {
     "id": "roas-cpa-calculator",
@@ -2102,7 +2368,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert Arabic numbers to Roman numerals and parse Roman numerals back to integers with subtractive notation.",
     "category": "converters",
     "keywords": "roman numeral converter roman numerals converter converters",
-    "url": "tools/roman-numeral-converter.html"
+    "url": "tools/roman-numeral-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "rot13-caesar-cipher",
@@ -2135,34 +2402,27 @@ window.TOOLS_CATALOG = [
     "url": "tools/rounded-corners-drop-shadow.html"
   },
   {
-    "id": "safe-zone-checker",
-    "slug": "safe-zone-checker",
-    "name": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok",
-    "title": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok | MultiTools Hub",
-    "description": "Check 9:16 vertical video and image safe zones for YouTube Shorts, Instagram Reels, and TikTok. Test UI button cutoffs, caption zones, and download composite guides client-side.",
-    "category": "utility",
-    "keywords": "safe zone checker social media safe zone checker - youtube shorts, reels, tiktok utility",
-    "url": "tools/safe-zone-checker.html"
+    "id": "rss-to-pdf",
+    "slug": "rss-to-pdf",
+    "name": "RSS to PDF",
+    "title": "RSS to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert RSS / Atom syndicated news feeds and blog feeds into compiled PDF digests.",
+    "category": "pdf",
+    "subcategory": "web-feed-pdf",
+    "subcatName": "Web & Feed ↔ PDF",
+    "keywords": "rss to pdf rss to pdf pdf web & feed ↔ pdf .rss .xml .pdf",
+    "url": "tools/rss-to-pdf.html"
   },
   {
-    "id": "salary-to-hourly-converter",
-    "slug": "salary-to-hourly-converter",
-    "name": "US Salary to Hourly Wage Converter",
-    "title": "US Salary to Hourly Wage Converter - Annual, Monthly, Weekly &amp; Hourly Breakdown",
-    "description": "Convert annual salaries into exact hourly pay rates, daily earnings, weekly compensation, and overtime multipliers based on standard 2,080 working hours per year.",
+    "id": "pace-distance-finish-time-calculator",
+    "slug": "pace-distance-finish-time-calculator",
+    "name": "Running Pace, Distance & Finish Time Calculator",
+    "title": "Running Pace, Distance &amp; Finish Time Calculator - 5K, 10K, Half &amp; Marathon",
+    "description": "Calculate running pace (min/mile or min/km), distance, and finish time for 5K, 10K, Half Marathon, and Full Marathon races.",
     "category": "converters",
-    "keywords": "salary to hourly converter us salary to hourly wage converter converters",
-    "url": "tools/salary-to-hourly-converter.html"
-  },
-  {
-    "id": "sales-tax-tip-calculator",
-    "slug": "sales-tax-tip-calculator",
-    "name": "US Sales Tax & Tip Split Calculator",
-    "title": "US Sales Tax & Tip Split Calculator | MultiTools Hub",
-    "description": "Calculate accurate US state sales tax, restaurant dining tip percentages (15%, 18%, 20%, 25%), and split bills evenly with friends. 100% private, client-side.",
-    "category": "finance",
-    "keywords": "sales tax tip calculator us sales tax & tip split calculator finance",
-    "url": "tools/sales-tax-tip-calculator.html"
+    "keywords": "pace distance finish time calculator running pace, distance & finish time calculator converters",
+    "url": "tools/pace-distance-finish-time-calculator.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "sat-act-score-converter",
@@ -2172,7 +2432,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert between SAT (400-1600) and ACT (1-36) scores using official College Board and ACT concordance guidelines, with national percentile benchmarks.",
     "category": "converters",
     "keywords": "sat act score converter sat / act score percentile & target planner converters",
-    "url": "tools/sat-act-score-converter.html"
+    "url": "tools/sat-act-score-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "schengen-calculator",
@@ -2185,16 +2446,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/schengen-calculator.html"
   },
   {
-    "id": "screen-aspect-ratio-helper",
-    "slug": "screen-aspect-ratio-helper",
-    "name": "Screen Aspect Ratio & Resolution Helper",
-    "title": "Screen Aspect Ratio &amp; Resolution Helper - 16:9, 4:3, 21:9 &amp; Custom",
-    "description": "Find matching aspect ratios (16:9, 4:3, 21:9, 1:1, 9:16) and calculate missing width or height dimensions.",
-    "category": "productivity",
-    "keywords": "screen aspect ratio helper screen aspect ratio & resolution helper productivity",
-    "url": "tools/screen-aspect-ratio-helper.html"
-  },
-  {
     "id": "screen-viewport-checker",
     "slug": "screen-viewport-checker",
     "name": "Screen & Viewport Size Checker",
@@ -2203,6 +2454,16 @@ window.TOOLS_CATALOG = [
     "category": "utility",
     "keywords": "screen viewport checker screen & viewport size checker utility",
     "url": "tools/screen-viewport-checker.html"
+  },
+  {
+    "id": "screen-aspect-ratio-helper",
+    "slug": "screen-aspect-ratio-helper",
+    "name": "Screen Aspect Ratio & Resolution Helper",
+    "title": "Screen Aspect Ratio &amp; Resolution Helper - 16:9, 4:3, 21:9 &amp; Custom",
+    "description": "Find matching aspect ratios (16:9, 4:3, 21:9, 1:1, 9:16) and calculate missing width or height dimensions.",
+    "category": "productivity",
+    "keywords": "screen aspect ratio helper screen aspect ratio & resolution helper productivity",
+    "url": "tools/screen-aspect-ratio-helper.html"
   },
   {
     "id": "screenshot-frame-backdrop",
@@ -2235,26 +2496,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/sentence-shuffler.html"
   },
   {
-    "id": "shipping-label-envelope-printer",
-    "slug": "shipping-label-envelope-printer",
-    "name": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160)",
-    "title": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160) | MultiTools Hub",
-    "description": "Generate 4x6 inch direct thermal shipping labels, Avery 5160 peel-and-stick address sheets (30 per US Letter page), and #10 business envelope PDFs for instant local printing.",
-    "category": "creator",
-    "keywords": "shipping label envelope printer us standard envelope & shipping label printer (4x6 & avery 5160) creator",
-    "url": "tools/shipping-label-envelope-printer.html"
-  },
-  {
-    "id": "signature-generator",
-    "slug": "signature-generator",
-    "name": "US Digital Signature & Initials Maker - Transparent PNG & SVG",
-    "title": "US Digital Signature & Initials Maker - Transparent PNG & SVG | MultiTools Hub",
-    "description": "Create realistic digital signatures and initials online. Draw with mouse or stylus, or type in elegant cursive calligraphy fonts. Download high-resolution transparent PNG and vector SVG. 100% private.",
-    "category": "utility",
-    "keywords": "signature generator us digital signature & initials maker - transparent png & svg utility",
-    "url": "tools/signature-generator.html"
-  },
-  {
     "id": "simple-interest-calculator",
     "slug": "simple-interest-calculator",
     "name": "Simple Interest Calculator",
@@ -2285,6 +2526,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/social-media-fancy-fonts.html"
   },
   {
+    "id": "safe-zone-checker",
+    "slug": "safe-zone-checker",
+    "name": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok",
+    "title": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "Check 9:16 vertical video and image safe zones for YouTube Shorts, Instagram Reels, and TikTok. Test UI button cutoffs, caption zones, and download composite guides client-side.",
+    "category": "creator",
+    "keywords": "safe zone checker social media safe zone checker - youtube shorts, reels, tiktok utility",
+    "url": "tools/safe-zone-checker.html"
+  },
+  {
     "id": "sort-lines",
     "slug": "sort-lines",
     "name": "Sort Text Lines (A-Z, Z-A, Length)",
@@ -2302,7 +2553,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert speeds and velocities across miles per hour (mph), kilometers per hour (km/h), knots, and meters per second (m/s).",
     "category": "converters",
     "keywords": "speed converter speed & velocity converter converters",
-    "url": "tools/speed-converter.html"
+    "url": "tools/speed-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "sql-in-clause-formatter",
@@ -2325,6 +2577,18 @@ window.TOOLS_CATALOG = [
     "url": "tools/sql-query-formatter.html"
   },
   {
+    "id": "srt-to-pdf",
+    "slug": "srt-to-pdf",
+    "name": "SRT to PDF",
+    "title": "SRT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert movie and video SRT subtitles into formatted, timestamped PDF script transcripts.",
+    "category": "pdf",
+    "subcategory": "subtitle-pdf",
+    "subcatName": "Subtitle ↔ PDF",
+    "keywords": "srt to pdf srt to pdf pdf subtitle ↔ pdf .srt .pdf",
+    "url": "tools/srt-to-pdf.html"
+  },
+  {
     "id": "stopwatch-lap-recorder",
     "slug": "stopwatch-lap-recorder",
     "name": "Stopwatch & Lap Split Recorder",
@@ -2335,14 +2599,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/stopwatch-lap-recorder.html"
   },
   {
-    "id": "storage-benchmark-viewer",
-    "slug": "storage-benchmark-viewer",
-    "name": "LocalStorage / SessionStorage Benchmark & Viewer",
-    "title": "Browser LocalStorage &amp; SessionStorage Performance Benchmark Tool",
-    "description": "Safely test and benchmark your browser’s localStorage and sessionStorage write speed, throughput (MB/sec), and inspect local origin capacity limitations.",
-    "category": "developer",
-    "keywords": "storage benchmark viewer localstorage / sessionstorage benchmark & viewer developer",
-    "url": "tools/storage-benchmark-viewer.html"
+    "id": "html-tag-stripper",
+    "slug": "html-tag-stripper",
+    "name": "Strip HTML Tags to Plain Text",
+    "title": "Strip HTML Tags to Plain Text - Online HTML Cleaner &amp; Tag Remover",
+    "description": "Strip all HTML markup tags, scripts, and CSS styling from formatted web pages, extracting pure unformatted text.",
+    "category": "utility",
+    "keywords": "html tag stripper strip html tags to plain text utility",
+    "url": "tools/html-tag-stripper.html"
   },
   {
     "id": "stripe-paypal-fee-calculator",
@@ -2355,6 +2619,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/stripe-paypal-fee-calculator.html"
   },
   {
+    "id": "svg-minifier-beautifier",
+    "slug": "svg-minifier-beautifier",
+    "name": "SVG Code Minifier & Beautifier",
+    "title": "SVG Code Minifier &amp; Beautifier - Clean Vector Code",
+    "description": "Minify SVG markup to strip metadata, comments, and empty tags to reduce file size, or beautify SVG with proper indentation.",
+    "category": "image",
+    "keywords": "svg minifier beautifier svg code minifier & beautifier image",
+    "url": "tools/svg-minifier-beautifier.html"
+  },
+  {
     "id": "svg-color-changer",
     "slug": "svg-color-changer",
     "name": "SVG Color Changer & PNG Exporter - Recolor Vectors Online",
@@ -2365,14 +2639,26 @@ window.TOOLS_CATALOG = [
     "url": "tools/svg-color-changer.html"
   },
   {
-    "id": "svg-minifier-beautifier",
-    "slug": "svg-minifier-beautifier",
-    "name": "SVG Code Minifier & Beautifier",
-    "title": "SVG Code Minifier &amp; Beautifier - Clean Vector Code",
-    "description": "Minify SVG markup to strip metadata, comments, and empty tags to reduce file size, or beautify SVG with proper indentation.",
-    "category": "image",
-    "keywords": "svg minifier beautifier svg code minifier & beautifier image",
-    "url": "tools/svg-minifier-beautifier.html"
+    "id": "svg-to-avif",
+    "slug": "svg-to-avif",
+    "name": "SVG to AVIF Converter",
+    "title": "SVG to AVIF Converter - Convert SVG to AVIF Online Free",
+    "description": "Convert SVG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to avif converter SVG to AVIF converter converters image convert batch",
+    "url": "tools/svg-to-avif.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "svg-to-bmp",
+    "slug": "svg-to-bmp",
+    "name": "SVG to BMP Converter",
+    "title": "SVG to BMP Converter - Convert SVG to BMP Online Free",
+    "description": "Convert SVG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to bmp converter SVG to BMP converter converters image convert batch",
+    "url": "tools/svg-to-bmp.html",
+    "subcategory": "svg"
   },
   {
     "id": "svg-to-data-uri",
@@ -2385,6 +2671,96 @@ window.TOOLS_CATALOG = [
     "url": "tools/svg-to-data-uri.html"
   },
   {
+    "id": "svg-to-gif",
+    "slug": "svg-to-gif",
+    "name": "SVG to GIF Converter",
+    "title": "SVG to GIF Converter - Convert SVG to GIF Online Free",
+    "description": "Convert SVG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to gif converter SVG to GIF converter converters image convert batch",
+    "url": "tools/svg-to-gif.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "svg-to-ico",
+    "slug": "svg-to-ico",
+    "name": "SVG to ICO Converter",
+    "title": "SVG to ICO Converter - Convert SVG to ICO Online Free",
+    "description": "Convert SVG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to ico converter SVG to ICO converter converters image convert batch",
+    "url": "tools/svg-to-ico.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "svg-to-jpg",
+    "slug": "svg-to-jpg",
+    "name": "SVG to JPG Converter",
+    "title": "SVG to JPG Converter - Convert SVG to JPG Online Free",
+    "description": "Convert SVG images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to jpg converter SVG to JPG converter converters image convert batch",
+    "url": "tools/svg-to-jpg.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "pdf-to-svg",
+    "slug": "pdf-to-svg",
+    "name": "PDF to SVG",
+    "title": "PDF to SVG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into high-precision scalable vector SVG graphics directly in your browser.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "pdf to svg pdf to svg pdf image & vector ↔ pdf .pdf .svg",
+    "url": "tools/pdf-to-svg.html"
+  },
+  {
+    "id": "svg-to-pdf",
+    "slug": "svg-to-pdf",
+    "name": "SVG to PDF",
+    "title": "SVG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Rasterize and compile vector SVG illustrations into high-clarity PDF pages.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "svg to pdf svg to pdf pdf image & vector ↔ pdf .svg .pdf",
+    "url": "tools/svg-to-pdf.html"
+  },
+  {
+    "id": "svg-to-png",
+    "slug": "svg-to-png",
+    "name": "SVG to PNG Converter",
+    "title": "SVG to PNG Converter - Convert SVG to PNG Online Free",
+    "description": "Convert SVG images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to png converter SVG to PNG converter converters image convert batch",
+    "url": "tools/svg-to-png.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "svg-to-tiff",
+    "slug": "svg-to-tiff",
+    "name": "SVG to TIFF Converter",
+    "title": "SVG to TIFF Converter - Convert SVG to TIFF Online Free",
+    "description": "Convert SVG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to tiff converter SVG to TIFF converter converters image convert batch",
+    "url": "tools/svg-to-tiff.html",
+    "subcategory": "svg"
+  },
+  {
+    "id": "svg-to-webp",
+    "slug": "svg-to-webp",
+    "name": "SVG to WebP Converter",
+    "title": "SVG to WebP Converter - Convert SVG to WebP Online Free",
+    "description": "Convert SVG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "svg to webp converter SVG to WebP converter converters image convert batch",
+    "url": "tools/svg-to-webp.html",
+    "subcategory": "svg"
+  },
+  {
     "id": "temperature-converter",
     "slug": "temperature-converter",
     "name": "Temperature Converter",
@@ -2392,7 +2768,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert temperatures between Celsius, Fahrenheit, and Kelvin with standard scientific thermodynamic formulas.",
     "category": "converters",
     "keywords": "temperature converter temperature converter converters",
-    "url": "tools/temperature-converter.html"
+    "url": "tools/temperature-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "terms-disclaimer-generator",
@@ -2435,14 +2812,71 @@ window.TOOLS_CATALOG = [
     "url": "tools/text-to-speech-reader.html"
   },
   {
-    "id": "thumbnail-previewer",
-    "slug": "thumbnail-previewer",
-    "name": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups",
-    "title": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups | MultiTools Hub",
-    "description": "Test your YouTube thumbnail CTR, title contrast, and readability across live Desktop, Mobile, and Dark Mode feed mockups. 100% free client-side tool.",
-    "category": "utility",
-    "keywords": "thumbnail previewer youtube & reels thumbnail previewer - test ctr & mobile feed mockups utility",
-    "url": "tools/thumbnail-previewer.html"
+    "id": "tiff-to-bmp",
+    "slug": "tiff-to-bmp",
+    "name": "TIFF to BMP Converter",
+    "title": "TIFF to BMP Converter - Convert TIFF to BMP Online Free",
+    "description": "Convert TIFF images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "tiff to bmp converter TIFF to BMP converter converters image convert batch",
+    "url": "tools/tiff-to-bmp.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "tiff-to-gif",
+    "slug": "tiff-to-gif",
+    "name": "TIFF to GIF Converter",
+    "title": "TIFF to GIF Converter - Convert TIFF to GIF Online Free",
+    "description": "Convert TIFF images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "tiff to gif converter TIFF to GIF converter converters image convert batch",
+    "url": "tools/tiff-to-gif.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "tiff-to-jpg",
+    "slug": "tiff-to-jpg",
+    "name": "TIFF to JPG Converter",
+    "title": "TIFF to JPG Converter - Convert TIFF to JPG Online Free",
+    "description": "Convert TIFF images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "tiff to jpg converter TIFF to JPG converter converters image convert batch",
+    "url": "tools/tiff-to-jpg.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "tiff-to-pdf",
+    "slug": "tiff-to-pdf",
+    "name": "TIFF to PDF",
+    "title": "TIFF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert desktop publishing TIFF images and multi-strip scans into unified PDF files.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "tiff to pdf tiff to pdf pdf image & vector ↔ pdf .tiff .tif .pdf",
+    "url": "tools/tiff-to-pdf.html"
+  },
+  {
+    "id": "tiff-to-png",
+    "slug": "tiff-to-png",
+    "name": "TIFF to PNG Converter",
+    "title": "TIFF to PNG Converter - Convert TIFF to PNG Online Free",
+    "description": "Convert TIFF images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "tiff to png converter TIFF to PNG converter converters image convert batch",
+    "url": "tools/tiff-to-png.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "tiff-to-webp",
+    "slug": "tiff-to-webp",
+    "name": "TIFF to WebP Converter",
+    "title": "TIFF to WebP Converter - Convert TIFF to WebP Online Free",
+    "description": "Convert TIFF images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "tiff to webp converter TIFF to WebP converter converters image convert batch",
+    "url": "tools/tiff-to-webp.html",
+    "subcategory": "more-formats"
   },
   {
     "id": "tiktok-reels-hook-generator",
@@ -2462,7 +2896,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert between milliseconds (ms), seconds (s), minutes (min), hours (hr), days, weeks, and years with high precision.",
     "category": "converters",
     "keywords": "time unit converter time unit converter converters",
-    "url": "tools/time-unit-converter.html"
+    "url": "tools/time-unit-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "timezone-meeting-overlap",
@@ -2472,7 +2907,8 @@ window.TOOLS_CATALOG = [
     "description": "Find overlapping business working hours across multiple global time zones (New York, London, Tokyo, Sydney) to schedule international team meetings.",
     "category": "converters",
     "keywords": "timezone meeting overlap time zone meeting overlap finder converters",
-    "url": "tools/timezone-meeting-overlap.html"
+    "url": "tools/timezone-meeting-overlap.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "tip-split-bill-calculator",
@@ -2485,16 +2921,6 @@ window.TOOLS_CATALOG = [
     "url": "tools/tip-split-bill-calculator.html"
   },
   {
-    "id": "travel-budget-planner",
-    "slug": "travel-budget-planner",
-    "name": "International Roaming & Travel Budget Planner",
-    "title": "International Travel Budget &amp; eSIM Roaming Planner",
-    "description": "Calculate international trip budgets: daily hotel lodging, food, sightseeing, local transit, eSIM roaming mobile data costs, and emergency cushions.",
-    "category": "utility",
-    "keywords": "travel budget planner international roaming & travel budget planner utility",
-    "url": "tools/travel-budget-planner.html"
-  },
-  {
     "id": "tsv-to-csv-converter",
     "slug": "tsv-to-csv-converter",
     "name": "TSV to CSV Converter",
@@ -2502,7 +2928,8 @@ window.TOOLS_CATALOG = [
     "description": "Quickly convert Tab-Separated Values (TSV) to Comma-Separated Values (CSV) or vice-versa with customizable delimiters and quote escaping.",
     "category": "converters",
     "keywords": "tsv to csv converter tsv to csv converter converters",
-    "url": "tools/tsv-to-csv-converter.html"
+    "url": "tools/tsv-to-csv-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "twitch-stream-overlay-safezone",
@@ -2525,6 +2952,18 @@ window.TOOLS_CATALOG = [
     "url": "tools/twitter-card-generator.html"
   },
   {
+    "id": "txt-to-pdf",
+    "slug": "txt-to-pdf",
+    "name": "TXT to PDF",
+    "title": "TXT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert plain text files with clean formatting and pagination into styled PDF.",
+    "category": "pdf",
+    "subcategory": "text-markup-pdf",
+    "subcatName": "Text & Markup ↔ PDF",
+    "keywords": "txt to pdf txt to pdf pdf text & markup ↔ pdf .txt .pdf",
+    "url": "tools/txt-to-pdf.html"
+  },
+  {
     "id": "unix-timestamp-converter",
     "slug": "unix-timestamp-converter",
     "name": "Unix Timestamp & Epoch Converter",
@@ -2532,7 +2971,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert Unix epoch timestamps to human-readable dates (UTC and local) or parse dates into 10-digit seconds and 13-digit milliseconds.",
     "category": "converters",
     "keywords": "unix timestamp converter unix timestamp & epoch converter converters",
-    "url": "tools/unix-timestamp-converter.html"
+    "url": "tools/unix-timestamp-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "url-encoder-decoder",
@@ -2545,6 +2985,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/url-encoder-decoder.html"
   },
   {
+    "id": "passport-photo-maker",
+    "slug": "passport-photo-maker",
+    "name": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator",
+    "title": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator | MultiTools Hub",
+    "description": "Free US 2x2 inch Passport and Visa Photo Maker. Crop, align biometric eye & head guidelines, and download single 600x600 px (300 DPI) photos or 4x6 print sheets holding 6 photos for CVS, Walgreens, or Walmart. 100% private.",
+    "category": "creator",
+    "keywords": "passport photo maker us 2x2 passport & visa photo maker - print sheet generator image",
+    "url": "tools/passport-photo-maker.html"
+  },
+  {
     "id": "us-401k-retirement-calculator",
     "slug": "us-401k-retirement-calculator",
     "name": "US 401(k) Retirement Growth & Employer Match Calculator",
@@ -2555,6 +3005,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-401k-retirement-calculator.html"
   },
   {
+    "id": "us-zip-areacode-lookup",
+    "slug": "us-zip-areacode-lookup",
+    "name": "US Area Code & ZIP Code Lookup & Validator",
+    "title": "US Area Code & ZIP Code Lookup & Validator | MultiTools Hub",
+    "description": "Instant offline search for all US phone area codes (e.g. 212 NYC, 310 LA) and 5-digit postal ZIP code format validation with state, capital, and time zone data.",
+    "category": "finance",
+    "keywords": "us zip areacode lookup us area code & zip code lookup & validator utility",
+    "url": "tools/us-zip-areacode-lookup.html"
+  },
+  {
     "id": "us-auto-lease-vs-buy-calculator",
     "slug": "us-auto-lease-vs-buy-calculator",
     "name": "US Auto Lease vs. Finance Comparison Tool",
@@ -2563,6 +3023,27 @@ window.TOOLS_CATALOG = [
     "category": "finance",
     "keywords": "us auto lease vs buy calculator us auto lease vs. finance comparison tool finance",
     "url": "tools/us-auto-lease-vs-buy-calculator.html"
+  },
+  {
+    "id": "baby-name-initials-checker",
+    "slug": "baby-name-initials-checker",
+    "name": "US Baby Name Syllable & Initials Checker",
+    "title": "Baby Name Monogram Initials &amp; Syllable Rhythm Checker",
+    "description": "Verify baby name combinations to avoid embarrassing acronym initials, inspect monogram letter orders, and analyze phonetic syllable rhythms.",
+    "category": "usa-lifestyle",
+    "keywords": "baby name initials checker us baby name syllable & initials checker usa-lifestyle",
+    "url": "tools/baby-name-initials-checker.html"
+  },
+  {
+    "id": "baking-pan-size-converter",
+    "slug": "baking-pan-size-converter",
+    "name": "US Baking Pan Equivalent Size Converter",
+    "title": "US Baking Pan Equivalent Size &amp; Volume Converter - Cake Pan Substitutions",
+    "description": "Convert recipes between 9x13 inch rectangle, 8x8 square, and 9-inch round cake pans by calculating exact surface area and ingredient multiplier ratios.",
+    "category": "converters",
+    "keywords": "baking pan size converter us baking pan equivalent size converter converters",
+    "url": "tools/baking-pan-size-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "us-capital-gains-tax-calculator",
@@ -2602,7 +3083,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert percentage grades, letter marks, and international 10.0 or 20.0 grading systems into standard US university 4.0 cumulative GPA scale.",
     "category": "converters",
     "keywords": "us college gpa converter us college gpa to 4.0 scale converter converters",
-    "url": "tools/us-college-gpa-converter.html"
+    "url": "tools/us-college-gpa-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "us-cover-letter-builder",
@@ -2623,6 +3105,37 @@ window.TOOLS_CATALOG = [
     "category": "finance",
     "keywords": "us credit card payoff calculator us credit card payoff & interest calculator finance",
     "url": "tools/us-credit-card-payoff-calculator.html"
+  },
+  {
+    "id": "dst-shift-calculator",
+    "slug": "dst-shift-calculator",
+    "name": "US Daylight Saving Time Shift Calculator",
+    "title": "US Daylight Saving Time Shift Calculator - Spring Forward &amp; Fall Back Dates",
+    "description": "Find exact dates and times for US Daylight Saving Time (DST) clock changes for current and future years, with exemptions for Arizona and Hawaii.",
+    "category": "usa-lifestyle",
+    "keywords": "dst shift calculator us daylight saving time shift calculator usa-lifestyle",
+    "url": "tools/dst-shift-calculator.html"
+  },
+  {
+    "id": "signature-generator",
+    "slug": "signature-generator",
+    "name": "US Digital Signature & Initials Maker - Transparent PNG & SVG",
+    "title": "US Digital Signature & Initials Maker - Transparent PNG & SVG | MultiTools Hub",
+    "description": "Create realistic digital signatures and initials online. Draw with mouse or stylus, or type in elegant cursive calligraphy fonts. Download high-resolution transparent PNG and vector SVG. 100% private.",
+    "category": "utility",
+    "keywords": "signature generator us digital signature & initials maker - transparent png & svg utility",
+    "url": "tools/signature-generator.html"
+  },
+  {
+    "id": "oven-temperature-converter",
+    "slug": "oven-temperature-converter",
+    "name": "US Fahrenheit to Celsius Kitchen Oven Converter",
+    "title": "US Oven Temperature Converter - Fahrenheit, Celsius, Gas Mark &amp; Fan Convection",
+    "description": "Convert baking temperatures between US Fahrenheit (°F), European Celsius (°C), UK Gas Marks, and automatically apply the -25°F convection fan adjustment.",
+    "category": "converters",
+    "keywords": "oven temperature converter us fahrenheit to celsius kitchen oven converter converters",
+    "url": "tools/oven-temperature-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "us-federal-holidays-calendar",
@@ -2655,14 +3168,44 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-hsa-contribution-tracker.html"
   },
   {
-    "id": "us-lease-proration-calculator",
-    "slug": "us-lease-proration-calculator",
-    "name": "US Security Deposit & Lease Proration Calculator",
-    "title": "US Security Deposit &amp; Lease Proration Calculator - Mid-Month Move-In Rent",
-    "description": "Calculate exact prorated rent for mid-month move-in days (banker 30-day method vs actual calendar days) and total move-in costs including security deposit.",
+    "id": "kindergarten-cutoff-checker",
+    "slug": "kindergarten-cutoff-checker",
+    "name": "US Kindergarten & School Cut-Off Date Checker",
+    "title": "US Kindergarten &amp; Elementary Cut-Off Date Eligibility Checker",
+    "description": "Determine which academic school year your child qualifies for kindergarten entrance based on their birth date and state statutory age cut-off dates.",
+    "category": "usa-lifestyle",
+    "keywords": "kindergarten cutoff checker us kindergarten & school cut-off date checker usa-lifestyle",
+    "url": "tools/kindergarten-cutoff-checker.html"
+  },
+  {
+    "id": "lawn-paint-concrete-diy-estimator",
+    "slug": "lawn-paint-concrete-diy-estimator",
+    "name": "US Lawn, Paint, Concrete & Mulch DIY Estimator",
+    "title": "US Lawn, Paint, Concrete & Mulch DIY Estimator | MultiTools Hub",
+    "description": "Calculate accurate home improvement material quantities in standard US customary units: paint gallons, garden mulch cubic yards (2 & 3 cu ft bags), concrete slabs (60 & 80 lb bags), and grass seed.",
     "category": "finance",
-    "keywords": "us lease proration calculator us security deposit & lease proration calculator finance",
-    "url": "tools/us-lease-proration-calculator.html"
+    "keywords": "lawn paint concrete diy estimator us lawn, paint, concrete & mulch diy estimator utility",
+    "url": "tools/lawn-paint-concrete-diy-estimator.html"
+  },
+  {
+    "id": "business-card-letterhead-maker",
+    "slug": "business-card-letterhead-maker",
+    "name": "US Letterhead & Business Card Print Layout Maker (PDF)",
+    "title": "US Letterhead & Business Card Print Layout Maker (PDF) | MultiTools Hub",
+    "description": "Generate 10-up standard 3.5x2 inch US business cards on 8.5x11 inch US Letter sheets (Avery 5371 compatible) and official corporate letterhead PDFs directly in your browser.",
+    "category": "creator",
+    "keywords": "business card letterhead maker us letterhead & business card print layout maker (pdf) utility",
+    "url": "tools/business-card-letterhead-maker.html"
+  },
+  {
+    "id": "us-vin-decoder-validator",
+    "slug": "us-vin-decoder-validator",
+    "name": "US License Plate & VIN Format Decoder / Validator",
+    "title": "US License Plate & VIN Format Decoder / Validator | MultiTools Hub",
+    "description": "Validate any 17-character US Vehicle Identification Number (VIN) offline using official NHTSA Modulo-11 check digit verification, country of origin, make, model year, and 50-state license plate format guide.",
+    "category": "finance",
+    "keywords": "us vin decoder validator us license plate & vin format decoder / validator utility",
+    "url": "tools/us-vin-decoder-validator.html"
   },
   {
     "id": "us-mileage-deduction-calculator",
@@ -2675,6 +3218,48 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-mileage-deduction-calculator.html"
   },
   {
+    "id": "military-time-date-calculator",
+    "slug": "military-time-date-calculator",
+    "name": "US Military Time (24-Hour) & Date Duration Calculator",
+    "title": "US Military Time (24-Hour) & Date Duration Calculator | MultiTools Hub",
+    "description": "Convert 12-hour AM/PM to 24-hour US military time with phonetic pronunciation, calculate exact date durations, business days excluding weekends, and add/subtract calendar dates.",
+    "category": "finance",
+    "keywords": "military time date calculator us military time (24-hour) & date duration calculator converters",
+    "url": "tools/military-time-date-calculator.html",
+    "subcategory": "unit-currency"
+  },
+  {
+    "id": "mortgage-loan-calculator",
+    "slug": "mortgage-loan-calculator",
+    "name": "US Mortgage & Loan Calculator - Monthly Payment & Amortization",
+    "title": "US Mortgage & Loan Calculator - Monthly Payment & Amortization | MultiTools Hub",
+    "description": "Free US Mortgage & Loan Calculator. Real-time monthly payment breakdown for Principal & Interest, Property Taxes, Homeowners Insurance, and PMI. Amortization schedule with CSV export. 100% private.",
+    "category": "creator",
+    "keywords": "mortgage loan calculator us mortgage & loan calculator - monthly payment & amortization finance",
+    "url": "tools/mortgage-loan-calculator.html"
+  },
+  {
+    "id": "moving-box-truck-estimator",
+    "slug": "moving-box-truck-estimator",
+    "name": "US Moving Box & Truck Size Estimator",
+    "title": "US Moving Box &amp; Rental Truck Estimator - U-Haul / Penske Truck Sizing",
+    "description": "Estimate required moving boxes (small, medium, wardrobe) and determine the ideal moving truck size (10ft, 15ft, 20ft, 26ft) based on bedroom count.",
+    "category": "usa-lifestyle",
+    "keywords": "moving box truck estimator us moving box & truck size estimator usa-lifestyle",
+    "url": "tools/moving-box-truck-estimator.html"
+  },
+  {
+    "id": "overtime-pay-calculator",
+    "slug": "overtime-pay-calculator",
+    "name": "US Overtime Pay & Shift Differential Calculator",
+    "title": "US Overtime Pay Calculator - FLSA Time-and-a-Half &amp; Double Time",
+    "description": "Calculate federal Fair Labor Standards Act (FLSA) overtime pay (1.5x after 40 hours per week), weekend shift differentials, and double-time holiday earnings.",
+    "category": "converters",
+    "keywords": "overtime pay calculator us overtime pay & shift differential calculator converters",
+    "url": "tools/overtime-pay-calculator.html",
+    "subcategory": "unit-currency"
+  },
+  {
     "id": "us-paycheck-calculator",
     "slug": "us-paycheck-calculator",
     "name": "US Paycheck Take-Home Estimator",
@@ -2685,6 +3270,16 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-paycheck-calculator.html"
   },
   {
+    "id": "pet-age-in-human-years",
+    "slug": "pet-age-in-human-years",
+    "name": "US Pet Age in Human Years Calculator",
+    "title": "Pet Age in Human Years Calculator - AAHA Dog &amp; Cat Life Stage Standards",
+    "description": "Calculate your dog or cat age in human equivalent years using modern veterinary formulas (accounting for small, medium, and giant dog breed lifespans).",
+    "category": "usa-lifestyle",
+    "keywords": "pet age in human years us pet age in human years calculator usa-lifestyle",
+    "url": "tools/pet-age-in-human-years.html"
+  },
+  {
     "id": "us-property-tax-escrow-calculator",
     "slug": "us-property-tax-escrow-calculator",
     "name": "US Property Tax & Escrow Estimator",
@@ -2693,6 +3288,16 @@ window.TOOLS_CATALOG = [
     "category": "finance",
     "keywords": "us property tax escrow calculator us property tax & escrow estimator finance",
     "url": "tools/us-property-tax-escrow-calculator.html"
+  },
+  {
+    "id": "real-estate-commission-calculator",
+    "slug": "real-estate-commission-calculator",
+    "name": "US Real Estate Commission & Agent Split Calculator",
+    "title": "US Real Estate Commission & Agent Split Calculator | MultiTools Hub",
+    "description": "Calculate real estate agent commission splits, listing vs buyer brokerage shares, franchise royalty fees, desk fees, and net take-home earnings after self-employment taxes.",
+    "category": "finance",
+    "keywords": "real estate commission calculator us real estate commission & agent split calculator utility",
+    "url": "tools/real-estate-commission-calculator.html"
   },
   {
     "id": "us-refinance-break-even-calculator",
@@ -2715,6 +3320,47 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-rental-cap-rate-calculator.html"
   },
   {
+    "id": "resume-action-verb-checker",
+    "slug": "resume-action-verb-checker",
+    "name": "US Resume Action Verb & Keyword Checker",
+    "title": "Resume Action Verb &amp; Power Word Checker - ATS Impact Optimizer",
+    "description": "Scan resume bullet points for weak or passive language and replace them with high-impact action verbs across Leadership, Engineering, and Growth.",
+    "category": "usa-lifestyle",
+    "keywords": "resume action verb checker us resume action verb & keyword checker usa-lifestyle",
+    "url": "tools/resume-action-verb-checker.html"
+  },
+  {
+    "id": "road-trip-gas-cost-calculator",
+    "slug": "road-trip-gas-cost-calculator",
+    "name": "US Road Trip Gas & Rest Stop Time Estimator",
+    "title": "US Road Trip Gas &amp; Travel Time Estimator - Fuel Cost &amp; Rest Stops",
+    "description": "Calculate fuel expenses, gallons needed, driving time, and recommended rest stops for cross-country highway travel based on vehicle MPG and gas price.",
+    "category": "utility",
+    "keywords": "road trip gas cost calculator us road trip gas & rest stop time estimator utility",
+    "url": "tools/road-trip-gas-cost-calculator.html"
+  },
+  {
+    "id": "salary-to-hourly-converter",
+    "slug": "salary-to-hourly-converter",
+    "name": "US Salary to Hourly Wage Converter",
+    "title": "US Salary to Hourly Wage Converter - Annual, Monthly, Weekly &amp; Hourly Breakdown",
+    "description": "Convert annual salaries into exact hourly pay rates, daily earnings, weekly compensation, and overtime multipliers based on standard 2,080 working hours per year.",
+    "category": "converters",
+    "keywords": "salary to hourly converter us salary to hourly wage converter converters",
+    "url": "tools/salary-to-hourly-converter.html",
+    "subcategory": "unit-currency"
+  },
+  {
+    "id": "sales-tax-tip-calculator",
+    "slug": "sales-tax-tip-calculator",
+    "name": "US Sales Tax & Tip Split Calculator",
+    "title": "US Sales Tax & Tip Split Calculator | MultiTools Hub",
+    "description": "Calculate accurate US state sales tax, restaurant dining tip percentages (15%, 18%, 20%, 25%), and split bills evenly with friends. 100% private, client-side.",
+    "category": "finance",
+    "keywords": "sales tax tip calculator us sales tax & tip split calculator finance",
+    "url": "tools/sales-tax-tip-calculator.html"
+  },
+  {
     "id": "us-sales-tax-reverse-calculator",
     "slug": "us-sales-tax-reverse-calculator",
     "name": "US Sales Tax Reverse Calculator",
@@ -2723,6 +3369,26 @@ window.TOOLS_CATALOG = [
     "category": "finance",
     "keywords": "us sales tax reverse calculator us sales tax reverse calculator finance",
     "url": "tools/us-sales-tax-reverse-calculator.html"
+  },
+  {
+    "id": "grade-percentage-to-letter",
+    "slug": "grade-percentage-to-letter",
+    "name": "US School Grade Percentage to Letter Grade",
+    "title": "US Grade Percentage to Letter Grade Converter - Standard &amp; High School Scales",
+    "description": "Convert percentage test marks into letter grades (A+, A, A-, B+, B, C, D, F) with GPA quality points, pass/fail thresholds, and academic honor designations.",
+    "category": "utility",
+    "keywords": "grade percentage to letter us school grade percentage to letter grade utility",
+    "url": "tools/grade-percentage-to-letter.html"
+  },
+  {
+    "id": "us-lease-proration-calculator",
+    "slug": "us-lease-proration-calculator",
+    "name": "US Security Deposit & Lease Proration Calculator",
+    "title": "US Security Deposit &amp; Lease Proration Calculator - Mid-Month Move-In Rent",
+    "description": "Calculate exact prorated rent for mid-month move-in days (banker 30-day method vs actual calendar days) and total move-in costs including security deposit.",
+    "category": "finance",
+    "keywords": "us lease proration calculator us security deposit & lease proration calculator finance",
+    "url": "tools/us-lease-proration-calculator.html"
   },
   {
     "id": "us-self-employment-tax-calculator",
@@ -2735,6 +3401,17 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-self-employment-tax-calculator.html"
   },
   {
+    "id": "clothing-shoe-ring-size-converter",
+    "slug": "clothing-shoe-ring-size-converter",
+    "name": "US Shoe, Shirt & Ring Size Converter",
+    "title": "US Shoe, Clothing &amp; Ring Size International Converter",
+    "description": "Convert US footwear to UK, EU, and Japanese CM shoe sizes, and convert finger diameter/circumference millimeters into standard US ring sizes.",
+    "category": "converters",
+    "keywords": "clothing shoe ring size converter us shoe, shirt & ring size converter converters",
+    "url": "tools/clothing-shoe-ring-size-converter.html",
+    "subcategory": "unit-currency"
+  },
+  {
     "id": "us-small-business-startup-calculator",
     "slug": "us-small-business-startup-calculator",
     "name": "US Small Business Startup Cost Estimator",
@@ -2743,6 +3420,16 @@ window.TOOLS_CATALOG = [
     "category": "finance",
     "keywords": "us small business startup calculator us small business startup cost estimator finance",
     "url": "tools/us-small-business-startup-calculator.html"
+  },
+  {
+    "id": "shipping-label-envelope-printer",
+    "slug": "shipping-label-envelope-printer",
+    "name": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160)",
+    "title": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160) | MultiTools Hub",
+    "description": "Generate 4x6 inch direct thermal shipping labels, Avery 5160 peel-and-stick address sheets (30 per US Letter page), and #10 business envelope PDFs for instant local printing.",
+    "category": "creator",
+    "keywords": "shipping label envelope printer us standard envelope & shipping label printer (4x6 & avery 5160) creator",
+    "url": "tools/shipping-label-envelope-printer.html"
   },
   {
     "id": "us-student-loan-calculator",
@@ -2760,9 +3447,10 @@ window.TOOLS_CATALOG = [
     "name": "US Time Zone Meeting Planner (EST, CST, MST, PST)",
     "title": "US Time Zone Meeting Planner (EST, CST, MST, PST) | MultiTools Hub",
     "description": "Coordinate remote team meetings and client calls across all 6 US time zones (Eastern, Central, Mountain, Pacific, Alaska, Hawaii). Visual business hour overlap & 1-click invite copy.",
-    "category": "converters",
+    "category": "finance",
     "keywords": "us timezone meeting planner us time zone meeting planner (est, cst, mst, pst) converters",
-    "url": "tools/us-timezone-meeting-planner.html"
+    "url": "tools/us-timezone-meeting-planner.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "us-tipping-guide-calculator",
@@ -2775,34 +3463,25 @@ window.TOOLS_CATALOG = [
     "url": "tools/us-tipping-guide-calculator.html"
   },
   {
-    "id": "us-vin-decoder-validator",
-    "slug": "us-vin-decoder-validator",
-    "name": "US License Plate & VIN Format Decoder / Validator",
-    "title": "US License Plate & VIN Format Decoder / Validator | MultiTools Hub",
-    "description": "Validate any 17-character US Vehicle Identification Number (VIN) offline using official NHTSA Modulo-11 check digit verification, country of origin, make, model year, and 50-state license plate format guide.",
-    "category": "utility",
-    "keywords": "us vin decoder validator us license plate & vin format decoder / validator utility",
-    "url": "tools/us-vin-decoder-validator.html"
+    "id": "wedding-budget-allocator",
+    "slug": "wedding-budget-allocator",
+    "name": "US Wedding / Event Budget Allocator",
+    "title": "US Wedding &amp; Event Budget Allocator - Industry Standard Expense Splits",
+    "description": "Allocate your total wedding or banquet budget across reception venue, catering, photography, floral decor, attire, and emergency reserve funds.",
+    "category": "usa-lifestyle",
+    "keywords": "wedding budget allocator us wedding / event budget allocator usa-lifestyle",
+    "url": "tools/wedding-budget-allocator.html"
   },
   {
-    "id": "us-weighted-high-school-gpa-calculator",
-    "slug": "us-weighted-high-school-gpa-calculator",
-    "name": "High School Weighted vs. Unweighted GPA Calculator",
-    "title": "High School Weighted vs. Unweighted GPA Calculator - AP &amp; Honors Bumps",
-    "description": "Calculate your high school GPA on both unweighted (4.0) and weighted (5.0) scales with automatic course rigor bumps for Honors (+0.5) and AP/IB classes (+1.0).",
-    "category": "utility",
-    "keywords": "us weighted high school gpa calculator high school weighted vs. unweighted gpa calculator utility",
-    "url": "tools/us-weighted-high-school-gpa-calculator.html"
-  },
-  {
-    "id": "us-zip-areacode-lookup",
-    "slug": "us-zip-areacode-lookup",
-    "name": "US Area Code & ZIP Code Lookup & Validator",
-    "title": "US Area Code & ZIP Code Lookup & Validator | MultiTools Hub",
-    "description": "Instant offline search for all US phone area codes (e.g. 212 NYC, 310 LA) and 5-digit postal ZIP code format validation with state, capital, and time zone data.",
-    "category": "utility",
-    "keywords": "us zip areacode lookup us area code & zip code lookup & validator utility",
-    "url": "tools/us-zip-areacode-lookup.html"
+    "id": "yard-sqft-acre-converter",
+    "slug": "yard-sqft-acre-converter",
+    "name": "US Yard, Square Foot & Acreage Converter",
+    "title": "US Land Area Converter - Square Feet, Square Yards, Acres &amp; Hectares",
+    "description": "Convert property and real estate land dimensions between Square Feet (sq ft), Square Yards, Acres (43,560 sq ft), and metric Hectares.",
+    "category": "converters",
+    "keywords": "yard sqft acre converter us yard, square foot & acreage converter converters",
+    "url": "tools/yard-sqft-acre-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "user-agent-inspector",
@@ -2855,6 +3534,18 @@ window.TOOLS_CATALOG = [
     "url": "tools/vcard-qr-generator.html"
   },
   {
+    "id": "vcf-to-pdf",
+    "slug": "vcf-to-pdf",
+    "name": "VCF to PDF",
+    "title": "VCF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert vCard (.vcf) address book contacts and phone records into a readable PDF directory.",
+    "category": "pdf",
+    "subcategory": "web-feed-pdf",
+    "subcatName": "Web & Feed ↔ PDF",
+    "keywords": "vcf to pdf vcf to pdf pdf web & feed ↔ pdf .vcf .pdf",
+    "url": "tools/vcf-to-pdf.html"
+  },
+  {
     "id": "vintage-sepia-filter",
     "slug": "vintage-sepia-filter",
     "name": "Vintage, Sepia & Film Tone Filter",
@@ -2872,17 +3563,109 @@ window.TOOLS_CATALOG = [
     "description": "Convert liquid volumes between liters, US gallons, fluid ounces, cups, tablespoons, milliliters, and cubic meters.",
     "category": "converters",
     "keywords": "volume converter volume & liquid capacity converter converters",
-    "url": "tools/volume-converter.html"
+    "url": "tools/volume-converter.html",
+    "subcategory": "unit-currency"
   },
   {
-    "id": "wedding-budget-allocator",
-    "slug": "wedding-budget-allocator",
-    "name": "US Wedding / Event Budget Allocator",
-    "title": "US Wedding &amp; Event Budget Allocator - Industry Standard Expense Splits",
-    "description": "Allocate your total wedding or banquet budget across reception venue, catering, photography, floral decor, attire, and emergency reserve funds.",
-    "category": "usa-lifestyle",
-    "keywords": "wedding budget allocator us wedding / event budget allocator usa-lifestyle",
-    "url": "tools/wedding-budget-allocator.html"
+    "id": "vtt-to-pdf",
+    "slug": "vtt-to-pdf",
+    "name": "VTT to PDF",
+    "title": "VTT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert WebVTT web video subtitle files into formatted reading scripts in PDF.",
+    "category": "pdf",
+    "subcategory": "subtitle-pdf",
+    "subcatName": "Subtitle ↔ PDF",
+    "keywords": "vtt to pdf vtt to pdf pdf subtitle ↔ pdf .vtt .pdf",
+    "url": "tools/vtt-to-pdf.html"
+  },
+  {
+    "id": "webp-to-avif",
+    "slug": "webp-to-avif",
+    "name": "WebP to AVIF Converter",
+    "title": "WebP to AVIF Converter - Convert WebP to AVIF Online Free",
+    "description": "Convert WebP images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to avif converter WebP to AVIF converter converters image convert batch",
+    "url": "tools/webp-to-avif.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "webp-to-bmp",
+    "slug": "webp-to-bmp",
+    "name": "WebP to BMP Converter",
+    "title": "WebP to BMP Converter - Convert WebP to BMP Online Free",
+    "description": "Convert WebP images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to bmp converter WebP to BMP converter converters image convert batch",
+    "url": "tools/webp-to-bmp.html",
+    "subcategory": "more-formats"
+  },
+  {
+    "id": "webp-to-gif",
+    "slug": "webp-to-gif",
+    "name": "WebP to GIF Converter",
+    "title": "WebP to GIF Converter - Convert WebP to GIF Online Free",
+    "description": "Convert WebP images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to gif converter WebP to GIF converter converters image convert batch",
+    "url": "tools/webp-to-gif.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "webp-to-ico",
+    "slug": "webp-to-ico",
+    "name": "WebP to ICO Converter",
+    "title": "WebP to ICO Converter - Convert WebP to ICO Online Free",
+    "description": "Convert WebP images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to ico converter WebP to ICO converter converters image convert batch",
+    "url": "tools/webp-to-ico.html",
+    "subcategory": "useful"
+  },
+  {
+    "id": "webp-to-jpg",
+    "slug": "webp-to-jpg",
+    "name": "WebP to JPG Converter",
+    "title": "WebP to JPG Converter - Convert WebP to JPG Online Free",
+    "description": "Convert WebP images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to jpg converter WebP to JPG converter converters image convert batch",
+    "url": "tools/webp-to-jpg.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "webp-to-pdf",
+    "slug": "webp-to-pdf",
+    "name": "WebP to PDF",
+    "title": "WebP to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Transform modern WebP web graphics into high-resolution printable PDF documents.",
+    "category": "pdf",
+    "subcategory": "image-pdf",
+    "subcatName": "Image & Vector ↔ PDF",
+    "keywords": "webp to pdf webp to pdf pdf image & vector ↔ pdf .webp .pdf",
+    "url": "tools/webp-to-pdf.html"
+  },
+  {
+    "id": "webp-to-png",
+    "slug": "webp-to-png",
+    "name": "WebP to PNG Converter",
+    "title": "WebP to PNG Converter - Convert WebP to PNG Online Free",
+    "description": "Convert WebP images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to png converter WebP to PNG converter converters image convert batch",
+    "url": "tools/webp-to-png.html",
+    "subcategory": "high-demand"
+  },
+  {
+    "id": "webp-to-tiff",
+    "slug": "webp-to-tiff",
+    "name": "WebP to TIFF Converter",
+    "title": "WebP to TIFF Converter - Convert WebP to TIFF Online Free",
+    "description": "Convert WebP images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.",
+    "category": "converters",
+    "keywords": "webp to tiff converter WebP to TIFF converter converters image convert batch",
+    "url": "tools/webp-to-tiff.html",
+    "subcategory": "more-formats"
   },
   {
     "id": "weight-mass-converter",
@@ -2892,7 +3675,8 @@ window.TOOLS_CATALOG = [
     "description": "Convert between kilograms, pounds, ounces, grams, milligrams, stone, and metric tons with instant bidirectional calculation.",
     "category": "converters",
     "keywords": "weight mass converter weight & mass converter converters",
-    "url": "tools/weight-mass-converter.html"
+    "url": "tools/weight-mass-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "weighted-grade-calculator",
@@ -2932,7 +3716,8 @@ window.TOOLS_CATALOG = [
     "description": "Coordinate meetings across global timezones (New York, London, Tokyo, Sydney, San Francisco, Dubai) with live clocks.",
     "category": "converters",
     "keywords": "world clock timezone converter world clock & time zone converter converters",
-    "url": "tools/world-clock-timezone-converter.html"
+    "url": "tools/world-clock-timezone-converter.html",
+    "subcategory": "unit-currency"
   },
   {
     "id": "world-currency-symbols",
@@ -2975,14 +3760,14 @@ window.TOOLS_CATALOG = [
     "url": "tools/yaml-toml-json-converter.html"
   },
   {
-    "id": "yard-sqft-acre-converter",
-    "slug": "yard-sqft-acre-converter",
-    "name": "US Yard, Square Foot & Acreage Converter",
-    "title": "US Land Area Converter - Square Feet, Square Yards, Acres &amp; Hectares",
-    "description": "Convert property and real estate land dimensions between Square Feet (sq ft), Square Yards, Acres (43,560 sq ft), and metric Hectares.",
-    "category": "converters",
-    "keywords": "yard sqft acre converter us yard, square foot & acreage converter converters",
-    "url": "tools/yard-sqft-acre-converter.html"
+    "id": "thumbnail-previewer",
+    "slug": "thumbnail-previewer",
+    "name": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups",
+    "title": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups | MultiTools Hub",
+    "description": "Test your YouTube thumbnail CTR, title contrast, and readability across live Desktop, Mobile, and Dark Mode feed mockups. 100% free client-side tool.",
+    "category": "creator",
+    "keywords": "thumbnail previewer youtube & reels thumbnail previewer - test ctr & mobile feed mockups utility",
+    "url": "tools/thumbnail-previewer.html"
   },
   {
     "id": "youtube-hashtag-formatter",
@@ -3005,7 +3790,3 @@ window.TOOLS_CATALOG = [
     "url": "tools/youtube-title-description-tag-counter.html"
   }
 ];
-
-if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { TOOLS_CATALOG: window.TOOLS_CATALOG };
-}

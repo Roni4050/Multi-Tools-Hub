@@ -54,25 +54,27 @@ function renderArticleHtml(article) {
     "@type": "Article",
     "headline": article.title,
     "description": article.description,
-    "image": "https://multitoolshub.dpdns.org/assets/images/og-image.png",
+    "image": "https://multitoolshub.de5.net/assets/images/og-image.png",
     "author": {
       "@type": "Organization",
       "name": "MultiTools Hub Editorial Team",
-      "url": "https://multitoolshub.dpdns.org/"
+      "url": "https://multitoolshub.de5.net/"
     },
     "publisher": {
       "@type": "Organization",
       "name": "MultiTools Hub",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://multitoolshub.dpdns.org/assets/images/favicon.svg"
+        "url": "https://multitoolshub.de5.net/assets/images/icon-512.png",
+        "width": 512,
+        "height": 512
       }
     },
     "datePublished": "2026-11-19",
     "dateModified": "2026-11-20",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://multitoolshub.dpdns.org/blog/${article.slug}`
+      "@id": `https://multitoolshub.de5.net/blog/${article.slug}`
     }
   };
 
@@ -83,19 +85,19 @@ function renderArticleHtml(article) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://multitoolshub.dpdns.org/"
+        "item": "https://multitoolshub.de5.net/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog & Guides",
-        "item": "https://multitoolshub.dpdns.org/blog"
+        "item": "https://multitoolshub.de5.net/blog"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": article.title,
-        "item": `https://multitoolshub.dpdns.org/blog/${article.slug}`
+        "item": `https://multitoolshub.de5.net/blog/${article.slug}`
       }
     ]
   };
@@ -116,18 +118,23 @@ function renderArticleHtml(article) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${article.title} | MultiTools Hub</title>
   <meta name="description" content="${article.description}">
-  <link rel="canonical" href="https://multitoolshub.dpdns.org/blog/${article.slug}">
+  <link rel="canonical" href="https://multitoolshub.de5.net/blog/${article.slug}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/icon-192.png">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
-  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="MultiTools Hub">
   <meta property="og:locale" content="en_US">
-  <meta property="og:url" content="https://multitoolshub.dpdns.org/blog/${article.slug}">
+  <meta property="og:url" content="https://multitoolshub.de5.net/blog/${article.slug}">
   <meta property="og:title" content="${article.title} | MultiTools Hub">
   <meta property="og:description" content="${article.description}">
-  <meta property="og:image" content="https://multitoolshub.dpdns.org/assets/images/og-image.png">
+  <meta property="og:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="${article.title}">
@@ -135,7 +142,7 @@ function renderArticleHtml(article) {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${article.title} | MultiTools Hub">
   <meta name="twitter:description" content="${article.description}">
-  <meta name="twitter:image" content="https://multitoolshub.dpdns.org/assets/images/og-image.png">
+  <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -162,10 +169,10 @@ function renderArticleHtml(article) {
     <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 xl:px-16 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <a href="/" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm transition-colors">
             <i data-lucide="layers" class="w-5 h-5"></i>
           </div>
-          <span class="text-lg font-bold tracking-tight bg-gradient-to-r from-slate-900 via-indigo-900 to-indigo-600 dark:from-white dark:via-slate-100 dark:to-indigo-400 bg-clip-text text-transparent hidden sm:inline">MultiTools Hub</span>
+          <span class="text-lg font-bold tracking-tight text-slate-900 dark:text-white hidden sm:inline">MultiTools Hub</span>
         </a>
         <a href="/" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/70 hover:text-indigo-600 dark:hover:text-indigo-400 text-slate-600 dark:text-slate-300 text-sm font-semibold transition-colors">
           <i data-lucide="home" class="w-3.5 h-3.5"></i>
@@ -698,7 +705,7 @@ function renderArticleHtml(article) {
           <h3 class="text-lg font-bold">Try the Free Online Tool Right Now</h3>
           <p class="text-xs text-indigo-100 max-w-md">100% Client-side processing. Zero file uploads, completely private and instant.</p>
         </div>
-        <a href="${article.toolLink}" class="px-5 py-3 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 text-xs sm:text-sm font-bold flex items-center gap-2 transition-transform hover:scale-105 flex-shrink-0 shadow-md">
+        <a href="${article.toolLink}" class="px-5 py-3 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 text-xs sm:text-sm font-bold flex items-center gap-2 transition-transform  flex-shrink-0 shadow-md">
           <span>${article.ctaText}</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
@@ -781,7 +788,7 @@ function renderArticleHtml(article) {
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-12 border-b border-slate-200/80 dark:border-slate-800/80">
         <div class="max-w-xl space-y-2">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/20">
+            <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm">
               <i data-lucide="layers" class="w-5 h-5"></i>
             </div>
             <span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">MultiTools Hub</span>
@@ -800,19 +807,19 @@ function renderArticleHtml(article) {
           </div>
           <div class="flex items-center gap-2">
             <!-- X (Twitter) -->
-            <a href="https://x.com/Roni_rahman1" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on X (Twitter)" aria-label="X (Twitter)">
+            <a href="https://x.com/Roni_rahman1" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on X (Twitter)" aria-label="X (Twitter)">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
             <!-- Threads -->
-            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
+            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on Threads" aria-label="Threads">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 192 192" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
             </a>
             <!-- Threads -->
-            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
+            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on Threads" aria-label="Threads">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 192 192" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
             </a>
             <!-- GitHub -->
-            <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="View Source on GitHub" aria-label="GitHub">
+            <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="View Source on GitHub" aria-label="GitHub">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
             </a>
           </div>
@@ -954,7 +961,7 @@ function renderBlogIndexHtml(articles) {
         <span class="text-xs text-slate-400 font-medium">Nov 2026</span>
         <a href="/blog/${a.slug}" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
           <span>Read Tutorial</span>
-          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform"></i>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 transition-colors"></i>
         </a>
       </div>
     </article>
@@ -976,18 +983,23 @@ function renderBlogIndexHtml(articles) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tutorials &amp; Technical Guides | MultiTools Hub</title>
   <meta name="description" content="In-depth tutorials, technical guides, and problem-solving articles for video creators, print publishers, e-commerce sellers, and developers. 100% client-side tips and tools.">
-  <link rel="canonical" href="https://multitoolshub.dpdns.org/blog">
+  <link rel="canonical" href="https://multitoolshub.de5.net/blog">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/icon-192.png">
   <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
-  <link rel="alternate icon" href="/favicon.ico">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MultiTools Hub">
   <meta property="og:locale" content="en_US">
-  <meta property="og:url" content="https://multitoolshub.dpdns.org/blog">
+  <meta property="og:url" content="https://multitoolshub.de5.net/blog">
   <meta property="og:title" content="Tutorials &amp; Technical Guides | MultiTools Hub">
   <meta property="og:description" content="In-depth tutorials on PDF manipulation, image optimization, social safe zones, e-commerce fees, and print specifications.">
-  <meta property="og:image" content="https://multitoolshub.dpdns.org/assets/images/og-image.png">
+  <meta property="og:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="MultiTools Hub Tutorials & Guides">
@@ -995,7 +1007,7 @@ function renderBlogIndexHtml(articles) {
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Tutorials &amp; Technical Guides | MultiTools Hub">
   <meta name="twitter:description" content="In-depth tutorials on PDF manipulation, image optimization, social safe zones, e-commerce fees, and print specifications.">
-  <meta name="twitter:image" content="https://multitoolshub.dpdns.org/assets/images/og-image.png">
+  <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -1011,15 +1023,17 @@ function renderBlogIndexHtml(articles) {
       {
         "@type": "Blog",
         "name": "MultiTools Hub Technical Guides",
-        "url": "https://multitoolshub.dpdns.org/blog",
+        "url": "https://multitoolshub.de5.net/blog",
         "description": "Comprehensive technical guides for digital creators, photographers, publishers, and developers.",
         "publisher": {
           "@type": "Organization",
           "name": "MultiTools Hub",
-          "url": "https://multitoolshub.dpdns.org/",
+          "url": "https://multitoolshub.de5.net/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://multitoolshub.dpdns.org/assets/images/favicon.svg"
+            "url": "https://multitoolshub.de5.net/assets/images/icon-512.png",
+            "width": 512,
+            "height": 512
           }
         }
       },
@@ -1030,13 +1044,13 @@ function renderBlogIndexHtml(articles) {
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "https://multitoolshub.dpdns.org/"
+            "item": "https://multitoolshub.de5.net/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Blog & Guides",
-            "item": "https://multitoolshub.dpdns.org/blog"
+            "item": "https://multitoolshub.de5.net/blog"
           }
         ]
       }
@@ -1051,10 +1065,10 @@ function renderBlogIndexHtml(articles) {
     <div class="w-full max-w-[1720px] mx-auto px-4 sm:px-6 md:px-10 lg:px-14 xl:px-16 h-16 flex items-center justify-between gap-4">
       <div class="flex items-center gap-3">
         <a href="/" class="flex items-center gap-2.5 group">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+          <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm transition-colors">
             <i data-lucide="layers" class="w-5 h-5"></i>
           </div>
-          <span class="text-lg font-bold tracking-tight bg-gradient-to-r from-slate-900 via-indigo-900 to-indigo-600 dark:from-white dark:via-slate-100 dark:to-indigo-400 bg-clip-text text-transparent hidden sm:inline">MultiTools Hub</span>
+          <span class="text-lg font-bold tracking-tight text-slate-900 dark:text-white hidden sm:inline">MultiTools Hub</span>
         </a>
         <a href="/" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/70 hover:text-indigo-600 dark:hover:text-indigo-400 text-slate-600 dark:text-slate-300 text-sm font-semibold transition-colors">
           <i data-lucide="home" class="w-3.5 h-3.5"></i>
@@ -1395,7 +1409,7 @@ function renderBlogIndexHtml(articles) {
       </div>
 
       <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-        MultiTools Hub <span class="bg-gradient-to-r from-indigo-600 via-violet-600 to-indigo-500 bg-clip-text text-transparent">Guides &amp; Tutorials</span>
+        MultiTools Hub <span class="text-indigo-600 dark:text-indigo-400">Guides &amp; Tutorials</span>
       </h1>
       <p class="mt-4 text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
         Practical, in-depth step-by-step guides for creators, microstock contributors, self-publishers, freelancers, and developers.
@@ -1474,7 +1488,7 @@ function renderBlogIndexHtml(articles) {
       <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-12 border-b border-slate-200/80 dark:border-slate-800/80">
         <div class="max-w-xl space-y-2">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 to-violet-500 flex items-center justify-center text-white shadow-md shadow-indigo-500/20">
+            <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm">
               <i data-lucide="layers" class="w-5 h-5"></i>
             </div>
             <span class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">MultiTools Hub</span>
@@ -1493,19 +1507,19 @@ function renderBlogIndexHtml(articles) {
           </div>
           <div class="flex items-center gap-2">
             <!-- X (Twitter) -->
-            <a href="https://x.com/Roni_rahman1" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on X (Twitter)" aria-label="X (Twitter)">
+            <a href="https://x.com/Roni_rahman1" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on X (Twitter)" aria-label="X (Twitter)">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
             <!-- Threads -->
-            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
+            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on Threads" aria-label="Threads">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 192 192" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
             </a>
             <!-- Threads -->
-            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="Follow on Threads" aria-label="Threads">
+            <a href="https://www.threads.com/@minecraft_gameplay90?hl=en" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="Follow on Threads" aria-label="Threads">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 192 192" aria-hidden="true"><path d="M141.537 88.9883C140.71 88.5919 139.87 88.2104 139.019 87.8451C137.537 60.5382 122.616 44.905 97.5619 44.745C97.4484 44.7443 97.3355 44.7443 97.222 44.7443C82.2364 44.7443 69.7731 51.1409 62.102 62.7807L75.881 72.2328C81.6116 63.5383 90.6052 61.6848 97.2286 61.6848C97.3051 61.6848 97.3819 61.6848 97.4576 61.6855C105.707 61.7381 111.932 64.1366 115.961 68.814C118.893 72.2193 120.854 76.925 121.825 82.8638C114.511 81.6207 106.601 81.2385 98.145 81.7233C74.3247 83.0954 59.0111 96.9879 60.0396 116.292C60.5615 126.084 65.4397 134.508 73.775 140.011C80.8224 144.663 89.899 146.938 99.3323 146.423C111.79 145.74 121.563 140.987 128.381 132.296C133.559 125.696 136.834 117.143 138.28 106.366C144.217 109.949 148.617 114.664 151.047 120.332C155.179 129.967 155.42 145.8 142.501 158.708C131.182 170.016 117.576 174.908 97.0135 175.059C74.2042 174.89 56.9538 167.575 45.7381 153.317C35.2355 139.966 29.8077 120.682 29.6052 96C29.8077 71.3178 35.2355 52.0336 45.7381 38.6827C56.9538 24.4249 74.2039 17.11 97.0132 16.9405C119.988 17.1113 137.539 24.4614 149.184 38.788C154.894 45.8136 159.199 54.6488 162.037 64.9503L178.184 60.6422C174.744 47.9622 169.331 37.0357 161.965 27.974C147.036 9.60668 125.202 0.195148 97.0695 0H96.9569C68.8816 0.19447 47.2921 9.6418 32.7883 28.0793C19.8819 44.4864 13.2244 67.3157 13.0007 95.9325L13 96L13.0007 96.0675C13.2244 124.684 19.8819 147.514 32.7883 163.921C47.2921 182.358 68.8816 191.806 96.9569 192H97.0695C122.03 191.827 139.624 185.292 154.118 170.811C173.081 151.866 172.51 128.119 166.26 113.541C161.776 103.087 153.227 94.5962 141.537 88.9883ZM98.4405 129.507C88.0005 130.095 77.1544 125.409 76.6196 115.372C76.2232 107.93 81.9158 99.626 99.0812 98.6368C101.047 98.5234 102.976 98.468 104.871 98.468C111.106 98.468 116.939 99.0737 122.242 100.233C120.264 124.935 108.662 128.946 98.4405 129.507Z"/></svg>
             </a>
             <!-- GitHub -->
-            <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm hover:scale-105" title="View Source on GitHub" aria-label="GitHub">
+            <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-xl border border-slate-200/90 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 hover:border-indigo-500 hover:text-indigo-600 dark:hover:text-indigo-400 flex items-center justify-center transition-all shadow-sm " title="View Source on GitHub" aria-label="GitHub">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
             </a>
           </div>

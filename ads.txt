@@ -1,5 +1,5 @@
 # MultiTools Hub - Authorized Digital Sellers (ads.txt)
-# Website: https://multitoolshub.dpdns.org/
+# Website: https://multitoolshub.de5.net/
 #
 # NOTICE: No advertising networks or Google AdSense publisher accounts are currently authorized.
 # This file is intentionally free of fabricated or placeholder publisher records in accordance

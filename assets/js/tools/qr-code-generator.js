@@ -67,7 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (type === 'url') {
       let val = inputUrl ? inputUrl.value.trim() : '';
-      if (!val) val = 'https://multitoolshub.dpdns.org';
+      if (!val) val = 'https://multitoolshub.de5.net';
       if (!val.startsWith('http://') && !val.startsWith('https://')) {
         val = 'https://' + val;
       }
@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const org = (vcardOrg && vcardOrg.value.trim()) || 'Creative Studio';
       const phone = (vcardPhone && vcardPhone.value.trim()) || '+1234567890';
       const email = (vcardEmail && vcardEmail.value.trim()) || 'hello@example.com';
-      const url = (vcardUrl && vcardUrl.value.trim()) || 'https://multitoolshub.dpdns.org';
+      const url = (vcardUrl && vcardUrl.value.trim()) || 'https://multitoolshub.de5.net';
 
       return [
         'BEGIN:VCARD',
@@ -105,13 +105,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     if (type === 'email') {
-      const to = (emailTo && emailTo.value.trim()) || 'support@multitoolshub.dpdns.org';
+      const to = (emailTo && emailTo.value.trim()) || 'support@multitoolshub.de5.net';
       const sub = (emailSub && emailSub.value.trim()) || 'Inquiry';
       const body = (emailBody && emailBody.value.trim()) || 'Hello from MultiTools Hub!';
       return `mailto:${to}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
     }
 
-    return 'https://multitoolshub.dpdns.org';
+    return 'https://multitoolshub.de5.net';
   }
 
   function generateQr() {

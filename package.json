@@ -20,8 +20,5 @@
     "qr-code"
   ],
   "author": "MultiTools Hub Team",
-  "license": "MIT",
-  "dependencies": {
-    "firebase": "^13.4.0"
-  }
+  "license": "MIT"
 }

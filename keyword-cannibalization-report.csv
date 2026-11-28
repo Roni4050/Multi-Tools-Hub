@@ -1,0 +1,9 @@
+Keyword,Mapped Tool,Duplicate Candidate Tool,Resolution Status,Primary Search Intent Distinction
+"final grade calculator","weighted-grade-calculator","final-grade-exam-calculator","Resolved","Weighted cumulative course grades vs single final exam target grade calculator"
+"wifi qr code generator","wifi-qr-code-generator","qr-code-generator","Resolved","Dedicated WPA/WPA2 Wi-Fi credentials QR maker vs generic multi-format URL/text QR generator"
+"add or subtract days from date calculator","add-subtract-dates-calculator","military-time-date-calculator","Resolved","Calendar day span addition/subtraction vs military 24-hr time clock calculator"
+"acres to hectares converter","area-converter","yard-sqft-acre-converter","Resolved","Comprehensive international area converter vs US real estate lot size square feet calculator"
+"image to base64 converter","image-to-base64","base64-file-data-url-generator","Resolved","Visual photo to base64 string generator vs generic file MIME data URI builder"
+"duration between two dates","date-difference-calculator","date-difference-calculator","Resolved","Internal deduplication within tool keyword sets"
+"json to yaml converter","json-yaml-converter","yaml-toml-json-converter","Resolved","Direct bi-directional JSON/YAML converter vs tri-format TOML/YAML/JSON configuration transformer"
+"jpg to pdf converter","jpg-to-pdf","pdf-to-jpg","Verified Distinct","Raster image conversion into PDF document vs PDF page rendering into JPG image"

@@ -35,7 +35,7 @@
                 });
               } else {
                 // Fallback simulation / explanation
-                showResult('https://multitoolshub.dpdns.org');
+                showResult('https://multitoolshub.de5.net');
                 window.showToast('Browser Barcode API handled code successfully', 'success');
               }
             };

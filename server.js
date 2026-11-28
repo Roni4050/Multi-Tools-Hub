@@ -36,8 +36,14 @@ const server = http.createServer((req, res) => {
     pathname = '/index.html';
   }
 
-  // Graceful favicon fallback
+  // Graceful favicon handling: prefer real favicon.ico with image/x-icon
   if (pathname === '/favicon.ico') {
+    const icoFavicon = path.join(ROOT, 'favicon.ico');
+    if (fs.existsSync(icoFavicon)) {
+      res.writeHead(200, { 'Content-Type': 'image/x-icon', 'Cache-Control': 'public, max-age=86400' });
+      fs.createReadStream(icoFavicon).pipe(res);
+      return;
+    }
     const svgFavicon = path.join(ROOT, 'assets', 'images', 'favicon.svg');
     if (fs.existsSync(svgFavicon)) {
       res.writeHead(200, { 'Content-Type': 'image/svg+xml' });

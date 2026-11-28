@@ -1,5 +1,7 @@
-# Firebase Cache
-.firebase/
+# Scratch & Backup Directories
+scratch/
+backup_pre_seo/
+*.xlsx
 node_modules/
 package-lock.json
 

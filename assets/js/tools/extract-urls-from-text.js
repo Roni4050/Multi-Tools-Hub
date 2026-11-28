@@ -28,7 +28,7 @@
           });
         });
         btnSample.addEventListener('click', () => {
-          input.value = 'Visit our site at https://multitoolshub.dpdns.org or explore our documentation at https://github.com/developer/guide. Also see http://example.org/test?id=10.';
+          input.value = 'Visit our site at https://multitoolshub.de5.net or explore our documentation at https://github.com/developer/guide. Also see http://example.org/test?id=10.';
           extract();
         });
       });

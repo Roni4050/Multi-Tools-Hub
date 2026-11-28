@@ -168,9 +168,9 @@ let sitemap = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8');
 let sitemapAdditions = '';
 
 // Add /blog
-if (!sitemap.includes('https://multitoolshub.dpdns.org/blog')) {
+if (!sitemap.includes('https://multitoolshub.de5.net/blog')) {
   sitemapAdditions += `  <url>
-    <loc>https://multitoolshub.dpdns.org/blog</loc>
+    <loc>https://multitoolshub.de5.net/blog</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -179,7 +179,7 @@ if (!sitemap.includes('https://multitoolshub.dpdns.org/blog')) {
 
 // Add every article URL
 allArticles.forEach(a => {
-  const url = `https://multitoolshub.dpdns.org/blog/${a.slug}`;
+  const url = `https://multitoolshub.de5.net/blog/${a.slug}`;
   if (!sitemap.includes(url)) {
     sitemapAdditions += `  <url>
     <loc>${url}</loc>

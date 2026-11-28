@@ -1,5 +1,5 @@
 # Robots.txt for MultiTools Hub
-# Website: https://multitoolshub.dpdns.org/
+# Website: https://multitoolshub.de5.net/
 
 User-agent: *
 Allow: /
@@ -12,7 +12,6 @@ Allow: /assets/images/
 
 # Block internal build scripts, source code, and private config files
 Disallow: /node_modules/
-Disallow: /firebase.json
 Disallow: /package.json
 Disallow: /package-lock.json
 Disallow: /server.js
@@ -23,6 +22,8 @@ Disallow: /generate_articles_part2.js
 Disallow: /generate_articles_part3.js
 Disallow: /ads.txt.template
 Disallow: /README.md
+Disallow: /_redirects
+Disallow: /_headers
 
 # Sitemap index / URL
-Sitemap: https://multitoolshub.dpdns.org/sitemap.xml
+Sitemap: https://multitoolshub.de5.net/sitemap.xml
