@@ -266,32 +266,8 @@ categories.forEach(catId => {
   <meta name="twitter:description" content="${escapeHTML(metaDesc)}">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              200: '#c7d2fe',
-              300: '#a5b4fc',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              800: '#3730a3',
-              900: '#312e81',
-              950: '#1e1b4b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Tailwind CSS Precompiled -->
+  <link rel="stylesheet" href="../assets/css/tailwind.min.css?v=1.0">
 
   <!-- Lucide Icons CDN with jsDelivr Fallback -->
   <script src="https://unpkg.com/lucide@latest"></script>

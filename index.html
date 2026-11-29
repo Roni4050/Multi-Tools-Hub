@@ -42,32 +42,8 @@
   <meta name="twitter:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              200: '#c7d2fe',
-              300: '#a5b4fc',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              800: '#3730a3',
-              900: '#312e81',
-              950: '#1e1b4b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Tailwind CSS Precompiled -->
+  <link rel="stylesheet" href="assets/css/tailwind.min.css?v=1.0">
 
   <!-- Lucide Icons CDN with jsDelivr Fallback -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -260,9 +236,9 @@
     </section>
 
     <!-- 3. Popular Tools Section -->
-    <section id="popular-tools-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0f1012]">
+    <section id="popular-tools-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0f1012]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mb-6">
+        <div class="mb-4">
           <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
             Curated Selection
           </div>
@@ -623,9 +599,9 @@
     </section>
 
     <!-- 4. Browse Categories Section -->
-    <section id="suites-dir-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0c0d0f]">
+    <section id="suites-dir-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0c0d0f]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
             <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
               13 Dedicated Suites
@@ -890,9 +866,9 @@
     </section>
 
     <!-- 5. Featured Specialist Tools Section -->
-    <section id="featured-tools-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0f1012]">
+    <section id="featured-tools-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0f1012]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
             <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
               Specialist Utilities
@@ -1113,10 +1089,10 @@
     </section>
 
     <!-- 6. All Tools Directory Section -->
-    <section id="catalog-section" class="py-10 md:py-14 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="catalog-section" class="py-6 md:py-8 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Directory Header & Controls -->
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
         <div>
           <div class="text-[11px] font-mono font-medium text-indigo-400 uppercase tracking-wider mb-1">
             Browse &amp; Filter
@@ -1235,20 +1211,731 @@
 
       <!-- Progressive Dynamic Tools Grid -->
       <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
-        <!-- Rendered progressively: 24 on initial load, +24 on load more -->
+        <!-- Pre-rendered for instant crawler indexing & zero-JS progressive enhancement -->
+        
+      <a href="/tools/htaccess-redirect-generator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="htaccess-redirect-generator" data-category="seo">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">seo</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            .htaccess Redirect Rule Generator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Generate Apache .htaccess 301 Permanent and 302 Temporary redirects, HTTP to HTTPS enforcement, and WWW redirection rules.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">seo</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="htaccess-redirect-generator" data-name=".htaccess Redirect Rule Generator" data-url="tools/htaccess-redirect-generator.html" title="Save .htaccess Redirect Rule Generator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/add-subtract-dates-calculator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="add-subtract-dates-calculator" data-category="utility">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">utility</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Add or Subtract Days from Date Calculator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Add or subtract any number of days, weeks, months, or years from a starting date to determine exact future or historical dates.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">utility</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="add-subtract-dates-calculator" data-name="Add or Subtract Days from Date Calculator" data-url="tools/add-subtract-dates-calculator.html" title="Save Add or Subtract Days from Date Calculator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/add-prefix-suffix-lines" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="add-prefix-suffix-lines" data-category="utility">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">utility</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Add Prefix &amp; Suffix to Lines
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Prepend prefixes, append suffixes, or wrap text lines in quotes, brackets, or HTML tags in bulk.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">utility</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="add-prefix-suffix-lines" data-name="Add Prefix &amp; Suffix to Lines" data-url="tools/add-prefix-suffix-lines.html" title="Save Add Prefix &amp; Suffix to Lines">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/age-calculator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="age-calculator" data-category="utility">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">utility</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Age Calculator &amp; Birthday Countdown
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Calculate your exact age in years, months, days, hours, and minutes, along with a countdown to your next birthday.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">utility</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="age-calculator" data-name="Age Calculator &amp; Birthday Countdown" data-url="tools/age-calculator.html" title="Save Age Calculator &amp; Birthday Countdown">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/kdp-bleed-calculator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="kdp-bleed-calculator" data-category="creator">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">creator</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Calculate exact Amazon KDP cover dimensions, spine width, and 0.125-inch print bleed margins in inches and 300 DPI pixels. Interactive visual blueprint template generator.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">creator</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="kdp-bleed-calculator" data-name="Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint" data-url="tools/kdp-bleed-calculator.html" title="Save Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/angle-converter" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="angle-converter" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">unit-currency</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Angle Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert geometric and trigonometric angles between Degrees (°), Radians (rad), Gradians (grad), and Arcminutes.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="angle-converter" data-name="Angle Converter" data-url="tools/angle-converter.html" title="Save Angle Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/area-converter" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="area-converter" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">unit-currency</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Area Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert real estate, land, and room surface areas across square feet (sq ft), square meters (sq m), acres, and hectares.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="area-converter" data-name="Area Converter" data-url="tools/area-converter.html" title="Save Area Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/aspect-ratio-calculator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="aspect-ratio-calculator" data-category="creator">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">creator</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Aspect Ratio &amp; 4MP Upscale Resolution Calculator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Calculate exact aspect ratios (16:9, 9:16, 4:5), total Megapixels, verify 4MP microstock submission thresholds (Adobe Stock, Shutterstock), and calculate upscale dimensions instantly.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">creator</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="aspect-ratio-calculator" data-name="Aspect Ratio &amp; 4MP Upscale Resolution Calculator" data-url="tools/aspect-ratio-calculator.html" title="Save Aspect Ratio &amp; 4MP Upscale Resolution Calculator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/aspect-ratio-lock-box" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="aspect-ratio-lock-box" data-category="productivity">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">productivity</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Aspect Ratio Lock Box Previewer
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Calculate matching dimensions for standard 16:9, 4:3, 1:1, 21:9, and 9:16 aspect ratios with real-time responsive box preview and CSS code generation.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">productivity</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="aspect-ratio-lock-box" data-name="Aspect Ratio Lock Box Previewer" data-url="tools/aspect-ratio-lock-box.html" title="Save Aspect Ratio Lock Box Previewer">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/auto-loan-calculator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="auto-loan-calculator" data-category="finance">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">finance</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Auto Loan &amp; Car Payment Calculator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Calculate monthly auto loan payments considering vehicle price, down payment, trade-in allowance, sales tax rate, APR, and loan duration.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">finance</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="auto-loan-calculator" data-name="Auto Loan &amp; Car Payment Calculator" data-url="tools/auto-loan-calculator.html" title="Save Auto Loan &amp; Car Payment Calculator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avery-5160-label-maker" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avery-5160-label-maker" data-category="creator">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">creator</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Avery 5160 / Return Address Label Batch Tool
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Format and print 30-up Avery 5160 return address labels on standard 8.5x11 inch US Letter sheets directly from your browser.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">creator</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avery-5160-label-maker" data-name="Avery 5160 / Return Address Label Batch Tool" data-url="tools/avery-5160-label-maker.html" title="Save Avery 5160 / Return Address Label Batch Tool">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-bmp" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-bmp" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">more-formats</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to BMP Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert AVIF images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-bmp" data-name="AVIF to BMP Converter" data-url="tools/avif-to-bmp.html" title="Save AVIF to BMP Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-gif" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-gif" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">more-formats</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to GIF Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert AVIF images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-gif" data-name="AVIF to GIF Converter" data-url="tools/avif-to-gif.html" title="Save AVIF to GIF Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-jpg" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-jpg" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">high-demand</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to JPG Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert AVIF images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-jpg" data-name="AVIF to JPG Converter" data-url="tools/avif-to-jpg.html" title="Save AVIF to JPG Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-pdf" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-pdf" data-category="pdf">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">image-pdf</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to PDF
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert next-generation AVIF images into universally viewable PDF documents.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">pdf</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-pdf" data-name="AVIF to PDF" data-url="tools/avif-to-pdf.html" title="Save AVIF to PDF">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-png" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-png" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">high-demand</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to PNG Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert AVIF images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-png" data-name="AVIF to PNG Converter" data-url="tools/avif-to-png.html" title="Save AVIF to PNG Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/avif-to-webp" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="avif-to-webp" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">high-demand</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            AVIF to WebP Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert AVIF images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-webp" data-name="AVIF to WebP Converter" data-url="tools/avif-to-webp.html" title="Save AVIF to WebP Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/barcode-generator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="barcode-generator" data-category="creator">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">creator</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Barcode Generator (Code128, EAN-13, UPC-A)
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Generate high-resolution retail and inventory barcodes (Code128, EAN-13, UPC-A, Code39) with check digit verification and SVG/PNG download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">creator</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="barcode-generator" data-name="Barcode Generator (Code128, EAN-13, UPC-A)" data-url="tools/barcode-generator.html" title="Save Barcode Generator (Code128, EAN-13, UPC-A)">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/base64-file-data-url-generator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="base64-file-data-url-generator" data-category="developer">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">developer</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Base64 File &amp; Font Data URL Generator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert local images (PNG, SVG, JPG, WebP), web fonts (WOFF2, TTF), and documents into inline base64 Data URLs and ready-to-use CSS @font-face or HTML &amp;lt;img&amp;gt; tags.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">developer</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-file-data-url-generator" data-name="Base64 File &amp; Font Data URL Generator" data-url="tools/base64-file-data-url-generator.html" title="Save Base64 File &amp; Font Data URL Generator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/base64-to-image" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="base64-to-image" data-category="image">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">image</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Base64 String to Image Decoder
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Decode raw Base64 strings or data URIs into downloadable image files with automatic MIME detection (PNG, JPEG, WebP, SVG, GIF).
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">image</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-to-image" data-name="Base64 String to Image Decoder" data-url="tools/base64-to-image.html" title="Save Base64 String to Image Decoder">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/base64-text-encoder-decoder" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="base64-text-encoder-decoder" data-category="developer">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">developer</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Base64 Text Encoder &amp; Decoder
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Encode plain text to Base64 or decode Base64 strings to UTF-8 with full international unicode character support.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">developer</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-text-encoder-decoder" data-name="Base64 Text Encoder &amp; Decoder" data-url="tools/base64-text-encoder-decoder.html" title="Save Base64 Text Encoder &amp; Decoder">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/binary-octal-hex-translator" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="binary-octal-hex-translator" data-category="utility">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">utility</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            Binary, Octal &amp; Hex Text Translator
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert plain text into binary (01001000), hexadecimal, and octal representations with instant decoding.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">utility</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="binary-octal-hex-translator" data-name="Binary, Octal &amp; Hex Text Translator" data-url="tools/binary-octal-hex-translator.html" title="Save Binary, Octal &amp; Hex Text Translator">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/bmp-to-avif" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="bmp-to-avif" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">useful</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            BMP to AVIF Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert BMP images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="bmp-to-avif" data-name="BMP to AVIF Converter" data-url="tools/bmp-to-avif.html" title="Save BMP to AVIF Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <a href="/tools/bmp-to-gif" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="bmp-to-gif" data-category="converters">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">more-formats</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            BMP to GIF Converter
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            Convert BMP images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download.
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">converters</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="bmp-to-gif" data-name="BMP to GIF Converter" data-url="tools/bmp-to-gif.html" title="Save BMP to GIF Converter">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>
         <noscript>
-          <div class="col-span-full py-8 text-center text-zinc-400">
-            <p class="text-sm font-semibold text-zinc-200">JavaScript is disabled in your browser.</p>
-            <p class="text-xs mt-1">Please explore our tools through our crawlable category suites:</p>
-            <div class="mt-4 flex flex-wrap justify-center gap-2">
-              <a href="/categories/pdf" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">PDF Suite (32)</a>
-              <a href="/categories/converters" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Converters (84)</a>
-              <a href="/categories/developer" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Developer (30)</a>
-              <a href="/categories/utility" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Utilities (84)</a>
-              <a href="/categories/finance" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Finance (33)</a>
+          <div class="col-span-full py-4 text-center text-zinc-400">
+            <p class="text-xs font-semibold text-zinc-300">Browse all 13 specialized tool suites:</p>
+            <div class="mt-3 flex flex-wrap justify-center gap-2">
+              <a href="/categories/pdf" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">PDF Suite (32)</a>
+              <a href="/categories/converters" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Converters (84)</a>
+              <a href="/categories/developer" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Developer (30)</a>
+              <a href="/categories/utility" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Utilities (84)</a>
+              <a href="/categories/finance" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Finance &amp; Tax (33)</a>
+              <a href="/categories/image" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Image Tools (25)</a>
+              <a href="/categories/creator" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Creator (18)</a>
+              <a href="/categories/text" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Text &amp; Lists (12)</a>
+              <a href="/categories/productivity" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Productivity (11)</a>
+              <a href="/categories/seo" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">SEO &amp; Web (9)</a>
+              <a href="/categories/usa-lifestyle" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">USA Standards (9)</a>
+              <a href="/categories/health" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Health (8)</a>
+              <a href="/categories/global" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Global Trade (8)</a>
             </div>
           </div>
         </noscript>
+      </div>
+
+      <!-- In-Feed Layout-Shift-Safe (CLS) Advertising Placement -->
+      <div class="ad-slot-banner my-6 rounded-xl bg-[#141518] border border-dashed border-white/[0.1] p-3 text-center flex items-center justify-center min-h-[100px]">
+        <div class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider flex items-center gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span>Advertisement Space • Responsive In-Feed Placement (Zero Layout Shift)</span>
+        </div>
       </div>
 
       <!-- Single Unique No-Results Container -->

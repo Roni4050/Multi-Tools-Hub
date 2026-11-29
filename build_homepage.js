@@ -166,6 +166,43 @@ const categoriesGridHtml = categoryConfig.filter(c => c.id !== 'all').map(c => {
         </a>`;
 }).join('\n');
 
+// Pre-render first 24 directory tool cards for instant bot crawling & zero-JS rendering
+const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
+  const escapedName = escapeHTML(t.name);
+  const escapedDesc = escapeHTML(t.description);
+  const cat = escapeHTML(t.category);
+  const subcat = t.subcategory ? escapeHTML(t.subcategory) : cat;
+  return `
+      <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${subcat}</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            ${escapedName}
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            ${escapedDesc}
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">${cat}</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>`;
+}).join('\n');
+
 const homepageHtml = `<!DOCTYPE html>
 <html lang="en" class="dark scroll-smooth">
 <head>
@@ -210,32 +247,8 @@ const homepageHtml = `<!DOCTYPE html>
   <meta name="twitter:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              200: '#c7d2fe',
-              300: '#a5b4fc',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              800: '#3730a3',
-              900: '#312e81',
-              950: '#1e1b4b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Tailwind CSS Precompiled -->
+  <link rel="stylesheet" href="assets/css/tailwind.min.css?v=1.0">
 
   <!-- Lucide Icons CDN with jsDelivr Fallback -->
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -428,9 +441,9 @@ const homepageHtml = `<!DOCTYPE html>
     </section>
 
     <!-- 3. Popular Tools Section -->
-    <section id="popular-tools-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0f1012]">
+    <section id="popular-tools-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0f1012]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="mb-6">
+        <div class="mb-4">
           <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
             Curated Selection
           </div>
@@ -444,9 +457,9 @@ const homepageHtml = `<!DOCTYPE html>
     </section>
 
     <!-- 4. Browse Categories Section -->
-    <section id="suites-dir-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0c0d0f]">
+    <section id="suites-dir-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0c0d0f]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
             <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
               13 Dedicated Suites
@@ -465,9 +478,9 @@ const homepageHtml = `<!DOCTYPE html>
     </section>
 
     <!-- 5. Featured Specialist Tools Section -->
-    <section id="featured-tools-section" class="py-10 md:py-12 border-b border-white/[0.06] bg-[#0f1012]">
+    <section id="featured-tools-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0f1012]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
             <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
               Specialist Utilities
@@ -486,10 +499,10 @@ const homepageHtml = `<!DOCTYPE html>
     </section>
 
     <!-- 6. All Tools Directory Section -->
-    <section id="catalog-section" class="py-10 md:py-14 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="catalog-section" class="py-6 md:py-8 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       
       <!-- Directory Header & Controls -->
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
         <div>
           <div class="text-[11px] font-mono font-medium text-indigo-400 uppercase tracking-wider mb-1">
             Browse &amp; Filter
@@ -608,20 +621,36 @@ const homepageHtml = `<!DOCTYPE html>
 
       <!-- Progressive Dynamic Tools Grid -->
       <div id="tools-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
-        <!-- Rendered progressively: 24 on initial load, +24 on load more -->
+        <!-- Pre-rendered for instant crawler indexing & zero-JS progressive enhancement -->
+        ${initialGridCardsHtml}
         <noscript>
-          <div class="col-span-full py-8 text-center text-zinc-400">
-            <p class="text-sm font-semibold text-zinc-200">JavaScript is disabled in your browser.</p>
-            <p class="text-xs mt-1">Please explore our tools through our crawlable category suites:</p>
-            <div class="mt-4 flex flex-wrap justify-center gap-2">
-              <a href="/categories/pdf" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">PDF Suite (32)</a>
-              <a href="/categories/converters" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Converters (84)</a>
-              <a href="/categories/developer" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Developer (30)</a>
-              <a href="/categories/utility" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Utilities (84)</a>
-              <a href="/categories/finance" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 rounded-lg text-xs">Finance (33)</a>
+          <div class="col-span-full py-4 text-center text-zinc-400">
+            <p class="text-xs font-semibold text-zinc-300">Browse all 13 specialized tool suites:</p>
+            <div class="mt-3 flex flex-wrap justify-center gap-2">
+              <a href="/categories/pdf" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">PDF Suite (32)</a>
+              <a href="/categories/converters" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Converters (84)</a>
+              <a href="/categories/developer" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Developer (30)</a>
+              <a href="/categories/utility" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Utilities (84)</a>
+              <a href="/categories/finance" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Finance &amp; Tax (33)</a>
+              <a href="/categories/image" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Image Tools (25)</a>
+              <a href="/categories/creator" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Creator (18)</a>
+              <a href="/categories/text" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Text &amp; Lists (12)</a>
+              <a href="/categories/productivity" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Productivity (11)</a>
+              <a href="/categories/seo" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">SEO &amp; Web (9)</a>
+              <a href="/categories/usa-lifestyle" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">USA Standards (9)</a>
+              <a href="/categories/health" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Health (8)</a>
+              <a href="/categories/global" class="px-3 py-1 bg-[#141518] border border-white/[0.08] text-indigo-400 hover:text-white rounded-lg text-xs">Global Trade (8)</a>
             </div>
           </div>
         </noscript>
+      </div>
+
+      <!-- In-Feed Layout-Shift-Safe (CLS) Advertising Placement -->
+      <div class="ad-slot-banner my-6 rounded-xl bg-[#141518] border border-dashed border-white/[0.1] p-3 text-center flex items-center justify-center min-h-[100px]">
+        <div class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider flex items-center gap-2">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          <span>Advertisement Space • Responsive In-Feed Placement (Zero Layout Shift)</span>
+        </div>
       </div>
 
       <!-- Single Unique No-Results Container -->

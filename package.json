@@ -20,5 +20,8 @@
     "qr-code"
   ],
   "author": "MultiTools Hub Team",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
 }

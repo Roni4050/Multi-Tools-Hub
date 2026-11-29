@@ -1,9 +1,25 @@
+@import 'tailwind.min.css';
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
 
 /* ==========================================================================
-   PERMANENT DARK MODE ENFORCEMENT
+   PERMANENT DARK MODE ENFORCEMENT & CORE RESETS
    MultiTools Hub is strictly dark mode only.
    ========================================================================== */
+.hidden {
+  display: none !important;
+}
+
+/* AdSense & Layout-Shift-Safe (CLS) Advertising Slots */
+.ad-slot-card,
+.ad-slot-container {
+  contain: layout;
+  min-height: 280px;
+}
+.ad-slot-banner {
+  contain: layout;
+  min-height: 100px;
+}
+
 :root {
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;

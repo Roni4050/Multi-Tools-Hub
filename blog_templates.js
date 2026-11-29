@@ -144,10 +144,7 @@ function renderArticleHtml(article) {
   <meta name="twitter:description" content="${article.description}">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: {} } }
-  </script>
+  <link rel="stylesheet" href="/assets/css/tailwind.min.css?v=1.0">
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
@@ -1012,10 +1009,7 @@ function renderBlogIndexHtml(articles) {
   <meta name="twitter:description" content="In-depth tutorials on PDF manipulation, image optimization, social safe zones, e-commerce fees, and print specifications.">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = { darkMode: 'class', theme: { extend: {} } }
-  </script>
+  <link rel="stylesheet" href="/assets/css/tailwind.min.css?v=1.0">
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
