@@ -12,8 +12,8 @@
 
 html,
 body {
-  background-color: #0b0f19 !important;
-  color: #f8fafc !important;
+  background-color: #0c0d0f !important;
+  color: #f4f4f5 !important;
   color-scheme: dark !important;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -199,8 +199,12 @@ svg.chevron-icon {
 }
 
 .blog-card {
-  padding: 0.9375rem 1.125rem !important;
-  border-radius: 0.875rem !important;
+  transition: border-color 0.15s ease, background-color 0.15s ease !important;
+}
+
+.blog-card:hover {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  background-color: #181a1d !important;
 }
 
 /* Compact Navbar Heights & Spacing Across Entire Site */
@@ -268,26 +272,17 @@ main[data-pdf-tool] {
   }
 }
 
-/* 2. Full Page View Mode (when toggled on click) */
-body.full-page-mode main {
-  max-width: 100% !important;
-  padding-left: clamp(0.75rem, 1.5vw, 1.25rem) !important;
-  padding-right: clamp(0.75rem, 1.5vw, 1.25rem) !important;
+/* Sidebar Ad Placement Slot Styling (Unslop Standard) */
+.ad-slot-card {
+  position: relative;
+  overflow: hidden;
+  background-color: #141518;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  transition: border-color 0.15s ease;
 }
 
-body.full-page-mode .grid.lg\:grid-cols-3 {
-  display: block !important;
-}
-
-body.full-page-mode .grid.lg\:grid-cols-3 > .lg\:col-span-2 {
-  width: 100% !important;
-  max-width: 100% !important;
-}
-
-body.full-page-mode .grid.lg\:grid-cols-3 > aside,
-body.full-page-mode .grid.lg\:grid-cols-3 > .space-y-6:nth-child(2),
-body.full-page-mode .grid.lg\:grid-cols-3 > div:not(.lg\:col-span-2) {
-  display: none !important;
+.ad-slot-card:hover {
+  border-color: rgba(255, 255, 255, 0.22);
 }
 
 #full-page-toggle-btn {
@@ -324,12 +319,18 @@ header .group-hover\:block > div {
 }
 
 /* Hide scrollbar for clean horizontal scrolling */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
+#pills-scroll-container::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar,
+::-webkit-scrollbar.no-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
 }
+#pills-scroll-container,
 .no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
 }
 
 /* Mobile Phone & Web Universal Compatibility */

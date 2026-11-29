@@ -1,0 +1,1016 @@
+/**
+ * MultiTools Hub — Homepage Interactive Controller
+ * Features:
+ * 1. Progressive directory rendering (24 tools initially + 24 on Load More)
+ * 2. Intelligent global search with multi-token weighted relevance scoring
+ * 3. Category prefix search shortcuts (e.g. "pdf: merge", "dev: json", "calc: tax")
+ * 4. Global hotkeys: '/' and 'Ctrl+K' / 'Cmd+K' focus search from anywhere
+ * 5. Recent search history with quick-recall chips and clear history
+ * 6. Keyboard navigation (ArrowDown, ArrowUp, Enter, Escape)
+ * 7. Category filter tabs and sort options
+ */
+
+document.addEventListener('DOMContentLoaded', () => {
+  const searchInput = document.getElementById('tool-search-input');
+  const searchClearBtn = document.getElementById('search-clear-btn');
+  const quickDropdown = document.getElementById('search-quick-dropdown');
+  const quickResults = document.getElementById('search-quick-results');
+  const quickCount = document.getElementById('search-quick-count');
+  const footerCountEl = document.getElementById('search-quick-footer-count');
+  const panelClearBtn = document.getElementById('search-panel-clear-btn');
+  const announcer = document.getElementById('search-announcer');
+
+  const toolsGrid = document.getElementById('tools-grid');
+  const loadMoreBtn = document.getElementById('load-more-btn');
+  const loadMoreContainer = document.getElementById('load-more-container');
+  const matchCounter = document.getElementById('directory-match-counter');
+  const noResults = document.getElementById('no-search-results');
+  const noResultsResetBtn = document.getElementById('no-results-reset-btn');
+  const dirResetBtn = document.getElementById('directory-reset-btn');
+  const sortSelect = document.getElementById('directory-sort');
+
+  const dirFilterPills = document.querySelectorAll('.dir-filter-pill');
+  const popularTags = document.querySelectorAll('.quick-suggest-btn');
+
+  const rawTools = window.TOOLS_CATALOG || [];
+  const toolsMap = new Map(rawTools.map(t => [t.slug, t]));
+  const PAGE_SIZE = 24;
+
+  let currentQuery = '';
+  let currentCategory = 'all';
+  let currentSort = 'recommended';
+  let renderedCount = 0;
+  let filteredTools = [];
+  let selectedQuickIndex = -1;
+
+  // Category Prefix Shortcuts
+  const CATEGORY_PREFIXES = {
+    'pdf:': 'pdf',
+    'converters:': 'converters',
+    'converter:': 'converters',
+    'convert:': 'converters',
+    'conv:': 'converters',
+    'developer:': 'developer',
+    'dev:': 'developer',
+    'code:': 'developer',
+    'utility:': 'utility',
+    'utilities:': 'utility',
+    'util:': 'utility',
+    'image:': 'image',
+    'img:': 'image',
+    'finance:': 'finance',
+    'tax:': 'finance',
+    'calc:': 'finance',
+    'creator:': 'creator',
+    'productivity:': 'productivity',
+    'prod:': 'productivity',
+    'seo:': 'seo',
+    'usa-lifestyle:': 'usa-lifestyle',
+    'usa:': 'usa-lifestyle',
+    'global:': 'global',
+    'text:': 'text',
+    'health:': 'health'
+  };
+
+  // Recent Searches Management
+  const RECENTS_KEY = 'mth_recent_searches_v1';
+  function getRecentSearches() {
+    try {
+      return JSON.parse(localStorage.getItem(RECENTS_KEY) || '[]');
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function saveRecentSearch(q) {
+    if (!q || !q.trim() || q.trim().length < 2) return;
+    const clean = q.trim();
+    try {
+      let recents = getRecentSearches().filter(item => item.toLowerCase() !== clean.toLowerCase());
+      recents.unshift(clean);
+      if (recents.length > 8) recents = recents.slice(0, 8);
+      localStorage.setItem(RECENTS_KEY, JSON.stringify(recents));
+    } catch (e) {}
+  }
+
+  function removeRecentSearch(q) {
+    try {
+      let recents = getRecentSearches().filter(item => item.toLowerCase() !== q.toLowerCase());
+      localStorage.setItem(RECENTS_KEY, JSON.stringify(recents));
+    } catch (e) {}
+  }
+
+  function clearAllRecentSearches() {
+    try {
+      localStorage.removeItem(RECENTS_KEY);
+    } catch (e) {}
+  }
+
+  // Escape HTML helper
+  function escapeHTML(str) {
+    if (!str) return '';
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  // Keyword match highlighter (Unslop standard)
+  function highlightMatches(text, queryTerms) {
+    if (!queryTerms || queryTerms.length === 0) return escapeHTML(text);
+    const safeTerms = queryTerms
+      .map(t => t.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, '\\$&'))
+      .filter(Boolean);
+    if (safeTerms.length === 0) return escapeHTML(text);
+    const regex = new RegExp('(' + safeTerms.join('|') + ')', 'gi');
+    return escapeHTML(text).replace(regex, '<mark class="bg-indigo-500/25 text-indigo-300 rounded px-0.5 font-semibold">$1</mark>');
+  }
+
+  // Pre-compute normalized search targets
+  const indexedTools = rawTools.map((t, idx) => {
+    const title = t.title || t.name;
+    const desc = t.description || '';
+    const keywords = t.keywords || '';
+    const category = t.category || '';
+    const subcategory = t.subcategory || '';
+    const slug = t.slug || '';
+    const target = (t.name + ' ' + title + ' ' + desc + ' ' + keywords + ' ' + category + ' ' + subcategory + ' ' + slug).toLowerCase();
+    return {
+      ...t,
+      originalIndex: idx,
+      searchTarget: target
+    };
+  });
+
+  // Announce for screen readers
+  function announce(msg) {
+    if (announcer) {
+      announcer.textContent = msg;
+    }
+  }
+
+  // Weighted Multi-Token Scoring
+  function calculateToolScore(tool, queryTerms, rawQuery) {
+    const name = (tool.name || '').toLowerCase();
+    const title = (tool.title || tool.name || '').toLowerCase();
+    const slug = (tool.slug || '').toLowerCase();
+    const cat = (tool.category || '').toLowerCase();
+    const subcat = (tool.subcategory || '').toLowerCase();
+    const desc = (tool.description || '').toLowerCase();
+    const keywords = (tool.keywords || '').toLowerCase();
+
+    let score = 0;
+
+    // Exact phrase matches
+    if (name === rawQuery || title === rawQuery) {
+      score += 250;
+    } else if (name.startsWith(rawQuery) || title.startsWith(rawQuery)) {
+      score += 150;
+    } else if (slug === rawQuery) {
+      score += 130;
+    } else if (slug.startsWith(rawQuery)) {
+      score += 110;
+    }
+
+    // Token match checks
+    for (const term of queryTerms) {
+      let termFound = false;
+
+      if (name.startsWith(term)) {
+        score += 70;
+        termFound = true;
+      } else if (name.includes(term)) {
+        score += 45;
+        termFound = true;
+      }
+
+      if (title.startsWith(term)) {
+        score += 60;
+        termFound = true;
+      } else if (title.includes(term)) {
+        score += 40;
+        termFound = true;
+      }
+
+      if (slug.includes(term)) {
+        score += 35;
+        termFound = true;
+      }
+
+      if (cat.includes(term) || subcat.includes(term)) {
+        score += 30;
+        termFound = true;
+      }
+
+      if (keywords.includes(term)) {
+        score += 25;
+        termFound = true;
+      }
+
+      if (desc.includes(term)) {
+        score += 15;
+        termFound = true;
+      }
+
+      if (!termFound) {
+        return 0; // All tokens must match somewhere
+      }
+    }
+
+    return score;
+  }
+
+  // Parse query for category prefix shortcuts (e.g. "pdf: merge")
+  function parseQuery(raw) {
+    let text = (raw || '').trim().toLowerCase();
+    let forcedCat = null;
+    for (const [prefix, cat] of Object.entries(CATEGORY_PREFIXES)) {
+      if (text.startsWith(prefix)) {
+        forcedCat = cat;
+        text = text.substring(prefix.length).trim();
+        break;
+      }
+    }
+    return {
+      queryText: text,
+      forcedCategory: forcedCat,
+      terms: text ? text.split(/\s+/).filter(Boolean) : []
+    };
+  }
+
+  // Update Favorites Count Badge
+  function updateFavoritesBadge() {
+    try {
+      const saved = JSON.parse(localStorage.getItem('mth_saved_tools_v1') || '[]');
+      const badge = document.getElementById('favorites-pill-count');
+      if (badge) badge.textContent = saved.length;
+    } catch (e) {}
+  }
+  updateFavoritesBadge();
+
+  // Render Recently Used Tools Strip
+  function renderRecentlyUsed() {
+    const recentsSection = document.getElementById('recently-used-section');
+    const recentsList = document.getElementById('recent-tools-list');
+    if (!recentsSection || !recentsList) return;
+
+    try {
+      const recents = JSON.parse(localStorage.getItem('mth_recent_tools_v1') || '[]');
+      if (recents.length === 0) {
+        recentsSection.classList.add('hidden');
+        return;
+      }
+
+      recentsSection.classList.remove('hidden');
+      const displayRecents = recents.slice(0, 6);
+      recentsList.innerHTML = displayRecents.map(r => {
+        const tool = toolsMap.get(r.slug) || r;
+        const name = escapeHTML(tool.name || r.name);
+        const slug = escapeHTML(r.slug);
+        return `
+          <a href="/tools/${slug}" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline">
+            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 transition-colors">
+              <i data-lucide="wrench" class="w-3 h-3"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">${name}</div>
+              <div class="text-[10px] text-zinc-500 truncate font-mono">${slug}</div>
+            </div>
+          </a>`;
+      }).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+    } catch (e) {
+      recentsSection.classList.add('hidden');
+    }
+  }
+  renderRecentlyUsed();
+
+  const clearRecentsBtn = document.getElementById('clear-recents-btn');
+  if (clearRecentsBtn) {
+    clearRecentsBtn.addEventListener('click', () => {
+      try {
+        localStorage.removeItem('mth_recent_tools_v1');
+        renderRecentlyUsed();
+        if (window.showToast) window.showToast('Recent tools history cleared', 'info');
+      } catch (e) {}
+    });
+  }
+
+  // Filter & Sort calculation
+  function computeFilteredTools() {
+    const parsed = parseQuery(currentQuery);
+    let list = indexedTools;
+
+    // Apply category filter (or forced prefix category)
+    const activeCategory = parsed.forcedCategory || currentCategory;
+
+    if (activeCategory === 'saved') {
+      try {
+        const saved = JSON.parse(localStorage.getItem('mth_saved_tools_v1') || '[]');
+        const savedSlugs = new Set(saved.map(s => s.slug));
+        list = list.filter(t => savedSlugs.has(t.slug));
+      } catch (e) {
+        list = [];
+      }
+    } else if (activeCategory !== 'all') {
+      list = list.filter(t => t.category === activeCategory);
+    }
+
+    // Apply Search Scoring if query present
+    if (parsed.terms.length > 0) {
+      const scored = [];
+      for (const tool of list) {
+        const score = calculateToolScore(tool, parsed.terms, parsed.queryText);
+        if (score > 0) {
+          scored.push({ tool, score });
+        }
+      }
+      // Sort by relevance score descending
+      scored.sort((a, b) => b.score - a.score || a.tool.originalIndex - b.tool.originalIndex);
+      filteredTools = scored.map(s => s.tool);
+    } else {
+      // Sorting when no search query
+      const sorted = [...list];
+      if (currentSort === 'name-asc') {
+        sorted.sort((a, b) => a.name.localeCompare(b.name));
+      } else if (currentSort === 'name-desc') {
+        sorted.sort((a, b) => b.name.localeCompare(a.name));
+      } else if (currentSort === 'category') {
+        sorted.sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+      } else {
+        sorted.sort((a, b) => a.originalIndex - b.originalIndex);
+      }
+      filteredTools = sorted;
+    }
+  }
+
+  // Generate Tool Card HTML (Unslop Standard)
+  function createCardHtml(t) {
+    const escapedName = escapeHTML(t.name);
+    const escapedDesc = escapeHTML(t.description);
+    const cat = escapeHTML(t.category);
+    const subcat = t.subcategory ? escapeHTML(t.subcategory) : cat;
+    return `
+      <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
+        <div>
+          <div class="flex items-center justify-between mb-2.5">
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            </div>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${subcat}</span>
+          </div>
+          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            ${escapedName}
+          </h3>
+          <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+            ${escapedDesc}
+          </p>
+        </div>
+        <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">${cat}</span>
+          <div class="flex items-center gap-1.5">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
+              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+            </button>
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+              <span>Open</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </span>
+          </div>
+        </div>
+      </a>`;
+  }
+
+  // Render Directory (Progressive Slice)
+  function renderDirectory(reset = false) {
+    if (reset) {
+      toolsGrid.innerHTML = '';
+      renderedCount = 0;
+    }
+
+    const total = filteredTools.length;
+    const nextBatch = filteredTools.slice(renderedCount, renderedCount + PAGE_SIZE);
+
+    if (nextBatch.length > 0) {
+      const cardsHtml = nextBatch.map(createCardHtml).join('');
+      toolsGrid.insertAdjacentHTML('beforeend', cardsHtml);
+      renderedCount += nextBatch.length;
+    }
+
+    // Match counter & reset button
+    if (matchCounter) {
+      if (total === 0) {
+        matchCounter.textContent = '0 tools found matching your criteria';
+      } else {
+        const catLabels = {
+          'pdf': 'PDF Suite',
+          'converters': 'Converters',
+          'developer': 'Developer',
+          'utility': 'Utilities',
+          'finance': 'Finance & Tax',
+          'image': 'Image Tools',
+          'creator': 'Creator',
+          'text': 'Text & Lists',
+          'productivity': 'Productivity',
+          'seo': 'SEO',
+          'usa-lifestyle': 'USA Standards',
+          'health': 'Health',
+          'global': 'Global Trade',
+          'saved': 'Favorites'
+        };
+        const catLabel = currentCategory !== 'all' ? (catLabels[currentCategory] || (currentCategory.charAt(0).toUpperCase() + currentCategory.slice(1))) : '';
+        matchCounter.textContent = 'Showing ' + renderedCount + ' of ' + total + ' tools' + (catLabel ? ' in ' + catLabel : '');
+      }
+    }
+
+    // Empty state
+    if (noResults) {
+      noResults.classList.toggle('hidden', total > 0);
+    }
+
+    // Load More button visibility
+    if (loadMoreContainer) {
+      loadMoreContainer.classList.toggle('hidden', renderedCount >= total);
+    }
+
+    // Filter reset button visibility
+    const isFiltered = currentQuery.length > 0 || currentCategory !== 'all' || currentSort !== 'recommended';
+    if (dirResetBtn) {
+      dirResetBtn.classList.toggle('hidden', !isFiltered);
+    }
+
+    if (window.lucide) window.lucide.createIcons();
+    if (window.SavedTools && typeof window.SavedTools.updateButtons === 'function') {
+      window.SavedTools.updateButtons();
+    }
+  }
+
+  // Render Recent Searches & Quick Suggestions in Dropdown
+  function renderRecentSearchesDropdown() {
+    if (!quickDropdown || !quickResults) return;
+    selectedQuickIndex = -1;
+    quickDropdown.classList.remove('hidden');
+    if (searchInput) searchInput.setAttribute('aria-expanded', 'true');
+
+    const recents = getRecentSearches();
+
+    let html = '';
+
+    if (recents.length > 0) {
+      html += `
+        <div class="p-3 bg-[#131417] border-b border-white/[0.06]">
+          <div class="flex items-center justify-between text-xs text-zinc-400 mb-2 px-1">
+            <span class="font-semibold text-zinc-300 flex items-center gap-1.5">
+              <i data-lucide="history" class="w-3.5 h-3.5 text-zinc-500"></i>
+              <span>Recent Searches</span>
+            </span>
+            <button type="button" id="clear-search-history-btn" class="text-[11px] text-zinc-500 hover:text-rose-400 transition-colors">Clear All</button>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${recents.map(q => `
+              <div class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.08] hover:border-white/[0.18] text-xs text-zinc-300 transition-colors">
+                <span class="cursor-pointer recent-search-term hover:text-indigo-300" data-query="${escapeHTML(q)}">${escapeHTML(q)}</span>
+                <button type="button" class="remove-recent-btn text-zinc-500 hover:text-zinc-200 p-0.5 rounded" data-query="${escapeHTML(q)}" title="Remove ${escapeHTML(q)}">
+                  <i data-lucide="x" class="w-3 h-3"></i>
+                </button>
+              </div>
+            `).join('')}
+          </div>
+        </div>`;
+    }
+
+    // Quick Category Shortcuts
+    html += `
+      <div class="p-3.5 bg-[#111214]">
+        <div class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider mb-2.5 px-1">Quick Category Filters</div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-xs">
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="pdf">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>PDF Suite (32)</span>
+          </button>
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="converters">
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Converters (84)</span>
+          </button>
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="developer">
+            <i data-lucide="code" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Developer (30)</span>
+          </button>
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="finance">
+            <i data-lucide="calculator" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Finance &amp; Tax (33)</span>
+          </button>
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="image">
+            <i data-lucide="image" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Image Tools (25)</span>
+          </button>
+          <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="utility">
+            <i data-lucide="wrench" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Utilities (84)</span>
+          </button>
+        </div>
+        
+        <div class="mt-3 pt-2.5 border-t border-white/[0.06] flex items-center justify-between text-[11px] text-zinc-500 font-mono">
+          <span>Tip: Type <code class="text-indigo-400">pdf:</code> or <code class="text-indigo-400">dev:</code> for category filter</span>
+          <span><kbd class="px-1 py-0.5 rounded bg-white/[0.04] border border-white/[0.08]">Esc</kbd> to close</span>
+        </div>
+      </div>`;
+
+    quickResults.innerHTML = html;
+    if (quickCount) quickCount.textContent = 'Search or select category';
+    if (footerCountEl) footerCountEl.textContent = '363 total tools available';
+
+    // Attach listeners
+    const clearHistoryBtn = document.getElementById('clear-search-history-btn');
+    if (clearHistoryBtn) {
+      clearHistoryBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        clearAllRecentSearches();
+        renderRecentSearchesDropdown();
+      });
+    }
+
+    quickResults.querySelectorAll('.recent-search-term').forEach(el => {
+      el.addEventListener('click', () => {
+        const q = el.getAttribute('data-query');
+        if (searchInput && q) {
+          searchInput.value = q;
+          currentQuery = q;
+          if (searchClearBtn) searchClearBtn.classList.remove('hidden');
+          computeFilteredTools();
+          renderDirectory(true);
+          renderQuickDropdown();
+          searchInput.focus();
+        }
+      });
+    });
+
+    quickResults.querySelectorAll('.remove-recent-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const q = btn.getAttribute('data-query');
+        removeRecentSearch(q);
+        renderRecentSearchesDropdown();
+      });
+    });
+
+    quickResults.querySelectorAll('.quick-cat-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-category');
+        if (cat) {
+          window.filterByCategory(cat);
+          if (quickDropdown) quickDropdown.classList.add('hidden');
+          if (searchInput) searchInput.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    if (window.lucide) window.lucide.createIcons();
+  }
+
+  // Update Floating Dropdown Results
+  function renderQuickDropdown() {
+    if (!quickDropdown || !quickResults) return;
+
+    const parsed = parseQuery(currentQuery);
+    if (parsed.terms.length === 0 && !parsed.forcedCategory) {
+      renderRecentSearchesDropdown();
+      return;
+    }
+
+    selectedQuickIndex = -1;
+    quickDropdown.classList.remove('hidden');
+    if (searchInput) searchInput.setAttribute('aria-expanded', 'true');
+
+    // Score matches across all 363 tools (or within forced category)
+    let pool = indexedTools;
+    if (parsed.forcedCategory) {
+      pool = pool.filter(t => t.category === parsed.forcedCategory);
+    }
+
+    let matches = [];
+    if (parsed.terms.length === 0 && parsed.forcedCategory) {
+      matches = pool;
+    } else {
+      const scored = [];
+      for (const tool of pool) {
+        const score = calculateToolScore(tool, parsed.terms, parsed.queryText);
+        if (score > 0) {
+          scored.push({ tool, score });
+        }
+      }
+      // Rank by highest relevance
+      scored.sort((a, b) => b.score - a.score || a.tool.originalIndex - b.tool.originalIndex);
+      matches = scored.map(s => s.tool);
+    }
+
+    if (quickCount) {
+      quickCount.textContent = matches.length === 1 
+        ? '1 tool found' 
+        : matches.length + ' tools found for "' + currentQuery + '"';
+    }
+
+    if (footerCountEl) {
+      footerCountEl.textContent = matches.length + ' matching tools ranked by relevance';
+    }
+
+    announce(matches.length + ' tools found matching ' + currentQuery);
+
+    if (matches.length > 0) {
+      quickResults.innerHTML = matches.slice(0, 50).map((t, idx) => {
+        const highlightedTitle = highlightMatches(t.title || t.name, parsed.terms);
+        const highlightedDesc = highlightMatches(t.description || t.category, parsed.terms);
+        const cat = escapeHTML(t.category);
+        const subcat = t.subcategory ? escapeHTML(t.subcategory) : cat;
+        return `
+          <a href="/tools/${t.slug}" class="quick-result-item flex items-center justify-between px-3.5 py-2.5 hover:bg-white/[0.04] transition-colors group cursor-pointer border-l-2 border-transparent" data-index="${idx}" data-slug="${t.slug}" data-name="${escapeHTML(t.name)}" role="option">
+            <div class="flex items-center gap-3 min-w-0 pr-3">
+              <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
+                <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+              </div>
+              <div class="min-w-0 text-left">
+                <div class="text-xs sm:text-sm font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">${highlightedTitle}</div>
+                <div class="text-[11px] text-zinc-400 truncate mt-0.5">${highlightedDesc}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 flex-shrink-0">
+              <span class="text-[10px] font-mono font-medium px-2 py-0.5 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">${subcat}</span>
+              <span class="hidden group-hover:inline-flex text-[10px] font-mono text-zinc-500 items-center gap-0.5">
+                <span>Open</span>
+                <kbd class="text-[9px] px-1 py-0.2 bg-white/[0.05] rounded border border-white/[0.1]">↵</kbd>
+              </span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-zinc-500 group-hover:text-indigo-400 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </div>
+          </a>`;
+      }).join('');
+
+      // Save recent search on click
+      quickResults.querySelectorAll('.quick-result-item').forEach(item => {
+        item.addEventListener('click', () => {
+          saveRecentSearch(currentQuery);
+        });
+      });
+    } else {
+      quickResults.innerHTML = `
+        <div class="py-10 px-6 text-center">
+          <div class="w-10 h-10 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mx-auto mb-3">
+            <i data-lucide="search-x" class="w-5 h-5"></i>
+          </div>
+          <div class="text-sm font-semibold text-zinc-200">No tools found matching "${escapeHTML(currentQuery)}"</div>
+          <p class="text-xs text-zinc-400 mt-1 max-w-xs mx-auto">Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.</p>
+          <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
+            <button type="button" id="quick-empty-reset-btn" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
+              Clear Search
+            </button>
+          </div>
+        </div>`;
+      
+      const quickResetBtn = document.getElementById('quick-empty-reset-btn');
+      if (quickResetBtn) quickResetBtn.addEventListener('click', resetAllFilters);
+    }
+
+    if (window.lucide) window.lucide.createIcons();
+  }
+
+  // Synchronize active states on pills
+  function syncPillStates() {
+    dirFilterPills.forEach(pill => {
+      const cat = pill.getAttribute('data-category');
+      const badge = pill.querySelector('.pill-badge');
+      if (cat === currentCategory) {
+        pill.classList.add('bg-indigo-600', 'text-white', 'border-indigo-500', 'shadow-sm', 'shadow-indigo-950/40');
+        pill.classList.remove('bg-[#141518]', 'border-white/[0.08]', 'text-zinc-400', 'hover:border-white/[0.18]', 'hover:text-zinc-200', 'hover:bg-[#181a1d]');
+        if (badge) {
+          badge.classList.add('bg-white/20', 'text-white');
+          badge.classList.remove('bg-white/[0.06]', 'text-zinc-400');
+        }
+      } else {
+        pill.classList.remove('bg-indigo-600', 'text-white', 'border-indigo-500', 'shadow-sm', 'shadow-indigo-950/40');
+        pill.classList.add('bg-[#141518]', 'border-white/[0.08]', 'text-zinc-400', 'hover:border-white/[0.18]', 'hover:text-zinc-200', 'hover:bg-[#181a1d]');
+        if (badge) {
+          badge.classList.remove('bg-white/20', 'text-white');
+          badge.classList.add('bg-white/[0.06]', 'text-zinc-400');
+        }
+      }
+    });
+  }
+
+  // Reset All Filters
+  function resetAllFilters() {
+    currentQuery = '';
+    currentCategory = 'all';
+    currentSort = 'recommended';
+    if (searchInput) searchInput.value = '';
+    if (sortSelect) sortSelect.value = 'recommended';
+    if (searchClearBtn) searchClearBtn.classList.add('hidden');
+    if (quickDropdown) quickDropdown.classList.add('hidden');
+    if (searchInput) searchInput.setAttribute('aria-expanded', 'false');
+
+    syncPillStates();
+    computeFilteredTools();
+    renderDirectory(true);
+  }
+
+  window.resetToolSearch = resetAllFilters;
+
+  // Filter by category method (in-place filtering without jumping or scrolling)
+  window.filterByCategory = function(category) {
+    if (!category) return;
+    currentCategory = category;
+    syncPillStates();
+    computeFilteredTools();
+    renderDirectory(true);
+
+    const activePill = document.querySelector(`.dir-filter-pill[data-category="${category}"]`);
+    const pContainer = document.getElementById('pills-scroll-container');
+    if (activePill && pContainer) {
+      activePill.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+  };
+
+  // Event Listeners: Load More
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener('click', () => {
+      renderDirectory(false);
+    });
+  }
+
+  // Event Listeners: Sort
+  if (sortSelect) {
+    sortSelect.addEventListener('change', (e) => {
+      currentSort = e.target.value;
+      computeFilteredTools();
+      renderDirectory(true);
+    });
+  }
+
+  // Event Listeners: Search Input
+  let searchTimer = null;
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+      clearTimeout(searchTimer);
+      const val = e.target.value;
+      if (searchClearBtn) {
+        searchClearBtn.classList.toggle('hidden', val.trim().length === 0);
+      }
+      searchTimer = setTimeout(() => {
+        currentQuery = val;
+        computeFilteredTools();
+        renderDirectory(true);
+        renderQuickDropdown();
+      }, 90);
+    });
+
+    searchInput.addEventListener('focus', () => {
+      renderQuickDropdown();
+    });
+
+    // Keyboard navigation in search dropdown
+    searchInput.addEventListener('keydown', (e) => {
+      const quickItems = quickResults ? Array.from(quickResults.querySelectorAll('.quick-result-item')) : [];
+
+      if (e.key === 'Escape') {
+        if (quickDropdown) quickDropdown.classList.add('hidden');
+        searchInput.setAttribute('aria-expanded', 'false');
+        searchInput.blur();
+      } else if (e.key === 'ArrowDown' && quickItems.length > 0) {
+        e.preventDefault();
+        selectedQuickIndex = (selectedQuickIndex + 1) % quickItems.length;
+        quickItems.forEach((el, idx) => {
+          const isSel = idx === selectedQuickIndex;
+          el.classList.toggle('bg-white/[0.08]', isSel);
+          el.classList.toggle('!border-l-indigo-500', isSel);
+          el.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          if (isSel) el.scrollIntoView({ block: 'nearest' });
+        });
+      } else if (e.key === 'ArrowUp' && quickItems.length > 0) {
+        e.preventDefault();
+        selectedQuickIndex = (selectedQuickIndex - 1 + quickItems.length) % quickItems.length;
+        quickItems.forEach((el, idx) => {
+          const isSel = idx === selectedQuickIndex;
+          el.classList.toggle('bg-white/[0.08]', isSel);
+          el.classList.toggle('!border-l-indigo-500', isSel);
+          el.setAttribute('aria-selected', isSel ? 'true' : 'false');
+          if (isSel) el.scrollIntoView({ block: 'nearest' });
+        });
+      } else if (e.key === 'Enter') {
+        if (selectedQuickIndex >= 0 && quickItems[selectedQuickIndex]) {
+          saveRecentSearch(currentQuery);
+          quickItems[selectedQuickIndex].click();
+        } else if (quickItems.length > 0) {
+          saveRecentSearch(currentQuery);
+          quickItems[0].click();
+        }
+      }
+    });
+  }
+
+  // Global hotkeys: '/' and 'Ctrl+K' / 'Cmd+K' focus search bar from anywhere
+  document.addEventListener('keydown', (e) => {
+    const activeTag = document.activeElement ? document.activeElement.tagName : '';
+    const isEditing = activeTag === 'INPUT' || activeTag === 'TEXTAREA' || (document.activeElement && document.activeElement.isContentEditable);
+
+    if ((e.key === '/' && !isEditing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) {
+      e.preventDefault();
+      if (searchInput) {
+        searchInput.focus();
+        searchInput.select();
+        renderQuickDropdown();
+      }
+    }
+  });
+
+  // Clear button in search bar
+  if (searchClearBtn) {
+    searchClearBtn.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      currentQuery = '';
+      searchClearBtn.classList.add('hidden');
+      renderRecentSearchesDropdown();
+      computeFilteredTools();
+      renderDirectory(true);
+      if (searchInput) searchInput.focus();
+    });
+  }
+
+  // Dismiss button in floating panel
+  if (panelClearBtn) {
+    panelClearBtn.addEventListener('click', () => {
+      if (quickDropdown) quickDropdown.classList.add('hidden');
+      if (searchInput) searchInput.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  // Reset buttons
+  if (noResultsResetBtn) noResultsResetBtn.addEventListener('click', resetAllFilters);
+  if (dirResetBtn) dirResetBtn.addEventListener('click', resetAllFilters);
+
+  // Directory category pills
+  dirFilterPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      const cat = pill.getAttribute('data-category');
+      window.filterByCategory(cat);
+    });
+  });
+
+  // Horizontal Side Scroll Navigation Buttons for Category Filter Pills
+  const pillsContainer = document.getElementById('pills-scroll-container');
+  const scrollLeftBtn = document.getElementById('pills-scroll-left');
+  const scrollRightBtn = document.getElementById('pills-scroll-right');
+  const fadeLeft = document.getElementById('pills-fade-left');
+  const fadeRight = document.getElementById('pills-fade-right');
+
+  if (pillsContainer && scrollLeftBtn && scrollRightBtn) {
+    function updatePillsScrollState() {
+      const scrollLeft = pillsContainer.scrollLeft;
+      const maxScroll = pillsContainer.scrollWidth - pillsContainer.clientWidth;
+      
+      const canScrollLeft = scrollLeft > 8;
+      const canScrollRight = maxScroll - scrollLeft > 8;
+
+      if (canScrollLeft) {
+        scrollLeftBtn.classList.remove('opacity-0', 'pointer-events-none');
+        scrollLeftBtn.classList.add('opacity-100', 'pointer-events-auto');
+        if (fadeLeft) fadeLeft.classList.remove('opacity-0');
+      } else {
+        scrollLeftBtn.classList.add('opacity-0', 'pointer-events-none');
+        scrollLeftBtn.classList.remove('opacity-100', 'pointer-events-auto');
+        if (fadeLeft) fadeLeft.classList.add('opacity-0');
+      }
+
+      if (canScrollRight) {
+        scrollRightBtn.classList.remove('opacity-0', 'pointer-events-none');
+        scrollRightBtn.classList.add('opacity-100', 'pointer-events-auto');
+        if (fadeRight) fadeRight.classList.remove('opacity-0');
+      } else {
+        scrollRightBtn.classList.add('opacity-0', 'pointer-events-none');
+        scrollRightBtn.classList.remove('opacity-100', 'pointer-events-auto');
+        if (fadeRight) fadeRight.classList.add('opacity-0');
+      }
+    }
+
+    pillsContainer.addEventListener('scroll', updatePillsScrollState, { passive: true });
+    window.addEventListener('resize', updatePillsScrollState, { passive: true });
+    setTimeout(updatePillsScrollState, 150);
+
+    // Click to scroll by chunk (260px)
+    scrollLeftBtn.addEventListener('click', () => {
+      pillsContainer.scrollBy({ left: -260, behavior: 'smooth' });
+    });
+    scrollRightBtn.addEventListener('click', () => {
+      pillsContainer.scrollBy({ left: 260, behavior: 'smooth' });
+    });
+
+    // Press and hold (mouse down / touch start) to continuous scroll smoothly
+    let scrollInterval = null;
+    function startContinuousScroll(step) {
+      if (scrollInterval) clearInterval(scrollInterval);
+      scrollInterval = setInterval(() => {
+        pillsContainer.scrollLeft += step;
+        updatePillsScrollState();
+      }, 16);
+    }
+    function stopContinuousScroll() {
+      if (scrollInterval) {
+        clearInterval(scrollInterval);
+        scrollInterval = null;
+      }
+    }
+
+    scrollLeftBtn.addEventListener('mousedown', (e) => {
+      if (e.button === 0) startContinuousScroll(-8);
+    });
+    scrollLeftBtn.addEventListener('mouseup', stopContinuousScroll);
+    scrollLeftBtn.addEventListener('mouseleave', stopContinuousScroll);
+    scrollLeftBtn.addEventListener('touchstart', () => startContinuousScroll(-8), { passive: true });
+    scrollLeftBtn.addEventListener('touchend', stopContinuousScroll);
+
+    scrollRightBtn.addEventListener('mousedown', (e) => {
+      if (e.button === 0) startContinuousScroll(8);
+    });
+    scrollRightBtn.addEventListener('mouseup', stopContinuousScroll);
+    scrollRightBtn.addEventListener('mouseleave', stopContinuousScroll);
+    scrollRightBtn.addEventListener('touchstart', () => startContinuousScroll(8), { passive: true });
+    scrollRightBtn.addEventListener('touchend', stopContinuousScroll);
+
+    // Mouse drag scrolling on pillsContainer (click & drag horizontally)
+    let isMouseDown = false;
+    let startX = 0;
+    let initialScrollLeft = 0;
+    let hasDragged = false;
+
+    pillsContainer.addEventListener('mousedown', (e) => {
+      if (e.button !== 0) return;
+      isMouseDown = true;
+      startX = e.pageX - pillsContainer.offsetLeft;
+      initialScrollLeft = pillsContainer.scrollLeft;
+      hasDragged = false;
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isMouseDown) return;
+      const currentX = e.pageX - pillsContainer.offsetLeft;
+      const walk = (currentX - startX) * 1.5;
+      if (Math.abs(walk) > 4) hasDragged = true;
+      pillsContainer.scrollLeft = initialScrollLeft - walk;
+    });
+
+    window.addEventListener('mouseup', () => {
+      isMouseDown = false;
+    });
+
+    // Prevent accidental pill navigation when dragging
+    pillsContainer.addEventListener('click', (e) => {
+      if (hasDragged) {
+        e.preventDefault();
+        e.stopPropagation();
+        hasDragged = false;
+      }
+    }, true);
+  }
+
+  // Popular tag suggestions
+  popularTags.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const q = btn.getAttribute('data-query');
+      if (searchInput && q) {
+        searchInput.value = q;
+        currentQuery = q;
+        saveRecentSearch(q);
+        if (searchClearBtn) searchClearBtn.classList.remove('hidden');
+        computeFilteredTools();
+        renderDirectory(true);
+        renderQuickDropdown();
+        searchInput.focus();
+      }
+    });
+  });
+
+  // Close dropdown when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('#tool-search-input') && !e.target.closest('#search-quick-dropdown') && !e.target.closest('.quick-suggest-btn')) {
+      if (quickDropdown) quickDropdown.classList.add('hidden');
+      if (searchInput) searchInput.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Handle URL Hash / Query Parameter on Load
+  function checkInitialUrlState() {
+    const urlParams = new URLSearchParams(window.location.search);
+    let cat = urlParams.get('category');
+    if (!cat && window.location.hash.startsWith('#category=')) {
+      cat = window.location.hash.replace('#category=', '').trim();
+    }
+    if (cat) {
+      window.filterByCategory(cat);
+    } else {
+      computeFilteredTools();
+      renderDirectory(true);
+    }
+  }
+
+  checkInitialUrlState();
+  window.addEventListener('hashchange', checkInitialUrlState);
+});

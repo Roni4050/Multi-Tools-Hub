@@ -939,29 +939,32 @@ function renderArticleHtml(article) {
 // Blog Hub Page (blog/index.html) Template
 function renderBlogIndexHtml(articles) {
   const articleCardsHtml = articles.map(a => `
-    <article class="blog-card card-hover p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 flex flex-col justify-between" data-category="${a.categorySlug}" data-keywords="${((a.title||'') + ' ' + (a.description||'') + ' ' + (a.category||'') + ' ' + (a.slug||'')).toLowerCase().replace(/"/g, '')}">
-      <div class="space-y-3">
-        <div class="flex items-center justify-between">
-          <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+    <article class="blog-card group p-5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-all duration-150 flex flex-col justify-between text-left" data-category="${a.categorySlug}" data-keywords="${((a.title||'') + ' ' + (a.description||'') + ' ' + (a.category||'') + ' ' + (a.slug||'')).toLowerCase().replace(/"/g, '')}">
+      <div>
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">
             ${a.category}
           </span>
-          <span class="text-xs text-slate-400 font-medium">${a.readTime}</span>
+          <span class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
+            <i data-lucide="clock" class="w-3 h-3 text-zinc-500"></i>
+            <span>${a.readTime || '5 min read'}</span>
+          </span>
         </div>
-        <h2 class="text-lg font-bold text-slate-900 dark:text-white tracking-tight leading-snug">
-          <a href="/blog/${a.slug}" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+        <h2 class="text-sm sm:text-base font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
+          <a href="/blog/${a.slug}" class="hover:underline">
             ${a.title}
           </a>
         </h2>
-        <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-3">
+        <p class="mt-2 text-xs text-zinc-400 leading-relaxed line-clamp-2">
           ${a.description}
         </p>
       </div>
 
-      <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
-        <span class="text-xs text-slate-400 font-medium">Nov 2026</span>
-        <a href="/blog/${a.slug}" class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 group">
-          <span>Read Tutorial</span>
-          <i data-lucide="arrow-right" class="w-3.5 h-3.5 transition-colors"></i>
+      <div class="mt-4 pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs">
+        <span class="text-[11px] font-mono text-zinc-500">Nov 2026</span>
+        <a href="/blog/${a.slug}" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 group-hover:text-indigo-300 transition-colors">
+          <span>Read Guide</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
         </a>
       </div>
     </article>

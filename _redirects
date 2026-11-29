@@ -1,4 +1,5 @@
 # MultiTools Hub - Cloudflare Pages Redirects
+/category/:name /categories/:name 301
 /tools/currency-converter /tools/live-currency-converter 301
 /tools/jwt-debugger-decoder /tools/jwt-payload-decoder 301
 /tools/length-distance-converter /tools/length-converter 301

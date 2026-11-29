@@ -987,11 +987,7 @@
           <i data-lucide="bookmark" class="w-3.5 h-3.5 text-amber-500"></i>
           <span class="btn-label">Save Tool</span>
         </button>
-        <button type="button" id="full-page-toggle-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300 transition-colors shadow-sm cursor-pointer" title="Full Page View (Hide Sidebar & Expand)">
-          <i data-lucide="maximize-2" class="w-3.5 h-3.5 text-indigo-400"></i>
-          <span class="view-label">Full Page View</span>
-        </button>
-      </div>
+        </div>
       <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-3">
         Gift Certificate Maker
       </h1>
@@ -1000,7 +996,12 @@
       </p>
     </div>
 
-    <!-- Main Tool Interface Card -->
+    
+    <!-- Tool Interactive Workspace: 2-Column (Left: Tool, Right: Info & Future Ads) -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start mb-8">
+      <!-- Left 2 Cols: Tool Workspace -->
+      <div class="lg:col-span-2 space-y-6">
+        <!-- Main Tool Interface Card -->
     <div class="space-y-8">
       
       <div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200/80 dark:border-slate-800/80 p-4 sm:p-5 shadow-sm space-y-4">
@@ -1034,7 +1035,141 @@
       </div>
     
     </div>
+      </div>
+      
+      <!-- Right 1 Col: Sidebar with Information & Future Ad Placement -->
+      <aside class="space-y-5">
+        
+        <!-- Future Advertisement / Sponsored Space -->
+        <div class="ad-slot-card rounded-xl bg-[#141518] border border-dashed border-white/[0.12] p-4 text-center transition-colors mb-6" id="tool-sidebar-ad-slot">
+          <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 mb-2 flex items-center justify-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span>Advertisement Space</span>
+          </div>
+          <div class="w-full min-h-[250px] flex flex-col items-center justify-center rounded-lg bg-white/[0.02] border border-white/[0.05] p-3 text-center">
+            <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mb-2">
+              <i data-lucide="layout-grid" class="w-4 h-4 text-zinc-400"></i>
+            </div>
+            <span class="text-xs font-medium text-zinc-300">Future Ad Placement Slot</span>
+            <span class="text-[10px] text-zinc-500 mt-1 max-w-[200px] leading-relaxed">Supports 300×250, 300×600, or responsive display banners</span>
+          </div>
+        </div>
 
+        <!-- Unified Technical Guide Blog Card -->
+        <article class="blog-card group p-5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-all duration-150 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">
+                Utilities
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
+                <i data-lucide="clock" class="w-3 h-3 text-zinc-500"></i>
+                <span>5 min read</span>
+              </span>
+            </div>
+            <h4 class="text-sm sm:text-base font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
+              <a href="../blog/guide-gift-voucher-maker" class="hover:underline">
+                Complete Guide to Gift Voucher &amp; Certificate Layout Maker
+              </a>
+            </h4>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+              Design elegant printable gift certificates, discount vouchers, and rewards coupons with custom amounts, promo codes, and borders.
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs">
+            <a href="gift-voucher-maker.html" class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500 hover:text-indigo-400 transition-colors" title="Launch gift-voucher-maker">
+              <span>Open Tool</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+            </a>
+            <a href="../blog/guide-gift-voucher-maker" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 group-hover:text-indigo-300 transition-colors">
+              <span>Read Guide</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Tool Quick Information Box -->
+        <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] space-y-3">
+          <div class="flex items-center gap-2 text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider">
+            <i data-lucide="info" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>Tool Specifications</span>
+          </div>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            Design elegant printable gift certificates, discount vouchers, and rewards coupons with custom amounts, promo codes, and borders.
+          </p>
+          <div class="pt-2 border-t border-white/[0.06] space-y-1.5 text-xs text-zinc-400">
+            <div class="flex items-center justify-between">
+              <span class="text-zinc-500">Execution:</span>
+              <span class="font-mono text-zinc-300">100% In-Browser</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-zinc-500">Category:</span>
+              <span class="font-mono text-zinc-300 uppercase">utility</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-zinc-500">Cloud Storage:</span>
+              <span class="font-mono text-emerald-400">Zero Uploads</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Privacy & Security Guarantee -->
+        <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] space-y-2.5">
+          <div class="flex items-center gap-2 text-xs font-mono font-medium text-emerald-400 uppercase tracking-wider">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+            <span>Privacy Guarantee</span>
+          </div>
+          <p class="text-xs text-zinc-400 leading-relaxed">
+            All data processing occurs locally in your browser memory. Your files and inputs are never stored or transmitted to external servers.
+          </p>
+        </div>
+
+        <!-- Related Tools Box -->
+        <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] space-y-3">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2 text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider">
+              <i data-lucide="grid" class="w-3.5 h-3.5 text-indigo-400"></i>
+              <span>Related Tools</span>
+            </div>
+            <a href="/categories/utility" class="text-[11px] font-mono text-indigo-400 hover:text-indigo-300">View All</a>
+          </div>
+          <div class="space-y-2">
+            
+          <a href="add-subtract-dates-calculator.html" class="flex items-center gap-2.5 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] hover:border-white/[0.12] transition-colors group text-left no-underline">
+            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 transition-colors">
+              <i data-lucide="wrench" class="w-3 h-3"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">Add or Subtract Days from Date Calculator</div>
+              <div class="text-[10px] text-zinc-500 font-mono truncate uppercase">utility</div>
+            </div>
+          </a>
+
+          <a href="add-prefix-suffix-lines.html" class="flex items-center gap-2.5 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] hover:border-white/[0.12] transition-colors group text-left no-underline">
+            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 transition-colors">
+              <i data-lucide="wrench" class="w-3 h-3"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">Add Prefix &amp; Suffix to Lines</div>
+              <div class="text-[10px] text-zinc-500 font-mono truncate uppercase">utility</div>
+            </div>
+          </a>
+
+          <a href="age-calculator.html" class="flex items-center gap-2.5 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] hover:border-white/[0.12] transition-colors group text-left no-underline">
+            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 transition-colors">
+              <i data-lucide="wrench" class="w-3 h-3"></i>
+            </div>
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">Age Calculator &amp; Birthday Countdown</div>
+              <div class="text-[10px] text-zinc-500 font-mono truncate uppercase">utility</div>
+            </div>
+          </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+    
     <!-- Educational & How It Works Sections -->
     <div class="mt-8 space-y-6">
       
@@ -1146,49 +1281,9 @@
     </div>
 
   
-    <!-- Related In-Depth Guide & Tutorial Banner -->
-    <div class="mt-8 p-6 sm:p-7 rounded-2xl bg-gradient-to-br from-indigo-50/90 via-purple-50/50 to-white dark:from-slate-900 dark:via-indigo-950/30 dark:to-slate-900 border border-indigo-200/80 dark:border-indigo-800/60 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-      <div class="space-y-1.5 max-w-2xl">
-        <div class="flex items-center gap-2 text-indigo-700 dark:text-indigo-400 font-bold text-xs uppercase tracking-wider">
-          <i data-lucide="book-open" class="w-4 h-4"></i>
-          <span>Official Technical Guide &amp; Tutorial</span>
-        </div>
-        <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
-          <a href="/blog/guide-gift-voucher-maker" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-            Complete Guide to Gift Voucher & Certificate Layout Maker: Tutorial, Tips & Best Practices
-          </a>
-        </h3>
-        <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-          Comprehensive 2026 technical guide and tutorial for Gift Voucher & Certificate Layout Maker. Learn practical workflows, best practices, formulas, and real-world tips with zero server transit.
-        </p>
-      </div>
-      <a href="/blog/guide-gift-voucher-maker" class="px-5 py-2.5 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-md shadow-indigo-600/20 inline-flex items-center gap-1.5 whitespace-nowrap transition-all flex-shrink-0 group">
-        <span>Read Complete Guide</span>
-        <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
-      </a>
-    </div>
+    
 
-    <div class="max-w-4xl mx-auto px-4 pb-12">
-        <!-- Technical Guide & Tutorial Box -->
-        <div class="p-6 rounded-2xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-800/60 space-y-3">
-          <div class="flex items-center gap-2">
-            <div class="w-7 h-7 rounded-lg bg-indigo-600 text-white flex items-center justify-center">
-              <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
-            </div>
-            <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">Technical Guide</span>
-          </div>
-          <h4 class="text-xs font-bold text-slate-900 dark:text-white leading-snug">
-            Step-by-Step Tutorial &amp; Best Practices
-          </h4>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400">
-            Learn complete workflows, formula explanations, and browser architecture tips for Gift Voucher &amp; Certificate Layout Maker.
-          </p>
-          <a href="../blog/guide-gift-voucher-maker" class="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
-            <span>Read Complete Guide</span>
-            <i data-lucide="arrow-right" class="w-3 h-3"></i>
-          </a>
-        </div>
-</div>
+    
   </main>
 
   <!-- Global Footer -->

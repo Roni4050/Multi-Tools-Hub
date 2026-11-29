@@ -21,7 +21,7 @@
   /* ─────────────────────────────────────────────────────────────
      1. PATH HELPER  — works from /, /index.html, /blog/, and /tools/
   ───────────────────────────────────────────────────────────── */
-  const isSubdir = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/');
+  const isSubdir = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/categories/');
   const ROOT = (window.location.protocol === 'file:') ? (isSubdir ? '../' : './') : '/';
   const BLOG_HREF = (window.location.protocol === 'file:') ? (isSubdir ? '../blog' : './blog') : '/blog';
 
@@ -72,7 +72,7 @@
         ['WebP to PDF', 'tools/webp-to-pdf'],
       ],
       viewAllLabel: 'Browse all 32 PDF tools',
-      viewAllHref: 'index.html#category=pdf',
+      viewAllHref: 'categories/pdf',
       viewAllCategory: 'pdf',
       width: 'w-[680px]',
     },
@@ -135,7 +135,7 @@
         ['Weight Converter', 'tools/weight-mass-converter'],
       ],
       viewAllLabel: 'Browse all 84 converters',
-      viewAllHref: 'index.html#category=converters',
+      viewAllHref: 'categories/converters',
       viewAllCategory: 'converters',
       width: 'w-[920px]',
     },
@@ -175,7 +175,7 @@
         ['XML Formatter', 'tools/xml-formatter-validator'],
       ],
       viewAllLabel: 'Browse all 30 dev tools',
-      viewAllHref: 'index.html#category=developer',
+      viewAllHref: 'categories/developer',
       viewAllCategory: 'developer',
       width: 'w-[720px]',
     },
@@ -209,7 +209,7 @@
   function buildMegaMenuItems(menu) {
     if (menu.isCategoryMenu) {
       return menu.categories.map(c => `
-        <a href="${ROOT}?category=${c.cat}#category=${c.cat}"
+        <a href="${ROOT}categories/${c.cat}"
            data-category="${c.cat}"
            class="gmm-cat-item flex items-center justify-between p-2.5 rounded-xl hover:bg-white/5 transition-colors group/cat cursor-pointer">
           <span class="text-sm text-slate-300 group-hover/cat:text-white font-medium transition-colors">${c.label}</span>
@@ -239,7 +239,7 @@
       const footerHTML = menu.isCategoryMenu
         ? `<div class="mt-3 pt-3 border-t border-white/5 flex items-center justify-between">
              <span class="text-xs text-slate-500">${menu.count} tools across 11 suites</span>
-             <a href="${ROOT}?category=all#category=all"
+             <a href="${ROOT}index.html"
                 data-category="all"
                 class="gmm-cat-item text-xs font-semibold text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition-colors">
                <span>Browse All 363</span>
@@ -248,7 +248,7 @@
            </div>`
         : `<div class="mt-3 pt-3 border-t border-white/5 flex items-center justify-between">
              <span class="text-xs text-slate-500">${menu.tagline}</span>
-             <a href="${ROOT}?category=${menu.viewAllCategory}#category=${menu.viewAllCategory}"
+             <a href="${ROOT}categories/${menu.viewAllCategory}"
                 data-category="${menu.viewAllCategory}"
                 class="gmm-view-all text-xs font-semibold text-indigo-400 hover:text-indigo-300 flex items-center gap-1.5 transition-colors">
                <span>${menu.viewAllLabel}</span>
@@ -301,7 +301,7 @@
     ];
 
     const catHTML = categories.map(c => `
-      <a href="${ROOT}?category=${c.cat}#category=${c.cat}"
+      <a href="${ROOT}categories/${c.cat}"
          data-category="${c.cat}"
          class="gm-cat-link flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors cursor-pointer">
         <div class="flex items-center gap-3">
@@ -362,8 +362,8 @@
 
   <!-- Top announcement bar (can be hidden via JS) -->
   <div id="gh-announce" class="gh-announce-bar hidden">
-    <div class="max-w-[1760px] mx-auto px-4 h-9 flex items-center justify-center gap-3 text-xs text-slate-300">
-      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse flex-shrink-0"></span>
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-center gap-3 text-xs text-slate-300">
+      <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0"></span>
       <span>363 free in-browser tools — zero uploads, zero tracking, 100% private.</span>
       <button type="button" id="gh-announce-close" class="ml-2 text-slate-500 hover:text-white transition-colors p-0.5" title="Dismiss">
         <i data-lucide="x" class="w-3.5 h-3.5"></i>
@@ -373,7 +373,7 @@
 
   <!-- ── Main Nav Bar ── -->
   <div class="gh-nav-bar">
-    <div class="gh-nav-inner w-full max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 h-[54px] flex items-center justify-between gap-3">
+    <div class="gh-nav-inner w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-[54px] flex items-center justify-between gap-3">
 
       <!-- Brand Lockup -->
       <a href="${ROOT}index.html" class="gh-logo flex items-center gap-2.5 flex-shrink-0 group" aria-label="MultiTools Hub — Home">
@@ -489,21 +489,21 @@
 
   <!-- Top Trust Strip -->
   <div class="gf-trust-strip border-b border-white/5">
-    <div class="max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 py-5">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-5">
       <div class="flex flex-wrap items-center justify-center gap-3 md:gap-5">
-        <div class="gf-trust-pill flex items-center gap-2 px-4 py-2 rounded-full text-xs text-slate-300 font-medium">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse flex-shrink-0"></span>
+        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
           <span>All 363 Tools Operational</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-4 py-2 rounded-full text-xs text-slate-300 font-medium">
+        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
           <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
           <span>Zero Cloud Storage</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-4 py-2 rounded-full text-xs text-slate-300 font-medium">
+        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
           <i data-lucide="lock" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i>
-          <span>GDPR by Design</span>
+          <span>Private by Default</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-4 py-2 rounded-full text-xs text-slate-300 font-medium">
+        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
           <i data-lucide="cpu" class="w-3.5 h-3.5 text-sky-400 flex-shrink-0"></i>
           <span>WebAssembly Powered</span>
         </div>
@@ -512,7 +512,7 @@
   </div>
 
   <!-- Main Footer Body -->
-  <div class="max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 pt-14 pb-10">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
 
     <!-- Brand & Description -->
     <div class="flex flex-col lg:flex-row items-start gap-10 lg:gap-16 pb-12 border-b border-white/5">
@@ -564,8 +564,7 @@
             <li><a href="${ROOT}tools/svg-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">SVG to PDF</a></li>
             <li><a href="${ROOT}tools/html-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">HTML to PDF</a></li>
             <li>
-              <a href="${ROOT}index.html#category=pdf"
-                 onclick="if(typeof window.filterByCategory==='function'&&!window.location.pathname.includes('/tools/')){event.preventDefault();window.filterByCategory('pdf');}"
+              <a href="${ROOT}categories/pdf"
                  class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 32 PDF tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
@@ -588,8 +587,7 @@
             <li><a href="${ROOT}tools/live-currency-converter" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Currency Converter</a></li>
             <li><a href="${ROOT}tools/temperature-converter" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Temperature</a></li>
             <li>
-              <a href="${ROOT}index.html#category=converters"
-                 onclick="if(typeof window.filterByCategory==='function'&&!window.location.pathname.includes('/tools/')){event.preventDefault();window.filterByCategory('converters');}"
+              <a href="${ROOT}categories/converters"
                  class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 84 converters</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
@@ -612,8 +610,7 @@
             <li><a href="${ROOT}tools/password-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Password Generator</a></li>
             <li><a href="${ROOT}tools/cron-expression-builder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Cron Builder</a></li>
             <li>
-              <a href="${ROOT}index.html#category=developer"
-                 onclick="if(typeof window.filterByCategory==='function'&&!window.location.pathname.includes('/tools/')){event.preventDefault();window.filterByCategory('developer');}"
+              <a href="${ROOT}categories/developer"
                  class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 30 dev tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
@@ -636,8 +633,7 @@
             <li><a href="${ROOT}tools/stripe-paypal-fee-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Stripe Fee Calc</a></li>
             <li><a href="${ROOT}tools/freelance-rate-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Freelance Rate</a></li>
             <li>
-              <a href="${ROOT}index.html#category=finance"
-                 onclick="if(typeof window.filterByCategory==='function'&&!window.location.pathname.includes('/tools/')){event.preventDefault();window.filterByCategory('finance');}"
+              <a href="${ROOT}categories/finance"
                  class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 33 finance tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>

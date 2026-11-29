@@ -258,64 +258,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     if (window.lucide) window.lucide.createIcons();
   }
 
-  function initFullPageViewToggle() {
-    const isToolPage = window.location.pathname.includes('/tools/') || document.querySelector('main[data-pdf-tool]') || document.getElementById('save-current-tool-btn');
-    if (!isToolPage) return;
-
-    const isFullPage = localStorage.getItem('mth_full_page_mode') === 'true';
-    if (isFullPage) {
-      document.body.classList.add('full-page-mode');
-    }
-
-    const saveBtns = document.querySelectorAll('#save-current-tool-btn, .save-current-tool-btn');
-    if (saveBtns.length > 0) {
-      saveBtns.forEach(saveBtn => {
-        let toggleBtn = saveBtn.parentElement.querySelector('#full-page-toggle-btn');
-        if (!toggleBtn) {
-          toggleBtn = document.createElement('button');
-          toggleBtn.type = 'button';
-          toggleBtn.id = 'full-page-toggle-btn';
-          toggleBtn.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300 transition-colors shadow-sm cursor-pointer ml-1.5';
-          saveBtn.insertAdjacentElement('afterend', toggleBtn);
-        }
-
-        toggleBtn.title = isFullPage ? 'Switch to Standard View' : 'Full Page View (Hide Sidebar & Expand)';
-        toggleBtn.innerHTML = isFullPage
-          ? `<i data-lucide="minimize-2" class="w-3.5 h-3.5 text-indigo-400"></i><span class="view-label">Standard View</span>`
-          : `<i data-lucide="maximize-2" class="w-3.5 h-3.5 text-indigo-400"></i><span class="view-label">Full Page View</span>`;
-
-        if (isFullPage) {
-          toggleBtn.classList.add('bg-indigo-500/10', 'border-indigo-500/40', 'text-indigo-400');
-        }
-
-        toggleBtn.onclick = (e) => {
-          e.preventDefault();
-          const active = document.body.classList.toggle('full-page-mode');
-          localStorage.setItem('mth_full_page_mode', active ? 'true' : 'false');
-
-          document.querySelectorAll('#full-page-toggle-btn').forEach(btn => {
-            btn.title = active ? 'Switch to Standard View' : 'Full Page View (Hide Sidebar & Expand)';
-            btn.innerHTML = active
-              ? `<i data-lucide="minimize-2" class="w-3.5 h-3.5 text-indigo-400"></i><span class="view-label">Standard View</span>`
-              : `<i data-lucide="maximize-2" class="w-3.5 h-3.5 text-indigo-400"></i><span class="view-label">Full Page View</span>`;
-            if (active) {
-              btn.classList.add('bg-indigo-500/10', 'border-indigo-500/40', 'text-indigo-400');
-            } else {
-              btn.classList.remove('bg-indigo-500/10', 'border-indigo-500/40', 'text-indigo-400');
-            }
-          });
-
-          if (window.lucide) window.lucide.createIcons();
-          window.dispatchEvent(new Event('resize'));
-          if (window.showToast) {
-            window.showToast(active ? 'Full Page View Enabled' : 'Standard View Restored', 'info');
-          }
-        };
-      });
-    }
-
-    if (window.lucide) window.lucide.createIcons();
-  }
+  // Full page view toggle completely removed per user direction
 
   function updateCardButtons() {
     const cardBtns = document.querySelectorAll('.save-tool-card-btn');
@@ -576,7 +519,6 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     updateAllBadges();
     updateToolPageButtons();
     updateCardButtons();
-    initFullPageViewToggle();
 
     // Any trigger with .saved-tools-trigger or #saved-tools-trigger-btn
     document.querySelectorAll('.saved-tools-trigger, #saved-tools-trigger-btn, #saved-tools-mobile-trigger').forEach(btn => {
@@ -641,7 +583,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       searchInput.focus();
       searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
     } else {
-      const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/');
+      const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/categories/');
       const targetUrl = (isNested ? '../' : './') + 'index.html#tool-search-input';
       window.location.href = targetUrl;
     }
