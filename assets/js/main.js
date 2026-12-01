@@ -18,15 +18,6 @@
 
   lockDark();
 
-  if (typeof MutationObserver !== 'undefined') {
-    const observer = new MutationObserver(() => {
-      if (!document.documentElement.classList.contains('dark')) {
-        document.documentElement.classList.add('dark');
-      }
-    });
-    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
-  }
-
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', lockDark);
   }
@@ -686,6 +677,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (window.lucide) {
     window.lucide.createIcons();
+  } else {
+    const fb = document.createElement('script');
+    fb.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
+    fb.defer = true;
+    fb.onload = () => { if (window.lucide) window.lucide.createIcons(); };
+    document.head.appendChild(fb);
   }
 });
 

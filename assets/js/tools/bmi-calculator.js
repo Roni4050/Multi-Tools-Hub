@@ -26,7 +26,7 @@
           if (bmi < 18.5) {
             cat = 'Underweight (< 18.5)';
             color = 'text-sky-600 dark:text-sky-400';
-          } else if (bmi >= 25 && bmi < 29.9) {
+          } else if (bmi >= 25 && bmi < 30) {
             cat = 'Overweight (25 - 29.9)';
             color = 'text-amber-600 dark:text-amber-400';
           } else if (bmi >= 30) {

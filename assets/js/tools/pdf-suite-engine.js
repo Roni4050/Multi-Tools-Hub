@@ -284,6 +284,131 @@
     return new Blob([combined], { type: 'image/x-icon' });
   }
 
+  // Pure-JS GIF89a Encoder (6x6x6 RGB cube + grayscale palette + LZW stream)
+  function encodeGIF(canvas) {
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    const w = canvas.width;
+    const h = canvas.height;
+    const rgba = ctx.getImageData(0, 0, w, h).data;
+
+    // Build 256-color Global Color Table: 216 (6x6x6) web-safe + 40 gray steps
+    const palette = new Uint8Array(256 * 3);
+    let idx = 0;
+    for (let r = 0; r < 6; r++) {
+      for (let g = 0; g < 6; g++) {
+        for (let b = 0; b < 6; b++) {
+          palette[idx++] = Math.round(r * 51);
+          palette[idx++] = Math.round(g * 51);
+          palette[idx++] = Math.round(b * 51);
+        }
+      }
+    }
+    for (let i = 0; i < 40; i++) {
+      const v = Math.round((i / 39) * 255);
+      palette[idx++] = v;
+      palette[idx++] = v;
+      palette[idx++] = v;
+    }
+
+    // Map RGBA pixels to nearest 6x6x6 palette index (or gray ramp for near-neutral grays)
+    const nPix = w * h;
+    const indices = new Uint8Array(nPix);
+    for (let i = 0; i < nPix; i++) {
+      const p = i * 4;
+      const a = rgba[p + 3];
+      const r = a < 128 ? 255 : rgba[p];
+      const g = a < 128 ? 255 : rgba[p + 1];
+      const b = a < 128 ? 255 : rgba[p + 2];
+      const maxC = Math.max(r, g, b);
+      const minC = Math.min(r, g, b);
+      if (maxC - minC <= 8) {
+        const lum = Math.round((r + g + b) / 3);
+        indices[i] = 216 + Math.min(39, Math.round((lum / 255) * 39));
+      } else {
+        const ri = Math.round((r / 255) * 5);
+        const gi = Math.round((g / 255) * 5);
+        const bi = Math.round((b / 255) * 5);
+        indices[i] = ri * 36 + gi * 6 + bi;
+      }
+    }
+
+    // LZW encode (minCodeSize = 8)
+    const out = [];
+    // Header "GIF89a"
+    out.push(0x47, 0x49, 0x46, 0x38, 0x39, 0x61);
+    // Logical Screen Descriptor
+    out.push(w & 0xff, (w >> 8) & 0xff, h & 0xff, (h >> 8) & 0xff);
+    out.push(0xf7, 0x00, 0x00); // GCT flag=1, colorRes=7, sort=0, size=7 (256 colors)
+    for (let i = 0; i < palette.length; i++) out.push(palette[i]);
+    // Image Descriptor
+    out.push(0x2c, 0x00, 0x00, 0x00, 0x00, w & 0xff, (w >> 8) & 0xff, h & 0xff, (h >> 8) & 0xff, 0x00);
+    // LZW Minimum Code Size = 8
+    out.push(8);
+
+    const CLEAR = 256;
+    const EOI = 257;
+    let dict = new Map();
+    let nextCode = 258;
+    let codeSize = 9;
+    let bitBuf = 0;
+    let bitCnt = 0;
+    const subBlock = [];
+
+    function flushSubBlock() {
+      if (subBlock.length > 0) {
+        out.push(subBlock.length);
+        for (let i = 0; i < subBlock.length; i++) out.push(subBlock[i]);
+        subBlock.length = 0;
+      }
+    }
+    function writeBits(code, size) {
+      bitBuf |= (code << bitCnt);
+      bitCnt += size;
+      while (bitCnt >= 8) {
+        subBlock.push(bitBuf & 0xff);
+        bitBuf >>= 8;
+        bitCnt -= 8;
+        if (subBlock.length === 255) flushSubBlock();
+      }
+    }
+    function resetDict() {
+      dict.clear();
+      nextCode = 258;
+      codeSize = 9;
+    }
+
+    writeBits(CLEAR, codeSize);
+    if (nPix > 0) {
+      let cur = indices[0];
+      for (let i = 1; i < nPix; i++) {
+        const k = indices[i];
+        const key = (cur << 8) | k;
+        const found = dict.get(key);
+        if (found !== undefined) {
+          cur = found;
+        } else {
+          writeBits(cur, codeSize);
+          if (nextCode < 4096) {
+            dict.set(key, nextCode++);
+            if (nextCode > (1 << codeSize) && codeSize < 12) codeSize++;
+          } else {
+            writeBits(CLEAR, codeSize);
+            resetDict();
+          }
+          cur = k;
+        }
+      }
+      writeBits(cur, codeSize);
+    }
+    writeBits(EOI, codeSize);
+    if (bitCnt > 0) subBlock.push(bitBuf & 0xff);
+    flushSubBlock();
+    out.push(0x00); // Block Terminator
+    out.push(0x3b); // GIF Trailer
+
+    return new Blob([new Uint8Array(out)], { type: 'image/gif' });
+  }
+
   function encodeTIFF(canvas) {
     const ctx = canvas.getContext('2d');
     const width = canvas.width;
@@ -361,7 +486,11 @@
       const url = URL.createObjectURL(file);
       await new Promise((resolve, reject) => {
         img.onload = resolve;
-        img.onerror = () => reject(new Error('Failed to render graphic format to PDF canvas.'));
+        img.onerror = () => reject(new Error(
+          (name.endsWith('.heic') || name.endsWith('.heif'))
+            ? 'Your browser does not natively decode HEIC/HEIF images (native HEIC decoding is currently supported in Safari/macOS/iOS). Please convert HEIC to JPG/PNG first or use Safari.'
+            : 'Failed to render graphic format to PDF canvas.'
+        ));
         img.src = url;
       });
       URL.revokeObjectURL(url);
@@ -699,13 +828,14 @@
               break;
             }
             case 'gif': {
-              blob = await new Promise(r => canvas.toBlob(r, 'image/gif'));
-              if (!blob) blob = await new Promise(r => canvas.toBlob(r, 'image/png'));
+              blob = encodeGIF(canvas);
               break;
             }
             case 'avif': {
               blob = await new Promise(r => canvas.toBlob(r, 'image/avif', 0.9));
-              if (!blob) blob = await new Promise(r => canvas.toBlob(r, 'image/webp', 0.95));
+              if (!blob || blob.type !== 'image/avif') {
+                throw new Error('Your browser does not natively support client-side AVIF encoding. Please use PDF to WebP or PDF to PNG, or try Chrome/Firefox.');
+              }
               break;
             }
             case 'jpg':
@@ -822,7 +952,7 @@
     }
 
     // ── 3. Text & Markup to PDF ──
-    if (toolId === 'txt-to-pdf' || toolId === 'markdown-to-pdf' || toolId === 'latex-to-pdf' || toolId === 'log-to-pdf') {
+    if (toolId === 'txt-to-pdf' || toolId === 'latex-to-pdf' || toolId === 'log-to-pdf') {
       const text = new TextDecoder('utf-8').decode(bytes);
       const isMono = toolId === 'log-to-pdf' || toolId === 'latex-to-pdf';
       const doc = await textToPdfDocument(text, fileItem.name, PDFLib, isMono);
@@ -830,8 +960,45 @@
       return { blob: new Blob([outBytes], { type: 'application/pdf' }), filename: `${baseName}.pdf` };
     }
 
+    if (toolId === 'markdown-to-pdf') {
+      const rawMd = new TextDecoder('utf-8').decode(bytes);
+      const cleanMd = rawMd
+        .replace(/^#{1,6}\s+(.*)$/gm, (_, h) => `\n${h.toUpperCase()}\n${'-'.repeat(Math.min(40, h.length))}`)
+        .replace(/^\s*[-*+]\s+/gm, '  * ')
+        .replace(/\*\*(.*?)\*\*/g, '$1')
+        .replace(/__(.*?)__/g, '$1')
+        .replace(/`([^`]+)`/g, '$1')
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1 ($2)');
+      const doc = await textToPdfDocument(cleanMd, fileItem.name, PDFLib, false);
+      const outBytes = await doc.save();
+      return { blob: new Blob([outBytes], { type: 'application/pdf' }), filename: `${baseName}.pdf` };
+    }
+
     // ── 4. Web & Feed to PDF ──
-    if (toolId === 'html-to-pdf' || toolId === 'rss-to-pdf' || toolId === 'ics-to-pdf' || toolId === 'vcf-to-pdf') {
+    if (toolId === 'html-to-pdf') {
+      const rawHtml = new TextDecoder('utf-8').decode(bytes);
+      let readable = '';
+      try {
+        const parsed = new DOMParser().parseFromString(rawHtml, 'text/html');
+        parsed.querySelectorAll('script, style, noscript').forEach(el => el.remove());
+        readable = (parsed.body ? parsed.body.innerText || parsed.body.textContent : '') || '';
+      } catch (e) {}
+      if (!readable.trim()) {
+        readable = rawHtml
+          .replace(/<script[\s\S]*?<\/script>/gi, '')
+          .replace(/<style[\s\S]*?<\/style>/gi, '')
+          .replace(/<\/(p|div|h[1-6]|li|tr|section|article|br)>/gi, '\n')
+          .replace(/<[^>]+>/g, ' ')
+          .replace(/[ \t]+/g, ' ')
+          .replace(/\n{3,}/g, '\n\n')
+          .trim();
+      }
+      const doc = await textToPdfDocument(readable || rawHtml, fileItem.name, PDFLib, false);
+      const outBytes = await doc.save();
+      return { blob: new Blob([outBytes], { type: 'application/pdf' }), filename: `${baseName}.pdf` };
+    }
+
+    if (toolId === 'rss-to-pdf' || toolId === 'ics-to-pdf' || toolId === 'vcf-to-pdf') {
       const text = new TextDecoder('utf-8').decode(bytes);
       const doc = await textToPdfDocument(text, fileItem.name, PDFLib, false);
       const outBytes = await doc.save();

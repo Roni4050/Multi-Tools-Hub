@@ -149,7 +149,7 @@
       cols: 3,
       items: [
         ['JSON Formatter', 'tools/json-formatter-validator'],
-        ['JWT Debugger', 'tools/jwt-debugger-decoder'],
+        ['JWT Debugger', 'tools/jwt-payload-decoder'],
         ['Regex Tester', 'tools/regex-tester'],
         ['SQL Formatter', 'tools/sql-query-formatter'],
         ['UUID Generator', 'tools/uuid-nanoid-generator'],
@@ -182,10 +182,10 @@
     {
       id: 'more',
       label: 'More Suites',
-      count: 247,
+      count: 217,
       icon: 'grid-3x3',
       color: 'text-violet-400',
-      tagline: '11 Specialized Suites',
+      tagline: '10 Specialized Suites',
       isCategoryMenu: true,
       categories: [
         { label: 'Utilities', count: 84, cat: 'utility' },
@@ -238,7 +238,7 @@
       const itemsHTML = buildMegaMenuItems(menu);
       const footerHTML = menu.isCategoryMenu
         ? `<div class="mt-3 pt-3 border-t border-white/5 flex items-center justify-between">
-             <span class="text-xs text-slate-500">${menu.count} tools across 11 suites</span>
+             <span class="text-xs text-slate-500">${menu.count} tools across 10 suites</span>
              <a href="${ROOT}index.html"
                 data-category="all"
                 class="gmm-cat-item text-xs font-semibold text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition-colors">
@@ -293,11 +293,14 @@
       { label: 'Developer', count: 30, icon: 'code-2', color: 'text-emerald-400', cat: 'developer' },
       { label: 'Utilities', count: 84, icon: 'wrench', color: 'text-orange-400', cat: 'utility' },
       { label: 'Finance & Tax', count: 33, icon: 'calculator', color: 'text-yellow-400', cat: 'finance' },
-      { label: 'Creator', count: 18, icon: 'palette', color: 'text-pink-400', cat: 'creator' },
       { label: 'Image Tools', count: 25, icon: 'image', color: 'text-cyan-400', cat: 'image' },
-      { label: 'SEO', count: 9, icon: 'search', color: 'text-lime-400', cat: 'seo' },
-      { label: 'Health', count: 8, icon: 'heart-pulse', color: 'text-red-400', cat: 'health' },
+      { label: 'Creator', count: 18, icon: 'palette', color: 'text-pink-400', cat: 'creator' },
       { label: 'Text & Lists', count: 12, icon: 'type', color: 'text-purple-400', cat: 'text' },
+      { label: 'Productivity', count: 11, icon: 'layout', color: 'text-indigo-400', cat: 'productivity' },
+      { label: 'SEO', count: 9, icon: 'search', color: 'text-lime-400', cat: 'seo' },
+      { label: 'USA Standards', count: 9, icon: 'flag', color: 'text-blue-400', cat: 'usa-lifestyle' },
+      { label: 'Health', count: 8, icon: 'heart-pulse', color: 'text-red-400', cat: 'health' },
+      { label: 'Global Trade', count: 8, icon: 'globe', color: 'text-teal-400', cat: 'global' },
     ];
 
     const catHTML = categories.map(c => `
@@ -604,7 +607,7 @@
           </div>
           <ul class="space-y-2">
             <li><a href="${ROOT}tools/json-formatter-validator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JSON Formatter</a></li>
-            <li><a href="${ROOT}tools/jwt-debugger-decoder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JWT Debugger</a></li>
+            <li><a href="${ROOT}tools/jwt-payload-decoder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JWT Debugger</a></li>
             <li><a href="${ROOT}tools/regex-tester" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Regex Tester</a></li>
             <li><a href="${ROOT}tools/uuid-nanoid-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">UUID Generator</a></li>
             <li><a href="${ROOT}tools/password-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Password Generator</a></li>
@@ -651,7 +654,7 @@
           <ul class="space-y-2">
             <li><a href="${ROOT}about" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">About Us</a></li>
             <li><a href="${BLOG_HREF}" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Guides & Blog</a></li>
-            <li><a href="${ROOT}privacy.html" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Privacy Guarantee</a></li>
+            <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Privacy Guarantee</a></li>
             <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Privacy Policy</a></li>
             <li><a href="${ROOT}terms" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Terms of Service</a></li>
             <li><a href="${ROOT}disclaimer" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Disclaimer</a></li>
@@ -670,7 +673,7 @@
         <span class="block sm:inline">Zero logs · 100% client-side · Your data never leaves your device.</span>
       </p>
       <div class="flex items-center gap-5 text-[11px] text-slate-600">
-        <a href="${ROOT}privacy.html" class="hover:text-slate-400 transition-colors">Privacy</a>
+        <a href="${ROOT}privacy-policy" class="hover:text-slate-400 transition-colors">Privacy</a>
         <a href="${ROOT}terms" class="hover:text-slate-400 transition-colors">Terms</a>
         <a href="${ROOT}disclaimer" class="hover:text-slate-400 transition-colors">Disclaimer</a>
         <a href="${ROOT}sitemap.xml" target="_blank" class="hover:text-slate-400 transition-colors">Sitemap</a>

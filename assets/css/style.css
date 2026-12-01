@@ -1,5 +1,4 @@
-@import 'tailwind.min.css';
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+/* Fonts use fast system UI stacks with zero render-blocking external @import */
 
 /* ==========================================================================
    PERMANENT DARK MODE ENFORCEMENT & CORE RESETS
@@ -7,17 +6,6 @@
    ========================================================================== */
 .hidden {
   display: none !important;
-}
-
-/* AdSense & Layout-Shift-Safe (CLS) Advertising Slots */
-.ad-slot-card,
-.ad-slot-container {
-  contain: layout;
-  min-height: 280px;
-}
-.ad-slot-banner {
-  contain: layout;
-  min-height: 100px;
 }
 
 :root {
@@ -280,25 +268,12 @@ main[data-pdf-tool] {
   padding-right: clamp(1rem, 2vw, 2rem) !important;
 }
 
-/* Tool gets full prominence while sidebar stays lean */
+/* Tool gets full prominence while sidebar stays lean (scoped to outer workspace grid) */
 @media (min-width: 1024px) {
-  .grid.lg\:grid-cols-3 {
+  main > .grid.lg\:grid-cols-3 {
     grid-template-columns: minmax(0, 1fr) 320px !important;
     gap: 1.5rem !important;
   }
-}
-
-/* Sidebar Ad Placement Slot Styling (Unslop Standard) */
-.ad-slot-card {
-  position: relative;
-  overflow: hidden;
-  background-color: #141518;
-  border: 1px dashed rgba(255, 255, 255, 0.12);
-  transition: border-color 0.15s ease;
-}
-
-.ad-slot-card:hover {
-  border-color: rgba(255, 255, 255, 0.22);
 }
 
 #full-page-toggle-btn {

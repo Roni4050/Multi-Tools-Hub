@@ -135,20 +135,34 @@ document.addEventListener('DOMContentLoaded', () => {
   const outWeekendDays = document.getElementById('out-weekend-days');
   const outWeeksBreakdown = document.getElementById('out-weeks-breakdown');
 
-  // Major US Federal Holidays (Approximate Month/Day or standard list)
-  const US_HOLIDAYS = [
-    "01-01", // New Year's Day
-    "01-19", // MLK Day (approx mid Jan)
-    "02-16", // Washington's Birthday / Presidents Day
-    "05-25", // Memorial Day
-    "06-19", // Juneteenth
-    "07-04", // Independence Day
-    "09-07", // Labor Day
-    "10-12", // Columbus Day
-    "11-11", // Veterans Day
-    "11-26", // Thanksgiving
-    "12-25"  // Christmas Day
-  ];
+  // Dynamic US Federal Holidays for any given year
+  function getUsFederalHolidays(year) {
+    const nthWeekday = (y, month, weekday, nth) => {
+      const first = new Date(y, month, 1);
+      const offset = (weekday - first.getDay() + 7) % 7;
+      return 1 + offset + (nth - 1) * 7;
+    };
+    const lastWeekday = (y, month, weekday) => {
+      const last = new Date(y, month + 1, 0);
+      const offset = (last.getDay() - weekday + 7) % 7;
+      return last.getDate() - offset;
+    };
+    const fmt = (m, d) => `${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+    return new Set([
+      '01-01', // New Year's Day
+      fmt(0, nthWeekday(year, 0, 1, 3)),  // MLK Jr. Day (3rd Mon Jan)
+      fmt(1, nthWeekday(year, 1, 1, 3)),  // Presidents' Day (3rd Mon Feb)
+      fmt(4, lastWeekday(year, 4, 1)),    // Memorial Day (Last Mon May)
+      '06-19', // Juneteenth
+      '07-04', // Independence Day
+      fmt(8, nthWeekday(year, 8, 1, 1)),  // Labor Day (1st Mon Sep)
+      fmt(9, nthWeekday(year, 9, 1, 2)),  // Columbus Day (2nd Mon Oct)
+      '11-11', // Veterans Day
+      fmt(10, nthWeekday(year, 10, 4, 4)), // Thanksgiving (4th Thu Nov)
+      '12-25'  // Christmas Day
+    ]);
+  }
+  const holidayCache = new Map();
 
   function calculateDateDuration() {
     const sStr = startDateInput?.value;
@@ -182,7 +196,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const dd = String(cur.getDate()).padStart(2, '0');
         const key = `${mm}-${dd}`;
 
-        if (excludeHolidaysCheckbox && excludeHolidaysCheckbox.checked && US_HOLIDAYS.includes(key)) {
+        const yr = cur.getFullYear();
+        if (!holidayCache.has(yr)) holidayCache.set(yr, getUsFederalHolidays(yr));
+        if (excludeHolidaysCheckbox && excludeHolidaysCheckbox.checked && holidayCache.get(yr).has(key)) {
           holidayDays++;
         } else {
           workDays++;

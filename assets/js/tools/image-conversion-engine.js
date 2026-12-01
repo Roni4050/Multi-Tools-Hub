@@ -45,12 +45,23 @@
 
   function ensureJSZip() {
     if (window.JSZip) return Promise.resolve(window.JSZip);
+    const sources = [
+      '../assets/js/vendor/jszip.min.js',
+      'assets/js/vendor/jszip.min.js',
+      'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'
+    ];
     return new Promise((resolve, reject) => {
-      const script = document.createElement('script');
-      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';
-      script.onload = () => resolve(window.JSZip);
-      script.onerror = () => reject(new Error('Failed to load JSZip engine.'));
-      document.head.appendChild(script);
+      let idx = 0;
+      function next() {
+        if (window.JSZip) return resolve(window.JSZip);
+        if (idx >= sources.length) return reject(new Error('Failed to load JSZip engine.'));
+        const script = document.createElement('script');
+        script.src = sources[idx++];
+        script.onload = () => { if (window.JSZip) resolve(window.JSZip); else next(); };
+        script.onerror = () => { script.remove(); next(); };
+        document.head.appendChild(script);
+      }
+      next();
     });
   }
 
@@ -206,20 +217,117 @@
     return new Blob([buffer], { type: 'image/tiff' });
   }
 
-  // Encodes Canvas into standard GIF89a using basic canvas rasterization
+  // Encodes ImageData into genuine GIF89a (256-color palette + LZW stream)
   async function encodeGIF(imageData) {
-    const canvas = document.createElement('canvas');
-    canvas.width = imageData.width;
-    canvas.height = imageData.height;
-    const ctx = canvas.getContext('2d');
-    ctx.putImageData(imageData, 0, 0);
+    const w = imageData.width;
+    const h = imageData.height;
+    const rgba = imageData.data;
 
-    const blob = await new Promise(r => canvas.toBlob(r, 'image/gif'));
-    if (blob && blob.type === 'image/gif') return blob;
+    const palette = new Uint8Array(256 * 3);
+    let idx = 0;
+    for (let r = 0; r < 6; r++) {
+      for (let g = 0; g < 6; g++) {
+        for (let b = 0; b < 6; b++) {
+          palette[idx++] = Math.round(r * 51);
+          palette[idx++] = Math.round(g * 51);
+          palette[idx++] = Math.round(b * 51);
+        }
+      }
+    }
+    for (let i = 0; i < 40; i++) {
+      const v = Math.round((i / 39) * 255);
+      palette[idx++] = v;
+      palette[idx++] = v;
+      palette[idx++] = v;
+    }
 
-    // Fallback: use canvas toBlob image/png if gif export not natively supported
-    const fallbackBlob = await new Promise(r => canvas.toBlob(r, 'image/png'));
-    return new Blob([fallbackBlob], { type: 'image/gif' });
+    const nPix = w * h;
+    const indices = new Uint8Array(nPix);
+    for (let i = 0; i < nPix; i++) {
+      const p = i * 4;
+      const a = rgba[p + 3];
+      const r = a < 128 ? 255 : rgba[p];
+      const g = a < 128 ? 255 : rgba[p + 1];
+      const b = a < 128 ? 255 : rgba[p + 2];
+      const maxC = Math.max(r, g, b);
+      const minC = Math.min(r, g, b);
+      if (maxC - minC <= 8) {
+        const lum = Math.round((r + g + b) / 3);
+        indices[i] = 216 + Math.min(39, Math.round((lum / 255) * 39));
+      } else {
+        const ri = Math.round((r / 255) * 5);
+        const gi = Math.round((g / 255) * 5);
+        const bi = Math.round((b / 255) * 5);
+        indices[i] = ri * 36 + gi * 6 + bi;
+      }
+    }
+
+    const out = [0x47, 0x49, 0x46, 0x38, 0x39, 0x61]; // GIF89a
+    out.push(w & 0xff, (w >> 8) & 0xff, h & 0xff, (h >> 8) & 0xff, 0xf7, 0x00, 0x00);
+    for (let i = 0; i < palette.length; i++) out.push(palette[i]);
+    out.push(0x2c, 0x00, 0x00, 0x00, 0x00, w & 0xff, (w >> 8) & 0xff, h & 0xff, (h >> 8) & 0xff, 0x00, 8);
+
+    const CLEAR = 256;
+    const EOI = 257;
+    const dict = new Map();
+    let nextCode = 258;
+    let codeSize = 9;
+    let bitBuf = 0;
+    let bitCnt = 0;
+    const subBlock = [];
+
+    function flushSubBlock() {
+      if (subBlock.length > 0) {
+        out.push(subBlock.length);
+        for (let i = 0; i < subBlock.length; i++) out.push(subBlock[i]);
+        subBlock.length = 0;
+      }
+    }
+    function writeBits(code, size) {
+      bitBuf |= (code << bitCnt);
+      bitCnt += size;
+      while (bitCnt >= 8) {
+        subBlock.push(bitBuf & 0xff);
+        bitBuf >>= 8;
+        bitCnt -= 8;
+        if (subBlock.length === 255) flushSubBlock();
+      }
+    }
+    function resetDict() {
+      dict.clear();
+      nextCode = 258;
+      codeSize = 9;
+    }
+
+    writeBits(CLEAR, codeSize);
+    if (nPix > 0) {
+      let cur = indices[0];
+      for (let i = 1; i < nPix; i++) {
+        const k = indices[i];
+        const key = (cur << 8) | k;
+        const found = dict.get(key);
+        if (found !== undefined) {
+          cur = found;
+        } else {
+          writeBits(cur, codeSize);
+          if (nextCode < 4096) {
+            dict.set(key, nextCode++);
+            if (nextCode > (1 << codeSize) && codeSize < 12) codeSize++;
+          } else {
+            writeBits(CLEAR, codeSize);
+            resetDict();
+          }
+          cur = k;
+        }
+      }
+      writeBits(cur, codeSize);
+    }
+    writeBits(EOI, codeSize);
+    if (bitCnt > 0) subBlock.push(bitBuf & 0xff);
+    flushSubBlock();
+    out.push(0x00, 0x3b);
+
+    return new Blob([new Uint8Array(out)], { type: 'image/gif' });
   }
 
   // Decodes any image format into HTMLImageElement
@@ -244,7 +352,12 @@
       return await loadImageFromBlob(blob);
     }
 
-    return await loadImageFromBlob(file);
+    return await loadImageFromBlob(file).catch(err => {
+      if (ext === 'heic' || ext === 'heif') {
+        throw new Error('Your browser does not natively decode HEIC/HEIF images (native HEIC decoding is currently supported in Safari/macOS/iOS). Please use Safari or convert from JPG/PNG.');
+      }
+      throw err;
+    });
   }
 
   function loadImageFromBlob(blob) {
@@ -316,7 +429,7 @@
       case 'avif': {
         outputBlob = await new Promise(res => canvas.toBlob(res, 'image/avif', quality));
         if (!outputBlob || outputBlob.type !== 'image/avif') {
-          outputBlob = await new Promise(res => canvas.toBlob(res, 'image/webp', quality));
+          throw new Error('Your browser does not natively support client-side AVIF encoding. Please convert to WebP or PNG, or use Chrome/Firefox.');
         }
         break;
       }

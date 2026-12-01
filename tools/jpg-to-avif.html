@@ -74,8 +74,8 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "All Converters",
-          "item": "https://multitoolshub.de5.net/#tools-grid"
+          "name": "Converters",
+          "item": "https://multitoolshub.de5.net/categories/converters"
         },
         {
           "@type": "ListItem",
@@ -91,18 +91,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is this JPG to AVIF Converter free and private to use?",
+          "name": "How does JPG to AVIF conversion keep my files private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, our JPG to AVIF Converter runs 100% locally in your web browser. No files, inputs, or sensitive data are uploaded to external servers."
+            "text": "All JPG decoding and AVIF encoding run 100% locally inside your web browser using JavaScript and WebAssembly. Your files are never uploaded to external servers or stored in the cloud."
           }
         },
         {
           "@type": "Question",
-          "name": "Are there file size or usage restrictions?",
+          "name": "Does JPG to AVIF support batch processing and ZIP downloads?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MultiTools Hub has no artificial quotas or subscriptions. Processing speed and capacity depend on your device memory (RAM), recommended for files up to 200MB per batch."
+            "text": "Yes. Drop multiple JPG files into the queue to convert them in one batch. Single files download immediately, and multi-file batches can be saved together as a ZIP archive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the format details and limitations for JPG to AVIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG is a Lossy DCT-compressed raster image, while AVIF is a Modern lossy/lossless raster image (Supports alpha transparency). JPG uses lossy compression and does not store alpha transparency. Encoding AVIF directly in the browser requires native browser Canvas AVIF support (supported in recent Chrome and Firefox builds)."
           }
         }
       ]
@@ -114,7 +122,7 @@
   <link rel="stylesheet" href="../assets/css/tailwind.min.css?v=1.0">
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
@@ -304,7 +312,7 @@
     <nav class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6" aria-label="Breadcrumb">
       <a href="../index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Home</a>
       <span class="text-slate-300 dark:text-slate-700">/</span>
-      <a href="../index.html#tools-grid" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">All Converters</a>
+      <a href="../categories/converters" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">All Converters</a>
       <span class="text-slate-300 dark:text-slate-700">/</span>
       <span class="text-slate-900 dark:text-slate-200 font-semibold truncate">JPG to AVIF Converter</span>
     </nav>
@@ -437,25 +445,71 @@
           <div id="converted-files-list" class="space-y-2 divide-y divide-emerald-100 dark:divide-emerald-900/40"></div>
         </div>
 
+      
+        <!-- Format Guide & Technical Specifications -->
+        <article class="p-5 sm:p-6 rounded-xl bg-[#141518] border border-white/[0.08] space-y-5 text-sm text-zinc-300 leading-relaxed">
+          <section>
+            <h2 class="text-base sm:text-lg font-bold text-white mb-2">How JPG to AVIF Converter Works</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">Each JPG (JPEG Photographic Image) image is decoded locally onto an HTML5 canvas at its original resolution and re-encoded into AVIF (AV1 Image File Format). You can adjust output quality or batch-convert multiple files at once and download all outputs together in a single ZIP archive.</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold text-white mb-2">Step-by-Step Instructions</h3>
+            <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-zinc-400">
+              <li>Drag and drop one or more <strong class="text-zinc-200">JPG</strong> files (.jpg / .jpeg) into the upload zone, or click <strong class="text-zinc-200">Browse Files</strong> (or load the sample file to test).</li>
+              <li>Adjust the image quality slider or background fill (when converting transparent graphics to opaque formats) if available.</li>
+              <li>Download your converted <strong class="text-zinc-200">AVIF</strong> output directly, or save multiple converted files together as a <strong class="text-zinc-200">.ZIP</strong> archive.</li>
+            </ol>
+          </section>
+
+          <section class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-indigo-400">Input Format: JPG</div>
+              <p class="text-xs text-zinc-400">JPEG Photographic Image (.jpg / .jpeg) — Lossy DCT-compressed raster image.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Output Format: AVIF</div>
+              <p class="text-xs text-zinc-400">AV1 Image File Format (.avif) — Modern lossy/lossless raster image. Ideal for modern web delivery with high compression efficiency.</p>
+            </div>
+          </section>
+
+          <section class="p-3.5 rounded-xl bg-amber-500/5 border border-amber-500/20">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">Format Notes &amp; Browser Compatibility</h3>
+            <p class="text-xs text-zinc-400 leading-relaxed">JPG uses lossy compression and does not store alpha transparency. Encoding AVIF directly in the browser requires native browser Canvas AVIF support (supported in recent Chrome and Firefox builds).</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold text-white mb-2.5">Frequently Asked Questions</h3>
+            <div class="space-y-2.5">
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>How does JPG to AVIF conversion keep my files private?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">All JPG decoding and AVIF encoding run 100% locally inside your web browser using JavaScript and WebAssembly. Your files are never uploaded to external servers or stored in the cloud.</p>
+              </details>
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>Does JPG to AVIF support batch processing and ZIP downloads?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">Yes. Drop multiple JPG files into the queue to convert them in one batch. Single files download immediately, and multi-file batches can be saved together as a ZIP archive.</p>
+              </details>
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>What are the format details and limitations for JPG to AVIF?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">JPG is a Lossy DCT-compressed raster image, while AVIF is a Modern lossy/lossless raster image (Supports alpha transparency). JPG uses lossy compression and does not store alpha transparency. Encoding AVIF directly in the browser requires native browser Canvas AVIF support (supported in recent Chrome and Firefox builds).</p>
+              </details>
+            </div>
+          </section>
+        </article>
       </div>
 
       <!-- Right Column: Sidebar Info & Related Converters -->
       <div class="space-y-6">
 
-        <!-- Future Advertisement / Sponsored Space -->
-        <div class="ad-slot-card rounded-xl bg-[#141518] border border-dashed border-white/[0.12] p-4 text-center transition-colors mb-6 min-h-[280px]" id="tool-sidebar-ad-slot">
-          <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 mb-2 flex items-center justify-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-            <span>Advertisement Space</span>
-          </div>
-          <div class="w-full min-h-[250px] flex flex-col items-center justify-center rounded-lg bg-white/[0.02] border border-white/[0.05] p-3 text-center">
-            <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mb-2">
-              <i data-lucide="layout-grid" class="w-4 h-4 text-zinc-400"></i>
-            </div>
-            <span class="text-xs font-medium text-zinc-300">Future Ad Placement Slot</span>
-            <span class="text-[10px] text-zinc-500 mt-1 max-w-[200px] leading-relaxed">Supports 300×250, 300×600, or responsive display banners</span>
-          </div>
-        </div>
 
         <!-- Privacy Box -->
 
@@ -590,7 +644,8 @@
             <li><a href="../tools/svg-to-pdf" class="hover:text-indigo-400 transition-colors">SVG to PDF</a></li>
             <li><a href="../tools/html-to-pdf" class="hover:text-indigo-400 transition-colors">HTML to PDF</a></li>
             <li class="pt-1"><a href="../categories/pdf" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1"><span>View all 32 PDF tools</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
-          <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-2.5 pt-2 border-t border-slate-200 dark:border-white/[0.06] flex items-center gap-1.5"><i data-lucide="info" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i><span>Tip: Processing runs in local device RAM. Optimal for files up to 200MB per batch.</span></div></ul>
+          </ul>
+          <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-2.5 pt-2 border-t border-slate-200 dark:border-white/[0.06] flex items-center gap-1.5"><i data-lucide="info" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i><span>Tip: Processing runs in local device RAM. Optimal for files up to 200MB per batch.</span></div>
         </div>
 
         <!-- Col 2: Converters (84) -->

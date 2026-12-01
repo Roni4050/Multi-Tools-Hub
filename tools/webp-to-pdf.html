@@ -75,13 +75,13 @@
           "@type": "ListItem",
           "position": 2,
           "name": "PDF Suite",
-          "item": "https://multitoolshub.de5.net/#tools-grid"
+          "item": "https://multitoolshub.de5.net/categories/pdf"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Image & Vector ↔ PDF",
-          "item": "https://multitoolshub.de5.net/#tools-grid"
+          "item": "https://multitoolshub.de5.net/categories/pdf"
         },
         {
           "@type": "ListItem",
@@ -97,18 +97,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is this WebP to PDF free and private to use?",
+          "name": "How does WebP to PDF conversion keep my files private?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, our WebP to PDF runs 100% locally in your web browser. No files, inputs, or sensitive data are uploaded to external servers."
+            "text": "All WebP decoding and PDF encoding run 100% locally inside your web browser using JavaScript and WebAssembly. Your files are never uploaded to external servers or stored in the cloud."
           }
         },
         {
           "@type": "Question",
-          "name": "Are there file size or usage restrictions?",
+          "name": "Can I batch convert multiple WebP files to PDF?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MultiTools Hub has no artificial quotas or subscriptions. Processing speed and capacity depend on your device memory (RAM), recommended for files up to 200MB per batch."
+            "text": "Yes. You can queue multiple WebP files at once, download each converted PDF individually, or click \"Download All as ZIP\" for batch export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the format details and limitations for WebP to PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebP is a Modern lossy and lossless web image format, while PDF is a Standard fixed-layout document container (Page-based document). Older desktop viewers from before 2018 may require converting WebP back to JPG or PNG. Multi-page PDFs export as individual per-page files bundled inside a single ZIP archive."
           }
         }
       ]
@@ -120,12 +128,12 @@
   <link rel="stylesheet" href="../assets/css/tailwind.min.css?v=1.0">
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
   <link rel="stylesheet" href="../assets/css/style.css">
   <!-- In-Browser Offline Engines -->
-  <script src="../assets/js/vendor/pdf-lib.min.js"></script>
-  <script src="../assets/js/vendor/pdf.min.js"></script>
-  <script src="../assets/js/vendor/jszip.min.js"></script>
+  <script src="../assets/js/vendor/pdf-lib.min.js" defer></script>
+  <script src="../assets/js/vendor/pdf.min.js" defer></script>
+  <script src="../assets/js/vendor/jszip.min.js" defer></script>
 </head>
 <body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
 
@@ -314,7 +322,7 @@
     <nav class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6" aria-label="Breadcrumb">
       <a href="../index.html" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Home</a>
       <span class="text-slate-300 dark:text-slate-700">/</span>
-      <a href="../index.html#tools-grid" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">PDF Suite</a>
+      <a href="../categories/pdf" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">PDF Suite</a>
       <span class="text-slate-300 dark:text-slate-700">/</span>
       <span class="text-slate-500 dark:text-slate-400">Image & Vector ↔ PDF</span>
       <span class="text-slate-300 dark:text-slate-700">/</span>
@@ -431,25 +439,71 @@
 
         <!-- Page Thumbnail Previews -->
         <div id="preview-container" class="hidden"></div>
+
+        <!-- Format Guide & Technical Specifications -->
+        <article class="p-5 sm:p-6 rounded-xl bg-[#141518] border border-white/[0.08] space-y-5 text-sm text-zinc-300 leading-relaxed">
+          <section>
+            <h2 class="text-base sm:text-lg font-bold text-white mb-2">How WebP to PDF Works</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">Your WebP (Google WebP Image Format) files are decoded in browser memory and embedded into genuine PDF pages via pdf-lib. Images larger than standard A4 dimensions are proportionally centered on A4 pages, while smaller images retain their native dimensions.</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold text-white mb-2">Step-by-Step Instructions</h3>
+            <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-zinc-400">
+              <li>Drag and drop one or more <strong class="text-zinc-200">WebP</strong> files (.webp) into the upload zone, or click <strong class="text-zinc-200">Browse Files</strong> (or load the sample file to test).</li>
+              <li>Review your queued files and click the convert action button to start local browser processing.</li>
+              <li>Download your converted <strong class="text-zinc-200">PDF</strong> output directly, or save multiple converted files together as a <strong class="text-zinc-200">.ZIP</strong> archive.</li>
+            </ol>
+          </section>
+
+          <section class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-indigo-400">Input Format: WebP</div>
+              <p class="text-xs text-zinc-400">Google WebP Image Format (.webp) — Modern lossy and lossless web image format.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/[0.06] space-y-1">
+              <div class="text-[11px] font-mono uppercase tracking-wider text-emerald-400">Output Format: PDF</div>
+              <p class="text-xs text-zinc-400">Portable Document Format (.pdf) — Standard fixed-layout document container. Ideal for universal document sharing, printing, and archival.</p>
+            </div>
+          </section>
+
+          <section class="p-3.5 rounded-xl bg-amber-500/5 border border-amber-500/20">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-amber-400 mb-1">Format Notes &amp; Browser Compatibility</h3>
+            <p class="text-xs text-zinc-400 leading-relaxed">Older desktop viewers from before 2018 may require converting WebP back to JPG or PNG. Multi-page PDFs export as individual per-page files bundled inside a single ZIP archive.</p>
+          </section>
+
+          <section>
+            <h3 class="text-sm font-bold text-white mb-2.5">Frequently Asked Questions</h3>
+            <div class="space-y-2.5">
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>How does WebP to PDF conversion keep my files private?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">All WebP decoding and PDF encoding run 100% locally inside your web browser using JavaScript and WebAssembly. Your files are never uploaded to external servers or stored in the cloud.</p>
+              </details>
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>Can I batch convert multiple WebP files to PDF?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">Yes. You can queue multiple WebP files at once, download each converted PDF individually, or click "Download All as ZIP" for batch export.</p>
+              </details>
+              <details class="group rounded-xl bg-white/[0.02] border border-white/[0.06] overflow-hidden">
+                <summary class="flex items-center justify-between gap-3 p-3.5 cursor-pointer text-xs sm:text-sm font-semibold text-zinc-200 hover:bg-white/[0.03] select-none">
+                  <span>What are the format details and limitations for WebP to PDF?</span>
+                  <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-zinc-400 flex-shrink-0"></i>
+                </summary>
+                <p class="px-3.5 pb-3.5 text-xs text-zinc-400 leading-relaxed">WebP is a Modern lossy and lossless web image format, while PDF is a Standard fixed-layout document container (Page-based document). Older desktop viewers from before 2018 may require converting WebP back to JPG or PNG. Multi-page PDFs export as individual per-page files bundled inside a single ZIP archive.</p>
+              </details>
+            </div>
+          </section>
+        </article>
       </div>
 
       <!-- Right Column: Sidebar Info & Related Converters -->
       <div class="space-y-6">
 
-        <!-- Future Advertisement / Sponsored Space -->
-        <div class="ad-slot-card rounded-xl bg-[#141518] border border-dashed border-white/[0.12] p-4 text-center transition-colors mb-6 min-h-[280px]" id="tool-sidebar-ad-slot">
-          <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 mb-2 flex items-center justify-center gap-1.5">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-            <span>Advertisement Space</span>
-          </div>
-          <div class="w-full min-h-[250px] flex flex-col items-center justify-center rounded-lg bg-white/[0.02] border border-white/[0.05] p-3 text-center">
-            <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mb-2">
-              <i data-lucide="layout-grid" class="w-4 h-4 text-zinc-400"></i>
-            </div>
-            <span class="text-xs font-medium text-zinc-300">Future Ad Placement Slot</span>
-            <span class="text-[10px] text-zinc-500 mt-1 max-w-[200px] leading-relaxed">Supports 300×250, 300×600, or responsive display banners</span>
-          </div>
-        </div>
 
         <!-- Privacy Box -->
         <div class="p-4 sm:p-5 rounded-xl bg-[#141518] border border-white/[0.08] space-y-3">
@@ -473,7 +527,8 @@
               <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-500"></i>
               <span>Instant client-side execution</span>
             </li>
-          <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-2.5 pt-2 border-t border-slate-200 dark:border-white/[0.06] flex items-center gap-1.5"><i data-lucide="info" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i><span>Tip: Processing runs in local device RAM. Optimal for files up to 200MB per batch.</span></div></ul>
+          </ul>
+          <div class="text-[11px] text-slate-500 dark:text-zinc-400 mt-2.5 pt-2 border-t border-slate-200 dark:border-white/[0.06] flex items-center gap-1.5"><i data-lucide="info" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i><span>Tip: Processing runs in local device RAM. Optimal for files up to 200MB per batch.</span></div>
         </div>
 
         

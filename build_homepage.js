@@ -645,13 +645,6 @@ const homepageHtml = `<!DOCTYPE html>
         </noscript>
       </div>
 
-      <!-- In-Feed Layout-Shift-Safe (CLS) Advertising Placement -->
-      <div class="ad-slot-banner my-6 rounded-xl bg-[#141518] border border-dashed border-white/[0.1] p-3 text-center flex items-center justify-center min-h-[100px]">
-        <div class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider flex items-center gap-2">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          <span>Advertisement Space • Responsive In-Feed Placement (Zero Layout Shift)</span>
-        </div>
-      </div>
 
       <!-- Single Unique No-Results Container -->
       <div id="no-search-results" class="hidden text-center py-16">
