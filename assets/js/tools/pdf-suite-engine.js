@@ -757,7 +757,7 @@
       borderColor: PDFLib.rgb(0.8, 0.8, 0.8), borderWidth: 1, color: PDFLib.rgb(0.97, 0.98, 1.0)
     });
     page.drawText('Client-Side Integrity Verification', { x: 65, y: 685, size: 12, font: boldFont, color: PDFLib.rgb(0.1, 0.1, 0.1) });
-    page.drawText('✓ Zero Cloud Uploads   ✓ 100% Browser Local Processing   ✓ Complete Privacy', { x: 65, y: 660, size: 9, font, color: PDFLib.rgb(0.2, 0.6, 0.2) });
+    page.drawText('* Zero Cloud Uploads   * 100% Browser Local Processing   * Complete Privacy', { x: 65, y: 660, size: 9, font, color: PDFLib.rgb(0.2, 0.6, 0.2) });
 
     const pdfBytes = await doc.save();
     return new File([pdfBytes], `sample_${toolId}.pdf`, { type: 'application/pdf' });
@@ -1120,15 +1120,17 @@
       });
     }
 
+    const PDF_SVG_LOADER = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 animate-spin" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>';
+
     // Sample File Button
     if (sampleBtn) {
       sampleBtn.addEventListener('click', async (e) => {
         e.preventDefault();
+        const origHtml = sampleBtn.innerHTML;
         try {
           sampleBtn.disabled = true;
-          const origHtml = sampleBtn.innerHTML;
-          sampleBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Generating...</span>`;
-          if (window.lucide) window.lucide.createIcons();
+          sampleBtn.innerHTML = `${PDF_SVG_LOADER}<span>Generating...</span>`;
+          await new Promise(r => setTimeout(r, 0));
 
           const PDFLib = await ensurePdfLib();
           const sampleFile = await generateSampleFile(toolId, PDFLib);
@@ -1136,9 +1138,9 @@
 
           sampleBtn.innerHTML = origHtml;
           sampleBtn.disabled = false;
-          if (window.lucide) window.lucide.createIcons();
         } catch (err) {
           console.error('Failed to generate sample file:', err);
+          sampleBtn.innerHTML = origHtml;
           sampleBtn.disabled = false;
           alert('Could not generate sample file. Please upload a file manually.');
         }
@@ -1182,6 +1184,29 @@
       }
     }
 
+    const PDF_SVG_TRASH = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>';
+    const PDF_SVG_FILE = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg>';
+    const PDF_SVG_CHECK = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><polyline points="20 6 9 17 4 12"/></svg>';
+    const PDF_SVG_DOWNLOAD = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>';
+    const PDF_SVG_ARCHIVE = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>';
+
+    function getPdfStatusMeta(item) {
+      if (item.status === 'converting') return { text: 'Processing...', cls: 'text-[11px] font-semibold text-amber-500 flex items-center gap-1', title: '' };
+      if (item.status === 'done') return { text: 'Ready', cls: 'text-[11px] font-semibold text-emerald-500 flex items-center gap-1', title: '' };
+      if (item.status === 'error') return { text: 'Failed', cls: 'text-[11px] font-semibold text-rose-500 flex items-center gap-1', title: item.errorMsg || 'Failed' };
+      return { text: 'Queued', cls: 'text-[11px] font-medium text-slate-400', title: '' };
+    }
+
+    function updateQueueStatus(item) {
+      const el = document.getElementById('pdf-q-status-' + item.id);
+      if (!el) return;
+      const m = getPdfStatusMeta(item);
+      el.className = m.cls;
+      el.textContent = m.text;
+      if (m.title) el.setAttribute('title', m.title);
+      else el.removeAttribute('title');
+    }
+
     function renderQueue() {
       if (!fileQueueSection) return;
 
@@ -1197,23 +1222,13 @@
       }
 
       if (fileQueueList) {
-        fileQueueList.innerHTML = queuedFiles.map((item, idx) => {
-          let statusBadge = '';
-          if (item.status === 'converting') {
-            statusBadge = '<span class="text-[11px] font-semibold text-amber-500 flex items-center gap-1"><i data-lucide="loader-2" class="w-3 h-3 animate-spin"></i> Processing...</span>';
-          } else if (item.status === 'done') {
-            statusBadge = '<span class="text-[11px] font-semibold text-emerald-500 flex items-center gap-1"><i data-lucide="check" class="w-3 h-3"></i> Ready</span>';
-          } else if (item.status === 'error') {
-            statusBadge = `<span class="text-[11px] font-semibold text-rose-500 flex items-center gap-1" title="${escapeXml(item.errorMsg)}"><i data-lucide="alert-circle" class="w-3 h-3"></i> Failed</span>`;
-          } else {
-            statusBadge = '<span class="text-[11px] font-medium text-slate-400">Queued</span>';
-          }
-
+        fileQueueList.innerHTML = queuedFiles.map((item) => {
+          const m = getPdfStatusMeta(item);
           return `
             <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 text-xs">
               <div class="flex items-center gap-3 min-w-0 pr-2">
                 <div class="w-8 h-8 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center flex-shrink-0">
-                  <i data-lucide="file" class="w-4 h-4"></i>
+                  ${PDF_SVG_FILE}
                 </div>
                 <div class="min-w-0">
                   <p class="font-bold text-slate-800 dark:text-slate-200 truncate">${escapeXml(item.name)}</p>
@@ -1221,16 +1236,15 @@
                 </div>
               </div>
               <div class="flex items-center gap-3 flex-shrink-0">
-                ${statusBadge}
+                <span id="pdf-q-status-${item.id}" class="${m.cls}"${m.title ? ` title="${escapeXml(m.title)}"` : ''}>${m.text}</span>
                 <button type="button" class="remove-file-btn p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors" data-id="${item.id}" title="Remove file">
-                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                  ${PDF_SVG_TRASH}
                 </button>
               </div>
             </div>
           `;
         }).join('');
 
-        // Attach remove buttons
         fileQueueList.querySelectorAll('.remove-file-btn').forEach(btn => {
           btn.addEventListener('click', (e) => {
             e.stopPropagation();
@@ -1239,8 +1253,48 @@
             renderQueue();
           });
         });
+      }
+    }
 
-        if (window.lucide) window.lucide.createIcons();
+    function reservePdfResultPanelSync(total) {
+      if (!resultSection) return;
+      resultSection.classList.remove('hidden');
+      const resFilename = document.getElementById('result-filename');
+      const resSize = document.getElementById('result-size');
+      const dlBtn = document.getElementById('download-btn');
+      const dlZipBtn = document.getElementById('download-zip-btn');
+      const convList = document.getElementById('converted-files-list');
+
+      if (resFilename) resFilename.textContent = total > 1 ? `Processing ${total} files...` : 'Processing document...';
+      if (resSize) resSize.textContent = 'Running locally in your browser...';
+
+      if (total > 1) {
+        if (dlBtn) dlBtn.classList.add('hidden');
+        if (dlZipBtn) {
+          dlZipBtn.classList.remove('hidden');
+          dlZipBtn.disabled = true;
+          dlZipBtn.style.minWidth = '196px';
+          dlZipBtn.style.minHeight = '38px';
+          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${total})</span>`;
+        }
+        if (convList) {
+          const capPx = Math.min(total, 4) >= 4 ? 260 : total * 60;
+          convList.style.minHeight = `${capPx}px`;
+          convList.style.maxHeight = '260px';
+          convList.style.overflowY = total > 4 ? 'auto' : 'visible';
+          convList.innerHTML = '';
+        }
+      } else {
+        if (dlZipBtn) dlZipBtn.classList.add('hidden');
+        if (dlBtn) {
+          dlBtn.classList.remove('hidden');
+          dlBtn.disabled = true;
+          dlBtn.className = 'w-full sm:w-auto px-4 py-2 sm:px-4.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer';
+        }
+        if (convList) {
+          convList.style.minHeight = '';
+          convList.innerHTML = '';
+        }
       }
     }
 
@@ -1251,19 +1305,22 @@
         isProcessing = true;
         actionBtn.disabled = true;
 
+        const total = queuedFiles.length;
+        // Reserve progress + result containers synchronously inside click event (hadRecentInput = true -> 0 CLS)
         if (progressWrap) progressWrap.classList.remove('hidden');
         if (progressBar) progressBar.style.width = '5%';
         if (progressText) progressText.textContent = 'Loading client engines...';
+        reservePdfResultPanelSync(total);
+        await new Promise(r => setTimeout(r, 0));
 
         try {
           const PDFLib = await ensurePdfLib();
           const pdfjsLib = await ensurePdfJs();
 
-          const total = queuedFiles.length;
           for (let i = 0; i < total; i++) {
             const item = queuedFiles[i];
             item.status = 'converting';
-            renderQueue();
+            updateQueueStatus(item);
 
             const percent = Math.round(((i + 0.1) / total) * 100);
             if (progressBar) progressBar.style.width = `${percent}%`;
@@ -1272,23 +1329,19 @@
             try {
               const res = await executeToolOperation(toolId, item, queuedFiles, activeFormat, PDFLib, pdfjsLib);
               item.status = 'done';
-              item.result = res; // { blob, filename }
+              item.result = res;
             } catch (err) {
               console.error('File conversion error for', item.name, err);
               item.status = 'error';
               item.errorMsg = err.message || 'Conversion failed.';
             }
 
-            renderQueue();
+            updateQueueStatus(item);
           }
 
           if (progressBar) progressBar.style.width = '100%';
           if (progressText) progressText.textContent = 'Completed!';
-
-          setTimeout(() => {
-            if (progressWrap) progressWrap.classList.add('hidden');
-            renderResults();
-          }, 400);
+          renderResults();
         } catch (globalErr) {
           console.error('Processing error:', globalErr);
           alert('Error during conversion: ' + globalErr.message);
@@ -1324,32 +1377,33 @@
         if (dlBtn) dlBtn.classList.add('hidden');
         if (dlZipBtn) {
           dlZipBtn.classList.remove('hidden');
-          dlZipBtn.className = 'w-full sm:w-auto px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-2 transition-all cursor-pointer';
-          dlZipBtn.innerHTML = `<i data-lucide="archive" class="w-4 h-4"></i><span>Download All as ZIP (${successful.length})</span>`;
+          dlZipBtn.disabled = false;
+          dlZipBtn.className = 'w-full sm:w-auto px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-2 transition-colors cursor-pointer whitespace-nowrap';
+          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${successful.length})</span>`;
           dlZipBtn.onclick = async () => {
             try {
               dlZipBtn.disabled = true;
-              const origHtml = dlZipBtn.innerHTML;
-              dlZipBtn.innerHTML = `<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Packaging ZIP (${successful.length})...</span>`;
-              if (window.lucide) window.lucide.createIcons();
+              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Packaging ZIP (${successful.length})...</span>`;
 
               const jszip = await ensureJSZip();
               const zip = new jszip();
               for (const item of successful) {
-                zip.file(item.result.filename, item.result.blob);
+                const isPreCompressed = /\.(jpg|jpeg|png|webp|avif|gif)$/i.test(item.result.filename);
+                zip.file(item.result.filename, item.result.blob, {
+                  compression: isPreCompressed ? 'STORE' : 'DEFLATE',
+                  compressionOptions: isPreCompressed ? undefined : { level: 1 }
+                });
               }
               const zipBlob = await zip.generateAsync({ type: 'blob' });
               downloadBlob(zipBlob, `MultiTools_${toolId}_${Date.now()}.zip`);
               if (window.showToast) window.showToast(`Downloaded all ${successful.length} files as ZIP!`, 'success');
 
-              dlZipBtn.innerHTML = origHtml;
+              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${successful.length})</span>`;
               dlZipBtn.disabled = false;
-              if (window.lucide) window.lucide.createIcons();
             } catch (zipErr) {
               console.error('ZIP package error:', zipErr);
               alert('Failed to package ZIP archive: ' + zipErr.message);
               dlZipBtn.disabled = false;
-              if (window.lucide) window.lucide.createIcons();
             }
           };
         }
@@ -1359,7 +1413,7 @@
             <div class="flex items-center justify-between gap-3 p-3 sm:p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 text-xs transition-colors">
               <div class="flex items-center gap-2.5 min-w-0 pr-2">
                 <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0">
-                  <i data-lucide="check" class="w-3.5 h-3.5 sm:w-4 sm:h-4"></i>
+                  ${PDF_SVG_CHECK}
                 </div>
                 <div class="min-w-0">
                   <p class="text-xs sm:text-sm font-semibold text-slate-100 truncate">${escapeXml(item.result.filename)}</p>
@@ -1367,7 +1421,7 @@
                 </div>
               </div>
               <button type="button" class="download-row-btn px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-xs shadow-sm flex items-center gap-1.5 transition-colors flex-shrink-0 cursor-pointer" data-idx="${idx}">
-                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                ${PDF_SVG_DOWNLOAD}
                 <span>Download</span>
               </button>
             </div>
@@ -1384,20 +1438,18 @@
           });
         }
       } else {
-        // Single file
         const single = successful[0];
         if (resFilename) resFilename.textContent = single.result.filename;
         if (resSize) resSize.textContent = `${formatBytes(single.result.blob.size)} • Ready to download`;
         if (dlBtn) {
           dlBtn.classList.remove('hidden');
-          dlBtn.className = 'w-full sm:w-auto px-4 py-2 sm:px-4.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-1.5 transition-all cursor-pointer';
+          dlBtn.disabled = false;
+          dlBtn.className = 'w-full sm:w-auto px-4 py-2 sm:px-4.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer';
           dlBtn.onclick = () => downloadBlob(single.result.blob, single.result.filename);
         }
         if (dlZipBtn) dlZipBtn.classList.add('hidden');
         if (convList) convList.innerHTML = '';
       }
-
-      if (window.lucide) window.lucide.createIcons();
     }
   }
 

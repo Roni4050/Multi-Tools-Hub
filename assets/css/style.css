@@ -340,6 +340,14 @@ i[data-lucide] {
   flex-shrink: 0;
 }
 
+.save-tool-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+}
+
 /* Fixed square preview box for QR Code Generator (prevents 72px -> 280px CLS) */
 #qr-code-display {
   width: 240px;
@@ -355,7 +363,8 @@ i[data-lucide] {
   object-fit: contain;
 }
 
-/* Stable image converter result previews & anti-CLS rules */
+/* PDF Suite & Converter stable result preview container */
+#result-section,
 #results-section {
   overflow-anchor: none;
 }

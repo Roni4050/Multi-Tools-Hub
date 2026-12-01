@@ -67,7 +67,12 @@ function escapeHTML(str) {
     .replace(/"/g, '&quot;');
 }
 
-// Generate static Popular Cards (Unslop: Quiet graphite workbench surface, hairline border, mono badge)
+const SVG_WRENCH_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+const SVG_LAYERS_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>';
+const SVG_BOOKMARK_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
+const SVG_ARROW_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+
+// Generate static Popular Cards (Unslop: Quiet graphite workbench surface, inline SVGs for zero hydration cost)
 const popularCardsHtml = popularSlugs.map(slug => {
   const t = catalogMap.get(slug);
   if (!t) return '';
@@ -79,7 +84,7 @@ const popularCardsHtml = popularSlugs.map(slug => {
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_WRENCH_14}
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
@@ -94,11 +99,11 @@ const popularCardsHtml = popularSlugs.map(slug => {
               <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_BOOKMARK_14}
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_ARROW_14}
                 </span>
               </div>
             </div>
@@ -117,7 +122,7 @@ const featuredCardsHtml = featuredSlugs.map(slug => {
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_LAYERS_14}
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
@@ -132,11 +137,11 @@ const featuredCardsHtml = featuredSlugs.map(slug => {
               <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_BOOKMARK_14}
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  ${SVG_ARROW_14}
                 </span>
               </div>
             </div>
@@ -160,7 +165,7 @@ const categoriesGridHtml = categoryConfig.filter(c => c.id !== 'all').map(c => {
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${SVG_ARROW_14}
             </span>
           </div>
         </a>`;
@@ -177,7 +182,7 @@ const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${SVG_WRENCH_14}
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
@@ -192,11 +197,11 @@ const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
           <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${SVG_BOOKMARK_14}
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${SVG_ARROW_14}
             </span>
           </div>
         </div>
@@ -251,8 +256,8 @@ const homepageHtml = `<!DOCTYPE html>
   <!-- Tailwind CSS Precompiled -->
   <link rel="stylesheet" href="assets/css/tailwind.min.css?v=1.0">
 
-  <!-- Lucide Icons CDN with jsDelivr Fallback -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Lucide Icons CDN with jsDelivr Fallback (deferred to keep initial LCP unblocked) -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
   <script>
     if (typeof lucide === 'undefined') {
       document.write('<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"><\\/script>');

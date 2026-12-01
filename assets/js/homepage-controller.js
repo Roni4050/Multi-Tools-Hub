@@ -127,6 +127,12 @@ document.addEventListener('DOMContentLoaded', () => {
     return escapeHTML(text).replace(regex, '<mark class="bg-indigo-500/25 text-indigo-300 rounded px-0.5 font-semibold">$1</mark>');
   }
 
+  const ICON_WRENCH_12 = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+  const ICON_WRENCH_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+  const ICON_BOOKMARK_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
+  const ICON_ARROW_RIGHT_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+  const ICON_X_12 = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+
   // Pre-compute normalized search targets
   const indexedTools = rawTools.map((t, idx) => {
     const title = t.title || t.name;
@@ -271,7 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return `
           <a href="/tools/${slug}" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline">
             <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-zinc-200 transition-colors">
-              <i data-lucide="wrench" class="w-3 h-3" stroke-width="1.5"></i>
+              ${ICON_WRENCH_12}
             </div>
             <div class="min-w-0 flex-1">
               <div class="text-xs font-medium text-zinc-200 group-hover:text-white transition-colors truncate">${name}</div>
@@ -279,8 +285,6 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
           </a>`;
       }).join('');
-
-      if (window.lucide) window.lucide.createIcons();
     } catch (e) {
       recentsSection.classList.add('hidden');
     }
@@ -346,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // Generate Tool Card HTML (Unslop Standard)
+  // Generate Tool Card HTML (Unslop Standard, inline SVGs avoid full-DOM lucide rescans)
   function createCardHtml(t) {
     const escapedName = escapeHTML(t.name);
     const escapedDesc = escapeHTML(t.description);
@@ -357,7 +361,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${ICON_WRENCH_14}
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
@@ -372,11 +376,11 @@ document.addEventListener('DOMContentLoaded', () => {
           <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${ICON_BOOKMARK_14}
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              ${ICON_ARROW_RIGHT_14}
             </span>
           </div>
         </div>
@@ -441,7 +445,6 @@ document.addEventListener('DOMContentLoaded', () => {
       dirResetBtn.classList.toggle('hidden', !isFiltered);
     }
 
-    if (window.lucide) window.lucide.createIcons();
     if (window.SavedTools && typeof window.SavedTools.updateButtons === 'function') {
       window.SavedTools.updateButtons();
     }
@@ -463,7 +466,6 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="p-3 bg-[#131417] border-b border-white/[0.06]">
           <div class="flex items-center justify-between text-xs text-zinc-400 mb-2 px-1">
             <span class="font-semibold text-zinc-300 flex items-center gap-1.5">
-              <i data-lucide="history" class="w-3.5 h-3.5 text-zinc-500"></i>
               <span>Recent Searches</span>
             </span>
             <button type="button" id="clear-search-history-btn" class="text-[11px] text-zinc-500 hover:text-rose-400 transition-colors">Clear All</button>
@@ -473,7 +475,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <div class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.08] hover:border-white/[0.18] text-xs text-zinc-300 transition-colors">
                 <span class="cursor-pointer recent-search-term hover:text-indigo-300" data-query="${escapeHTML(q)}">${escapeHTML(q)}</span>
                 <button type="button" class="remove-recent-btn text-zinc-500 hover:text-zinc-200 p-0.5 rounded" data-query="${escapeHTML(q)}" title="Remove ${escapeHTML(q)}">
-                  <i data-lucide="x" class="w-3 h-3"></i>
+                  ${ICON_X_12}
                 </button>
               </div>
             `).join('')}
@@ -566,12 +568,10 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     });
-
-    if (window.lucide) window.lucide.createIcons();
   }
 
   // Update Floating Dropdown Results
-  function renderQuickDropdown() {
+  function renderQuickDropdown(precomputedMatches) {
     if (!quickDropdown || !quickResults) return;
 
     const parsed = parseQuery(currentQuery);
@@ -584,26 +584,23 @@ document.addEventListener('DOMContentLoaded', () => {
     quickDropdown.classList.remove('hidden');
     if (searchInput) searchInput.setAttribute('aria-expanded', 'true');
 
-    // Score matches across all 363 tools (or within forced category)
-    let pool = indexedTools;
-    if (parsed.forcedCategory) {
-      pool = pool.filter(t => t.category === parsed.forcedCategory);
-    }
-
-    let matches = [];
-    if (parsed.terms.length === 0 && parsed.forcedCategory) {
-      matches = pool;
-    } else {
-      const scored = [];
-      for (const tool of pool) {
-        const score = calculateToolScore(tool, parsed.terms, parsed.queryText);
-        if (score > 0) {
-          scored.push({ tool, score });
-        }
+    let matches = Array.isArray(precomputedMatches) ? precomputedMatches : null;
+    if (!matches) {
+      let pool = indexedTools;
+      if (parsed.forcedCategory) {
+        pool = pool.filter(t => t.category === parsed.forcedCategory);
       }
-      // Rank by highest relevance
-      scored.sort((a, b) => b.score - a.score || a.tool.originalIndex - b.tool.originalIndex);
-      matches = scored.map(s => s.tool);
+      if (parsed.terms.length === 0 && parsed.forcedCategory) {
+        matches = pool;
+      } else {
+        const scored = [];
+        for (const tool of pool) {
+          const score = calculateToolScore(tool, parsed.terms, parsed.queryText);
+          if (score > 0) scored.push({ tool, score });
+        }
+        scored.sort((a, b) => b.score - a.score || a.tool.originalIndex - b.tool.originalIndex);
+        matches = scored.map(s => s.tool);
+      }
     }
 
     if (quickCount) {
@@ -619,7 +616,7 @@ document.addEventListener('DOMContentLoaded', () => {
     announce(matches.length + ' tools found matching ' + currentQuery);
 
     if (matches.length > 0) {
-      quickResults.innerHTML = matches.slice(0, 50).map((t, idx) => {
+      quickResults.innerHTML = matches.slice(0, 24).map((t, idx) => {
         const highlightedTitle = highlightMatches(t.title || t.name, parsed.terms);
         const highlightedDesc = highlightMatches(t.description || t.category, parsed.terms);
         const cat = escapeHTML(t.category);
@@ -628,7 +625,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <a href="/tools/${t.slug}" class="quick-result-item flex items-center justify-between px-3.5 py-2.5 hover:bg-white/[0.04] transition-colors group cursor-pointer border-l-2 border-transparent" data-index="${idx}" data-slug="${t.slug}" data-name="${escapeHTML(t.name)}" role="option">
             <div class="flex items-center gap-3 min-w-0 pr-3">
               <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                ${ICON_WRENCH_14}
               </div>
               <div class="min-w-0 text-left">
                 <div class="text-xs sm:text-sm font-medium text-zinc-200 group-hover:text-white transition-colors truncate">${highlightedTitle}</div>
@@ -641,12 +638,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 <span>Open</span>
                 <kbd class="text-[9px] px-1 py-0.2 bg-white/[0.05] rounded border border-white/[0.1]">↵</kbd>
               </span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-zinc-500 group-hover:text-zinc-200 transition-colors" stroke-width="1.5"></i>
+              ${ICON_ARROW_RIGHT_14}
             </div>
           </a>`;
       }).join('');
 
-      // Save recent search on click
       quickResults.querySelectorAll('.quick-result-item').forEach(item => {
         item.addEventListener('click', () => {
           saveRecentSearch(currentQuery);
@@ -656,7 +652,7 @@ document.addEventListener('DOMContentLoaded', () => {
       quickResults.innerHTML = `
         <div class="py-10 px-6 text-center">
           <div class="w-10 h-10 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="search-x" class="w-5 h-5" stroke-width="1.5"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="m13.5 8.5-5 5"/><path d="m8.5 8.5 5 5"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           </div>
           <div class="text-sm font-semibold text-zinc-200">No tools found matching "${escapeHTML(currentQuery)}"</div>
           <p class="text-xs text-zinc-400 mt-1 max-w-xs mx-auto">Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.</p>
@@ -670,8 +666,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const quickResetBtn = document.getElementById('quick-empty-reset-btn');
       if (quickResetBtn) quickResetBtn.addEventListener('click', resetAllFilters);
     }
-
-    if (window.lucide) window.lucide.createIcons();
   }
 
   // Synchronize active states on pills
@@ -748,9 +742,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Event Listeners: Search Input
   let searchTimer = null;
+  let directorySyncTimer = null;
+  function applyQuickSelection(quickItems, prevIdx, nextIdx) {
+    if (prevIdx >= 0 && prevIdx < quickItems.length) {
+      const prevEl = quickItems[prevIdx];
+      prevEl.classList.remove('bg-white/[0.08]', '!border-l-indigo-500');
+      prevEl.setAttribute('aria-selected', 'false');
+    }
+    if (nextIdx >= 0 && nextIdx < quickItems.length) {
+      const nextEl = quickItems[nextIdx];
+      nextEl.classList.add('bg-white/[0.08]', '!border-l-indigo-500');
+      nextEl.setAttribute('aria-selected', 'true');
+      nextEl.scrollIntoView({ block: 'nearest' });
+    }
+  }
+
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       clearTimeout(searchTimer);
+      clearTimeout(directorySyncTimer);
       const val = e.target.value;
       if (searchClearBtn) {
         searchClearBtn.classList.toggle('hidden', val.trim().length === 0);
@@ -758,9 +768,11 @@ document.addEventListener('DOMContentLoaded', () => {
       searchTimer = setTimeout(() => {
         currentQuery = val;
         computeFilteredTools();
-        renderDirectory(true);
-        renderQuickDropdown();
-      }, 90);
+        renderQuickDropdown(currentCategory === 'all' ? filteredTools : undefined);
+        directorySyncTimer = setTimeout(() => {
+          renderDirectory(true);
+        }, 0);
+      }, 140);
     });
 
     searchInput.addEventListener('focus', () => {
@@ -769,7 +781,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Keyboard navigation in search dropdown
     searchInput.addEventListener('keydown', (e) => {
-      const quickItems = quickResults ? Array.from(quickResults.querySelectorAll('.quick-result-item')) : [];
+      const quickItems = quickResults ? quickResults.querySelectorAll('.quick-result-item') : [];
 
       if (e.key === 'Escape') {
         if (quickDropdown) quickDropdown.classList.add('hidden');
@@ -777,24 +789,14 @@ document.addEventListener('DOMContentLoaded', () => {
         searchInput.blur();
       } else if (e.key === 'ArrowDown' && quickItems.length > 0) {
         e.preventDefault();
+        const prevIdx = selectedQuickIndex;
         selectedQuickIndex = (selectedQuickIndex + 1) % quickItems.length;
-        quickItems.forEach((el, idx) => {
-          const isSel = idx === selectedQuickIndex;
-          el.classList.toggle('bg-white/[0.08]', isSel);
-          el.classList.toggle('!border-l-indigo-500', isSel);
-          el.setAttribute('aria-selected', isSel ? 'true' : 'false');
-          if (isSel) el.scrollIntoView({ block: 'nearest' });
-        });
+        applyQuickSelection(quickItems, prevIdx, selectedQuickIndex);
       } else if (e.key === 'ArrowUp' && quickItems.length > 0) {
         e.preventDefault();
+        const prevIdx = selectedQuickIndex;
         selectedQuickIndex = (selectedQuickIndex - 1 + quickItems.length) % quickItems.length;
-        quickItems.forEach((el, idx) => {
-          const isSel = idx === selectedQuickIndex;
-          el.classList.toggle('bg-white/[0.08]', isSel);
-          el.classList.toggle('!border-l-indigo-500', isSel);
-          el.setAttribute('aria-selected', isSel ? 'true' : 'false');
-          if (isSel) el.scrollIntoView({ block: 'nearest' });
-        });
+        applyQuickSelection(quickItems, prevIdx, selectedQuickIndex);
       } else if (e.key === 'Enter') {
         if (selectedQuickIndex >= 0 && quickItems[selectedQuickIndex]) {
           saveRecentSearch(currentQuery);
@@ -1006,8 +1008,18 @@ document.addEventListener('DOMContentLoaded', () => {
     if (cat) {
       window.filterByCategory(cat);
     } else {
-      computeFilteredTools();
-      renderDirectory(true);
+      // Initial unfiltered directory (24 cards + counters) is already SSR-rendered in index.html
+      filteredTools = indexedTools;
+      if (toolsGrid && toolsGrid.children.length > 0) {
+        renderedCount = Math.min(toolsGrid.children.length, indexedTools.length);
+        if (loadMoreContainer) {
+          loadMoreContainer.classList.toggle('hidden', renderedCount >= indexedTools.length);
+        }
+        if (window.SavedTools) window.SavedTools.updateCardButtons();
+      } else {
+        computeFilteredTools();
+        renderDirectory(true);
+      }
     }
   }
 

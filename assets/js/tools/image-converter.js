@@ -34,17 +34,31 @@
   }
 
   // ── Shared Utilities ────────────────────────────────────────────────────────
+  const ICON_IMAGE = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>';
+  const ICON_FILE_CODE = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12.5 8 15l2 2.5"/><path d="m14 12.5 2 2.5-2 2.5"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/></svg>';
+  const ICON_X = '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+  const ICON_REFRESH = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>';
+  const ICON_ARCHIVE = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>';
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function yieldToMain() {
+    return new Promise(resolve => setTimeout(resolve, 0));
+  }
+
   function loadImageFromFile(file) {
     return new Promise((resolve, reject) => {
-      const reader = new FileReader();
-      reader.onload = e => {
-        const img = new Image();
-        img.onload = () => resolve(img);
-        img.onerror = () => reject(new Error('Invalid image: ' + file.name));
-        img.src = e.target.result;
-      };
-      reader.onerror = () => reject(new Error('FileReader error'));
-      reader.readAsDataURL(file);
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => { URL.revokeObjectURL(url); resolve(img); };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('Invalid image: ' + file.name)); };
+      img.src = url;
     });
   }
 
@@ -60,7 +74,7 @@
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
-    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
   }
 
   function baseName(filename) {
@@ -158,21 +172,20 @@
       <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/60" id="t1-row-${i}">
         <div class="flex items-center gap-3 min-w-0">
           <div class="w-9 h-9 rounded-lg bg-indigo-100 dark:bg-indigo-950/80 text-indigo-600 dark:text-indigo-400 flex items-center justify-center flex-shrink-0">
-            <i data-lucide="image" class="w-4 h-4"></i>
+            ${ICON_IMAGE}
           </div>
           <div class="min-w-0">
-            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${f.name}</p>
-            <p class="text-xs text-slate-500">${fmt(f.size)} · ${f.type.split('/')[1].toUpperCase()}</p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${escapeHtml(f.name)}</p>
+            <p class="text-xs text-slate-500">${fmt(f.size)} · ${(f.type.split('/')[1] || 'IMG').toUpperCase()}</p>
           </div>
         </div>
         <div class="flex items-center gap-2 flex-shrink-0">
           <span id="t1-row-status-${i}" class="text-xs text-slate-400 font-mono"></span>
-          <button type="button" onclick="window._t1Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors">
-            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          <button type="button" onclick="window._t1Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors" aria-label="Remove ${escapeHtml(f.name)}">
+            ${ICON_X}
           </button>
         </div>
       </div>`).join('');
-    if (window.lucide) window.lucide.createIcons();
   }
 
   window._t1Remove = function (i) { state.tab1Files.splice(i, 1); renderT1List(); };
@@ -211,11 +224,11 @@
     for (let i = 0; i < state.tab1Files.length; i++) {
       const r = await convertT1Single(state.tab1Files[i], i);
       if (r) results.push(r);
+      if (i + 1 < state.tab1Files.length) await yieldToMain();
     }
     if (btn) {
       btn.disabled = false;
-      btn.innerHTML = '<i data-lucide="refresh-cw" class="w-4 h-4"></i><span>Convert &amp; Download</span>';
-      if (window.lucide) window.lucide.createIcons();
+      btn.innerHTML = ICON_REFRESH + '<span>Convert &amp; Download</span>';
     }
     if (results.length === 1) {
       downloadBlob(results[0].blob, results[0].name);
@@ -254,19 +267,19 @@
         ctx.drawImage(img, 0, 0);
         const blob = await canvasToBlob(canvas, mime, quality);
         const arrBuf = await blob.arrayBuffer();
-        folder.file(baseName(file.name) + '.' + ext, arrBuf);
+        folder.file(baseName(file.name) + '.' + ext, arrBuf, { compression: 'STORE' });
         if (statusEl) statusEl.textContent = `✓ ${fmt(blob.size)}`;
       } catch (e) {
         if (statusEl) statusEl.textContent = '✗';
         console.error(e);
       }
+      if (i + 1 < state.tab1Files.length) await yieldToMain();
     }
-    const zipBlob = await zip.generateAsync({ type: 'blob' });
+    const zipBlob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
     downloadBlob(zipBlob, 'converted-images.zip');
     if (btn) {
       btn.disabled = false;
-      btn.innerHTML = '<i data-lucide="archive" class="w-4 h-4"></i><span>Download ZIP</span>';
-      if (window.lucide) window.lucide.createIcons();
+      btn.innerHTML = ICON_ARCHIVE + '<span>Download ZIP</span>';
     }
     if (window.showToast) window.showToast(`ZIP with ${state.tab1Files.length} files downloaded!`, 'success');
   }
@@ -328,21 +341,20 @@
       <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/60">
         <div class="flex items-center gap-3 min-w-0">
           <div class="w-9 h-9 rounded-lg bg-violet-100 dark:bg-violet-950/80 text-violet-600 dark:text-violet-400 flex items-center justify-center flex-shrink-0">
-            <i data-lucide="image" class="w-4 h-4"></i>
+            ${ICON_IMAGE}
           </div>
           <div class="min-w-0">
-            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${f.name}</p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${escapeHtml(f.name)}</p>
             <p class="text-xs text-slate-500">${fmt(f.size)} · Will embed as SVG &lt;image&gt;</p>
           </div>
         </div>
         <div class="flex items-center gap-2">
           <span id="t2-status-${i}" class="text-xs font-mono text-slate-400"></span>
-          <button type="button" onclick="window._t2Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors">
-            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          <button type="button" onclick="window._t2Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors" aria-label="Remove ${escapeHtml(f.name)}">
+            ${ICON_X}
           </button>
         </div>
       </div>`).join('');
-    if (window.lucide) window.lucide.createIcons();
   }
 
   window._t2Remove = function (i) { state.tab2Files.splice(i, 1); renderT2List(); };
@@ -402,9 +414,10 @@
     const folder = zip.folder('raster-to-svg');
     for (let i = 0; i < state.tab2Files.length; i++) {
       const r = await rasterToSvg(state.tab2Files[i], i);
-      if (r) { const ab = await r.blob.arrayBuffer(); folder.file(r.name, ab); }
+      if (r) { const ab = await r.blob.arrayBuffer(); folder.file(r.name, ab, { compression: 'DEFLATE', compressionOptions: { level: 1 } }); }
+      if (i + 1 < state.tab2Files.length) await yieldToMain();
     }
-    const zipBlob = await zip.generateAsync({ type: 'blob' });
+    const zipBlob = await zip.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 1 } });
     downloadBlob(zipBlob, 'raster-to-svg.zip');
     if (window.showToast) window.showToast('ZIP downloaded!', 'success');
   }
@@ -488,21 +501,20 @@
       <div class="flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/60">
         <div class="flex items-center gap-3 min-w-0">
           <div class="w-9 h-9 rounded-lg bg-emerald-100 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 flex items-center justify-center flex-shrink-0">
-            <i data-lucide="file-code-2" class="w-4 h-4"></i>
+            ${ICON_FILE_CODE}
           </div>
           <div class="min-w-0">
-            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${f.name}</p>
+            <p class="text-sm font-semibold text-slate-900 dark:text-slate-100 truncate max-w-[200px]">${escapeHtml(f.name)}</p>
             <p class="text-xs text-slate-500">${fmt(f.size)} \u00b7 SVG Vector</p>
           </div>
         </div>
         <div class="flex items-center gap-2">
           <span id="t3-status-${i}" class="text-xs font-mono text-slate-400"></span>
-          <button type="button" onclick="window._t3Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors">
-            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          <button type="button" onclick="window._t3Remove(${i})" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors" aria-label="Remove ${escapeHtml(f.name)}">
+            ${ICON_X}
           </button>
         </div>
       </div>`).join('');
-    if (window.lucide) window.lucide.createIcons();
   }
 
   window._t3Remove = function (i) { state.tab3Files.splice(i, 1); renderT3List(); };
@@ -559,11 +571,11 @@
     for (let i = 0; i < state.tab3Files.length; i++) {
       const r = await svgToRaster(state.tab3Files[i], i);
       if (r) results.push(r);
+      if (i + 1 < state.tab3Files.length) await yieldToMain();
     }
     if (btn) {
       btn.disabled = false;
-      btn.innerHTML = '<i data-lucide="refresh-cw" class="w-4 h-4"></i><span>Convert &amp; Download</span>';
-      if (window.lucide) window.lucide.createIcons();
+      btn.innerHTML = ICON_REFRESH + '<span>Convert &amp; Download</span>';
     }
     if (results.length === 1) {
       downloadBlob(results[0].blob, results[0].name);
@@ -583,14 +595,14 @@
     const folder = zip.folder('svg-to-raster');
     for (let i = 0; i < state.tab3Files.length; i++) {
       const r = await svgToRaster(state.tab3Files[i], i);
-      if (r) { const ab = await r.blob.arrayBuffer(); folder.file(r.name, ab); }
+      if (r) { const ab = await r.blob.arrayBuffer(); folder.file(r.name, ab, { compression: 'STORE' }); }
+      if (i + 1 < state.tab3Files.length) await yieldToMain();
     }
-    const zipBlob = await zip.generateAsync({ type: 'blob' });
+    const zipBlob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
     downloadBlob(zipBlob, 'svg-to-raster.zip');
     if (btn) {
       btn.disabled = false;
-      btn.innerHTML = '<i data-lucide="archive" class="w-4 h-4"></i><span>Download ZIP</span>';
-      if (window.lucide) window.lucide.createIcons();
+      btn.innerHTML = ICON_ARCHIVE + '<span>Download ZIP</span>';
     }
     if (window.showToast) window.showToast('ZIP downloaded!', 'success');
   }

@@ -99,6 +99,10 @@ if (!fs.existsSync(outDir)) {
   fs.mkdirSync(outDir, { recursive: true });
 }
 
+const SVG_BOOKMARK_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>';
+const SVG_ARROW_CARD_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+const SVG_ARROW_PLAIN_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
+
 function escapeHTML(str) {
   if (!str) return '';
   return String(str)
@@ -201,11 +205,11 @@ categories.forEach(catId => {
             <span class="text-[11px] font-mono text-zinc-500">${meta.name}</span>
             <div class="flex items-center gap-1.5">
               <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-                <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+                ${SVG_BOOKMARK_14}
               </button>
               <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
                 <span>Open</span>
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+                ${SVG_ARROW_CARD_14}
               </span>
             </div>
           </div>
@@ -373,7 +377,7 @@ categories.forEach(catId => {
           </div>
           <a href="../index.html" class="text-xs font-medium text-zinc-400 hover:text-indigo-300 flex items-center gap-1 transition-colors">
             <span>All Tools</span>
-            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            ${SVG_ARROW_PLAIN_14}
           </a>
         </div>
         <div class="flex flex-wrap gap-2">
@@ -399,7 +403,16 @@ categories.forEach(catId => {
       const resetBtn = document.getElementById('category-reset-btn');
       const noResults = document.getElementById('category-no-results');
       const cards = Array.from(document.querySelectorAll('#category-tools-grid .tool-card'));
-      const totalCount = cards.length;
+      const cardIndex = cards.map(el => ({
+        el,
+        hidden: el.classList.contains('hidden'),
+        searchText: (
+          (el.getAttribute('data-keywords') || '') + ' ' +
+          (el.querySelector('h2')?.textContent || '') + ' ' +
+          (el.querySelector('p')?.textContent || '')
+        ).toLowerCase()
+      }));
+      const totalCount = cardIndex.length;
 
       function filterCategoryTools(q) {
         const query = q.trim().toLowerCase();
@@ -409,23 +422,19 @@ categories.forEach(catId => {
           clearBtn.classList.toggle('hidden', query.length === 0);
         }
 
-        cards.forEach(card => {
-          const kw = card.getAttribute('data-keywords') || '';
-          const name = (card.querySelector('h2')?.textContent || '').toLowerCase();
-          const desc = (card.querySelector('p')?.textContent || '').toLowerCase();
-          const isMatch = !query || kw.includes(query) || name.includes(query) || desc.includes(query);
-
-          if (isMatch) {
-            card.classList.remove('hidden');
-            matched++;
-          } else {
-            card.classList.add('hidden');
+        for (let i = 0; i < cardIndex.length; i++) {
+          const item = cardIndex[i];
+          const isMatch = !query || item.searchText.includes(query);
+          if (isMatch) matched++;
+          if (item.hidden === isMatch) {
+            item.hidden = !isMatch;
+            item.el.classList.toggle('hidden', item.hidden);
           }
-        });
+        }
 
         if (matchCount) {
-          matchCount.textContent = query 
-            ? 'Showing ' + matched + ' of ' + totalCount + ' tools' 
+          matchCount.textContent = query
+            ? 'Showing ' + matched + ' of ' + totalCount + ' tools'
             : 'Showing all ' + totalCount + ' tools';
         }
 
@@ -435,9 +444,18 @@ categories.forEach(catId => {
       }
 
       if (searchInput) {
-        searchInput.addEventListener('input', (e) => filterCategoryTools(e.target.value));
+        let filterTimer = null;
+        searchInput.addEventListener('input', (e) => {
+          const val = e.target.value;
+          if (clearBtn) {
+            clearBtn.classList.toggle('hidden', val.trim().length === 0);
+          }
+          clearTimeout(filterTimer);
+          filterTimer = setTimeout(() => filterCategoryTools(val), 120);
+        });
         searchInput.addEventListener('keydown', (e) => {
           if (e.key === 'Escape') {
+            clearTimeout(filterTimer);
             searchInput.value = '';
             filterCategoryTools('');
             searchInput.blur();
@@ -477,10 +495,6 @@ categories.forEach(catId => {
           }
         }
       });
-
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
     });
   </script>
 </body>

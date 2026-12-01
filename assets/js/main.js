@@ -49,12 +49,19 @@ window.showToast = function (message, type = 'success') {
       : 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/90 dark:text-emerald-200 dark:border-emerald-800'
   }`;
 
-  const iconName = type === 'error' ? 'alert-circle' : type === 'info' ? 'info' : 'check-circle-2';
+  const TOAST_ICONS = {
+    error: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 flex-shrink-0"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>',
+    info: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 flex-shrink-0"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>',
+    success: '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5 flex-shrink-0"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>'
+  };
+  const TOAST_CLOSE_ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+
+  const iconSvg = type === 'error' ? TOAST_ICONS.error : type === 'info' ? TOAST_ICONS.info : TOAST_ICONS.success;
   toast.innerHTML = `
-    <i data-lucide="${iconName}" class="w-5 h-5 flex-shrink-0"></i>
+    ${iconSvg}
     <span class="flex-1">${message}</span>
     <button type="button" class="text-current opacity-60 hover:opacity-100 transition-opacity ml-2" onclick="this.parentElement.remove()">
-      <i data-lucide="x" class="w-4 h-4"></i>
+      ${TOAST_CLOSE_ICON}
     </button>
   `;
 
@@ -62,10 +69,6 @@ window.showToast = function (message, type = 'success') {
   requestAnimationFrame(() => {
     toast.classList.remove('translate-y-2');
   });
-
-  if (window.lucide) {
-    window.lucide.createIcons();
-  }
 
   setTimeout(() => {
     toast.style.opacity = '0';
@@ -225,6 +228,9 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
 
     const saved = isToolSaved(current.slug);
     btns.forEach(btn => {
+      const stateKey = saved ? '1' : '0';
+      if (btn.dataset.savedState === stateKey) return;
+      btn.dataset.savedState = stateKey;
       const labelSpan = btn.querySelector('.btn-label') || btn;
       const icon = btn.querySelector('i, svg');
 
@@ -232,54 +238,42 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
         btn.classList.add('bg-amber-500/10', 'border-amber-500/40', 'text-amber-500');
         btn.classList.remove('bg-white/80', 'dark:bg-slate-900/80', 'text-slate-700', 'dark:text-slate-300');
         if (labelSpan && labelSpan !== btn) labelSpan.textContent = 'Saved in Bookmarks';
-        if (icon) {
-          icon.setAttribute('data-lucide', 'bookmark-check');
-          icon.classList.add('fill-amber-500');
-        }
+        if (icon) icon.classList.add('fill-amber-500');
       } else {
         btn.classList.remove('bg-amber-500/10', 'border-amber-500/40', 'text-amber-500');
         btn.classList.add('bg-white/80', 'dark:bg-slate-900/80', 'text-slate-700', 'dark:text-slate-300');
         if (labelSpan && labelSpan !== btn) labelSpan.textContent = 'Save Tool';
-        if (icon) {
-          icon.setAttribute('data-lucide', 'bookmark');
-          icon.classList.remove('fill-amber-500');
-        }
+        if (icon) icon.classList.remove('fill-amber-500');
       }
     });
-    if (window.lucide) window.lucide.createIcons();
   }
-
-  // Full page view toggle completely removed per user direction
 
   function updateCardButtons() {
     const cardBtns = document.querySelectorAll('.save-tool-card-btn');
     if (!cardBtns || cardBtns.length === 0) return;
+    const savedSet = new Set(getStoredTools().map(t => t.slug));
 
     cardBtns.forEach(btn => {
       const slug = btn.getAttribute('data-slug');
       if (!slug) return;
-      const saved = isToolSaved(slug);
+      const saved = savedSet.has(slug);
+      const desiredState = saved ? '1' : '0';
+      if (btn.dataset.savedState === desiredState) return;
+      btn.dataset.savedState = desiredState;
       const icon = btn.querySelector('i, svg');
       if (saved) {
         btn.classList.add('text-amber-500', 'bg-amber-500/10');
         btn.classList.remove('text-slate-400');
         btn.setAttribute('title', 'Saved in Bookmarks (Click to remove)');
-        if (icon) {
-          icon.setAttribute('data-lucide', 'bookmark-check');
-          icon.classList.add('fill-amber-500');
-        }
+        if (icon) icon.classList.add('fill-amber-500');
       } else {
         btn.classList.remove('text-amber-500', 'bg-amber-500/10');
         btn.classList.add('text-slate-400');
         const name = btn.getAttribute('data-name') || 'tool';
         btn.setAttribute('title', `Save ${name}`);
-        if (icon) {
-          icon.setAttribute('data-lucide', 'bookmark');
-          icon.classList.remove('fill-amber-500');
-        }
+        if (icon) icon.classList.remove('fill-amber-500');
       }
     });
-    if (window.lucide) window.lucide.createIcons();
   }
 
   function isToolSaved(slug) {
@@ -331,7 +325,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       listEl.innerHTML = `
         <div class="py-12 px-4 text-center">
           <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="bookmark" class="w-6 h-6"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
           </div>
           <h4 class="text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
             ${searchQuery ? 'No matching saved tools' : 'No Saved Tools Yet'}
@@ -341,11 +335,13 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
           </p>
         </div>
       `;
-      if (window.lucide) window.lucide.createIcons();
       return;
     }
 
     const isToolsDir = window.location.pathname.includes('/tools/');
+    const SVG_WRENCH = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+    const SVG_OPEN = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>';
+    const SVG_TRASH = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>';
 
     listEl.innerHTML = tools.map(t => {
       let targetUrl = t.url;
@@ -356,10 +352,10 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       }
 
       return `
-        <div class="group flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-indigo-50/50 dark:hover:bg-indigo-950/40 border border-slate-200/80 dark:border-slate-800 transition-all">
+        <div class="group flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-indigo-50/50 dark:hover:bg-indigo-950/40 border border-slate-200/80 dark:border-slate-800 transition-colors">
           <a href="${targetUrl}" class="flex items-center gap-3 flex-1 min-w-0 pr-2">
             <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-500 flex items-center justify-center flex-shrink-0">
-              <i data-lucide="wrench" class="w-4 h-4"></i>
+              ${SVG_WRENCH}
             </div>
             <div class="min-w-0">
               <div class="text-xs font-bold text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${t.name}</div>
@@ -368,10 +364,10 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
           </a>
           <div class="flex items-center gap-1">
             <a href="${targetUrl}" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" title="Open Tool">
-              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              ${SVG_OPEN}
             </a>
             <button type="button" class="remove-saved-btn p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" data-slug="${t.slug}" title="Remove">
-              <i data-lucide="trash-2" class="w-4 h-4"></i>
+              ${SVG_TRASH}
             </button>
           </div>
         </div>
@@ -384,8 +380,6 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
         removeTool(btn.getAttribute('data-slug'));
       });
     });
-
-    if (window.lucide) window.lucide.createIcons();
   }
 
   function injectSavedToolsDrawer() {
@@ -402,22 +396,22 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
           <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
             <div class="flex items-center gap-2.5">
               <div class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-500 flex items-center justify-center">
-                <i data-lucide="bookmark" class="w-4 h-4"></i>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg>
               </div>
               <div>
                 <h3 class="font-bold text-slate-900 dark:text-white text-base">Saved Tools</h3>
                 <span id="saved-drawer-counter" class="text-xs text-slate-500 dark:text-slate-400">0 tools bookmarked</span>
               </div>
             </div>
-            <button type="button" id="saved-tools-close" class="p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
-              <i data-lucide="x" class="w-5 h-5"></i>
+            <button type="button" id="saved-tools-close" class="p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" aria-label="Close saved tools">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
             </button>
           </div>
 
           <!-- Quick Search -->
           <div class="mt-4">
             <div class="relative">
-              <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+              <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
               <input type="text" id="saved-tools-search" placeholder="Search your saved tools..." class="w-full pl-9 pr-3 py-2 text-xs rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500/40">
             </div>
           </div>
@@ -433,7 +427,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
           </button>
           <a href="${homeUrl}#tools-grid" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm transition-colors flex items-center gap-1.5">
             <span>Browse All 363 Tools</span>
-            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
         </div>
       </div>
@@ -455,8 +449,6 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       });
     }
     if (clearBtn) clearBtn.addEventListener('click', clearAllTools);
-
-    if (window.lucide) window.lucide.createIcons();
   }
 
   function openSavedDrawer() {
@@ -504,19 +496,19 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     }
   };
 
-  // Wire up listeners
+  // Wire up listeners (drawer markup is lazy-injected on first open to minimize initial DOM size)
   document.addEventListener('DOMContentLoaded', () => {
-    injectSavedToolsDrawer();
     updateAllBadges();
     updateToolPageButtons();
     updateCardButtons();
 
-    // Any trigger with .saved-tools-trigger or #saved-tools-trigger-btn
-    document.querySelectorAll('.saved-tools-trigger, #saved-tools-trigger-btn, #saved-tools-mobile-trigger').forEach(btn => {
-      btn.addEventListener('click', (e) => {
+    // Delegated trigger for .saved-tools-trigger, #saved-tools-trigger-btn, #saved-tools-mobile-trigger
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('.saved-tools-trigger, #saved-tools-trigger-btn, #saved-tools-mobile-trigger');
+      if (trigger) {
         e.preventDefault();
         openSavedDrawer();
-      });
+      }
     });
 
     // Save button on current tool page (using delegation for maximum reliability)
@@ -675,14 +667,31 @@ document.addEventListener('DOMContentLoaded', () => {
   if (mobileMenuClose) mobileMenuClose.addEventListener('click', closeMobileMenu);
   if (mobileMenuBackdrop) mobileMenuBackdrop.addEventListener('click', closeMobileMenu);
 
+  const runLucideIfNeeded = () => {
+    if (window.lucide && document.querySelector('i[data-lucide]')) {
+      window.lucide.createIcons();
+    }
+  };
+
   if (window.lucide) {
-    window.lucide.createIcons();
+    runLucideIfNeeded();
   } else {
-    const fb = document.createElement('script');
-    fb.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
-    fb.defer = true;
-    fb.onload = () => { if (window.lucide) window.lucide.createIcons(); };
-    document.head.appendChild(fb);
+    const existingLucideScript = document.querySelector('script[src*="lucide"]');
+    const appendFallback = () => {
+      if (window.lucide || document.querySelector('script[data-lucide-fallback]')) return;
+      const fb = document.createElement('script');
+      fb.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
+      fb.defer = true;
+      fb.setAttribute('data-lucide-fallback', '1');
+      fb.onload = runLucideIfNeeded;
+      document.head.appendChild(fb);
+    };
+    if (existingLucideScript) {
+      existingLucideScript.addEventListener('load', runLucideIfNeeded, { once: true });
+      existingLucideScript.addEventListener('error', appendFallback, { once: true });
+    } else {
+      appendFallback();
+    }
   }
 });
 
@@ -723,9 +732,6 @@ document.addEventListener('DOMContentLoaded', () => {
       window.filterByCategory = function(category) {
         origFilter(category);
         syncActiveSuitePill(category);
-        if (window.SavedTools && typeof window.SavedTools.updateButtons === 'function') {
-          setTimeout(() => window.SavedTools.updateButtons(), 50);
-        }
       };
     }
 

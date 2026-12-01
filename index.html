@@ -46,8 +46,8 @@
   <!-- Tailwind CSS Precompiled -->
   <link rel="stylesheet" href="assets/css/tailwind.min.css?v=1.0">
 
-  <!-- Lucide Icons CDN with jsDelivr Fallback -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Lucide Icons CDN with jsDelivr Fallback (deferred to keep initial LCP unblocked) -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
   <script>
     if (typeof lucide === 'undefined') {
       document.write('<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"><\/script>');
@@ -250,7 +250,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">pdf</span>
               </div>
@@ -265,11 +265,11 @@
               <span class="text-[11px] font-mono text-zinc-500">pdf</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="jpg-to-pdf" data-name="JPG to PDF" data-url="tools/jpg-to-pdf.html" title="Save JPG to PDF">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -279,7 +279,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">pdf</span>
               </div>
@@ -294,11 +294,11 @@
               <span class="text-[11px] font-mono text-zinc-500">pdf</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="pdf-to-jpg" data-name="PDF to JPG" data-url="tools/pdf-to-jpg.html" title="Save PDF to JPG">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -308,7 +308,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">pdf</span>
               </div>
@@ -323,11 +323,11 @@
               <span class="text-[11px] font-mono text-zinc-500">pdf</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="png-to-pdf" data-name="PNG to PDF" data-url="tools/png-to-pdf.html" title="Save PNG to PDF">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -337,7 +337,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">converters</span>
               </div>
@@ -352,11 +352,11 @@
               <span class="text-[11px] font-mono text-zinc-500">converters</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="live-currency-converter" data-name="Live / Configurable Currency Converter" data-url="tools/live-currency-converter.html" title="Save Live / Configurable Currency Converter">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -366,7 +366,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
               </div>
@@ -381,11 +381,11 @@
               <span class="text-[11px] font-mono text-zinc-500">creator</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="qr-code-generator" data-name="Custom QR Code Generator - Vector SVG &amp; High-Res PNG" data-url="tools/qr-code-generator.html" title="Save Custom QR Code Generator - Vector SVG &amp; High-Res PNG">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -395,7 +395,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">developer</span>
               </div>
@@ -410,11 +410,11 @@
               <span class="text-[11px] font-mono text-zinc-500">developer</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="json-formatter-validator" data-name="JSON Formatter, Validator &amp; Tree Viewer" data-url="tools/json-formatter-validator.html" title="Save JSON Formatter, Validator &amp; Tree Viewer">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -424,7 +424,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">text</span>
               </div>
@@ -439,11 +439,11 @@
               <span class="text-[11px] font-mono text-zinc-500">text</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="password-strength-analyzer" data-name="Password Strength Analyzer &amp; Generator" data-url="tools/password-strength-analyzer.html" title="Save Password Strength Analyzer &amp; Generator">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -453,7 +453,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">developer</span>
               </div>
@@ -468,11 +468,11 @@
               <span class="text-[11px] font-mono text-zinc-500">developer</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-text-encoder-decoder" data-name="Base64 Text Encoder &amp; Decoder" data-url="tools/base64-text-encoder-decoder.html" title="Save Base64 Text Encoder &amp; Decoder">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -482,7 +482,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
               </div>
@@ -497,11 +497,11 @@
               <span class="text-[11px] font-mono text-zinc-500">creator</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="aspect-ratio-calculator" data-name="Aspect Ratio &amp; 4MP Upscale Resolution Calculator" data-url="tools/aspect-ratio-calculator.html" title="Save Aspect Ratio &amp; 4MP Upscale Resolution Calculator">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -511,7 +511,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">global</span>
               </div>
@@ -526,11 +526,11 @@
               <span class="text-[11px] font-mono text-zinc-500">global</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="vat-reverse-charge-calculator" data-name="VAT Reverse Charge &amp; Cross-Border Rate Helper" data-url="tools/vat-reverse-charge-calculator.html" title="Save VAT Reverse Charge &amp; Cross-Border Rate Helper">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -540,7 +540,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">text</span>
               </div>
@@ -555,11 +555,11 @@
               <span class="text-[11px] font-mono text-zinc-500">text</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="word-character-counter" data-name="Word, Character &amp; Sentence Counter" data-url="tools/word-character-counter.html" title="Save Word, Character &amp; Sentence Counter">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -569,7 +569,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">utility</span>
               </div>
@@ -584,11 +584,11 @@
               <span class="text-[11px] font-mono text-zinc-500">utility</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="age-calculator" data-name="Age Calculator &amp; Birthday Countdown" data-url="tools/age-calculator.html" title="Save Age Calculator &amp; Birthday Countdown">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -628,7 +628,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -647,7 +647,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -666,7 +666,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -685,7 +685,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -704,7 +704,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -723,7 +723,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -742,7 +742,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -761,7 +761,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -780,7 +780,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -799,7 +799,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -818,7 +818,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -837,7 +837,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -856,7 +856,7 @@
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </a>
@@ -885,7 +885,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
               </div>
@@ -900,11 +900,11 @@
               <span class="text-[11px] font-mono text-zinc-500">creator</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="kdp-bleed-calculator" data-name="Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint" data-url="tools/kdp-bleed-calculator.html" title="Save Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -914,7 +914,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">converters</span>
               </div>
@@ -929,11 +929,11 @@
               <span class="text-[11px] font-mono text-zinc-500">converters</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="svg-to-png" data-name="SVG to PNG Converter" data-url="tools/svg-to-png.html" title="Save SVG to PNG Converter">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -943,7 +943,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">converters</span>
               </div>
@@ -958,11 +958,11 @@
               <span class="text-[11px] font-mono text-zinc-500">converters</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="unix-timestamp-converter" data-name="Unix Timestamp &amp; Epoch Converter" data-url="tools/unix-timestamp-converter.html" title="Save Unix Timestamp &amp; Epoch Converter">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -972,7 +972,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">productivity</span>
               </div>
@@ -987,11 +987,11 @@
               <span class="text-[11px] font-mono text-zinc-500">productivity</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="css-box-shadow-generator" data-name="CSS Box-Shadow Generator" data-url="tools/css-box-shadow-generator.html" title="Save CSS Box-Shadow Generator">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -1001,7 +1001,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">image</span>
               </div>
@@ -1016,11 +1016,11 @@
               <span class="text-[11px] font-mono text-zinc-500">image</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="image-watermark-exif-cleaner" data-name="Image Watermark &amp; EXIF Metadata Cleaner" data-url="tools/image-watermark-exif-cleaner.html" title="Save Image Watermark &amp; EXIF Metadata Cleaner">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -1030,7 +1030,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">developer</span>
               </div>
@@ -1045,11 +1045,11 @@
               <span class="text-[11px] font-mono text-zinc-500">developer</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="cidr-ipv4-calculator" data-name="CIDR Subnet &amp; IPv4 Range Calculator" data-url="tools/cidr-ipv4-calculator.html" title="Save CIDR Subnet &amp; IPv4 Range Calculator">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -1059,7 +1059,7 @@
             <div>
               <div class="flex items-center justify-between mb-2.5">
                 <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">image</span>
               </div>
@@ -1074,11 +1074,11 @@
               <span class="text-[11px] font-mono text-zinc-500">image</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="bulk-image-resizer" data-name="Bulk Image Resizer &amp; Cropper - Free Batch Tool" data-url="tools/bulk-image-resizer.html" title="Save Bulk Image Resizer &amp; Cropper - Free Batch Tool">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
                 </button>
                 <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </span>
               </div>
             </div>
@@ -1216,7 +1216,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">seo</span>
           </div>
@@ -1231,11 +1231,11 @@
           <span class="text-[11px] font-mono text-zinc-500">seo</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="htaccess-redirect-generator" data-name=".htaccess Redirect Rule Generator" data-url="tools/htaccess-redirect-generator.html" title="Save .htaccess Redirect Rule Generator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1245,7 +1245,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">utility</span>
           </div>
@@ -1260,11 +1260,11 @@
           <span class="text-[11px] font-mono text-zinc-500">utility</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="add-subtract-dates-calculator" data-name="Add or Subtract Days from Date Calculator" data-url="tools/add-subtract-dates-calculator.html" title="Save Add or Subtract Days from Date Calculator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1274,7 +1274,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">utility</span>
           </div>
@@ -1289,11 +1289,11 @@
           <span class="text-[11px] font-mono text-zinc-500">utility</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="add-prefix-suffix-lines" data-name="Add Prefix &amp; Suffix to Lines" data-url="tools/add-prefix-suffix-lines.html" title="Save Add Prefix &amp; Suffix to Lines">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1303,7 +1303,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">utility</span>
           </div>
@@ -1318,11 +1318,11 @@
           <span class="text-[11px] font-mono text-zinc-500">utility</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="age-calculator" data-name="Age Calculator &amp; Birthday Countdown" data-url="tools/age-calculator.html" title="Save Age Calculator &amp; Birthday Countdown">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1332,7 +1332,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
           </div>
@@ -1347,11 +1347,11 @@
           <span class="text-[11px] font-mono text-zinc-500">creator</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="kdp-bleed-calculator" data-name="Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint" data-url="tools/kdp-bleed-calculator.html" title="Save Amazon KDP &amp; Print Bleed Calculator - Spine Width &amp; Cover Blueprint">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1361,7 +1361,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">unit-currency</span>
           </div>
@@ -1376,11 +1376,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="angle-converter" data-name="Angle Converter" data-url="tools/angle-converter.html" title="Save Angle Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1390,7 +1390,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">unit-currency</span>
           </div>
@@ -1405,11 +1405,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="area-converter" data-name="Area Converter" data-url="tools/area-converter.html" title="Save Area Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1419,7 +1419,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
           </div>
@@ -1434,11 +1434,11 @@
           <span class="text-[11px] font-mono text-zinc-500">creator</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="aspect-ratio-calculator" data-name="Aspect Ratio &amp; 4MP Upscale Resolution Calculator" data-url="tools/aspect-ratio-calculator.html" title="Save Aspect Ratio &amp; 4MP Upscale Resolution Calculator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1448,7 +1448,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">productivity</span>
           </div>
@@ -1463,11 +1463,11 @@
           <span class="text-[11px] font-mono text-zinc-500">productivity</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="aspect-ratio-lock-box" data-name="Aspect Ratio Lock Box Previewer" data-url="tools/aspect-ratio-lock-box.html" title="Save Aspect Ratio Lock Box Previewer">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1477,7 +1477,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">finance</span>
           </div>
@@ -1492,11 +1492,11 @@
           <span class="text-[11px] font-mono text-zinc-500">finance</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="auto-loan-calculator" data-name="Auto Loan &amp; Car Payment Calculator" data-url="tools/auto-loan-calculator.html" title="Save Auto Loan &amp; Car Payment Calculator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1506,7 +1506,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
           </div>
@@ -1521,11 +1521,11 @@
           <span class="text-[11px] font-mono text-zinc-500">creator</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avery-5160-label-maker" data-name="Avery 5160 / Return Address Label Batch Tool" data-url="tools/avery-5160-label-maker.html" title="Save Avery 5160 / Return Address Label Batch Tool">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1535,7 +1535,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">more-formats</span>
           </div>
@@ -1550,11 +1550,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-bmp" data-name="AVIF to BMP Converter" data-url="tools/avif-to-bmp.html" title="Save AVIF to BMP Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1564,7 +1564,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">more-formats</span>
           </div>
@@ -1579,11 +1579,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-gif" data-name="AVIF to GIF Converter" data-url="tools/avif-to-gif.html" title="Save AVIF to GIF Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1593,7 +1593,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">high-demand</span>
           </div>
@@ -1608,11 +1608,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-jpg" data-name="AVIF to JPG Converter" data-url="tools/avif-to-jpg.html" title="Save AVIF to JPG Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1622,7 +1622,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">image-pdf</span>
           </div>
@@ -1637,11 +1637,11 @@
           <span class="text-[11px] font-mono text-zinc-500">pdf</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-pdf" data-name="AVIF to PDF" data-url="tools/avif-to-pdf.html" title="Save AVIF to PDF">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1651,7 +1651,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">high-demand</span>
           </div>
@@ -1666,11 +1666,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-png" data-name="AVIF to PNG Converter" data-url="tools/avif-to-png.html" title="Save AVIF to PNG Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1680,7 +1680,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">high-demand</span>
           </div>
@@ -1695,11 +1695,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="avif-to-webp" data-name="AVIF to WebP Converter" data-url="tools/avif-to-webp.html" title="Save AVIF to WebP Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1709,7 +1709,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">creator</span>
           </div>
@@ -1724,11 +1724,11 @@
           <span class="text-[11px] font-mono text-zinc-500">creator</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="barcode-generator" data-name="Barcode Generator (Code128, EAN-13, UPC-A)" data-url="tools/barcode-generator.html" title="Save Barcode Generator (Code128, EAN-13, UPC-A)">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1738,7 +1738,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">developer</span>
           </div>
@@ -1753,11 +1753,11 @@
           <span class="text-[11px] font-mono text-zinc-500">developer</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-file-data-url-generator" data-name="Base64 File &amp; Font Data URL Generator" data-url="tools/base64-file-data-url-generator.html" title="Save Base64 File &amp; Font Data URL Generator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1767,7 +1767,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">image</span>
           </div>
@@ -1782,11 +1782,11 @@
           <span class="text-[11px] font-mono text-zinc-500">image</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-to-image" data-name="Base64 String to Image Decoder" data-url="tools/base64-to-image.html" title="Save Base64 String to Image Decoder">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1796,7 +1796,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">developer</span>
           </div>
@@ -1811,11 +1811,11 @@
           <span class="text-[11px] font-mono text-zinc-500">developer</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="base64-text-encoder-decoder" data-name="Base64 Text Encoder &amp; Decoder" data-url="tools/base64-text-encoder-decoder.html" title="Save Base64 Text Encoder &amp; Decoder">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1825,7 +1825,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">utility</span>
           </div>
@@ -1840,11 +1840,11 @@
           <span class="text-[11px] font-mono text-zinc-500">utility</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="binary-octal-hex-translator" data-name="Binary, Octal &amp; Hex Text Translator" data-url="tools/binary-octal-hex-translator.html" title="Save Binary, Octal &amp; Hex Text Translator">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1854,7 +1854,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">useful</span>
           </div>
@@ -1869,11 +1869,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="bmp-to-avif" data-name="BMP to AVIF Converter" data-url="tools/bmp-to-avif.html" title="Save BMP to AVIF Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>
@@ -1883,7 +1883,7 @@
         <div>
           <div class="flex items-center justify-between mb-2.5">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">more-formats</span>
           </div>
@@ -1898,11 +1898,11 @@
           <span class="text-[11px] font-mono text-zinc-500">converters</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="bmp-to-gif" data-name="BMP to GIF Converter" data-url="tools/bmp-to-gif.html" title="Save BMP to GIF Converter">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
             </button>
             <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </div>
         </div>

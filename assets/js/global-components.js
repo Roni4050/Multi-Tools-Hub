@@ -1009,26 +1009,32 @@
   function bootstrap() {
     inject();
 
-    // Re-init lucide icons after injection with fallback
+    const runLucideIfNeeded = () => {
+      if (typeof lucide !== 'undefined' && document.querySelector('i[data-lucide]')) {
+        lucide.createIcons();
+      }
+    };
+
+    // Init lucide icons after header/footer injection without duplicating an in-flight <script> load
     if (typeof lucide !== 'undefined') {
-      lucide.createIcons();
+      runLucideIfNeeded();
     } else {
-      let attempts = 0;
-      const checkLucide = setInterval(() => {
-        attempts++;
-        if (typeof lucide !== 'undefined') {
-          lucide.createIcons();
-          clearInterval(checkLucide);
-        } else if (attempts === 10) {
-          // Dynamic fallback to jsDelivr if unpkg timed out or blocked
-          const fbScript = document.createElement('script');
-          fbScript.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
-          fbScript.onload = () => { if (typeof lucide !== 'undefined') lucide.createIcons(); };
-          document.head.appendChild(fbScript);
-        } else if (attempts > 50) {
-          clearInterval(checkLucide);
-        }
-      }, 100);
+      const existingScript = document.querySelector('script[src*="lucide"]');
+      const appendFallback = () => {
+        if (typeof lucide !== 'undefined' || document.querySelector('script[data-lucide-fallback]')) return;
+        const fbScript = document.createElement('script');
+        fbScript.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
+        fbScript.defer = true;
+        fbScript.setAttribute('data-lucide-fallback', '1');
+        fbScript.onload = runLucideIfNeeded;
+        document.head.appendChild(fbScript);
+      };
+      if (existingScript) {
+        existingScript.addEventListener('load', runLucideIfNeeded, { once: true });
+        existingScript.addEventListener('error', appendFallback, { once: true });
+      } else {
+        appendFallback();
+      }
     }
 
     initMegaMenus();
