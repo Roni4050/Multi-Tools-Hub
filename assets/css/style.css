@@ -355,6 +355,27 @@ i[data-lucide] {
   object-fit: contain;
 }
 
+/* Stable image converter result previews & anti-CLS rules */
+#results-section {
+  overflow-anchor: none;
+}
+
+#converted-files-list {
+  scrollbar-gutter: stable;
+  overflow-anchor: none;
+}
+
+.converted-result-row {
+  min-height: 60px;
+}
+
+.converted-thumb-img {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
 /* Mobile Phone & Web Universal Compatibility */
 html,
 body {
