@@ -356,6 +356,8 @@
   }
 
   function buildHeader() {
+    let announceHidden = false;
+    try { announceHidden = sessionStorage.getItem('gh-announce-dismissed') === '1'; } catch (e) {}
     return `
 <!-- ═══════════════════════════════════════════════════════
      GLOBAL HEADER v2.0 — MultiTools Hub
@@ -363,7 +365,7 @@
 <header id="site-header" class="gh-header sticky top-0 z-[150]" role="banner">
 
   <!-- Top announcement bar (can be hidden via JS) -->
-  <div id="gh-announce" class="gh-announce-bar hidden">
+  <div id="gh-announce" class="gh-announce-bar ${announceHidden ? 'hidden' : ''}">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-center gap-2 text-xs text-zinc-400">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0"></span>
       <span>363 in-browser tools — zero uploads, zero tracking</span>
@@ -922,8 +924,12 @@
     const closeBtn = document.getElementById('gh-announce-close');
     if (!bar) return;
 
-    // Show only if not dismissed (session-scoped)
-    if (!sessionStorage.getItem('gh-announce-dismissed')) {
+    // Sync dismissed state on <html>
+    if (sessionStorage.getItem('gh-announce-dismissed') === '1') {
+      document.documentElement.classList.add('gh-announce-dismissed');
+      bar.classList.add('hidden');
+    } else {
+      document.documentElement.classList.remove('gh-announce-dismissed');
       bar.classList.remove('hidden');
     }
 
@@ -937,7 +943,8 @@
           bar.style.overflow = 'hidden';
         });
         setTimeout(() => bar.classList.add('hidden'), 300);
-        sessionStorage.setItem('gh-announce-dismissed', '1');
+        document.documentElement.classList.add('gh-announce-dismissed');
+        try { sessionStorage.setItem('gh-announce-dismissed', '1'); } catch (e) {}
       });
     }
   }

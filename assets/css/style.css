@@ -321,6 +321,40 @@ header .group-hover\:block > div {
   scrollbar-width: none !important;
 }
 
+/* Reserve exact header height before global-components.js hydrates (#global-header -> #site-header) */
+#global-header {
+  display: block;
+  min-height: 90px;
+  background: rgba(15, 16, 18, 0.94);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-sizing: border-box;
+}
+
+html.gh-announce-dismissed #global-header {
+  min-height: 57px;
+}
+
+/* Reserve inline-block box for Lucide placeholders before SVG hydration */
+i[data-lucide] {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Fixed square preview box for QR Code Generator (prevents 72px -> 280px CLS) */
+#qr-code-display {
+  width: 240px;
+  height: 240px;
+}
+
+#qr-code-display img,
+#qr-code-display canvas {
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 /* Mobile Phone & Web Universal Compatibility */
 html,
 body {

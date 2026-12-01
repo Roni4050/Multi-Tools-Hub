@@ -215,6 +215,7 @@ const homepageHtml = `<!DOCTYPE html>
     gtag('config', 'G-XWW83V3RKS');
   </script>
   <meta charset="UTF-8">
+  <script>try{if(sessionStorage.getItem('gh-announce-dismissed')==='1')document.documentElement.classList.add('gh-announce-dismissed');}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>363 Free Online Tools for Everyday Tasks</title>
   <meta name="description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
@@ -430,8 +431,11 @@ const homepageHtml = `<!DOCTYPE html>
           </button>
         </div>
         <div id="recent-tools-list" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2">
-          <!-- Dynamically populated from localStorage -->
+          <!-- Dynamically populated synchronously before Popular Tools paint to prevent CLS -->
         </div>
+        <script>
+          (function(){try{var r=JSON.parse(localStorage.getItem('mth_recent_tools_v1')||'[]');if(!r||!r.length)return;var s=document.getElementById('recently-used-section'),l=document.getElementById('recent-tools-list');if(!s||!l)return;var e=function(v){return String(v||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};s.classList.remove('hidden');l.innerHTML=r.slice(0,6).map(function(i){var n=e(i.name||i.slug),g=e(i.slug);return '<a href="/tools/'+g+'" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline"><div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-zinc-200 transition-colors"><i data-lucide="wrench" class="w-3 h-3" stroke-width="1.5"></i></div><div class="min-w-0 flex-1"><div class="text-xs font-medium text-zinc-200 group-hover:text-white transition-colors truncate">'+n+'</div><div class="text-[10px] text-zinc-500 truncate font-mono">'+g+'</div></div></a>';}).join('');}catch(err){}})();
+        </script>
       </div>
     </section>
 
