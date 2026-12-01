@@ -145,7 +145,7 @@ function renderArticleHtml(article) {
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
   <link rel="stylesheet" href="/assets/css/tailwind.min.css?v=1.0">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="/assets/js/vendor/lucide.min.js" defer></script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script type="application/ld+json">
@@ -1010,7 +1010,7 @@ function renderBlogIndexHtml(articles) {
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
   <link rel="stylesheet" href="/assets/css/tailwind.min.css?v=1.0">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="/assets/js/vendor/lucide.min.js" defer></script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script type="application/ld+json">

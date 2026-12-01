@@ -1023,7 +1023,7 @@
       const appendFallback = () => {
         if (typeof lucide !== 'undefined' || document.querySelector('script[data-lucide-fallback]')) return;
         const fbScript = document.createElement('script');
-        fbScript.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
+        fbScript.src = ROOT + 'assets/js/vendor/lucide.min.js';
         fbScript.defer = true;
         fbScript.setAttribute('data-lucide-fallback', '1');
         fbScript.onload = runLucideIfNeeded;

@@ -273,13 +273,8 @@ categories.forEach(catId => {
   <!-- Tailwind CSS Precompiled -->
   <link rel="stylesheet" href="../assets/css/tailwind.min.css?v=1.0">
 
-  <!-- Lucide Icons CDN with jsDelivr Fallback -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script>
-    if (typeof lucide === 'undefined') {
-      document.write('<script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"><\\/script>');
-    }
-  </script>
+  <!-- Lucide Icons (Self-Hosted) -->
+  <script src="../assets/js/vendor/lucide.min.js" defer></script>
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../assets/css/style.css?v=3.7">

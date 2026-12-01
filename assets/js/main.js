@@ -677,10 +677,12 @@ document.addEventListener('DOMContentLoaded', () => {
     runLucideIfNeeded();
   } else {
     const existingLucideScript = document.querySelector('script[src*="lucide"]');
+    const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/categories/');
+    const localLucideSrc = (window.location.protocol === 'file:' ? (isNested ? '../' : './') : '/') + 'assets/js/vendor/lucide.min.js';
     const appendFallback = () => {
       if (window.lucide || document.querySelector('script[data-lucide-fallback]')) return;
       const fb = document.createElement('script');
-      fb.src = 'https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js';
+      fb.src = localLucideSrc;
       fb.defer = true;
       fb.setAttribute('data-lucide-fallback', '1');
       fb.onload = runLucideIfNeeded;

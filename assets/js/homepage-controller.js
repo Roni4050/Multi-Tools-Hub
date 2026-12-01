@@ -1015,7 +1015,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (loadMoreContainer) {
           loadMoreContainer.classList.toggle('hidden', renderedCount >= indexedTools.length);
         }
-        if (window.SavedTools) window.SavedTools.updateCardButtons();
+        if (window.SavedTools && typeof window.SavedTools.updateButtons === 'function') {
+          window.SavedTools.updateButtons();
+        }
       } else {
         computeFilteredTools();
         renderDirectory(true);
