@@ -1,24 +1,23 @@
 /* ==========================================================================
-   GLOBAL HEADER & FOOTER — Premium Component Styles
-   MultiTools Hub v2.0
-   Design: Calm dark-mode SaaS workbench with restrained micro-motion
+   GLOBAL HEADER & FOOTER — Component Styles
+   MultiTools Hub
+   Design: Graphite dark workbench with quiet chrome and hairline depth
    ========================================================================== */
 
 /* ─────────────────────────────────────────────
    HEADER — Structural
 ───────────────────────────────────────────── */
 .gh-header {
-  background: rgba(12, 13, 15, 0.96);
+  background: rgba(15, 16, 18, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.2s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: transform;
 }
 
 .gh-header--scrolled {
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
 }
 
 .gh-header--hidden {
@@ -32,7 +31,7 @@
 
 /* Announcement bar */
 .gh-announce-bar {
-  background: rgba(255, 255, 255, 0.03);
+  background: #141518;
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   overflow: hidden;
 }
@@ -42,9 +41,8 @@
 ───────────────────────────────────────────── */
 .gh-logo-icon {
   background: #4f46e5;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
-  transition: opacity 0.15s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: opacity 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gh-logo:hover .gh-logo-icon {
@@ -52,49 +50,73 @@
 }
 
 .gh-tool-badge {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  color: #a1a1aa;
-  letter-spacing: 0.01em;
+  color: #85858b;
+  font-variant-numeric: tabular-nums;
 }
 
 /* ─────────────────────────────────────────────
    HEADER — Nav Links
 ───────────────────────────────────────────── */
-.gh-nav-link {
-  color: #a1a1aa;
+.gh-nav-link,
+.gmm-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 2rem; /* 32px */
+  padding: 0 0.625rem;
+  border-radius: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #a1a1a6;
   position: relative;
   white-space: nowrap;
+  transition: color 0.15s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.gh-nav-link:hover {
-  color: #f4f4f5;
+.gh-nav-link:hover,
+.gmm-btn:hover {
+  color: #ededed;
   background: rgba(255, 255, 255, 0.05);
 }
 
 .gh-nav-link--active {
-  color: #ffffff !important;
-  background: rgba(99, 102, 241, 0.15) !important;
+  color: #ededed !important;
+  background: #232325 !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
 }
 
 /* ─────────────────────────────────────────────
    HEADER — Right-side Control Buttons
 ───────────────────────────────────────────── */
 .gh-ctrl-btn {
-  padding: 0.35rem 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  height: 2rem; /* 32px */
+  padding: 0 0.75rem;
   font-size: 0.75rem;
+  font-weight: 500;
   border-radius: 0.5rem;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(255, 255, 255, 0.04);
-  color: #a1a1aa;
+  background: #19191b;
+  color: #a1a1a6;
   cursor: pointer;
   white-space: nowrap;
+  transition: color 0.15s cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gh-ctrl-btn:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.15);
-  color: #f4f4f5;
+  background: #232325;
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #ededed;
+}
+
+.gh-ctrl-btn:focus-visible,
+.gh-nav-link:focus-visible,
+.gmm-btn:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
 }
 
 /* ─────────────────────────────────────────────
@@ -107,26 +129,38 @@
   height: 2px;
   width: 0%;
   background: #6366f1;
-  transition: width 0.1s linear;
+  transition: width 0.12s linear;
   z-index: 10;
 }
 
 /* ─────────────────────────────────────────────
-   MEGA-MENU — Card
+   MEGA-MENU — Card & Transition
 ───────────────────────────────────────────── */
+.gmm-panel {
+  transition: opacity 0.16s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.16s cubic-bezier(0.22, 1, 0.36, 1),
+              visibility 0.16s;
+}
+
+.gmm-chevron {
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gh-mobile-toggle {
+  padding: 0 0.5rem;
+}
+
 .gmm-card {
-  background: #111214;
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  box-shadow:
-    0 20px 48px -8px rgba(0, 0, 0, 0.8),
-    0 4px 16px rgba(0, 0, 0, 0.5);
+  background: #141518;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 40px -8px rgba(0, 0, 0, 0.75);
 }
 
 /* Badge inside mega-menu header */
 .gmm-badge {
-  background: rgba(255, 255, 255, 0.04);
+  background: #1e1f23;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  color: #a1a1aa;
+  color: #a1a1a6;
 }
 
 /* Category menu items */
@@ -135,7 +169,7 @@
 }
 
 .gmm-cat-item:hover {
-  border-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.06);
   background: rgba(255, 255, 255, 0.04);
 }
 
@@ -143,7 +177,7 @@
    MOBILE DRAWER
 ───────────────────────────────────────────── */
 .gm-backdrop {
-  transition: opacity 0.25s ease;
+  transition: opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gm-backdrop.hidden {
@@ -156,10 +190,10 @@
 }
 
 .gm-drawer {
-  background: #0b0f19;
-  border-left: 1px solid rgba(255, 255, 255, 0.06);
-  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.8);
-  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #111214;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: -16px 0 48px rgba(0, 0, 0, 0.75);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gm-drawer--open {
@@ -167,9 +201,8 @@
 }
 
 .gm-logo-icon {
-  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
-  box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.25),
-              0 4px 10px rgba(79, 70, 229, 0.3);
+  background: #4f46e5;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
 /* ─────────────────────────────────────────────
@@ -194,107 +227,57 @@
 }
 
 /* ─────────────────────────────────────────────
-   HERO INSTANT SEARCH RESULTS PANEL (Floating directly below search field)
-───────────────────────────────────────────── */
-#search-quick-dropdown {
-  background-color: #0b0f19 !important;
-  background: #0b0f19 !important;
-  border: 1px solid rgba(255, 255, 255, 0.12) !important;
-  box-shadow: 0 25px 70px -10px rgba(0, 0, 0, 0.95),
-              0 10px 30px -5px rgba(0, 0, 0, 0.8),
-              0 0 0 1px rgba(99, 102, 241, 0.25) !important;
-  backdrop-filter: blur(24px);
-  -webkit-backdrop-filter: blur(24px);
-  border-radius: 1rem !important;
-  z-index: 100 !important;
-}
-
-#search-quick-results {
-  max-height: 420px !important;
-}
-
-#search-quick-results .quick-result-item {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-  transition: background-color 0.1s ease, border-color 0.1s ease;
-}
-
-#search-quick-results .quick-result-item:last-child {
-  border-bottom: none;
-}
-
-#search-quick-results .quick-result-item:hover,
-#search-quick-results .quick-result-item.selected-item {
-  background-color: rgba(99, 102, 241, 0.12) !important;
-}
-
-/* ─────────────────────────────────────────────
-   FOOTER — Structural
+   FOOTER — Graphite Workbench
 ───────────────────────────────────────────── */
 .gf-footer {
-  background: #070a12;
-  border-top: 1px solid rgba(255, 255, 255, 0.05);
-  color: #64748b;
+  background: #0c0d0f;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  color: #a1a1aa;
   position: relative;
-  overflow: hidden;
-}
-
-/* Subtle radial glow behind footer */
-.gf-footer::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 80%;
-  height: 1px;
-  background: linear-gradient(90deg,
-    transparent,
-    rgba(99, 102, 241, 0.3),
-    transparent);
 }
 
 /* Trust strip */
 .gf-trust-strip {
-  background: rgba(255, 255, 255, 0.015);
+  background: #0f1012;
 }
 
 .gf-trust-pill {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: #141518;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 0.5rem;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition: background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gf-trust-pill:hover {
-  background: rgba(255, 255, 255, 0.05);
-  border-color: rgba(255, 255, 255, 0.12);
+  background: #19191b;
+  border-color: rgba(255, 255, 255, 0.14);
 }
 
 /* Footer logo icon */
 .gf-logo-icon {
   background: #4f46e5;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
-  transition: opacity 0.15s ease;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: opacity 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gf-footer a:hover .gf-logo-icon {
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 /* Footer social buttons */
 .gf-social-btn {
-  background: rgba(255, 255, 255, 0.04);
+  background: #141518;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 0.5rem;
-  color: #a1a1aa;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  color: #a1a1a6;
+  transition: background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .gf-social-btn:hover {
-  background: rgba(255, 255, 255, 0.07);
-  border-color: rgba(255, 255, 255, 0.15);
-  color: #f4f4f5;
+  background: #19191b;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #ededed;
 }
 
 /* Footer links */
@@ -306,13 +289,13 @@
 }
 
 .gf-link:hover {
-  color: #f4f4f5;
+  color: #ededed;
 }
 
 /* Footer section headers */
-.gf-footer p.text-xs.font-semibold.text-slate-200 {
-  font-size: 0.6875rem;
-  letter-spacing: 0.08em;
+.gf-footer p.text-xs.font-semibold {
+  font-size: 0.75rem;
+  letter-spacing: -0.005em;
 }
 
 /* ─────────────────────────────────────────────
@@ -340,11 +323,9 @@
    HERO SEARCH RESULTS FLOATING PANEL
 ───────────────────────────────────────────── */
 #search-quick-dropdown {
-  background: #111214 !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: #141518 !important;
   border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  box-shadow: 0 20px 48px -8px rgba(0, 0, 0, 0.85) !important;
+  box-shadow: 0 20px 48px -8px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
   z-index: 120 !important;
 }
 
@@ -356,10 +337,11 @@
 
 .quick-result-item {
   position: relative;
-  transition: background-color 0.15s ease;
+  transition: background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .quick-result-item:hover,
-.quick-result-item.is-selected {
-  background-color: rgba(255, 255, 255, 0.05) !important;
+.quick-result-item.is-selected,
+.quick-result-item.selected-item {
+  background-color: #19191b !important;
 }

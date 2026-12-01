@@ -4,9 +4,6 @@
    PERMANENT DARK MODE ENFORCEMENT & CORE RESETS
    MultiTools Hub is strictly dark mode only.
    ========================================================================== */
-.hidden {
-  display: none !important;
-}
 
 :root {
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -34,12 +31,12 @@ code, pre, .font-mono {
   font-variant-numeric: tabular-nums;
 }
 
-/* Glassmorphism Navigation (Permanently Dark) */
+/* Header Surface (Scoped away from #site-header) */
 .glass-nav,
 .dark .glass-nav {
-  background: rgba(11, 15, 25, 0.92) !important;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: rgba(15, 16, 18, 0.94) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 /* Permanently Hide Theme Toggle Buttons Site-Wide */
@@ -51,32 +48,28 @@ button[aria-label*="Toggle theme"],
   display: none !important;
 }
 
-/* Custom Scrollbar (Permanently Dark) */
+/* Custom Scrollbar (Matte Graphite) */
 ::-webkit-scrollbar {
   width: 7px;
   height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #0b0f19;
+  background: #0c0d0f;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: #27272a;
   border-radius: 9999px;
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: #27272a;
 }
 
 ::-webkit-scrollbar-thumb:hover,
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
-}
-
-.dark ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
+  background: #3f3f46;
 }
 
 /* Dropzone Styles (Quiet hairline & subtle background tint) */
@@ -186,24 +179,28 @@ svg.chevron-icon {
 
 /* ==========================================================================
    COMPACT WORKBENCH & DIRECTORY STYLES (MultiTools Hub)
-   Reduces oversized padding and spacing by ~20-25% site-wide.
+   Reduces oversized padding and spacing on a 4px grid.
    ========================================================================== */
 .tool-card {
-  background: rgba(15, 23, 42, 0.75) !important;
-  border: 1px solid rgba(51, 65, 85, 0.45) !important;
+  background: #141518 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  padding: 0.875rem 1rem !important; /* Compact: 20-25% reduction from 20px */
-  border-radius: 0.875rem !important;
-  transition: border-color 0.15s ease-out, background-color 0.15s ease-out;
+  padding: 1rem !important;
+  border-radius: 0.75rem !important;
+  transition: border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .tool-card:hover {
-  border-color: rgba(99, 102, 241, 0.5) !important;
-  background: rgba(26, 36, 54, 0.9) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  background: #181a1d !important;
+}
+
+.group:hover .group-hover\:border-white\/\[0\.14\] {
+  border-color: rgba(255, 255, 255, 0.14);
 }
 
 .blog-card {
-  transition: border-color 0.15s ease, background-color 0.15s ease !important;
+  transition: border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
 .blog-card:hover {
@@ -217,7 +214,7 @@ header .h-20 {
 }
 
 .gh-nav-inner {
-  height: 3.375rem !important; /* 54px */
+  height: 3.5rem !important; /* 56px on 4px grid */
 }
 
 /* Compact Main Area Spacing */
@@ -232,7 +229,7 @@ main.py-14 {
 /* Compact Dropzone */
 #drop-zone {
   padding: 1.25rem 1.5rem !important;
-  border-radius: 0.875rem !important;
+  border-radius: 0.75rem !important;
 }
 
 #drop-zone .w-14.h-14 {
@@ -250,9 +247,9 @@ main.py-14 {
 
 /* Compact Action Buttons */
 #action-btn {
-  padding: 0.6875rem 1.25rem !important;
+  padding: 0.625rem 1.25rem !important;
   font-size: 0.8125rem !important;
-  border-radius: 0.75rem !important;
+  border-radius: 0.5rem !important;
 }
 
 /* ─────────────────────────────────────────────────────────────
@@ -283,14 +280,14 @@ main[data-pdf-tool] {
 
 /* Subtle workbench intermediate surface */
 .bg-slate-850 {
-  background-color: #131929;
+  background-color: #141518;
 }
 
 /* Header Navigation & Layout */
-header {
+header:not(#site-header) {
   box-sizing: border-box;
   overflow: visible !important;
-  background-color: #0b0f19 !important;
+  background-color: #0f1012 !important;
 }
 
 header nav > a,
@@ -298,13 +295,13 @@ header nav > div > button {
   white-space: nowrap;
 }
 
-/* Bulletproof Solid SaaS Mega Menu Dropdowns (100% Opaque Dark Workbench) */
+/* Solid Matte Graphite Mega Menu Dropdowns */
 .mega-menu-panel,
 header .group-hover\:block > div {
-  background-color: #0b0f19 !important;
-  background: #0b0f19 !important;
-  border: 1px solid #1e293b !important;
-  box-shadow: 0 25px 60px -10px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 255, 255, 0.05) !important;
+  background-color: #141518 !important;
+  background: #141518 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 20px 48px -8px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
   z-index: 100 !important;
   opacity: 1 !important;
 }

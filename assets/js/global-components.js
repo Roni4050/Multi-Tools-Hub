@@ -258,21 +258,20 @@
 
       return `
         <div class="gmm-trigger relative" data-menu-id="${menu.id}">
-          <button type="button" class="gmm-btn flex items-center gap-1.5 px-2 xl:px-2.5 py-1 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 text-xs xl:text-[13px] font-semibold transition-all duration-150" aria-expanded="false" aria-haspopup="true">
-            <i data-lucide="${menu.icon}" class="w-3.5 h-3.5 ${menu.color}"></i>
-            <span>${menu.label} <span class="font-mono text-slate-500 font-normal text-[11px]">(${menu.count})</span></span>
-            <i data-lucide="chevron-down" class="w-3 h-3 text-slate-500 gmm-chevron transition-transform duration-200"></i>
+          <button type="button" class="gmm-btn gap-1.5" aria-expanded="false" aria-haspopup="true">
+            <span>${menu.label}</span>
+            <i data-lucide="chevron-down" stroke-width="1.5" class="w-3.5 h-3.5 text-zinc-500 gmm-chevron"></i>
           </button>
 
-          <div class="gmm-panel absolute ${alignClass} top-full pt-1.5 opacity-0 invisible scale-[0.98] translate-y-1 transition-all duration-200 z-[200]">
+          <div class="gmm-panel absolute ${alignClass} top-full pt-2 opacity-0 invisible translate-y-1 z-[200]">
             <div class="${menu.width} max-w-[calc(100vw-2rem)] gmm-card p-4 rounded-xl">
-              <div class="flex items-center justify-between pb-2.5 mb-2.5 border-b border-white/5">
+              <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/[0.08]">
                 <div class="flex items-center gap-2">
-                  <i data-lucide="${menu.icon}" class="w-3.5 h-3.5 ${menu.color}"></i>
-                  <span class="text-xs sm:text-sm font-semibold text-white">${menu.label}</span>
-                  <span class="gmm-badge px-1.5 py-0.5 text-[9px] font-mono font-semibold rounded">${menu.count} Tools</span>
+                  <i data-lucide="${menu.icon}" stroke-width="1.5" class="w-4 h-4 ${menu.color}"></i>
+                  <span class="text-sm font-medium text-zinc-100">${menu.label}</span>
+                  <span class="gmm-badge px-1.5 py-0.5 text-[11px] font-mono tabular-nums rounded">${menu.count} tools</span>
                 </div>
-                <span class="text-[11px] text-slate-500 font-mono">${menu.isCategoryMenu ? '11 Suites' : menu.tagline}</span>
+                <span class="text-xs text-zinc-500 font-mono">${menu.isCategoryMenu ? '10 suites' : menu.tagline}</span>
               </div>
               ${itemsHTML}
               ${footerHTML}
@@ -365,46 +364,46 @@
 
   <!-- Top announcement bar (can be hidden via JS) -->
   <div id="gh-announce" class="gh-announce-bar hidden">
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-center gap-3 text-xs text-slate-300">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-center gap-2 text-xs text-zinc-400">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0"></span>
-      <span>363 free in-browser tools — zero uploads, zero tracking, 100% private.</span>
-      <button type="button" id="gh-announce-close" class="ml-2 text-slate-500 hover:text-white transition-colors p-0.5" title="Dismiss">
-        <i data-lucide="x" class="w-3.5 h-3.5"></i>
+      <span>363 in-browser tools — zero uploads, zero tracking</span>
+      <button type="button" id="gh-announce-close" class="ml-2 text-zinc-500 hover:text-zinc-100 transition-colors p-1 rounded" title="Dismiss" aria-label="Dismiss announcement">
+        <i data-lucide="x" stroke-width="1.5" class="w-3.5 h-3.5"></i>
       </button>
     </div>
   </div>
 
   <!-- ── Main Nav Bar ── -->
   <div class="gh-nav-bar">
-    <div class="gh-nav-inner w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-[54px] flex items-center justify-between gap-3">
+    <div class="gh-nav-inner w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
 
       <!-- Brand Lockup -->
       <a href="${ROOT}index.html" class="gh-logo flex items-center gap-2.5 flex-shrink-0 group" aria-label="MultiTools Hub — Home">
-        <div class="gh-logo-icon w-8 h-8 rounded-lg flex items-center justify-center text-white relative overflow-hidden flex-shrink-0">
-          <i data-lucide="layers" class="w-4 h-4 relative z-10"></i>
+        <div class="gh-logo-icon w-7 h-7 rounded-lg flex items-center justify-center text-white flex-shrink-0">
+          <i data-lucide="layers" stroke-width="1.5" class="w-4 h-4"></i>
         </div>
         <div class="flex items-center gap-2">
-          <span class="text-[15px] font-bold tracking-tight text-white group-hover:text-indigo-300 transition-colors duration-150">MultiTools Hub</span>
-          <span class="gh-tool-badge hidden sm:inline-flex items-center px-1.5 py-0.5 text-[9px] font-mono font-semibold rounded">363 Tools</span>
+          <span class="text-[15px] font-semibold tracking-tight text-zinc-100 group-hover:text-white transition-colors">MultiTools Hub</span>
+          <span class="gh-tool-badge hidden sm:inline text-xs font-mono tabular-nums">363 tools</span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="gh-nav-desktop hidden lg:flex items-center gap-0.5 xl:gap-1 text-xs xl:text-[13px] font-semibold text-slate-300" aria-label="Main Navigation">
+      <nav class="gh-nav-desktop hidden lg:flex items-center gap-1" aria-label="Main Navigation">
 
-        <a href="${ROOT}index.html" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
+        <a href="${ROOT}index.html" class="gh-nav-link">
           Home
         </a>
 
         ${buildDesktopMegaMenus()}
 
-        <a href="${BLOG_HREF}" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
+        <a href="${BLOG_HREF}" class="gh-nav-link">
           Blog
         </a>
-        <a href="${ROOT}about" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
+        <a href="${ROOT}about" class="gh-nav-link">
           About
         </a>
-        <a href="${ROOT}contact" class="gh-nav-link px-2 xl:px-2.5 py-1 rounded-lg transition-all duration-150">
+        <a href="${ROOT}contact" class="gh-nav-link">
           Contact
         </a>
       </nav>
@@ -413,24 +412,24 @@
       <div class="flex items-center gap-2 flex-shrink-0">
 
         <!-- Bookmarks -->
-        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn flex items-center gap-1.5 text-xs transition-all duration-150" title="Saved bookmarks">
-          <i data-lucide="bookmark" class="w-3.5 h-3.5 text-amber-400"></i>
-          <span class="hidden md:inline font-semibold text-slate-300">Saved</span>
-          <span class="saved-tools-count-badge gh-bookmark-count px-1.5 py-0.2 text-[9px] font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
+        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn gap-2" title="Saved tools" aria-label="Open saved tools">
+          <i data-lucide="bookmark" stroke-width="1.5" class="w-4 h-4 text-amber-400"></i>
+          <span class="hidden md:inline">Saved</span>
+          <span class="saved-tools-count-badge gh-bookmark-count px-1.5 py-0.5 text-[10px] font-mono tabular-nums font-semibold rounded bg-amber-500 text-slate-950" style="display:none;">0</span>
         </button>
 
         <!-- GitHub -->
         <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer"
-           class="hidden sm:inline-flex gh-ctrl-btn items-center gap-1.5 text-xs font-semibold transition-all duration-150" title="GitHub Repository">
-          <svg class="w-3.5 h-3.5 fill-current text-slate-400" viewBox="0 0 24 24" aria-hidden="true">
+           class="hidden sm:inline-flex gh-ctrl-btn gap-2" title="GitHub Repository">
+          <svg class="w-4 h-4 fill-current text-zinc-400" viewBox="0 0 24 24" aria-hidden="true">
             <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
           </svg>
-          <span class="text-slate-300">GitHub</span>
+          <span>GitHub</span>
         </a>
 
         <!-- Mobile Hamburger -->
-        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn p-1.5 transition-all duration-150" title="Open Menu" aria-label="Open navigation menu" aria-expanded="false">
-          <i data-lucide="menu" class="w-4 h-4 text-slate-300"></i>
+        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn" title="Open menu" aria-label="Open navigation menu" aria-expanded="false">
+          <i data-lucide="menu" stroke-width="1.5" class="w-4 h-4"></i>
         </button>
 
       </div>
@@ -486,65 +485,65 @@
   function buildFooter() {
     return `
 <!-- ═══════════════════════════════════════════════════════
-     GLOBAL FOOTER v2.0 — MultiTools Hub
+     GLOBAL FOOTER — MultiTools Hub
 ═══════════════════════════════════════════════════════ -->
 <footer id="site-footer" class="gf-footer" role="contentinfo">
 
   <!-- Top Trust Strip -->
-  <div class="gf-trust-strip border-b border-white/5">
-    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-5">
-      <div class="flex flex-wrap items-center justify-center gap-3 md:gap-5">
-        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 flex-shrink-0"></span>
-          <span>All 363 Tools Operational</span>
+  <div class="gf-trust-strip border-b border-white/[0.06]">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-wrap items-center justify-center gap-2.5 md:gap-4">
+        <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
+          <i data-lucide="check-circle-2" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+          <span class="tabular-nums">363 Browser Tools</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
-          <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
-          <span>Zero Cloud Storage</span>
+        <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
+          <i data-lucide="shield-check" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+          <span>Zero Server Uploads</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
-          <i data-lucide="lock" class="w-3.5 h-3.5 text-indigo-400 flex-shrink-0"></i>
-          <span>Private by Default</span>
+        <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
+          <i data-lucide="lock" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+          <span>Local Storage Only</span>
         </div>
-        <div class="gf-trust-pill flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs text-slate-300 font-medium">
-          <i data-lucide="cpu" class="w-3.5 h-3.5 text-sky-400 flex-shrink-0"></i>
-          <span>WebAssembly Powered</span>
+        <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
+          <i data-lucide="cpu" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+          <span>Client-Side Processing</span>
         </div>
       </div>
     </div>
   </div>
 
   <!-- Main Footer Body -->
-  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-10">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8">
 
     <!-- Brand & Description -->
-    <div class="flex flex-col lg:flex-row items-start gap-10 lg:gap-16 pb-12 border-b border-white/5">
+    <div class="flex flex-col lg:flex-row items-start gap-10 lg:gap-16 pb-10 border-b border-white/[0.06]">
 
       <!-- Brand Column -->
       <div class="flex-shrink-0 max-w-xs">
-        <a href="${ROOT}index.html" class="inline-flex items-center gap-3 mb-4 group">
-          <div class="gf-logo-icon w-10 h-10 rounded-xl flex items-center justify-center text-white flex-shrink-0">
-            <i data-lucide="layers" class="w-5 h-5"></i>
+        <a href="${ROOT}index.html" class="inline-flex items-center gap-2.5 mb-3.5 group">
+          <div class="gf-logo-icon w-8 h-8 rounded-lg flex items-center justify-center text-white flex-shrink-0">
+            <i data-lucide="layers" class="w-4 h-4" stroke-width="1.75"></i>
           </div>
           <div>
-            <span class="block text-lg font-bold text-white group-hover:text-indigo-300 transition-colors leading-tight">MultiTools Hub</span>
-            <span class="text-[10px] font-mono text-slate-500">multitoolshub.de5.net</span>
+            <span class="block text-base font-semibold text-zinc-100 leading-tight">MultiTools Hub</span>
+            <span class="text-[11px] font-mono text-zinc-500">multitoolshub.de5.net</span>
           </div>
         </a>
-        <p class="text-sm text-slate-500 leading-relaxed">
-          363 free, in-browser utilities for creators & professionals. All processing happens on your device — no uploads, no accounts, no tracking.
+        <p class="text-xs text-zinc-400 leading-relaxed">
+          363 free, in-browser utilities for files, code, math, and media. Processing runs locally on your device without uploads or accounts.
         </p>
-        <div class="mt-5 flex items-center gap-3">
+        <div class="mt-4 flex items-center gap-2.5">
           <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer"
-             class="gf-social-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all duration-150">
+             class="gf-social-btn flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors duration-150">
             <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
               <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
             </svg>
             <span>GitHub</span>
           </a>
           <a href="${ROOT}contact"
-             class="gf-social-btn flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all duration-150">
-            <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+             class="gf-social-btn flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors duration-150">
+            <i data-lucide="mail" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             <span>Contact</span>
           </a>
         </div>
@@ -556,19 +555,19 @@
         <!-- PDF & Images -->
         <div class="space-y-3">
           <div class="flex items-center gap-2">
-            <i data-lucide="file-text" class="w-3.5 h-3.5 text-rose-400 flex-shrink-0"></i>
-            <p class="text-xs font-semibold text-slate-200 uppercase tracking-wider">PDF Suite</p>
+            <i data-lucide="file-text" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+            <p class="text-xs font-semibold text-zinc-200">PDF Suite</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/jpg-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JPG to PDF</a></li>
-            <li><a href="${ROOT}tools/pdf-to-jpg" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">PDF to JPG</a></li>
-            <li><a href="${ROOT}tools/png-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">PNG to PDF</a></li>
-            <li><a href="${ROOT}tools/pdf-to-png" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">PDF to PNG</a></li>
-            <li><a href="${ROOT}tools/svg-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">SVG to PDF</a></li>
-            <li><a href="${ROOT}tools/html-to-pdf" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">HTML to PDF</a></li>
+            <li><a href="${ROOT}tools/jpg-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JPG to PDF</a></li>
+            <li><a href="${ROOT}tools/pdf-to-jpg" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PDF to JPG</a></li>
+            <li><a href="${ROOT}tools/png-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PNG to PDF</a></li>
+            <li><a href="${ROOT}tools/pdf-to-png" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PDF to PNG</a></li>
+            <li><a href="${ROOT}tools/svg-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">SVG to PDF</a></li>
+            <li><a href="${ROOT}tools/html-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">HTML to PDF</a></li>
             <li>
               <a href="${ROOT}categories/pdf"
-                 class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
+                 class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 32 PDF tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
@@ -579,19 +578,19 @@
         <!-- Converters -->
         <div class="space-y-3">
           <div class="flex items-center gap-2">
-            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-sky-400 flex-shrink-0"></i>
-            <p class="text-xs font-semibold text-slate-200 uppercase tracking-wider">Converters</p>
+            <i data-lucide="refresh-cw" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+            <p class="text-xs font-semibold text-zinc-200">Converters</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/csv-to-json" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">CSV to JSON</a></li>
-            <li><a href="${ROOT}tools/json-yaml-converter" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JSON to YAML</a></li>
-            <li><a href="${ROOT}tools/base64-text-encoder-decoder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Base64 Encoder</a></li>
-            <li><a href="${ROOT}tools/url-encoder-decoder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">URL Encoder</a></li>
-            <li><a href="${ROOT}tools/live-currency-converter" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Currency Converter</a></li>
-            <li><a href="${ROOT}tools/temperature-converter" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Temperature</a></li>
+            <li><a href="${ROOT}tools/csv-to-json" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">CSV to JSON</a></li>
+            <li><a href="${ROOT}tools/json-yaml-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JSON to YAML</a></li>
+            <li><a href="${ROOT}tools/base64-text-encoder-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Base64 Encoder</a></li>
+            <li><a href="${ROOT}tools/url-encoder-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">URL Encoder</a></li>
+            <li><a href="${ROOT}tools/live-currency-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Currency Converter</a></li>
+            <li><a href="${ROOT}tools/temperature-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Temperature</a></li>
             <li>
               <a href="${ROOT}categories/converters"
-                 class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
+                 class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 84 converters</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
@@ -602,19 +601,19 @@
         <!-- Developer -->
         <div class="space-y-3">
           <div class="flex items-center gap-2">
-            <i data-lucide="code-2" class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0"></i>
-            <p class="text-xs font-semibold text-slate-200 uppercase tracking-wider">Developer</p>
+            <i data-lucide="code-2" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+            <p class="text-xs font-semibold text-zinc-200">Developer</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/json-formatter-validator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JSON Formatter</a></li>
-            <li><a href="${ROOT}tools/jwt-payload-decoder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">JWT Debugger</a></li>
-            <li><a href="${ROOT}tools/regex-tester" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Regex Tester</a></li>
-            <li><a href="${ROOT}tools/uuid-nanoid-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">UUID Generator</a></li>
-            <li><a href="${ROOT}tools/password-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Password Generator</a></li>
-            <li><a href="${ROOT}tools/cron-expression-builder" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Cron Builder</a></li>
+            <li><a href="${ROOT}tools/json-formatter-validator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JSON Formatter</a></li>
+            <li><a href="${ROOT}tools/jwt-payload-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JWT Debugger</a></li>
+            <li><a href="${ROOT}tools/regex-tester" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Regex Tester</a></li>
+            <li><a href="${ROOT}tools/uuid-nanoid-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">UUID Generator</a></li>
+            <li><a href="${ROOT}tools/password-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Password Generator</a></li>
+            <li><a href="${ROOT}tools/cron-expression-builder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Cron Builder</a></li>
             <li>
               <a href="${ROOT}categories/developer"
-                 class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
+                 class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 30 dev tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
@@ -625,19 +624,19 @@
         <!-- Finance & Creator -->
         <div class="space-y-3">
           <div class="flex items-center gap-2">
-            <i data-lucide="calculator" class="w-3.5 h-3.5 text-yellow-400 flex-shrink-0"></i>
-            <p class="text-xs font-semibold text-slate-200 uppercase tracking-wider">Finance</p>
+            <i data-lucide="calculator" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+            <p class="text-xs font-semibold text-zinc-200">Finance</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/vat-reverse-charge-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">VAT Calculator</a></li>
-            <li><a href="${ROOT}tools/compound-interest-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Compound Interest</a></li>
-            <li><a href="${ROOT}tools/mortgage-loan-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Mortgage Calculator</a></li>
-            <li><a href="${ROOT}tools/invoice-receipt-generator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Invoice Generator</a></li>
-            <li><a href="${ROOT}tools/stripe-paypal-fee-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Stripe Fee Calc</a></li>
-            <li><a href="${ROOT}tools/freelance-rate-calculator" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Freelance Rate</a></li>
+            <li><a href="${ROOT}tools/vat-reverse-charge-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">VAT Calculator</a></li>
+            <li><a href="${ROOT}tools/compound-interest-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Compound Interest</a></li>
+            <li><a href="${ROOT}tools/mortgage-loan-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Mortgage Calculator</a></li>
+            <li><a href="${ROOT}tools/invoice-receipt-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Invoice Generator</a></li>
+            <li><a href="${ROOT}tools/stripe-paypal-fee-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Stripe Fee Calc</a></li>
+            <li><a href="${ROOT}tools/freelance-rate-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Freelance Rate</a></li>
             <li>
               <a href="${ROOT}categories/finance"
-                 class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
+                 class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
                 <span>All 33 finance tools</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
@@ -648,17 +647,16 @@
         <!-- Legal & Pages -->
         <div class="space-y-3">
           <div class="flex items-center gap-2">
-            <i data-lucide="shield" class="w-3.5 h-3.5 text-violet-400 flex-shrink-0"></i>
-            <p class="text-xs font-semibold text-slate-200 uppercase tracking-wider">Legal & Trust</p>
+            <i data-lucide="shield" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
+            <p class="text-xs font-semibold text-zinc-200">Legal &amp; Info</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}about" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">About Us</a></li>
-            <li><a href="${BLOG_HREF}" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Guides & Blog</a></li>
-            <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Privacy Guarantee</a></li>
-            <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Privacy Policy</a></li>
-            <li><a href="${ROOT}terms" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Terms of Service</a></li>
-            <li><a href="${ROOT}disclaimer" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Disclaimer</a></li>
-            <li><a href="${ROOT}contact" class="gf-link text-xs text-slate-500 hover:text-slate-200 transition-colors">Contact Support</a></li>
+            <li><a href="${ROOT}about" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">About Us</a></li>
+            <li><a href="${BLOG_HREF}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Guides &amp; Blog</a></li>
+            <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Privacy Policy</a></li>
+            <li><a href="${ROOT}terms" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Terms of Service</a></li>
+            <li><a href="${ROOT}disclaimer" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Disclaimer</a></li>
+            <li><a href="${ROOT}contact" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Contact Support</a></li>
           </ul>
         </div>
 
@@ -666,17 +664,17 @@
     </div>
 
     <!-- Bottom Copyright Bar -->
-    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p class="text-[11px] text-slate-600 font-mono">
-        © 2026 MultiTools Hub. All rights reserved.
-        <span class="hidden sm:inline mx-2 text-slate-700">•</span>
-        <span class="block sm:inline">Zero logs · 100% client-side · Your data never leaves your device.</span>
+    <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-[11px] text-zinc-500 font-mono">
+        © 2026 MultiTools Hub
+        <span class="hidden sm:inline mx-2 text-zinc-700">·</span>
+        <span class="block sm:inline">Client-side processing · Local device execution.</span>
       </p>
-      <div class="flex items-center gap-5 text-[11px] text-slate-600">
-        <a href="${ROOT}privacy-policy" class="hover:text-slate-400 transition-colors">Privacy</a>
-        <a href="${ROOT}terms" class="hover:text-slate-400 transition-colors">Terms</a>
-        <a href="${ROOT}disclaimer" class="hover:text-slate-400 transition-colors">Disclaimer</a>
-        <a href="${ROOT}sitemap.xml" target="_blank" class="hover:text-slate-400 transition-colors">Sitemap</a>
+      <div class="flex items-center gap-5 text-[11px] text-zinc-500">
+        <a href="${ROOT}privacy-policy" class="hover:text-zinc-300 transition-colors">Privacy</a>
+        <a href="${ROOT}terms" class="hover:text-zinc-300 transition-colors">Terms</a>
+        <a href="${ROOT}disclaimer" class="hover:text-zinc-300 transition-colors">Disclaimer</a>
+        <a href="${ROOT}sitemap.xml" target="_blank" class="hover:text-zinc-300 transition-colors">Sitemap</a>
       </div>
     </div>
 
@@ -714,8 +712,8 @@
         const c = t.querySelector('.gmm-chevron');
         const b = t.querySelector('.gmm-btn');
         if (p) {
-          p.classList.add('opacity-0', 'invisible', 'scale-[0.98]', 'translate-y-1');
-          p.classList.remove('opacity-100', 'visible', 'scale-100', 'translate-y-0');
+          p.classList.add('opacity-0', 'invisible', 'translate-y-1');
+          p.classList.remove('opacity-100', 'visible', 'translate-y-0');
         }
         if (c) c.style.transform = '';
         if (b) b.setAttribute('aria-expanded', 'false');
@@ -741,23 +739,23 @@
             const c = t.querySelector('.gmm-chevron');
             const b = t.querySelector('.gmm-btn');
             if (p) {
-              p.classList.add('opacity-0', 'invisible', 'scale-[0.98]', 'translate-y-1');
-              p.classList.remove('opacity-100', 'visible', 'scale-100', 'translate-y-0');
+              p.classList.add('opacity-0', 'invisible', 'translate-y-1');
+              p.classList.remove('opacity-100', 'visible', 'translate-y-0');
             }
             if (c) c.style.transform = '';
             if (b) b.setAttribute('aria-expanded', 'false');
           }
         });
-        panel.classList.remove('opacity-0', 'invisible', 'scale-[0.98]', 'translate-y-1');
-        panel.classList.add('opacity-100', 'visible', 'scale-100', 'translate-y-0');
+        panel.classList.remove('opacity-0', 'invisible', 'translate-y-1');
+        panel.classList.add('opacity-100', 'visible', 'translate-y-0');
         if (chevron) chevron.style.transform = 'rotate(180deg)';
         btn.setAttribute('aria-expanded', 'true');
       }
 
       function closeMenuNow() {
         clearTimeout(closeTimeout);
-        panel.classList.add('opacity-0', 'invisible', 'scale-[0.98]', 'translate-y-1');
-        panel.classList.remove('opacity-100', 'visible', 'scale-100', 'translate-y-0');
+        panel.classList.add('opacity-0', 'invisible', 'translate-y-1');
+        panel.classList.remove('opacity-100', 'visible', 'translate-y-0');
         if (chevron) chevron.style.transform = '';
         btn.setAttribute('aria-expanded', 'false');
       }

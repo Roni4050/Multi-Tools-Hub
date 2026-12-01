@@ -78,12 +78,12 @@ const popularCardsHtml = popularSlugs.map(slug => {
           <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}">
             <div>
               <div class="flex items-center justify-between mb-2.5">
-                <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-                  <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+                <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+                  <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </div>
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${cat}</span>
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
                 ${escapedName}
               </h3>
               <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -91,14 +91,14 @@ const popularCardsHtml = popularSlugs.map(slug => {
               </p>
             </div>
             <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
-              <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">${cat}</span>
+              <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </button>
-                <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </span>
               </div>
             </div>
@@ -116,12 +116,12 @@ const featuredCardsHtml = featuredSlugs.map(slug => {
           <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}">
             <div>
               <div class="flex items-center justify-between mb-2.5">
-                <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-                  <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+                <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+                  <i data-lucide="layers" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </div>
-                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${cat}</span>
+                <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
                 ${escapedName}
               </h3>
               <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -129,14 +129,14 @@ const featuredCardsHtml = featuredSlugs.map(slug => {
               </p>
             </div>
             <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
-              <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">Featured</span>
+              <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
               <div class="flex items-center gap-1.5">
                 <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-                  <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+                  <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </button>
-                <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+                <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
                   <span>Open</span>
-                  <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </span>
               </div>
             </div>
@@ -149,18 +149,18 @@ const categoriesGridHtml = categoryConfig.filter(c => c.id !== 'all').map(c => {
         <a href="/categories/${c.id}" class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between group block text-left no-underline">
           <div>
             <div class="flex items-center justify-between mb-3">
-              <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-                <i data-lucide="${c.icon}" class="w-4 h-4"></i>
+              <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+                <i data-lucide="${c.icon}" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
               <span class="px-2 py-0.5 text-xs font-mono font-medium rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${c.count} Tools</span>
             </div>
-            <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors">${c.name}</h3>
+            <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors">${c.name}</h3>
             <p class="mt-1 text-xs text-zinc-400 leading-relaxed">${c.desc}</p>
           </div>
           <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
-            <span class="text-xs font-medium text-zinc-400 group-hover:text-indigo-300 flex items-center justify-between w-full">
+            <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors flex items-center justify-between w-full">
               <span>Explore Suite</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </span>
           </div>
         </a>`;
@@ -176,12 +176,12 @@ const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
       <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
         <div>
           <div class="flex items-center justify-between mb-2.5">
-            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </div>
-            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${subcat}</span>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
-          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
             ${escapedName}
           </h3>
           <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -189,14 +189,14 @@ const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
           </p>
         </div>
         <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
-          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">${cat}</span>
+          <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </button>
-            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </span>
           </div>
         </div>
@@ -330,54 +330,49 @@ const homepageHtml = `<!DOCTYPE html>
 
   <main class="flex-1">
     
-    <!-- 1. Hero Section (Unslop: Solid dark graphite workbench, no gradient soup, honest layout) -->
+    <!-- 1. Hero Section (Unslop: Solid dark graphite workbench, no gradient wash) -->
     <section class="relative z-30 pt-8 pb-10 md:pt-12 md:pb-14 border-b border-white/[0.06] bg-[#0c0d0f] overflow-visible">
-      <!-- Ambient light atmosphere -->
-      <div class="absolute inset-0 pointer-events-none overflow-hidden">
-        <div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(99,102,241,0.08),transparent_70%)]"></div>
-      </div>
 
       <div class="w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         
-        <!-- Trust Status Indicator -->
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.03] border border-white/[0.08] text-xs font-medium text-zinc-300 mb-4 shadow-sm">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.5)]"></span>
-          <span>In-Browser Processing • Zero Server Uploads • Fast &amp; Private</span>
-        </div>
+        <!-- Quiet Technical Summary -->
+        <p class="text-xs font-mono text-zinc-400 mb-3 tabular-nums">
+          363 in-browser utilities · Client-side execution · Zero uploads
+        </p>
 
         <!-- Main Heading (H1) -->
-        <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white max-w-3xl mx-auto leading-[1.15]">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-zinc-100 max-w-3xl mx-auto leading-[1.15]">
           Free Online Tools for Everyday Tasks
         </h1>
 
-        <!-- Intelligent Global Search Field (Moved Higher Up) -->
+        <!-- Intelligent Global Search Field -->
         <div class="mt-6 w-full max-w-2xl mx-auto relative group">
           <div class="relative">
-            <div class="relative flex items-center rounded-xl bg-[#141518]/90 backdrop-blur-sm border border-white/[0.12] hover:border-white/[0.2] focus-within:!border-indigo-500 focus-within:!ring-2 focus-within:!ring-indigo-500/25 shadow-lg shadow-black/25 transition-all duration-150">
+            <div class="relative flex items-center rounded-xl bg-[#141518] border border-white/[0.12] hover:border-white/[0.18] focus-within:!border-indigo-500 focus-within:!ring-2 focus-within:!ring-indigo-500/25 transition-colors duration-150">
               <div class="absolute left-3.5 text-zinc-400 group-focus-within:text-indigo-400 flex items-center pointer-events-none transition-colors">
-                <i data-lucide="search" class="w-4 h-4"></i>
+                <i data-lucide="search" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
-              <input type="text" id="tool-search-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-quick-results" aria-label="Search all 363 free online tools" autocomplete="off" spellcheck="false" placeholder="Search 363 tools (e.g. PDF to JPG, JSON, WebP, QR, Tax)..." class="w-full pl-11 pr-24 py-3 sm:py-3.5 rounded-xl bg-transparent text-zinc-100 placeholder-zinc-500 focus:outline-none text-xs sm:text-sm font-normal">
+              <input type="text" id="tool-search-input" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-quick-results" aria-label="Search all 363 free online tools" autocomplete="off" spellcheck="false" placeholder="Search 363 tools..." class="w-full pl-11 pr-24 py-3 sm:py-3.5 rounded-xl bg-transparent text-zinc-100 placeholder-zinc-500 focus:outline-none text-xs sm:text-sm font-normal">
               
               <!-- Clear Button & Physical Keycap Indicator -->
               <div class="absolute right-3 flex items-center gap-1.5">
                 <button type="button" id="search-clear-btn" class="hidden p-1 rounded-md text-zinc-400 hover:text-zinc-200 hover:bg-white/[0.06] transition-colors" title="Clear search">
-                  <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                  <i data-lucide="x" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </button>
-                <kbd class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono text-zinc-400 bg-white/[0.06] border border-white/[0.1] rounded shadow-sm">Ctrl K</kbd>
+                <kbd class="hidden sm:inline-flex items-center px-1.5 py-0.5 text-[10px] font-mono text-zinc-400 bg-white/[0.06] border border-white/[0.1] rounded">Ctrl K</kbd>
               </div>
             </div>
 
             <!-- Floating Quick Dropdown -->
-            <div id="search-quick-dropdown" class="hidden absolute left-0 right-0 top-full mt-2 z-[150] rounded-xl border border-white/[0.12] shadow-2xl overflow-hidden text-left bg-[#111214]">
-              <div class="px-4 py-2 bg-[#16171a] border-b border-white/[0.06] flex items-center justify-between text-xs">
+            <div id="search-quick-dropdown" class="hidden absolute left-0 right-0 top-full mt-2 z-[150] rounded-xl border border-white/[0.12] shadow-2xl overflow-hidden text-left bg-[#141518]">
+              <div class="px-4 py-2 bg-[#181a1d] border-b border-white/[0.06] flex items-center justify-between text-xs">
                 <div class="flex items-center gap-2">
                   <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
                   <span id="search-quick-count" class="font-medium text-zinc-300">Matching Tools</span>
                 </div>
                 <button type="button" id="search-panel-clear-btn" class="text-xs text-zinc-500 hover:text-zinc-300 flex items-center gap-1 transition-colors">
                   <span>Dismiss</span>
-                  <i data-lucide="x" class="w-3.5 h-3.5"></i>
+                  <i data-lucide="x" class="w-3.5 h-3.5" stroke-width="1.5"></i>
                 </button>
               </div>
 
@@ -386,7 +381,7 @@ const homepageHtml = `<!DOCTYPE html>
                 <!-- Dynamically populated -->
               </div>
 
-              <div id="search-quick-footer" class="px-4 py-2 bg-[#0d0e10] border-t border-white/[0.06] text-[11px] font-mono text-zinc-500 flex items-center justify-between">
+              <div id="search-quick-footer" class="px-4 py-2 bg-[#0f1012] border-t border-white/[0.06] text-[11px] font-mono text-zinc-500 flex items-center justify-between">
                 <span id="search-quick-footer-count">All matching tools shown</span>
                 <div class="flex items-center gap-3">
                   <span class="hidden sm:inline-flex items-center gap-1"><kbd class="bg-white/[0.05] border border-white/[0.08] px-1 py-0.5 rounded text-[10px]">↑↓</kbd> navigate</span>
@@ -399,14 +394,14 @@ const homepageHtml = `<!DOCTYPE html>
 
           <!-- Instant Search Suggestions -->
           <div id="search-popular-tags" class="mt-3 flex flex-wrap items-center justify-center gap-1.5 text-xs text-zinc-400">
-            <span class="text-zinc-500 text-[11px] font-medium mr-1">Quick Search:</span>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="PDF to JPG">PDF to JPG</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="WebP">WebP</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="JSON">JSON Formatter</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="QR Code">QR Code</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="Currency">Currency</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="Aspect Ratio">Aspect Ratio</button>
-            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-indigo-500/40 hover:text-zinc-100 hover:bg-[#1a1b1f] transition-colors text-[11px] font-medium text-zinc-400 shadow-sm" data-query="Tax">Tax</button>
+            <span class="text-zinc-500 text-[11px] font-medium mr-1">Try:</span>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="PDF to JPG">PDF to JPG</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="WebP">WebP</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="JSON">JSON Formatter</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="QR Code">QR Code</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="Currency">Currency</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="Aspect Ratio">Aspect Ratio</button>
+            <button type="button" class="quick-suggest-btn px-2.5 py-1 rounded-md bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:text-zinc-100 hover:bg-[#181a1d] transition-colors text-[11px] font-medium text-zinc-400" data-query="Tax">Tax</button>
           </div>
         </div>
 
@@ -426,11 +421,11 @@ const homepageHtml = `<!DOCTYPE html>
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between mb-2.5">
           <div class="flex items-center gap-2">
-            <i data-lucide="history" class="w-3.5 h-3.5 text-zinc-400"></i>
-            <h2 class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider">Recently Used Tools</h2>
+            <i data-lucide="history" class="w-4 h-4 text-zinc-400" stroke-width="1.5"></i>
+            <h2 class="text-xs font-medium text-zinc-300">Recently used tools</h2>
           </div>
           <button type="button" id="clear-recents-btn" class="text-xs text-zinc-500 hover:text-rose-400 transition-colors flex items-center gap-1">
-            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            <i data-lucide="trash-2" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             <span>Clear History</span>
           </button>
         </div>
@@ -444,10 +439,10 @@ const homepageHtml = `<!DOCTYPE html>
     <section id="popular-tools-section" class="py-6 md:py-8 border-b border-white/[0.06] bg-[#0f1012]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="mb-4">
-          <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
-            Curated Selection
+          <div class="text-xs font-mono text-zinc-400 mb-1">
+            Curated selection
           </div>
-          <h2 class="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">Popular Everyday Tools</h2>
+          <h2 class="text-xl sm:text-2xl font-semibold text-zinc-100 tracking-tight">Popular Everyday Tools</h2>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-3">
@@ -461,10 +456,10 @@ const homepageHtml = `<!DOCTYPE html>
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
-            <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
-              13 Dedicated Suites
+            <div class="text-xs font-mono text-zinc-400 mb-1 tabular-nums">
+              13 dedicated suites
             </div>
-            <h2 class="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">Browse by Category</h2>
+            <h2 class="text-xl sm:text-2xl font-semibold text-zinc-100 tracking-tight">Browse by Category</h2>
           </div>
           <p class="text-xs text-zinc-400 max-w-md leading-relaxed sm:text-right">
             All 363 tools organized into 13 dedicated suites with static crawlable pages.
@@ -482,10 +477,10 @@ const homepageHtml = `<!DOCTYPE html>
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4">
           <div>
-            <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-1">
-              Specialist Utilities
+            <div class="text-xs font-mono text-zinc-400 mb-1">
+              Specialist utilities
             </div>
-            <h2 class="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">Featured Specialist Tools</h2>
+            <h2 class="text-xl sm:text-2xl font-semibold text-zinc-100 tracking-tight">Featured Specialist Tools</h2>
           </div>
           <p class="text-xs text-zinc-400 max-w-md leading-relaxed sm:text-right">
             Dedicated utilities for digital publishers, media editors, and systems engineers.
@@ -504,10 +499,10 @@ const homepageHtml = `<!DOCTYPE html>
       <!-- Directory Header & Controls -->
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-4">
         <div>
-          <div class="text-[11px] font-mono font-medium text-indigo-400 uppercase tracking-wider mb-1">
-            Browse &amp; Filter
+          <div class="text-xs font-mono text-zinc-400 mb-1">
+            Browse &amp; filter
           </div>
-          <h2 id="catalog-heading" class="text-xl sm:text-2xl font-bold text-zinc-100 tracking-tight">All Tools Directory</h2>
+          <h2 id="catalog-heading" class="text-xl sm:text-2xl font-semibold text-zinc-100 tracking-tight">All Tools Directory</h2>
           <p id="directory-match-counter" class="text-xs font-mono text-zinc-400 mt-1 tabular-nums">Showing 24 of 363 tools</p>
         </div>
 
@@ -523,12 +518,12 @@ const homepageHtml = `<!DOCTYPE html>
                 <option value="category">Category</option>
               </select>
               <div class="absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none text-zinc-400 flex items-center">
-                <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                <i data-lucide="chevron-down" class="w-3.5 h-3.5" stroke-width="1.5"></i>
               </div>
             </div>
           </div>
           <button type="button" id="directory-reset-btn" class="hidden px-2.5 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.1] hover:border-white/[0.2] hover:bg-white/[0.08] text-xs font-medium text-zinc-300 hover:text-white transition-colors flex items-center gap-1.5">
-            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             <span>Reset Filters</span>
           </button>
         </div>
@@ -538,8 +533,8 @@ const homepageHtml = `<!DOCTYPE html>
       <div class="relative group/pills mb-6 border-b border-white/[0.06] pb-2.5">
         
         <!-- Left Scroll Button -->
-        <button type="button" id="pills-scroll-left" aria-label="Scroll categories left" class="opacity-0 pointer-events-none transition-all duration-200 absolute -left-2 sm:-left-3.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#181a1d] hover:bg-[#22252a] text-zinc-300 hover:text-white border border-white/[0.14] hover:border-white/[0.28] shadow-xl flex items-center justify-center cursor-pointer backdrop-blur-md">
-          <i data-lucide="chevron-left" class="w-4 h-4"></i>
+        <button type="button" id="pills-scroll-left" aria-label="Scroll categories left" class="opacity-0 pointer-events-none transition-opacity duration-150 absolute -left-2 sm:-left-3.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#181a1d] hover:bg-[#22252a] text-zinc-300 hover:text-white border border-white/[0.14] hover:border-white/[0.28] shadow-md flex items-center justify-center cursor-pointer">
+          <i data-lucide="chevron-left" class="w-4 h-4" stroke-width="1.5"></i>
         </button>
 
         <!-- Left Fade Gradient Mask -->
@@ -547,7 +542,7 @@ const homepageHtml = `<!DOCTYPE html>
 
         <!-- Scrollable Pills Container -->
         <div id="pills-scroll-container" class="flex items-center gap-1.5 overflow-x-auto scroll-smooth no-scrollbar select-none py-0.5 px-0.5" style="scrollbar-width: none; -ms-overflow-style: none;">
-          <button type="button" class="dir-filter-pill px-3 py-1.5 rounded-lg bg-indigo-600 text-white border border-indigo-500 font-medium text-xs whitespace-nowrap transition-colors flex items-center gap-1.5 shadow-sm shadow-indigo-950/40" data-category="all">
+          <button type="button" class="dir-filter-pill px-3 py-1.5 rounded-lg bg-indigo-600 text-white border border-indigo-500 font-medium text-xs whitespace-nowrap transition-colors flex items-center gap-1.5" data-category="all">
             <span>All Tools</span>
             <span class="pill-badge px-1.5 py-0.5 rounded-full text-[10px] font-mono bg-white/20 text-white font-medium tabular-nums">363</span>
           </button>
@@ -614,8 +609,8 @@ const homepageHtml = `<!DOCTYPE html>
         <div id="pills-fade-right" class="transition-opacity duration-200 pointer-events-none absolute right-0 top-0 bottom-2.5 w-12 sm:w-16 z-10 bg-gradient-to-l from-[#0c0d0f] via-[#0c0d0f]/80 to-transparent"></div>
 
         <!-- Right Scroll Button -->
-        <button type="button" id="pills-scroll-right" aria-label="Scroll categories right" class="transition-all duration-200 absolute -right-2 sm:-right-3.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#181a1d] hover:bg-[#22252a] text-zinc-300 hover:text-white border border-white/[0.14] hover:border-white/[0.28] shadow-xl flex items-center justify-center cursor-pointer backdrop-blur-md">
-          <i data-lucide="chevron-right" class="w-4 h-4"></i>
+        <button type="button" id="pills-scroll-right" aria-label="Scroll categories right" class="transition-opacity duration-150 absolute -right-2 sm:-right-3.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 rounded-full bg-[#181a1d] hover:bg-[#22252a] text-zinc-300 hover:text-white border border-white/[0.14] hover:border-white/[0.28] shadow-md flex items-center justify-center cursor-pointer">
+          <i data-lucide="chevron-right" class="w-4 h-4" stroke-width="1.5"></i>
         </button>
       </div>
 
@@ -649,9 +644,9 @@ const homepageHtml = `<!DOCTYPE html>
       <!-- Single Unique No-Results Container -->
       <div id="no-search-results" class="hidden text-center py-16">
         <div class="w-12 h-12 mx-auto mb-3 rounded-xl bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center">
-          <i data-lucide="search-x" class="w-6 h-6"></i>
+          <i data-lucide="search-x" class="w-6 h-6" stroke-width="1.5"></i>
         </div>
-        <h3 class="text-base font-semibold text-zinc-200">No Matching Tools Found</h3>
+        <h3 class="text-base font-medium text-zinc-200">No Matching Tools Found</h3>
         <p class="text-xs text-zinc-400 mt-1">Try checking for typos or resetting your current category filter.</p>
         <button type="button" id="no-results-reset-btn" class="mt-4 px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
           Reset Filter &amp; Search
@@ -660,70 +655,70 @@ const homepageHtml = `<!DOCTYPE html>
 
       <!-- Load More Trigger Button -->
       <div id="load-more-container" class="mt-8 text-center">
-        <button type="button" id="load-more-btn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] text-zinc-200 text-xs sm:text-sm font-medium transition-colors">
+        <button type="button" id="load-more-btn" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] text-zinc-200 text-xs sm:text-sm font-medium transition-colors">
           <span>Load More Tools (+24)</span>
-          <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400"></i>
+          <i data-lucide="chevron-down" class="w-4 h-4 text-zinc-400" stroke-width="1.5"></i>
         </button>
       </div>
 
     </section>
 
     <!-- 7. Client-Side Privacy Architecture Section -->
-    <section class="py-12 md:py-14 border-t border-white/[0.06] bg-[#0c0d0f]">
+    <section class="py-10 md:py-12 border-t border-white/[0.06] bg-[#0c0d0f]">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="text-xs font-mono font-medium text-zinc-400 uppercase tracking-wider mb-2">
-          Client-Side Processing Architecture
+        <div class="text-xs font-mono text-zinc-400 mb-2">
+          Client-side architecture
         </div>
-        <h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-zinc-100 tracking-tight">
-          Powerful Online Tools. Complete Control Over Your Files.
+        <h2 class="text-xl sm:text-2xl md:text-3xl font-semibold text-zinc-100 tracking-tight">
+          Browser-Based Tools. Complete Control Over Your Files.
         </h2>
         <p class="mt-2.5 text-xs sm:text-sm text-zinc-400 max-w-2xl mx-auto leading-relaxed">
           MultiTools Hub runs utilities directly in your browser. Perform file conversions, document edits, and calculations locally on your own machine.
         </p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8 text-left">
-          <div class="p-5 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
+          <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
             <div>
               <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center mb-3">
-                <i data-lucide="cpu" class="w-4 h-4"></i>
+                <i data-lucide="cpu" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100">WebAssembly &amp; Web Workers</h3>
+              <h3 class="text-sm font-medium text-zinc-100">WebAssembly &amp; Web Workers</h3>
               <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed">
                 Execute demanding calculations and conversions directly in your browser using modern WebAssembly and asynchronous background workers.
               </p>
             </div>
           </div>
 
-          <div class="p-5 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
+          <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
             <div>
               <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center mb-3">
-                <i data-lucide="shield-check" class="w-4 h-4"></i>
+                <i data-lucide="shield-check" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100">Zero Server File Uploads</h3>
+              <h3 class="text-sm font-medium text-zinc-100">Zero Server File Uploads</h3>
               <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed">
                 Supported tools process documents, images, and data locally on your device. Your files are never uploaded to remote servers.
               </p>
             </div>
           </div>
 
-          <div class="p-5 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
+          <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
             <div>
               <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center mb-3">
-                <i data-lucide="globe" class="w-4 h-4"></i>
+                <i data-lucide="globe" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100">No Installation Required</h3>
+              <h3 class="text-sm font-medium text-zinc-100">No Installation Required</h3>
               <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed">
                 Instant access across desktop and mobile browsers. No software installation, subscriptions, or account creation needed.
               </p>
             </div>
           </div>
 
-          <div class="p-5 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
+          <div class="p-4 rounded-xl bg-[#141518] border border-white/[0.08] flex flex-col justify-between">
             <div>
               <div class="w-8 h-8 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center mb-3">
-                <i data-lucide="lock" class="w-4 h-4"></i>
+                <i data-lucide="lock" class="w-4 h-4" stroke-width="1.5"></i>
               </div>
-              <h3 class="text-sm font-semibold text-zinc-100">Privacy by Default</h3>
+              <h3 class="text-sm font-medium text-zinc-100">Privacy by Default</h3>
               <p class="mt-1.5 text-xs text-zinc-400 leading-relaxed">
                 Your bookmarks and history remain strictly inside your browser's local storage and are never transmitted to external telemetry services.
               </p>

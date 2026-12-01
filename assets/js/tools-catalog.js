@@ -1426,7 +1426,7 @@ window.TOOLS_CATALOG = [
     "slug": "jpg-to-pdf",
     "name": "JPG to PDF",
     "title": "JPG to PDF - Free Online Browser Tool | MultiTools Hub",
-    "description": "Convert JPG/JPEG photos and scans into clean PDF documents with custom page sizing and margins.",
+    "description": "Convert JPG/JPEG photos and scans into clean A4-fitted PDF documents directly in your browser.",
     "category": "pdf",
     "subcategory": "image-pdf",
     "subcatName": "Image & Vector ↔ PDF",

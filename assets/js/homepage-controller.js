@@ -270,11 +270,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const slug = escapeHTML(r.slug);
         return `
           <a href="/tools/${slug}" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline">
-            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 transition-colors">
-              <i data-lucide="wrench" class="w-3 h-3"></i>
+            <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-zinc-200 transition-colors">
+              <i data-lucide="wrench" class="w-3 h-3" stroke-width="1.5"></i>
             </div>
             <div class="min-w-0 flex-1">
-              <div class="text-xs font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">${name}</div>
+              <div class="text-xs font-medium text-zinc-200 group-hover:text-white transition-colors truncate">${name}</div>
               <div class="text-[10px] text-zinc-500 truncate font-mono">${slug}</div>
             </div>
           </a>`;
@@ -356,12 +356,12 @@ document.addEventListener('DOMContentLoaded', () => {
       <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
         <div>
           <div class="flex items-center justify-between mb-2.5">
-            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-              <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+            <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+              <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </div>
-            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider tabular-nums">${subcat}</span>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
-          <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
             ${escapedName}
           </h3>
           <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -369,14 +369,14 @@ document.addEventListener('DOMContentLoaded', () => {
           </p>
         </div>
         <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
-          <span class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">${cat}</span>
+          <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
           <div class="flex items-center gap-1.5">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5"></i>
+              <i data-lucide="bookmark" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </button>
-            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-indigo-300 transition-colors" aria-hidden="true">
+            <span class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 group-hover:text-zinc-200 transition-colors" aria-hidden="true">
               <span>Open</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
             </span>
           </div>
         </div>
@@ -483,31 +483,31 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Quick Category Shortcuts
     html += `
-      <div class="p-3.5 bg-[#111214]">
-        <div class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider mb-2.5 px-1">Quick Category Filters</div>
+      <div class="p-3.5 bg-[#141518]">
+        <div class="text-xs font-medium text-zinc-400 mb-2.5 px-1">Quick category filters</div>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-xs">
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="pdf">
-            <i data-lucide="file-text" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>PDF Suite (32)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="converters">
-            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>Converters (84)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="developer">
-            <i data-lucide="code" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="code" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>Developer (30)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="finance">
-            <i data-lucide="calculator" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="calculator" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>Finance &amp; Tax (33)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="image">
-            <i data-lucide="image" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="image" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>Image Tools (25)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="utility">
-            <i data-lucide="wrench" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <i data-lucide="wrench" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
             <span>Utilities (84)</span>
           </button>
         </div>
@@ -627,21 +627,21 @@ document.addEventListener('DOMContentLoaded', () => {
         return `
           <a href="/tools/${t.slug}" class="quick-result-item flex items-center justify-between px-3.5 py-2.5 hover:bg-white/[0.04] transition-colors group cursor-pointer border-l-2 border-transparent" data-index="${idx}" data-slug="${t.slug}" data-name="${escapeHTML(t.name)}" role="option">
             <div class="flex items-center gap-3 min-w-0 pr-3">
-              <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
-                <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
+              <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
+                <i data-lucide="wrench" class="w-3.5 h-3.5" stroke-width="1.5"></i>
               </div>
               <div class="min-w-0 text-left">
-                <div class="text-xs sm:text-sm font-medium text-zinc-200 group-hover:text-indigo-300 transition-colors truncate">${highlightedTitle}</div>
+                <div class="text-xs sm:text-sm font-medium text-zinc-200 group-hover:text-white transition-colors truncate">${highlightedTitle}</div>
                 <div class="text-[11px] text-zinc-400 truncate mt-0.5">${highlightedDesc}</div>
               </div>
             </div>
             <div class="flex items-center gap-2 flex-shrink-0">
-              <span class="text-[10px] font-mono font-medium px-2 py-0.5 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">${subcat}</span>
+              <span class="text-[10px] font-mono font-medium px-2 py-0.5 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06]">${subcat}</span>
               <span class="hidden group-hover:inline-flex text-[10px] font-mono text-zinc-500 items-center gap-0.5">
                 <span>Open</span>
                 <kbd class="text-[9px] px-1 py-0.2 bg-white/[0.05] rounded border border-white/[0.1]">↵</kbd>
               </span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-zinc-500 group-hover:text-indigo-400 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-zinc-500 group-hover:text-zinc-200 transition-colors" stroke-width="1.5"></i>
             </div>
           </a>`;
       }).join('');
@@ -656,7 +656,7 @@ document.addEventListener('DOMContentLoaded', () => {
       quickResults.innerHTML = `
         <div class="py-10 px-6 text-center">
           <div class="w-10 h-10 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mx-auto mb-3">
-            <i data-lucide="search-x" class="w-5 h-5"></i>
+            <i data-lucide="search-x" class="w-5 h-5" stroke-width="1.5"></i>
           </div>
           <div class="text-sm font-semibold text-zinc-200">No tools found matching "${escapeHTML(currentQuery)}"</div>
           <p class="text-xs text-zinc-400 mt-1 max-w-xs mx-auto">Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.</p>
@@ -680,14 +680,14 @@ document.addEventListener('DOMContentLoaded', () => {
       const cat = pill.getAttribute('data-category');
       const badge = pill.querySelector('.pill-badge');
       if (cat === currentCategory) {
-        pill.classList.add('bg-indigo-600', 'text-white', 'border-indigo-500', 'shadow-sm', 'shadow-indigo-950/40');
+        pill.classList.add('bg-indigo-600', 'text-white', 'border-indigo-500');
         pill.classList.remove('bg-[#141518]', 'border-white/[0.08]', 'text-zinc-400', 'hover:border-white/[0.18]', 'hover:text-zinc-200', 'hover:bg-[#181a1d]');
         if (badge) {
           badge.classList.add('bg-white/20', 'text-white');
           badge.classList.remove('bg-white/[0.06]', 'text-zinc-400');
         }
       } else {
-        pill.classList.remove('bg-indigo-600', 'text-white', 'border-indigo-500', 'shadow-sm', 'shadow-indigo-950/40');
+        pill.classList.remove('bg-indigo-600', 'text-white', 'border-indigo-500');
         pill.classList.add('bg-[#141518]', 'border-white/[0.08]', 'text-zinc-400', 'hover:border-white/[0.18]', 'hover:text-zinc-200', 'hover:bg-[#181a1d]');
         if (badge) {
           badge.classList.remove('bg-white/20', 'text-white');
