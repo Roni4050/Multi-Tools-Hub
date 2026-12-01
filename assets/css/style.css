@@ -385,6 +385,224 @@ i[data-lucide] {
   object-fit: cover;
 }
 
+/* Tool-specific synchronous geometry reservations (prevent post-load CLS) */
+#area-code-results {
+  min-height: 1910px;
+}
+@media (min-width: 640px) {
+  #area-code-results {
+    min-height: 960px;
+  }
+}
+@media (min-width: 768px) {
+  #area-code-results {
+    min-height: 634px;
+  }
+}
+
+#status-list {
+  min-height: 384px;
+}
+
+#gv-canvas {
+  aspect-ratio: 2 / 1;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+}
+
+#grid-spanish,
+#grid-german,
+#grid-french {
+  min-height: 136px;
+}
+@media (min-width: 640px) {
+  #grid-spanish,
+  #grid-german,
+  #grid-french {
+    min-height: 84px;
+  }
+}
+@media (min-width: 1024px) {
+  #grid-spanish,
+  #grid-german,
+  #grid-french {
+    min-height: 40px;
+  }
+}
+
+#task-items-container {
+  min-height: 166px;
+}
+
+#wifi-qr-mount {
+  min-height: 196px;
+}
+
+#sc-times {
+  min-height: 177px;
+}
+@media (min-width: 640px) {
+  #sc-times {
+    min-height: 83px;
+  }
+}
+
+#cron-upcoming {
+  min-height: 96px;
+}
+
+#font-results {
+  min-height: 486px;
+}
+
+#course-rows-container {
+  min-height: 302px;
+}
+
+#tz-overlap-results {
+  min-height: 202px;
+}
+@media (min-width: 640px) {
+  #tz-overlap-results {
+    min-height: 132px;
+  }
+}
+
+#res-plug-conv {
+  display: inline-block;
+  min-height: 48px;
+}
+@media (min-width: 640px) {
+  #res-plug-conv {
+    min-height: 32px;
+  }
+}
+
+.overflow-x-auto:has(#codepoint-tbody) {
+  min-height: 224px;
+}
+
+#vcard-qr-mount {
+  width: 204px;
+  height: 204px;
+}
+
+#cors-output-block {
+  min-height: 103px;
+}
+@media (min-width: 640px) {
+  #cors-output-block {
+    min-height: 96px;
+  }
+}
+
+#reg-matches {
+  min-height: 218px;
+}
+@media (min-width: 640px) {
+  #reg-matches {
+    min-height: 186px;
+  }
+}
+
+#diff-result {
+  min-height: 198px;
+}
+
+#verb-highlight-display {
+  min-height: 190px;
+}
+@media (min-width: 640px) {
+  #verb-highlight-display {
+    min-height: 112px;
+  }
+}
+
+#res-vat-clause {
+  display: inline-block;
+  min-height: 48px;
+}
+@media (min-width: 640px) {
+  #res-vat-clause {
+    min-height: 32px;
+  }
+}
+
+#cst-tints,
+#cst-shades {
+  min-height: 70px;
+}
+@media (min-width: 640px) {
+  #cst-tints,
+  #cst-shades {
+    min-height: 31px;
+  }
+}
+
+#ecom-fee-breakdown {
+  min-height: 80px;
+}
+
+.overflow-x-auto:has(#curr-sym-tbody) {
+  min-height: 384px;
+}
+
+#jwt-header-json {
+  min-height: 88px;
+}
+
+#jwt-payload-json {
+  min-height: 136px;
+}
+
+#plate-format-grid {
+  min-height: 1335px;
+}
+@media (min-width: 640px) {
+  #plate-format-grid {
+    min-height: 717px;
+  }
+}
+
+#ua-specs {
+  min-height: 112px;
+}
+
+#ua-apis {
+  min-height: 132px;
+}
+
+#kd-table {
+  min-height: 240px;
+}
+
+#inco-seller-list {
+  min-height: 76px;
+}
+
+#inco-buyer-list {
+  min-height: 96px;
+}
+
+#overlap-status-badge {
+  min-height: 46px;
+}
+@media (min-width: 640px) {
+  #overlap-status-badge {
+    min-height: 30px;
+  }
+}
+
+#zone-cards-container {
+  min-height: 750px;
+}
+@media (min-width: 640px) {
+  #zone-cards-container {
+    min-height: 369px;
+  }
+}
+
 /* Mobile Phone & Web Universal Compatibility */
 html,
 body {
