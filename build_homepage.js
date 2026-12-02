@@ -740,10 +740,10 @@ const homepageHtml = `<!DOCTYPE html>
   <!-- Central Registry & Global Scripts -->
   <script src="assets/js/tools-catalog.js?v=3.7"></script>
   <script src="assets/js/global-components.js?v=3.7"></script>
-  <script src="assets/js/main.js?v=3.7"></script>
+  <script src="assets/js/main.js?v=3.8"></script>
 
   <!-- Homepage Interactive Controller: Progressive Directory + Global Search -->
-  <script src="assets/js/homepage-controller.js?v=3.8"></script>
+  <script src="assets/js/homepage-controller.js?v=3.9"></script>
 </body>
 </html>`;
 

@@ -493,7 +493,9 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     updateButtons: function() {
       updateToolPageButtons();
       updateCardButtons();
-    }
+    },
+    updateCardButtons: updateCardButtons,
+    updateToolPageButtons: updateToolPageButtons
   };
 
   // Wire up listeners (drawer markup is lazy-injected on first open to minimize initial DOM size)
