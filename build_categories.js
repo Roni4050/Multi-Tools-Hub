@@ -182,26 +182,22 @@ categories.forEach(catId => {
   const toolCardsHtml = tools.map(t => {
     const toolUrl = `/tools/${t.slug}`;
     const escapedName = escapeHTML(t.name);
-    const escapedDesc = escapeHTML(t.description);
     const subcat = t.subcategory ? escapeHTML(t.subcategory) : escapeHTML(meta.name);
 
     return `
         <a href="${toolUrl}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-tool-slug="${t.slug}" data-keywords="${escapeHTML((t.keywords || '') + ' ' + t.name).toLowerCase()}">
           <div>
-            <div class="flex items-center justify-between mb-2.5">
+            <div class="flex items-center justify-between mb-3">
               <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-indigo-400 group-hover:border-indigo-500/30 transition-colors">
                 <i data-lucide="${meta.icon}" class="w-3.5 h-3.5"></i>
               </div>
               <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
             </div>
-            <h2 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-2">
+            <h2 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug tracking-tight line-clamp-2">
               ${escapedName}
             </h2>
-            <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
-              ${escapedDesc}
-            </p>
           </div>
-          <div class="mt-3.5 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+          <div class="mt-3 pt-3 border-t border-white/[0.06] flex items-center justify-between">
             <span class="text-[11px] font-mono text-zinc-500">${meta.name}</span>
             <div class="flex items-center gap-1.5">
               <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
@@ -277,7 +273,7 @@ categories.forEach(catId => {
   <script src="../assets/js/vendor/lucide.min.js" defer></script>
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=3.8">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3.9">
   <link rel="stylesheet" href="../assets/css/global-components.css?v=3.7">
 
   <!-- Schema.org JSON-LD -->

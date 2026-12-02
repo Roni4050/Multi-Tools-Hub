@@ -197,11 +197,16 @@ svg.chevron-icon {
 
 .tool-card h2,
 .tool-card h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
   white-space: normal;
   overflow-wrap: break-word;
   word-wrap: break-word;
-  line-height: 1.25rem;
-  min-height: 2.5rem;
+  min-height: 2.6rem;
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .group:hover .group-hover\:border-white\/\[0\.14\] {
