@@ -195,6 +195,15 @@ svg.chevron-icon {
   background: #181a1d !important;
 }
 
+.tool-card h2,
+.tool-card h3 {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  line-height: 1.25rem;
+  min-height: 2.5rem;
+}
+
 .group:hover .group-hover\:border-white\/\[0\.14\] {
   border-color: rgba(255, 255, 255, 0.14);
 }

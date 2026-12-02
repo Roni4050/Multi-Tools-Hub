@@ -88,7 +88,7 @@ const popularCardsHtml = popularSlugs.map(slug => {
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
-              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
+              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-2">
                 ${escapedName}
               </h3>
               <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -126,7 +126,7 @@ const featuredCardsHtml = featuredSlugs.map(slug => {
                 </div>
                 <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${cat}</span>
               </div>
-              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
+              <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-2">
                 ${escapedName}
               </h3>
               <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -186,7 +186,7 @@ const initialGridCardsHtml = allTools.slice(0, 24).map(t => {
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
-          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
+          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-2">
             ${escapedName}
           </h3>
           <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -260,7 +260,7 @@ const homepageHtml = `<!DOCTYPE html>
   <script src="assets/js/vendor/lucide.min.js" defer></script>
   
   <!-- Custom Stylesheets -->
-  <link rel="stylesheet" href="assets/css/style.css?v=3.7">
+  <link rel="stylesheet" href="assets/css/style.css?v=3.8">
   <link rel="stylesheet" href="assets/css/global-components.css?v=3.7">
 
   <!-- Schema.org JSON-LD -->
@@ -743,7 +743,7 @@ const homepageHtml = `<!DOCTYPE html>
   <script src="assets/js/main.js?v=3.8"></script>
 
   <!-- Homepage Interactive Controller: Progressive Directory + Global Search -->
-  <script src="assets/js/homepage-controller.js?v=3.9"></script>
+  <script src="assets/js/homepage-controller.js?v=4.0"></script>
 </body>
 </html>`;
 

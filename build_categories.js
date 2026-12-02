@@ -194,7 +194,7 @@ categories.forEach(catId => {
               </div>
               <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
             </div>
-            <h2 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-1">
+            <h2 class="text-sm font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors line-clamp-2">
               ${escapedName}
             </h2>
             <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
@@ -277,7 +277,7 @@ categories.forEach(catId => {
   <script src="../assets/js/vendor/lucide.min.js" defer></script>
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=3.7">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3.8">
   <link rel="stylesheet" href="../assets/css/global-components.css?v=3.7">
 
   <!-- Schema.org JSON-LD -->

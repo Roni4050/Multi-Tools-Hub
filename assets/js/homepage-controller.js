@@ -365,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
           </div>
-          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-1">
+          <h3 class="text-sm font-medium text-zinc-100 group-hover:text-white transition-colors line-clamp-2">
             ${escapedName}
           </h3>
           <p class="mt-1 text-xs text-zinc-400 leading-relaxed line-clamp-2">
