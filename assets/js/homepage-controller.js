@@ -358,19 +358,19 @@ document.addEventListener('DOMContentLoaded', () => {
     return `
       <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
         <div>
-          <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center justify-between gap-2 mb-3">
             <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-300 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-white group-hover:border-white/[0.14] transition-colors">
               ${ICON_WRENCH_14}
             </div>
-            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums">${subcat}</span>
+            <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] tabular-nums truncate min-w-0">${subcat}</span>
           </div>
           <h3 class="text-sm font-semibold text-zinc-100 group-hover:text-white transition-colors leading-snug tracking-tight line-clamp-2">
             ${escapedName}
           </h3>
         </div>
-        <div class="mt-3 pt-3 border-t border-white/[0.06] flex items-center justify-between">
-          <span class="text-[11px] font-mono text-zinc-500">${cat}</span>
-          <div class="flex items-center gap-1.5">
+        <div class="mt-3 pt-3 border-t border-white/[0.06] flex items-center justify-between gap-2">
+          <span class="text-[11px] font-mono text-zinc-500 truncate min-w-0">${cat}</span>
+          <div class="flex items-center gap-1.5 flex-shrink-0">
             <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-500 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
               ${ICON_BOOKMARK_14}
             </button>
