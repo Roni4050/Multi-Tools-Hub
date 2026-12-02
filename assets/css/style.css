@@ -338,6 +338,7 @@ html.gh-announce-dismissed #global-header {
 i[data-lucide] {
   display: inline-block;
   flex-shrink: 0;
+  vertical-align: middle;
 }
 
 .save-tool-card-btn {
@@ -352,10 +353,15 @@ i[data-lucide] {
 #qr-code-display {
   width: 240px;
   height: 240px;
+  min-width: 240px;
+  min-height: 240px;
+  flex-shrink: 0;
+  box-sizing: border-box;
 }
 
 #qr-code-display img,
-#qr-code-display canvas {
+#qr-code-display canvas,
+#qr-code-display svg {
   max-width: 100%;
   max-height: 100%;
   width: 100%;
