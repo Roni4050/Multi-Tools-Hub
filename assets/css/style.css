@@ -188,11 +188,11 @@ svg.chevron-icon {
   padding: 1rem !important;
   border-radius: 0.75rem !important;
   text-align: left;
-  transition: border-color 0.15s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.15s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .tool-card:hover {
-  border-color: rgba(255, 255, 255, 0.18) !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
   background: #181a1d !important;
 }
 
@@ -200,20 +200,110 @@ svg.chevron-icon {
   width: 100%;
 }
 
+.tool-card .tool-card-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #a1a1aa;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tool-card:hover .tool-card-icon {
+  color: #e4e4e7;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
 .tool-card h2,
 .tool-card h3 {
   font-size: 0.9375rem;
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: -0.015em;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: #f4f4f5;
   text-align: left;
   text-wrap: balance;
   white-space: normal;
   overflow-wrap: break-word;
   word-wrap: break-word;
-  min-height: 2.6rem;
+  min-height: 2.625rem;
   margin: 0;
   padding: 0;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tool-card:hover h2,
+.tool-card:hover h3 {
+  color: #ffffff;
+}
+
+.tool-card .tool-card-cat {
+  font-size: 0.6875rem;
+  line-height: 1rem;
+  color: #a1a1aa;
+}
+
+.tool-card .tool-card-open {
+  color: #a1a1aa;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tool-card:hover .tool-card-open {
+  color: #f4f4f5;
+}
+
+/* Related Tool Cards (Sidebar & Footer Grids on Tool Pages) */
+.related-tool-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.875rem;
+  border-radius: 0.75rem;
+  background: #141518;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+  text-decoration: none;
+  transition: border-color 150ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.related-tool-card:hover {
+  border-color: rgba(255, 255, 255, 0.16);
+  background: #181a1d;
+}
+
+.related-tool-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #a1a1aa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1), border-color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.related-tool-card:hover .related-tool-icon {
+  color: #e4e4e7;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.related-tool-title {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: #f4f4f5;
+  text-align: left;
+  margin: 0;
+  transition: color 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.related-tool-card:hover .related-tool-title {
+  color: #ffffff;
 }
 
 .group:hover .group-hover\:border-white\/\[0\.14\] {
