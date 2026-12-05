@@ -13,8 +13,8 @@
           const pmt = parseFloat(inPmt.value) || 0;
 
           if (pmt <= balance * monthlyRate) {
-            outMo.textContent = 'Payment too low (Never paid off)';
-            outInt.textContent = 'Infinite';
+            outMo.textContent = (window.MTH_T?window.MTH_T("Payment too low (Never paid off)"):'Payment too low (Never paid off)');
+            outInt.textContent = (window.MTH_T?window.MTH_T("Infinite"):'Infinite');
             return;
           }
 

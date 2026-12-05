@@ -19,7 +19,7 @@
           const rH = h / divisor;
 
           ratioOut.textContent = rW + ':' + rH;
-          decOut.textContent = 'Decimal: ' + (w / h).toFixed(2) + ':1';
+          decOut.textContent = (window.MTH_T?window.MTH_T("Decimal:")+" ":'Decimal: ') + (w / h).toFixed(2) + ':1';
         }
 
         preset.addEventListener('change', () => {

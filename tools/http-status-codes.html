@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html dir="ltr" lang="en" class="dark scroll-smooth">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XWW83V3RKS"></script>
@@ -14,6 +14,29 @@
   <title>HTTP Status Code Lookup - Free Online Tool | MultiTools Hub</title>
   <meta name="description" content="Use our free http status code lookup online. Fast client-side processing with zero server uploads for private, instant http status codes cheat sheet.">
   <link rel="canonical" href="https://multitoolshub.de5.net/tools/http-status-codes">
+  <!-- i18n-hreflang-start -->
+  <link rel="alternate" hreflang="en" href="https://multitoolshub.de5.net/tools/http-status-codes">
+  <link rel="alternate" hreflang="es" href="https://multitoolshub.de5.net/es/tools/http-status-codes">
+  <link rel="alternate" hreflang="pt-BR" href="https://multitoolshub.de5.net/pt-br/tools/http-status-codes">
+  <link rel="alternate" hreflang="hi" href="https://multitoolshub.de5.net/hi/tools/http-status-codes">
+  <link rel="alternate" hreflang="zh-CN" href="https://multitoolshub.de5.net/zh-cn/tools/http-status-codes">
+  <link rel="alternate" hreflang="ar" href="https://multitoolshub.de5.net/ar/tools/http-status-codes">
+  <link rel="alternate" hreflang="fr" href="https://multitoolshub.de5.net/fr/tools/http-status-codes">
+  <link rel="alternate" hreflang="de" href="https://multitoolshub.de5.net/de/tools/http-status-codes">
+  <link rel="alternate" hreflang="ja" href="https://multitoolshub.de5.net/ja/tools/http-status-codes">
+  <link rel="alternate" hreflang="bn" href="https://multitoolshub.de5.net/bn/tools/http-status-codes">
+  <link rel="alternate" hreflang="id" href="https://multitoolshub.de5.net/id/tools/http-status-codes">
+  <link rel="alternate" hreflang="ru" href="https://multitoolshub.de5.net/ru/tools/http-status-codes">
+  <link rel="alternate" hreflang="ko" href="https://multitoolshub.de5.net/ko/tools/http-status-codes">
+  <link rel="alternate" hreflang="tr" href="https://multitoolshub.de5.net/tr/tools/http-status-codes">
+  <link rel="alternate" hreflang="it" href="https://multitoolshub.de5.net/it/tools/http-status-codes">
+  <link rel="alternate" hreflang="vi" href="https://multitoolshub.de5.net/vi/tools/http-status-codes">
+  <link rel="alternate" hreflang="nl" href="https://multitoolshub.de5.net/nl/tools/http-status-codes">
+  <link rel="alternate" hreflang="pl" href="https://multitoolshub.de5.net/pl/tools/http-status-codes">
+  <link rel="alternate" hreflang="th" href="https://multitoolshub.de5.net/th/tools/http-status-codes">
+  <link rel="alternate" hreflang="ur" href="https://multitoolshub.de5.net/ur/tools/http-status-codes">
+  <link rel="alternate" hreflang="x-default" href="https://multitoolshub.de5.net/tools/http-status-codes">
+  <!-- i18n-hreflang-end -->
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
@@ -206,6 +229,7 @@
 
       <!-- Right Header Controls -->
       <div class="flex items-center gap-3">
+        <div id="lang-selector-mount" class="flex-shrink-0"></div>
         <button type="button" id="saved-tools-trigger-btn" class="saved-tools-trigger flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-800 bg-slate-900/90 hover:bg-slate-800 text-slate-200 hover:text-amber-400 text-xs sm:text-sm font-semibold transition-all shadow-sm" title="Saved Bookmarks">
           <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
           <span class="hidden md:inline">Saved</span>
@@ -286,7 +310,8 @@
           <a href="../privacy-policy" class="block py-1 text-slate-400 hover:text-white">Privacy Policy</a>
           <a href="../terms" class="block py-1 text-slate-400 hover:text-white">Terms of Service</a>
         </div>
-      </div>
+        <div id="mobile-lang-selector-mount"></div>
+    </div>
     </div>
   </div>
 
@@ -740,7 +765,8 @@
 
     </div>
   </footer>
-
+  <script src="/assets/js/i18n/en.js?v=1.0"></script>
+  <script src="/assets/js/i18n-runtime.js?v=1.0"></script>
   <script src="../assets/js/main.js"></script>
   <script src="../assets/js/tools/http-status-codes.js"></script>
   <script>

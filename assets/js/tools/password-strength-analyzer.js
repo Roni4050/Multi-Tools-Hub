@@ -21,9 +21,9 @@
         function analyze(pwd) {
           if (!pwd) {
             bar.style.width = '0%';
-            label.textContent = 'None';
-            entropyEl.textContent = '0 bits';
-            crackEl.textContent = 'Instant';
+            label.textContent = (window.MTH_T?window.MTH_T("None"):'None');
+            entropyEl.textContent = (window.MTH_T?window.MTH_T("0 bits"):'0 bits');
+            crackEl.textContent = (window.MTH_T?window.MTH_T("Instant"):'Instant');
             return;
           }
           let pool = 0;

@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Công cụ Trực tuyến Miễn phí | MultiTools Hub",
+  "tool.welcomeTpl": "Chào mừng bạn đến với {name} trực tuyến miễn phí. Được xây dựng hướng tới tốc độ và quyền riêng tư, mọi quá trình xử lý đều chạy cục bộ 100% trên trình duyệt của bạn — không có tệp hay tham số nhạy cảm nào bị tải lên máy chủ. Dễ dàng xử lý các tác vụ {name} với kết quả tức thì và đáng tin cậy.",
+  "tool.metaEnjoyTpl": "{name} trực tuyến miễn phí. Xử lý nhanh chóng, bảo mật ngay trên trình duyệt, không tải lên máy chủ và tải xuống tức thì.",
+  "tool.uploadDragTitleTpl": "Tải lên hoặc Kéo & Thả Tệp {name}",
+  "tool.supportedInputsTpl": "Định dạng đầu vào hỗ trợ: {inputs} • Đầu ra: {output} • Hỗ trợ nhiều tệp cùng lúc",
+  "tool.processConvertBtnTpl": "Xử lý & Chuyển đổi với {name}",
+  "tool.howWorksTpl": "Cách {name} Hoạt động",
+  "tool.faqKeepPrivateQ": "Quá trình chuyển đổi của {name} giữ bí mật tệp của tôi như thế nào?",
+  "tool.faqKeepPrivateA": "Toàn bộ quá trình giải mã và mã hóa đều chạy cục bộ 100% trong trình duyệt web của bạn bằng JavaScript và WebAssembly. Tệp của bạn không bao giờ được tải lên máy chủ bên ngoài hay lưu trữ trên đám mây.",
+  "tool.faqBatchQ": "Tôi có thể chuyển đổi hàng loạt nhiều tệp {fmt} cùng lúc không?",
+  "tool.faqBatchA": "Có. Bạn có thể đưa nhiều tệp {fmt} vào hàng đợi cùng lúc, tải xuống từng tệp đã chuyển đổi riêng lẻ hoặc nhấp \"Tải xuống Tất cả dưới dạng ZIP\" để xuất hàng loạt.",
+  "tool.faqDetailsQ": "Chi tiết định dạng và các giới hạn của {name} là gì?",
+  "tool.viewAll300": "Xem Tất cả 300 Công cụ",
+  "tool.relatedUtilities": "Tiện ích Liên quan"
+}

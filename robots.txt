@@ -24,6 +24,10 @@ Disallow: /ads.txt.template
 Disallow: /README.md
 Disallow: /_redirects
 Disallow: /_headers
+Disallow: /config/
+Disallow: /scripts/
+Disallow: /scratch/
+Disallow: /locales/
 
 # Sitemap index / URL
 Sitemap: https://multitoolshub.de5.net/sitemap.xml

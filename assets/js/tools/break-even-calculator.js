@@ -13,7 +13,7 @@
 
           const contributionMargin = price - variable;
           if (contributionMargin <= 0) {
-            outUnits.textContent = 'Infinite (Cost >= Price)';
+            outUnits.textContent = (window.MTH_T?window.MTH_T("Infinite (Cost >= Price)"):'Infinite (Cost >= Price)');
             outRev.textContent = 'N/A';
             return;
           }

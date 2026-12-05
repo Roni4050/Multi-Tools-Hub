@@ -108,10 +108,22 @@ assert(duplicateIds.length === 0, `Homepage has zero duplicate IDs (found: ${JSO
 
 // 7. Sitemap Canonical URLs Verification
 const sitemapContent = fs.readFileSync('sitemap.xml', 'utf8');
-const sitemapUrls = [...sitemapContent.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
-assert(sitemapUrls.length === 746, `Sitemap contains exactly 746 URLs (found: ${sitemapUrls.length})`);
-const uniqueSitemapUrls = new Set(sitemapUrls);
-assert(uniqueSitemapUrls.size === 746, `All 746 URLs in sitemap are unique (found: ${uniqueSitemapUrls.size})`);
+if (sitemapContent.includes('<sitemapindex')) {
+  const childSitemaps = [...sitemapContent.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+  assert(childSitemaps.length === 20, `Sitemap index lists 20 language sitemaps (found: ${childSitemaps.length})`);
+  const enSitemapPath = path.join(__dirname, 'sitemaps', 'sitemap-en.xml');
+  assert(fs.existsSync(enSitemapPath), 'English child sitemap /sitemaps/sitemap-en.xml exists');
+  const enSitemapContent = fs.existsSync(enSitemapPath) ? fs.readFileSync(enSitemapPath, 'utf8') : '';
+  const enUrls = [...enSitemapContent.matchAll(/<url>\s*<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+  assert(enUrls.length === 746, `English sitemap contains exactly 746 URLs (found: ${enUrls.length})`);
+  const uniqueEnUrls = new Set(enUrls);
+  assert(uniqueEnUrls.size === 746, `All 746 URLs in English sitemap are unique (found: ${uniqueEnUrls.size})`);
+} else {
+  const sitemapUrls = [...sitemapContent.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]);
+  assert(sitemapUrls.length === 746, `Sitemap contains exactly 746 URLs (found: ${sitemapUrls.length})`);
+  const uniqueSitemapUrls = new Set(sitemapUrls);
+  assert(uniqueSitemapUrls.size === 746, `All 746 URLs in sitemap are unique (found: ${uniqueSitemapUrls.size})`);
+}
 
 // 8. Redirects Verification
 const redirectsContent = fs.readFileSync('_redirects', 'utf8');

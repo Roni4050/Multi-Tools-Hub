@@ -25,7 +25,7 @@
           if (weeks >= 14 && weeks < 28) trimester = '2nd Trimester';
           if (weeks >= 28) trimester = '3rd Trimester';
 
-          ageOut.textContent = 'Gestational Age: ' + weeks + ' weeks, ' + days + ' days (' + trimester + ')';
+          ageOut.textContent = (window.MTH_T?window.MTH_T("Gestational Age:")+" ":'Gestational Age: ') + weeks + ' weeks, ' + days + ' days (' + trimester + ')';
         }
 
         lmpIn.addEventListener('input', calculate);

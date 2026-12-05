@@ -6,6 +6,7 @@
  */
 (function UniversalImageConverter() {
   'use strict';
+  const _t = (k, v) => (typeof window.MTH_T === 'function' ? window.MTH_T(k, v, k) : k.replace(/\{([a-zA-Z0-9_]+)\}/g, (m, p) => (v && p in v ? v[p] : m)));
 
   const FORMAT_CONFIG = {
     png: { name: 'PNG', mime: 'image/png', ext: 'png', lossy: false, hasAlpha: true },
@@ -65,6 +66,7 @@
   function ensureJSZip() {
     if (window.JSZip) return Promise.resolve(window.JSZip);
     const sources = [
+      '/assets/js/vendor/jszip.min.js',
       '../assets/js/vendor/jszip.min.js',
       'assets/js/vendor/jszip.min.js',
       'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js'
@@ -826,15 +828,15 @@
 
     function getStatusBadgeParts(item) {
       if (item.status === 'converting') {
-        return { text: 'Converting...', cls: 'text-xs text-amber-500 font-medium', title: '' };
+        return { text: _t('Converting...'), cls: 'text-xs text-amber-500 font-medium', title: '' };
       }
       if (item.status === 'done') {
-        return { text: 'Done', cls: 'text-xs text-emerald-500 font-semibold', title: '' };
+        return { text: _t('Done'), cls: 'text-xs text-emerald-500 font-semibold', title: '' };
       }
       if (item.status === 'error') {
-        return { text: 'Failed', cls: 'text-xs text-rose-500', title: item.errorMsg || 'Error' };
+        return { text: _t('Failed'), cls: 'text-xs text-rose-500', title: item.errorMsg || _t('Failed') };
       }
-      return { text: 'Ready', cls: 'text-xs text-slate-400 font-mono', title: '' };
+      return { text: _t('Ready'), cls: 'text-xs text-slate-400 font-mono', title: '' };
     }
 
     function updateQueueItemStatus(item) {
@@ -924,7 +926,7 @@
         </div>
         <a href="${res.dataUrl}" download="${safeFilename}" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold shadow-sm flex items-center gap-1.5 transition-colors flex-shrink-0 whitespace-nowrap">
           ${SVG_DOWNLOAD_ICON}
-          <span>Download</span>
+          <span>${_t('Download')}</span>
         </a>
       `;
       return row;
@@ -939,10 +941,10 @@
           <div class="w-10 h-10 rounded-lg bg-slate-200/70 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 flex-shrink-0"></div>
           <div class="min-w-0 flex-1 space-y-1.5">
             <p class="text-xs font-bold text-slate-500 dark:text-slate-400 truncate max-w-[180px] sm:max-w-xs">${escapeHtml(item.file.name)}</p>
-            <p class="text-[11px] text-slate-400 dark:text-slate-500">Queued for conversion...</p>
+            <p class="text-[11px] text-slate-400 dark:text-slate-500">${_t('Queued for conversion...')}</p>
           </div>
         </div>
-        <span class="px-3.5 py-1.5 rounded-xl bg-slate-200/60 dark:bg-slate-800 text-slate-400 text-xs font-semibold flex-shrink-0">Waiting</span>
+        <span class="px-3.5 py-1.5 rounded-xl bg-slate-200/60 dark:bg-slate-800 text-slate-400 text-xs font-semibold flex-shrink-0">${_t('Waiting')}</span>
       `;
       return row;
     }
@@ -956,10 +958,10 @@
           <div class="w-10 h-10 rounded-lg bg-rose-500/10 text-rose-500 border border-rose-500/20 flex items-center justify-center flex-shrink-0 text-xs font-bold">!</div>
           <div class="min-w-0 flex-1">
             <p class="text-xs font-bold text-slate-800 dark:text-slate-200 truncate max-w-[180px] sm:max-w-xs">${escapeHtml(item.file.name)}</p>
-            <p class="text-[11px] text-rose-500 truncate">${escapeHtml(item.errorMsg || 'Conversion failed')}</p>
+            <p class="text-[11px] text-rose-500 truncate">${escapeHtml(item.errorMsg || _t('Conversion failed'))}</p>
           </div>
         </div>
-        <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/10 text-rose-500 text-xs font-semibold flex-shrink-0">Failed</span>
+        <span class="px-3.5 py-1.5 rounded-xl bg-rose-500/10 text-rose-500 text-xs font-semibold flex-shrink-0">${_t('Failed')}</span>
       `;
       return row;
     }
@@ -974,7 +976,7 @@
 
       if (resultsSummary) {
         resultsSummary.style.minHeight = '1.25rem';
-        resultsSummary.textContent = `Converting 0 / ${total} to ${targetFmt.toUpperCase()}...`;
+        resultsSummary.textContent = _t('Converting 0 / {total} to {fmt}...', { total, fmt: targetFmt.toUpperCase() });
       }
 
       if (downloadZipBtn) {
@@ -984,7 +986,7 @@
           downloadZipBtn.classList.add('whitespace-nowrap');
           downloadZipBtn.style.minWidth = '184px';
           downloadZipBtn.style.minHeight = '36px';
-          downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>Download All as ZIP (${total})</span>`;
+          downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>${_t('Download All as ZIP ({count})', { count: total })}</span>`;
         } else {
           downloadZipBtn.classList.add('hidden');
         }
@@ -1021,7 +1023,7 @@
         if (progressBar) progressBar.style.width = '5%';
         if (progressText) {
           progressText.classList.add('truncate', 'block', 'max-w-full');
-          progressText.textContent = `Converting 1 of ${total}: ${queuedFiles[0].file.name}...`;
+          progressText.textContent = _t('Converting 1 of {total}: {name}...', { total, name: queuedFiles[0].file.name });
         }
         reserveResultsPanelSync(total);
 
@@ -1037,7 +1039,7 @@
 
           const pct = Math.round(((i + 0.3) / total) * 100);
           if (progressBar) progressBar.style.width = `${pct}%`;
-          if (progressText) progressText.textContent = `Converting ${i + 1} of ${total}: ${item.file.name}...`;
+          if (progressText) progressText.textContent = _t('Converting {current} of {total}: {name}...', { current: i + 1, total, name: item.file.name });
 
           try {
             const res = await convertFile(item.file, {
@@ -1068,12 +1070,12 @@
           }
           updateQueueItemStatus(item);
           if (resultsSummary) {
-            resultsSummary.textContent = `${completedCount} / ${total} converted to ${targetFmt.toUpperCase()}...`;
+            resultsSummary.textContent = _t('{done} / {total} converted to {fmt}...', { done: completedCount, total, fmt: targetFmt.toUpperCase() });
           }
         }
 
         if (progressBar) progressBar.style.width = '100%';
-        if (progressText) progressText.textContent = 'Conversion complete!';
+        if (progressText) progressText.textContent = _t('Conversion complete!');
 
         // Finalize without collapsing reserved containers (0 CLS, <16ms INP)
         isConverting = false;
@@ -1081,14 +1083,14 @@
 
         const successfulItems = queuedFiles.filter(item => item.status === 'done' && item.result);
         if (resultsSummary) {
-          resultsSummary.textContent = `${successfulItems.length} of ${queuedFiles.length} converted to ${targetFmt.toUpperCase()}`;
+          resultsSummary.textContent = _t('{done} of {total} converted to {fmt}', { done: successfulItems.length, total: queuedFiles.length, fmt: targetFmt.toUpperCase() });
         }
 
         if (successfulItems.length === 1) {
           const single = successfulItems[0];
           requestAnimationFrame(() => {
             downloadBlob(single.result.blob, single.result.filename);
-            if (window.showToast) window.showToast('Image converted & downloaded!', 'success');
+            if (window.showToast) window.showToast(_t('Image converted & downloaded!'), 'success');
           });
         }
 
@@ -1096,22 +1098,22 @@
           if (successfulItems.length > 1) {
             downloadZipBtn.classList.remove('hidden');
             downloadZipBtn.disabled = false;
-            downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>Download All as ZIP (${successfulItems.length})</span>`;
+            downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>${_t('Download All as ZIP ({count})', { count: successfulItems.length })}</span>`;
             downloadZipBtn.onclick = async () => {
               if (!successfulItems.length) return;
               downloadZipBtn.disabled = true;
-              downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>Preparing ZIP...</span>`;
+              downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>${_t('Preparing ZIP...')}</span>`;
 
               try {
                 const zipBlob = await buildZipInWorker(successfulItems, targetFmt);
                 downloadBlob(zipBlob, `Converted_${targetFmt.toUpperCase()}_Images.zip`);
-                if (window.showToast) window.showToast('Downloaded all converted files as ZIP!', 'success');
+                if (window.showToast) window.showToast(_t('Downloaded all converted files as ZIP!'), 'success');
               } catch (err) {
                 console.error('ZIP error:', err);
-                if (window.showToast) window.showToast('Failed to create ZIP: ' + err.message, 'error');
+                if (window.showToast) window.showToast(_t('Failed to create ZIP: {message}', { message: err.message }), 'error');
               } finally {
                 downloadZipBtn.disabled = false;
-                downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>Download All as ZIP (${successfulItems.length})</span>`;
+                downloadZipBtn.innerHTML = `${SVG_ARCHIVE_ICON}<span>${_t('Download All as ZIP ({count})', { count: successfulItems.length })}</span>`;
               }
             };
           } else {

@@ -31,7 +31,7 @@
           const res = fromUsMpg(base, uTo);
 
           toVal.value = parseFloat(res.toFixed(2));
-          formulaEl.textContent = 'Converted: ' + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Converted:")+" ":'Converted: ') + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Home",
+    "categories": "Categorieën",
+    "inBrowserToolsCount": "{count} browsertools",
+    "filterPlaceholder": "Filter {count} {name}-tools...",
+    "clearFilter": "Filter wissen",
+    "showingAll": "Alle {count} tools weergegeven",
+    "showingFiltered": "{matched} van {total} tools weergegeven",
+    "inBrowserBadge": "100% in de browser",
+    "noMatchTitle": "Geen overeenkomende tools in {name}",
+    "noMatchDesc": "Probeer een andere zoekterm of bekijk andere categorieën hieronder.",
+    "resetFilter": "Filter resetten",
+    "exploreTitle": "Ontdek andere gespecialiseerde suites",
+    "exploreDesc": "363 gratis client-side tools verdeeld over 13 doelgerichte suites.",
+    "allTools": "Alle tools",
+    "pageTitleSuffix": "({count} gratis online tools) | MultiTools Hub",
+    "metaDescSuffix": "Ontdek {count} gratis browsertools. Geen uploads, snel en 100% privé.",
+    "collectionSuffix": "{name} toolcollectie"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "PDF Suite",
+      "name": "PDF Suite",
+      "h1": "Gratis online PDF-tools & documentconverters",
+      "homeDesc": "Converteer, comprimeer, extraheer, voeg samen en splits PDF-documenten.",
+      "description": "Converteer, comprimeer, voeg samen, splits en extraheer PDF-documenten rechtstreeks in je browser. Snelle, veilige en 100% privé client-side verwerking."
+    },
+    "converters": {
+      "shortName": "Converters",
+      "name": "Converters Suite",
+      "h1": "Gratis online bestands-, eenheids- & formaatconverters",
+      "homeDesc": "Zet afbeeldingen, eenheden, valuta's, metingen en bestanden om.",
+      "description": "Universele conversietools voor afbeeldingen, videoformaten, eenheden, metingen, valuta's en gegevensstructuren met directe browserconversie."
+    },
+    "developer": {
+      "shortName": "Ontwikkelaars",
+      "name": "Developer Suite",
+      "h1": "Essentiële online developertools & formatters",
+      "homeDesc": "JSON-, JWT-, SQL-formatters, regex-testers, UUID's en developertools.",
+      "description": "Formatteer, valideer, debug en inspecteer JSON, JWT, SQL, regex-patronen, UUID's en netwerkgegevens zonder servertelemetrie."
+    },
+    "utility": {
+      "shortName": "Hulpmiddelen",
+      "name": "Utilities Suite",
+      "h1": "Praktische dagelijkse rekenmachines & online tools",
+      "homeDesc": "QR-codes, barcodes, wachtwoorden, timers, rekenmachines en helpers.",
+      "description": "Handige dagelijkse hulpmiddelen waaronder QR-codegeneratoren, wachtwoordanalysers, barcodes, datumcalculators en snelle tools."
+    },
+    "finance": {
+      "shortName": "Financiën & Belasting",
+      "name": "Finance & Tax Suite",
+      "h1": "Gratis online financiële, lening- & belastingcalculators",
+      "homeDesc": "Omzetbelasting, btw, samengestelde rente, leningen en factuurcalculators.",
+      "description": "Bereken omzetbelasting, btw, samengestelde rente, hypotheeklasten, autoleningen, winstmarges en grensoverschrijdende handelsfacturen."
+    },
+    "image": {
+      "shortName": "Afbeeldingstools",
+      "name": "Image Tools Suite",
+      "h1": "Gratis browsergebaseerde tools voor beeldbewerking & formaatwijziging",
+      "homeDesc": "Formaat wijzigen, bijsnijden, comprimeren, kleurpaletten extraheren en afbeeldingen bewerken.",
+      "description": "Wijzig het formaat, snijd bij, converteer, extraheer kleurpaletten en optimaliseer afbeeldingen rechtstreeks op je apparaat met snelle browser-canvastechnologie."
+    },
+    "creator": {
+      "shortName": "Creators",
+      "name": "Creator & Social Suite",
+      "h1": "Gespecialiseerde tools voor digitale creators & uitgevers",
+      "homeDesc": "Amazon KDP-afloop, YouTube-tags, Etsy-kosten en labelmakers.",
+      "description": "Tools op maat voor Amazon KDP-uitgevers, Etsy-verkopers, videobewerkers en digitale creators om afloop, kosten, tags en veilige marges te berekenen."
+    },
+    "text": {
+      "shortName": "Tekst & Lijsten",
+      "name": "Text & Lists Suite",
+      "h1": "Tools voor tekstbewerking, diff-vergelijking & lijstopschoning",
+      "homeDesc": "Tekstvergelijking, duplicaten verwijderen, hoofdletters omzetten en woordentellers.",
+      "description": "Vergelijk tekstverschillen, verwijder duplicaten, sorteer regels, converteer hoofdletters en kleine letters, tel woorden en schoon tekstreeksen in bulk op."
+    },
+    "productivity": {
+      "shortName": "Productiviteit",
+      "name": "Productivity Suite",
+      "h1": "Tools voor focus, tijdbeheer & werkproductiviteit",
+      "homeDesc": "Pomodoro-focustimers, datumcalculators en vergaderplanners.",
+      "description": "Maximaliseer je dagelijkse productiviteit met Pomodoro-timers, werkdagcalculators, vergaderplanners en gerichte tijdregistratietools."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "SEO & Webmasters Suite",
+      "h1": "Gratis online SEO-hulpmiddelen & webmastertools",
+      "homeDesc": "SERP-voorbeelden, metatags, sitemaps, robots.txt en omleidingen.",
+      "description": "Genereer XML-sitemaps, robots.txt, .htaccess-omleidingsregels, canonical tags en bekijk voorbeelden van Google SERP-snippets."
+    },
+    "usa-lifestyle": {
+      "shortName": "VS-standaarden",
+      "name": "USA Standards Suite",
+      "h1": "Amerikaanse standaarden, maatvoering & belastingcalculators",
+      "homeDesc": "Avery-labels, W-2-belastingsschattingen en Amerikaanse maatberekeningen.",
+      "description": "Rekenmachines en sjablonen die specifiek zijn afgestemd op Amerikaanse standaarden, Avery-labelindelingen, W-2-belastingsschattingen en imperiale maten."
+    },
+    "health": {
+      "shortName": "Gezondheid",
+      "name": "Health & Fitness Suite",
+      "h1": "Calculators voor gezondheid, voeding & lichaamswaarden",
+      "homeDesc": "BMI, BMR, TDEE, lichaamsvet, calorieverbruik en hydratatietools.",
+      "description": "Bereken BMI, BMR, TDEE, lichaamsvetpercentage, streefhartslag en dagelijks calorieverbruik met gevalideerde fysiologische formules."
+    },
+    "global": {
+      "shortName": "Wereldhandel",
+      "name": "Global Trade Suite",
+      "h1": "Calculators voor internationale handel, douanerechten & tarieven",
+      "homeDesc": "HS-codes, invoertarieven, douanerechten en Incoterms-naslagwerk.",
+      "description": "Zoek HS-codes op, schat invoerrechten en douanekosten, raadpleeg Incoterms 2020-regels en voer berekeningen voor internationale handel uit."
+    }
+  }
+}

@@ -37,10 +37,10 @@
         const p2 = parseSemver(v2In.value);
 
         if (!p1) {
-          bMajor.textContent = 'Invalid';
-          bMinor.textContent = 'Invalid';
-          bPatch.textContent = 'Invalid';
-          resultBadge.textContent = 'vA is invalid SemVer format';
+          bMajor.textContent = (window.MTH_T?window.MTH_T("Invalid"):'Invalid');
+          bMinor.textContent = (window.MTH_T?window.MTH_T("Invalid"):'Invalid');
+          bPatch.textContent = (window.MTH_T?window.MTH_T("Invalid"):'Invalid');
+          resultBadge.textContent = (window.MTH_T?window.MTH_T("vA is invalid SemVer format"):'vA is invalid SemVer format');
           return;
         }
 
@@ -49,20 +49,20 @@
         bPatch.textContent = `${p1.major}.${p1.minor}.${p1.patch + 1}`;
 
         if (!p2) {
-          resultBadge.textContent = 'vB is invalid SemVer format';
+          resultBadge.textContent = (window.MTH_T?window.MTH_T("vB is invalid SemVer format"):'vB is invalid SemVer format');
           return;
         }
 
         const cmp = compareSemver(p1, p2);
         if (cmp === 0) {
           resultBadge.innerHTML = '<span class="text-indigo-600">vA == vB (Equal Versions)</span>';
-          detailsEl.textContent = 'Both versions have identical precedence.';
+          detailsEl.textContent = (window.MTH_T?window.MTH_T("Both versions have identical precedence."):'Both versions have identical precedence.');
         } else if (cmp > 0) {
           resultBadge.innerHTML = '<span class="text-emerald-600">vA &gt; vB (vA is newer)</span>';
-          detailsEl.textContent = 'Version A has higher precedence than Version B.';
+          detailsEl.textContent = (window.MTH_T?window.MTH_T("Version A has higher precedence than Version B."):'Version A has higher precedence than Version B.');
         } else {
           resultBadge.innerHTML = '<span class="text-amber-600">vA &lt; vB (vB is newer)</span>';
-          detailsEl.textContent = 'Version B has higher precedence than Version A.';
+          detailsEl.textContent = (window.MTH_T?window.MTH_T("Version B has higher precedence than Version A."):'Version B has higher precedence than Version A.');
         }
       }
 

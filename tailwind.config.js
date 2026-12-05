@@ -8,6 +8,7 @@ module.exports = {
     './blog/*.html',
     './blog/**/*.html',
     './assets/js/**/*.js',
+    './scripts/**/*.js',
     './*.js'
   ],
   theme: {

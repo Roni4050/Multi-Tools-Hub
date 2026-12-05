@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": ".htaccess Redirect Rule Generator",
+    "title": ".htaccess 301/302 Redirect Rule Generator - Apache URL Rewrite",
+    "description": "Generate Apache .htaccess 301 Permanent and 302 Temporary redirects, HTTP to HTTPS enforcement, and WWW redirection rules."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "Add or Subtract Days from Date Calculator",
+    "title": "Add or Subtract Days from Date - Future &amp; Past Date Calculator",
+    "description": "Add or subtract any number of days, weeks, months, or years from a starting date to determine exact future or historical dates."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "Add Prefix & Suffix to Lines",
+    "title": "Add Prefix &amp; Suffix to Lines - Batch Line Prepend / Append Tool",
+    "description": "Prepend prefixes, append suffixes, or wrap text lines in quotes, brackets, or HTML tags in bulk."
+  },
+  "age-calculator": {
+    "name": "Age Calculator & Birthday Countdown",
+    "title": "Age Calculator - Exact Years, Months, Days &amp; Next Birthday",
+    "description": "Calculate your exact age in years, months, days, hours, and minutes, along with a countdown to your next birthday."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint",
+    "title": "Amazon KDP & Print Bleed Calculator - Spine Width & Cover Blueprint | MultiTools Hub",
+    "description": "Calculate exact Amazon KDP cover dimensions, spine width, and 0.125-inch print bleed margins in inches and 300 DPI pixels. Interactive visual blueprint template generator."
+  },
+  "angle-converter": {
+    "name": "Angle Converter",
+    "title": "Angle Converter - Degrees, Radians &amp; Gradians",
+    "description": "Convert geometric and trigonometric angles between Degrees (°), Radians (rad), Gradians (grad), and Arcminutes."
+  },
+  "area-converter": {
+    "name": "Area Converter",
+    "title": "Area Converter - Square Feet, Square Meters, Acres &amp; Hectares",
+    "description": "Convert real estate, land, and room surface areas across square feet (sq ft), square meters (sq m), acres, and hectares."
+  },
+  "aspect-ratio-calculator": {
+    "name": "Aspect Ratio & 4MP Upscale Resolution Calculator",
+    "title": "Aspect Ratio & 4MP Upscale Resolution Calculator",
+    "description": "Calculate exact aspect ratios (16:9, 9:16, 4:5), total Megapixels, verify 4MP microstock submission thresholds (Adobe Stock, Shutterstock), and calculate upscale dimensions instantly."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "Aspect Ratio Lock Box Previewer",
+    "title": "Aspect Ratio Lock Box Calculator &amp; Responsive Canvas Previewer",
+    "description": "Calculate matching dimensions for standard 16:9, 4:3, 1:1, 21:9, and 9:16 aspect ratios with real-time responsive box preview and CSS code generation."
+  },
+  "auto-loan-calculator": {
+    "name": "Auto Loan & Car Payment Calculator",
+    "title": "Auto Loan &amp; Car Payment Calculator - Monthly Payment &amp; Tax",
+    "description": "Calculate monthly auto loan payments considering vehicle price, down payment, trade-in allowance, sales tax rate, APR, and loan duration."
+  },
+  "avery-5160-label-maker": {
+    "name": "Avery 5160 / Return Address Label Batch Tool",
+    "title": "Avery 5160 / Return Address Label Batch Tool - 30-Up Sheets",
+    "description": "Format and print 30-up Avery 5160 return address labels on standard 8.5x11 inch US Letter sheets directly from your browser."
+  },
+  "avif-to-bmp": {
+    "name": "AVIF to BMP Converter",
+    "title": "AVIF to BMP Converter - Convert AVIF to BMP Online Free",
+    "description": "Convert AVIF images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "avif-to-gif": {
+    "name": "AVIF to GIF Converter",
+    "title": "AVIF to GIF Converter - Convert AVIF to GIF Online Free",
+    "description": "Convert AVIF images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "avif-to-jpg": {
+    "name": "AVIF to JPG Converter",
+    "title": "AVIF to JPG Converter - Convert AVIF to JPG Online Free",
+    "description": "Convert AVIF images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF to PDF",
+    "title": "AVIF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert next-generation AVIF images into universally viewable PDF documents."
+  },
+  "avif-to-png": {
+    "name": "AVIF to PNG Converter",
+    "title": "AVIF to PNG Converter - Convert AVIF to PNG Online Free",
+    "description": "Convert AVIF images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "avif-to-webp": {
+    "name": "AVIF to WebP Converter",
+    "title": "AVIF to WebP Converter - Convert AVIF to WebP Online Free",
+    "description": "Convert AVIF images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "barcode-generator": {
+    "name": "Barcode Generator (Code128, EAN-13, UPC-A)",
+    "title": "Barcode Generator - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "Generate high-resolution retail and inventory barcodes (Code128, EAN-13, UPC-A, Code39) with check digit verification and SVG/PNG download."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Base64 File & Font Data URL Generator",
+    "title": "Base64 File &amp; Font Data URL Generator - Images, Fonts, PDFs &amp; Icons",
+    "description": "Convert local images (PNG, SVG, JPG, WebP), web fonts (WOFF2, TTF), and documents into inline base64 Data URLs and ready-to-use CSS @font-face or HTML &lt;img&gt; tags."
+  },
+  "base64-to-image": {
+    "name": "Base64 String to Image Decoder",
+    "title": "Base64 String to Image Decoder - Preview &amp; Download",
+    "description": "Decode raw Base64 strings or data URIs into downloadable image files with automatic MIME detection (PNG, JPEG, WebP, SVG, GIF)."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Base64 Text Encoder & Decoder",
+    "title": "Base64 Text Encoder &amp; Decoder - Online Base64 UTF-8 Tool",
+    "description": "Encode plain text to Base64 or decode Base64 strings to UTF-8 with full international unicode character support."
+  },
+  "binary-octal-hex-translator": {
+    "name": "Binary, Octal & Hex Text Translator",
+    "title": "Binary, Octal &amp; Hex Text Translator - ASCII &amp; Byte Encodings",
+    "description": "Convert plain text into binary (01001000), hexadecimal, and octal representations with instant decoding."
+  },
+  "bmp-to-avif": {
+    "name": "BMP to AVIF Converter",
+    "title": "BMP to AVIF Converter - Convert BMP to AVIF Online Free",
+    "description": "Convert BMP images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "bmp-to-gif": {
+    "name": "BMP to GIF Converter",
+    "title": "BMP to GIF Converter - Convert BMP to GIF Online Free",
+    "description": "Convert BMP images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "bmp-to-jpg": {
+    "name": "BMP to JPG Converter",
+    "title": "BMP to JPG Converter - Convert BMP to JPG Online Free",
+    "description": "Convert BMP images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP to PDF",
+    "title": "BMP to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert uncompressed Windows Bitmap (BMP) graphics into standardized PDF documents."
+  },
+  "bmp-to-tiff": {
+    "name": "BMP to TIFF Converter",
+    "title": "BMP to TIFF Converter - Convert BMP to TIFF Online Free",
+    "description": "Convert BMP images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "bmr-tdee-calculator": {
+    "name": "BMR & Daily Calorie (TDEE) Calculator",
+    "title": "BMR &amp; TDEE Calculator - Basal Metabolic Rate &amp; Maintenance Calories",
+    "description": "Calculate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE) using the Mifflin-St Jeor formula."
+  },
+  "body-fat-calculator": {
+    "name": "Body Fat Percentage Calculator",
+    "title": "Body Fat Percentage Calculator - US Navy Tape Measurement Method",
+    "description": "Estimate body fat percentage and lean muscle mass using the official US Navy circumference tape measurement formulas."
+  },
+  "bmi-calculator": {
+    "name": "Body Mass Index (BMI) Calculator",
+    "title": "Body Mass Index (BMI) &amp; Ideal Weight Range Calculator - WHO Standards",
+    "description": "Calculate your BMI, category (Underweight, Normal, Overweight, Obese), and recommended healthy weight range according to WHO guidelines."
+  },
+  "break-even-calculator": {
+    "name": "Break-Even Point Calculator",
+    "title": "Break-Even Point Calculator - Units &amp; Revenue Analysis",
+    "description": "Calculate the exact number of product units or service hours needed to break even based on fixed overhead and variable unit costs."
+  },
+  "browser-storage-inspector": {
+    "name": "Browser LocalStorage & Cookie Inspector",
+    "title": "Browser LocalStorage &amp; Cookie Inspector - Storage Usage &amp; Origin Key Viewer",
+    "description": "Safely inspect origin keys, estimate byte size usage of localStorage and sessionStorage, add or delete test keys, and understand browser origin security policies."
+  },
+  "bulk-image-resizer": {
+    "name": "Bulk Image Resizer & Cropper - Free Batch Tool",
+    "title": "Bulk Image Resizer & Cropper - Free Batch Tool | MultiTools Hub",
+    "description": "Resize and crop dozens of images simultaneously in your browser. Maintain aspect ratio, custom pixel dimensions, center crop, and download all as ZIP. 100% private."
+  },
+  "bulk-webp-converter": {
+    "name": "Bulk WebP Converter - Compress & Convert to WebP, JPG, PNG",
+    "title": "Bulk WebP Converter - Compress & Convert to WebP, JPG, PNG | MultiTools Hub",
+    "description": "Convert up to 50 images to WebP, JPEG, or PNG in bulk. Real-time file size savings calculator, adjustable quality slider, and one-click ZIP download. 100% client-side."
+  },
+  "business-days-calculator": {
+    "name": "Business Days & Working Days Calculator",
+    "title": "Business Days &amp; Working Days Calculator - Exclude Weekends &amp; Holidays",
+    "description": "Calculate working business days between two dates, automatically excluding Saturdays, Sundays, and optional federal holidays."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Canonical & hreflang Tag Generator",
+    "title": "Canonical &amp; hreflang Tag Generator - Duplicate Content &amp; Multilingual SEO",
+    "description": "Prevent duplicate content penalties and configure international multilingual hreflang attributes for global SEO."
+  },
+  "case-converter": {
+    "name": "Case Converter",
+    "title": "Case Converter - UPPERCASE, lowercase, Title Case, camelCase, snake_case",
+    "description": "Transform text capitalization between UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, and kebab-case."
+  },
+  "char-encoding-byte-checker": {
+    "name": "Character Encoding & Byte Length Checker",
+    "title": "Character Encoding &amp; Byte Length Checker - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "Inspect precise byte length across UTF-8, UTF-16, and ASCII character encodings, detect multi-byte emojis, and inspect unicode codepoints."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "CIDR Subnet & IPv4 Range Calculator",
+    "title": "CIDR Subnet &amp; IPv4 Range Calculator - Netmask, Usable Hosts &amp; Broadcast",
+    "description": "Calculate IPv4 CIDR subnet masks, network addresses, broadcast IPs, usable host ranges, and wildcard masks for network engineering and cloud VPCs."
+  },
+  "coin-flip-dice-roller": {
+    "name": "Coin Flipper & Multi-Sided Dice Roller",
+    "title": "Coin Flipper &amp; Dice Roller - d6, d20, d100 &amp; 3D CSS Animation",
+    "description": "Flip a virtual coin (Heads/Tails) or roll multi-sided tabletop RPG dice (d4, d6, d8, d10, d12, d20, d100) with history tracking."
+  },
+  "final-grade-exam-calculator": {
+    "name": "College & High School Final Exam Grade Calculator",
+    "title": "College & High School Final Exam Grade Calculator | MultiTools Hub",
+    "description": "Calculate what score you need on your final exam to pass or secure an A, B, or C grade. Includes weighted semester coursework grade calculator and US 4.0 GPA conversion."
+  },
+  "color-blindness-simulator": {
+    "name": "Color Blindness Simulator",
+    "title": "Color Blindness Simulator - Protanopia, Deuteranopia &amp; Tritanopia Palette Check",
+    "description": "Simulate how your brand colors and design palettes appear to users with Protanopia (red-blind), Deuteranopia (green-blind), and Tritanopia (blue-blind)."
+  },
+  "color-contrast-checker": {
+    "name": "Color Contrast Checker (WCAG AA/AAA)",
+    "title": "Color Contrast Checker (WCAG AA/AAA) - Accessibility Tester",
+    "description": "Calculate exact luminance contrast ratios between text foreground and background colors to verify compliance with WCAG 2.1 AA and AAA accessibility standards."
+  },
+  "color-palette-extractor": {
+    "name": "Color Palette & HEX Extractor - Sample Dominant Colors",
+    "title": "Color Palette & HEX Extractor - Sample Dominant Colors | MultiTools Hub",
+    "description": "Extract the top 8 dominant and harmonious colors from any image. Copy HEX, RGB, HSL values with one click, export CSS variables, and link directly to our SVG color editor."
+  },
+  "color-shade-tint-generator": {
+    "name": "Color Tint, Shade & Monochromatic Tone Generator",
+    "title": "Color Tint &amp; Shade Generator - Hex Palette Studio",
+    "description": "Generate 10 tints (mixed with white) and 10 shades (mixed with black) from any base hex color with one-click copy."
+  },
+  "compound-interest-calculator": {
+    "name": "Compound Interest & Investment Growth Calculator",
+    "title": "Compound Interest &amp; Investment Growth Calculator - Wealth Growth",
+    "description": "Calculate compound interest growth over time with initial deposit, regular monthly contributions, annual interest rate, and compounding frequency."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "Concrete, Gravel & Mulch Volume Calculator",
+    "title": "Concrete, Gravel &amp; Mulch Volume Calculator - Landscaping Materials",
+    "description": "Calculate cubic yards, cubic feet, and 60lb/80lb bags of concrete, gravel, and garden mulch required for patios, slabs, and landscaping beds."
+  },
+  "csp-header-builder": {
+    "name": "Content Security Policy (CSP) Header Builder",
+    "title": "Content Security Policy (CSP) Header Builder - XSS Defense Generator",
+    "description": "Configure and generate robust HTTP Content-Security-Policy headers and HTML meta tags with directives for default-src, script-src, img-src, and frame-ancestors."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "Conversion Rate & Bounce Rate Calculator",
+    "title": "Conversion Rate &amp; Bounce Rate Calculator - Funnel Analytics",
+    "description": "Calculate website conversion rates (CR %), bounce rates, and lead acquisition percentages across web traffic cohorts."
+  },
+  "cooking-measurement-converter": {
+    "name": "Cooking Measurement Converter",
+    "title": "Cooking Measurement &amp; Volume Conversion Helper - Cups, Spoons &amp; Grams",
+    "description": "Convert kitchen measurements between cups, tablespoons, teaspoons, milliliters, and ounces with ingredient density lookups."
+  },
+  "cors-header-explainer": {
+    "name": "CORS Header & Preflight Explainer Tool",
+    "title": "CORS Header &amp; Preflight Explainer - Cross-Origin Resource Sharing Helper",
+    "description": "Diagnose and configure Cross-Origin Resource Sharing (CORS) headers: Access-Control-Allow-Origin, Methods, Headers, and simulate OPTIONS preflight requests."
+  },
+  "countdown-event-widget": {
+    "name": "Countdown Event Widget Configurator",
+    "title": "Countdown Event Widget Configurator - Live Days, Hours &amp; Embeddable HTML Snippet",
+    "description": "Create customizable live countdown timers for product launches, Black Friday sales, weddings, or exams with embeddable responsive HTML/CSS snippets."
+  },
+  "countdown-timer-alarm": {
+    "name": "Countdown Timer with Audio Alarm",
+    "title": "Countdown Timer &amp; Alarm - Fullscreen Kitchen &amp; Meeting Timer",
+    "description": "Set custom minute and second countdown timers with fullscreen mode and repeating Web Audio alarms."
+  },
+  "cron-expression-builder": {
+    "name": "Cron Expression Builder & Preview",
+    "title": "Cron Expression Builder &amp; Schedule Preview - Human Readable Crontab",
+    "description": "Construct 5-field cron syntax schedules with intuitive UI selectors and preview future trigger dates in plain English."
+  },
+  "css-beautifier-minifier": {
+    "name": "CSS Beautifier & Minifier",
+    "title": "CSS Beautifier &amp; Minifier - Online CSS Formatter &amp; Optimizer",
+    "description": "Format messy stylesheets with structured braces and indentation or minify CSS for faster web page load speeds."
+  },
+  "css-border-radius-generator": {
+    "name": "CSS Border-Radius Generator",
+    "title": "CSS Border-Radius Generator - Visual 8-Point Smooth Corner Maker",
+    "description": "Create organic curved shapes, pills, and custom 8-point asymmetric CSS border-radius designs with an interactive visual drag canvas and code generator."
+  },
+  "css-box-shadow-generator": {
+    "name": "CSS Box-Shadow Generator",
+    "title": "CSS Box-Shadow Generator - Visual Multi-Layer Shadow Designer",
+    "description": "Design beautiful, modern CSS box shadows with live interactive preview, multiple shadow layers, inset options, blur, spread, color, and instant CSS code output."
+  },
+  "css-clip-path-generator": {
+    "name": "CSS Clip-Path Shape Maker",
+    "title": "CSS Clip-Path Shape Maker - Polygon, Circle &amp; Triangle Generator",
+    "description": "Design custom CSS clip-path shapes including polygons, circles, stars, chevrons, hexagons, and speech bubbles with visual live preview and CSS code export."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "CSS Flexbox & Grid Playground Helper",
+    "title": "CSS Flexbox &amp; CSS Grid Interactive Playground &amp; Layout Generator",
+    "description": "Experiment with flex-direction, justify-content, align-items, gap, and CSS grid-template layouts with visual interactive drag and real-time generated CSS."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "CSV / TSV Column Cleaner & Deduplicator",
+    "title": "CSV &amp; TSV Column Cleaner, Deduplicator &amp; Sanitizer",
+    "description": "Clean dirty CSV and TSV spreadsheets: trim cell whitespaces, remove empty rows, drop duplicates by primary key columns, and sanitize broken quotes."
+  },
+  "csv-column-extractor": {
+    "name": "CSV Column Extractor & Viewer",
+    "title": "CSV Column Extractor &amp; Viewer - Filter, Reorder &amp; Export Columns",
+    "description": "Extract specific columns from CSV datasets, reorder columns, filter rows, preview formatted tables, and export customized CSV or JSON files completely offline."
+  },
+  "csv-to-json": {
+    "name": "CSV to JSON Converter",
+    "title": "CSV to JSON Converter - Convert Spreadsheet CSV to JSON Array",
+    "description": "Transform spreadsheet CSV or TSV data into clean, structured JSON arrays of objects with automatic type parsing."
+  },
+  "qr-code-generator": {
+    "name": "Custom QR Code Generator - Vector SVG & High-Res PNG",
+    "title": "Custom QR Code Generator - Vector SVG & High-Res PNG | MultiTools Hub",
+    "description": "Generate high-resolution QR codes for websites, Wi-Fi networks, vCards, and emails. Custom colors, error correction levels, and crisp SVG & PNG exports. 100% free."
+  },
+  "customs-duty-calculator": {
+    "name": "Customs Duty & Landed Cost Estimator",
+    "title": "Customs Duty &amp; Landed Cost Estimator - Import Tariffs &amp; Harbor Fees",
+    "description": "Estimate total landed cost of imported commercial goods including CIF merchandise value, import tariffs, customs brokerage, and harbor maintenance fees."
+  },
+  "daily-water-intake-calculator": {
+    "name": "Daily Water Intake Calculator",
+    "title": "Daily Water Intake Calculator - Hydration by Weight, Activity &amp; Climate",
+    "description": "Calculate your recommended daily water hydration in liters, fluid ounces, and glasses based on body weight and workout intensity."
+  },
+  "data-transfer-speed-converter": {
+    "name": "Data Transfer Speed Converter",
+    "title": "Data Transfer Speed Converter - Mbps, MB/s, Gbps &amp; Download Time",
+    "description": "Convert between network bandwidth (Megabits/sec) and download file speeds (Megabytes/sec) with download time calculation."
+  },
+  "date-difference-calculator": {
+    "name": "Date Difference & Days Between Dates Calculator",
+    "title": "Date Difference Calculator - Days, Weeks, Months Between Two Dates",
+    "description": "Calculate the exact number of days, weeks, months, and years between any two calendar dates with business day breakdown."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "Debt Payoff / Snowball vs. Avalanche Planner",
+    "title": "Debt Payoff / Snowball vs. Avalanche Planner - Accelerated Debt Free",
+    "description": "Compare the psychological momentum of the Debt Snowball method against the mathematical interest savings of the Debt Avalanche method."
+  },
+  "digital-storage-converter": {
+    "name": "Digital Storage Converter",
+    "title": "Digital Storage Converter - Bytes, KB, MB, GB, TB &amp; PB (Binary vs Decimal)",
+    "description": "Convert data storage capacities between Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes, and Petabytes."
+  },
+  "discount-sale-price-calculator": {
+    "name": "Discount, Coupon & Sale Price Calculator",
+    "title": "Discount, Coupon &amp; Sale Price Calculator - Stacking Savings",
+    "description": "Calculate final prices after markdown percentages, stacked promo coupons, clearance discounts, and local sales tax."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "DPI & Print Dimension Calculator",
+    "title": "DPI &amp; Print Dimension Calculator - Pixels to Inches &amp; CM",
+    "description": "Calculate print dimensions in inches and centimeters from pixel resolution at 300 DPI (photo print), 150 DPI (posters), and 72 DPI (web display)."
+  },
+  "duplicate-word-finder": {
+    "name": "Duplicate Word Finder in Paragraph",
+    "title": "Duplicate Word Finder - Highlight Repeated Adjacent &amp; High-Frequency Words",
+    "description": "Find accidental double words (e.g. &quot;the the&quot;, &quot;in in&quot;), repeated adjacent phrases, and analyze high-frequency word occurrences in text with live visual highlights."
+  },
+  "electricity-cost-calculator": {
+    "name": "Electricity Wattage & Monthly Cost Calculator",
+    "title": "Electricity Wattage &amp; Monthly Cost Calculator - Appliance Energy",
+    "description": "Calculate daily, monthly, and annual electricity costs for computers, mining rigs, air conditioners, and home appliances."
+  },
+  "emergency-fund-calculator": {
+    "name": "Emergency Fund Target Calculator",
+    "title": "Emergency Fund Target Calculator - 3, 6 &amp; 12 Month Safety Net",
+    "description": "Calculate your exact 3, 6, and 12-month emergency safety net fund targets based on essential monthly rent, food, utilities, and debt payments."
+  },
+  "energy-converter": {
+    "name": "Energy & Heat Converter",
+    "title": "Energy &amp; Heat Converter - Joules, Calories, Kilowatt-hours (kWh), BTU",
+    "description": "Convert energy and heat quantities between Joules (J), kilojoules (kJ), Calories (kcal), Kilowatt-hours (kWh), and British Thermal Units (BTU)."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Etsy Listing Title & Tag Character Checker",
+    "title": "Etsy Listing Title &amp; Tag Character Checker - 140 Chars &amp; 13 Tags",
+    "description": "Check Etsy listing title character counts (140 max) and validate all 13 Etsy search tags with strict 20-character per-tag limits and duplicate detection."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA)",
+    "title": "Etsy, eBay & Amazon FBA Fee & Profit Calculator (USA) | MultiTools Hub",
+    "description": "Calculate accurate 2026 Etsy, eBay, and Amazon FBA selling fees, net profit margin, return on investment (ROI), and break-even price. 100% free, realtime, client-side."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "Event Ticket & RSVP Card Maker",
+    "title": "Event Ticket &amp; RSVP Card Maker - Perforated Stub Tickets",
+    "description": "Design admission tickets with perforated stubs, sequential seat numbering, barcodes, and event date/venue details."
+  },
+  "extract-emails-from-text": {
+    "name": "Extract Email Addresses from Text",
+    "title": "Extract Email Addresses from Text - Batch Email Scraper &amp; Filter",
+    "description": "Find, extract, and deduplicate all valid email addresses from unformatted text, logs, documents, and code blocks."
+  },
+  "extract-phone-numbers": {
+    "name": "Extract Phone Numbers from Text",
+    "title": "Extract Phone Numbers from Text - Phone Number Scraper &amp; Formatter",
+    "description": "Find, parse, and extract international and US phone numbers from unformatted text, emails, and contact records."
+  },
+  "extract-urls-from-text": {
+    "name": "Extract URLs from Text & HTML",
+    "title": "Extract URLs from Text &amp; HTML - Batch Link Scraper &amp; Exporter",
+    "description": "Scrape and extract all HTTP, HTTPS, and FTP web addresses from messy text, logs, or HTML markup with duplicate removal."
+  },
+  "favicon-generator": {
+    "name": "Favicon & PWA App Icon Generator - Package ZIP Builder",
+    "title": "Favicon & PWA App Icon Generator - Package ZIP Builder | MultiTools Hub",
+    "description": "Free Favicon and PWA App Icon Generator. Convert any image or logo into 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192, and 512x512 PWA icons with site.webmanifest and 1-click ZIP download."
+  },
+  "find-and-replace-text": {
+    "name": "Find & Replace Text",
+    "title": "Find &amp; Replace Text Online - Regex &amp; Case-Sensitive Matcher",
+    "description": "Search and replace words or regex patterns across documents and text with case-matching and global replacement."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "Flight Time & Jet Lag Recovery Planner",
+    "title": "Flight Time &amp; Jet Lag Recovery Planner - Sleep &amp; Circadian Adjustment",
+    "description": "Calculate time zone offsets, flight arrival times, and build personalized circadian light exposure, melatonin, and sleep schedules for eastward and westward long-haul flights."
+  },
+  "flip-rotate-image-batch": {
+    "name": "Flip & Rotate Image Batch Tool",
+    "title": "Flip &amp; Rotate Image Batch Tool - Horizontal, Vertical &amp; 90°",
+    "description": "Flip photos horizontally (mirror), vertically, or rotate 90°, 180°, and 270° in real time directly on HTML5 Canvas with instant batch export."
+  },
+  "invoice-receipt-generator": {
+    "name": "Free PDF Invoice & Receipt Generator (US Business Standard)",
+    "title": "Free PDF Invoice & Receipt Generator (US Business Standard) | MultiTools Hub",
+    "description": "Generate professional US Letter (8.5x11 in) PDF invoices and receipts with custom branding, sales tax, discounts, and itemized rows. 100% free, private, client-side browser generation."
+  },
+  "freelance-rate-calculator": {
+    "name": "Freelance Hourly & Project Rate Calculator",
+    "title": "Freelance Hourly &amp; Project Rate Calculator - Target Income",
+    "description": "Calculate your required freelance hourly billing rate based on annual target income, business expenses, billable hours, and tax buffers."
+  },
+  "fuel-economy-converter": {
+    "name": "Fuel Economy & Gas Mileage Converter",
+    "title": "Fuel Economy Converter - US MPG, UK MPG, L/100km &amp; km/L",
+    "description": "Convert vehicle fuel efficiency ratings between US Miles per Gallon (MPG), UK Imperial MPG, Liters per 100km (L/100km), and km/L."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "Fuel Trip Cost & MPG Calculator",
+    "title": "Fuel Trip Cost &amp; MPG Calculator - Road Trip Gas Mileage",
+    "description": "Calculate gasoline trip expenses, fuel gallons required, and split travel costs per passenger based on distance, MPG, and fuel price."
+  },
+  "gif-to-pdf": {
+    "name": "GIF to PDF",
+    "title": "GIF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert GIF images and frame stills into multi-page or single-page PDF files."
+  },
+  "gif-to-tiff": {
+    "name": "GIF to TIFF Converter",
+    "title": "GIF to TIFF Converter - Convert GIF to TIFF Online Free",
+    "description": "Convert GIF images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "gift-voucher-maker": {
+    "name": "Gift Voucher & Certificate Layout Maker",
+    "title": "Gift Voucher &amp; Certificate Layout Maker - Printable Vouchers",
+    "description": "Design elegant printable gift certificates, discount vouchers, and rewards coupons with custom amounts, promo codes, and borders."
+  },
+  "git-command-builder": {
+    "name": "Git Command Quick Reference & Builder",
+    "title": "Git Command Builder &amp; Quick Reference - Interactive CLI Cheat Sheet",
+    "description": "Interactive Git command builder for common developer scenarios: undoing commits, branching, stashing, rebasing, remotes, and emergency fixes with one-click copy."
+  },
+  "google-serp-previewer": {
+    "name": "Google SERP Snippet Previewer",
+    "title": "Google SERP Snippet &amp; Pixel Length Previewer - Desktop &amp; Mobile Simulation",
+    "description": "Simulate Google search engine results pages (SERP) in real-time, measuring title pixel width (600px cutoff) and description truncation."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "GPA & Cumulative CGPA Calculator",
+    "title": "GPA &amp; Cumulative CGPA Calculator - 4.0 / 4.3 Scale Grade Calculator",
+    "description": "Calculate your semester Grade Point Average (GPA) and Cumulative CGPA with weighted course credits."
+  },
+  "gradient-css-generator": {
+    "name": "Gradient CSS & PNG Generator",
+    "title": "Gradient CSS &amp; PNG Generator - Linear &amp; Radial Gradients",
+    "description": "Design multi-stop linear and radial gradients, customize angle degree rotations, copy pure CSS code, or download a high-res wallpaper PNG."
+  },
+  "graphql-rest-query-builder": {
+    "name": "GraphQL / REST Query String Builder",
+    "title": "GraphQL &amp; REST Query Parameter URL String Builder",
+    "description": "Construct nested GraphQL queries or encode complex REST URL query parameters with support for array indexing and bracket encoding."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "Grayscale & Black-and-White Image Filter",
+    "title": "Grayscale &amp; B&amp;W Image Filter - High-Contrast Monochrome",
+    "description": "Transform photos into artistic black &amp; white, high-contrast monochrome, or fine line sketch art with customizable threshold controls."
+  },
+  "group-expense-splitter": {
+    "name": "Group Expense & Bill Splitter",
+    "title": "Group Expense &amp; Bill Splitter - Shared Costs &amp; Tip Calculator",
+    "description": "Split restaurant bills, group travel expenses, or shared apartment costs evenly with custom tax and tip percentages."
+  },
+  "hash-generator": {
+    "name": "Hash Generator (SHA-1, SHA-256, SHA-512)",
+    "title": "Hash Generator (SHA-1, SHA-256, SHA-384, SHA-512) - Web Crypto Hashes",
+    "description": "Calculate cryptographic hash checksums of text strings across SHA-1, SHA-256, SHA-384, and SHA-512 algorithms in real-time."
+  },
+  "heic-to-bmp": {
+    "name": "HEIC to BMP Converter",
+    "title": "HEIC to BMP Converter - Convert HEIC to BMP Online Free",
+    "description": "Convert HEIC images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "heic-to-ico": {
+    "name": "HEIC to ICO Converter",
+    "title": "HEIC to ICO Converter - Convert HEIC to ICO Online Free",
+    "description": "Convert HEIC images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC to PDF",
+    "title": "HEIC to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert Apple iPhone HEIC and HEIF photos into standard PDF documents in your browser."
+  },
+  "heic-to-tiff": {
+    "name": "HEIC to TIFF Converter",
+    "title": "HEIC to TIFF Converter - Convert HEIC to TIFF Online Free",
+    "description": "Convert HEIC images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "heic-to-webp": {
+    "name": "HEIC to WebP Converter",
+    "title": "HEIC to WebP Converter - Convert HEIC to WebP Online Free",
+    "description": "Convert HEIC images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "High School Weighted vs. Unweighted GPA Calculator",
+    "title": "High School Weighted vs. Unweighted GPA Calculator - AP &amp; Honors Bumps",
+    "description": "Calculate your high school GPA on both unweighted (4.0) and weighted (5.0) scales with automatic course rigor bumps for Honors (+0.5) and AP/IB classes (+1.0)."
+  },
+  "html-beautifier-minifier": {
+    "name": "HTML Beautifier & Minifier",
+    "title": "HTML Beautifier &amp; Minifier - Online HTML Code Formatter",
+    "description": "Format unindented messy HTML with clean tab stops or minify HTML by removing redundant spaces and comments."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "HTML Entities Encoder / Decoder",
+    "title": "HTML Entities Encoder &amp; Decoder - Escape &amp; Unescape HTML",
+    "description": "Convert special HTML characters (&amp;, &lt;, &gt;, &quot;, &#039;) into entity names (&amp;amp;, &amp;lt;) or hex codes to prevent XSS attacks."
+  },
+  "html-meta-tag-generator": {
+    "name": "HTML Meta Tag Generator",
+    "title": "HTML Meta Tag Generator - Standard Head Tags &amp; SEO Snippets",
+    "description": "Generate standard SEO meta tags, charset, viewport, author, description, keywords, and robots tags for your HTML documents."
+  },
+  "html-table-generator": {
+    "name": "HTML Table Generator from CSV/Text",
+    "title": "HTML Table Generator - Convert CSV, TSV &amp; Tabular Text to Semantic HTML Tables",
+    "description": "Transform raw CSV, Excel rows, or plain tabular text into accessible, semantic, cleanly styled HTML tables with stripped rows, hover states, and copyable code."
+  },
+  "html-to-pdf": {
+    "name": "HTML to PDF",
+    "title": "HTML to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert HTML webpages, styled markup, and CSS into standardized PDF documents."
+  },
+  "http-header-status-explorer": {
+    "name": "HTTP Header & Status Code Explorer",
+    "title": "HTTP Status Code &amp; Standard Header Explorer - 1xx to 5xx Reference",
+    "description": "Explore HTTP response status codes (200, 301, 401, 403, 404, 500), caching semantics, and standard request/response headers with browser behavior notes."
+  },
+  "http-status-codes": {
+    "name": "HTTP Status Code Lookup",
+    "title": "HTTP Status Code Reference &amp; Lookup - Online REST API Status Guide",
+    "description": "Instant lookup and interactive cheat sheet for all standard RFC HTTP status codes across 1xx, 2xx, 3xx, 4xx, and 5xx classes."
+  },
+  "iban-swift-validator": {
+    "name": "IBAN & SWIFT/BIC Format Validator",
+    "title": "International Bank Account Number (IBAN) &amp; SWIFT/BIC Format Validator",
+    "description": "Verify international bank account numbers (IBAN) using the MOD-97 checksum algorithm (ISO 7064) and validate SWIFT / BIC banking codes."
+  },
+  "ico-to-pdf": {
+    "name": "ICO to PDF",
+    "title": "ICO to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert Windows icon (ICO) files and app favicons into printable PDF format."
+  },
+  "ics-to-pdf": {
+    "name": "ICS to PDF",
+    "title": "ICS to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert iCalendar (.ics) meeting invites, event agendas, and schedules into PDF."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "Ideal Body Weight Calculator",
+    "title": "Ideal Body Weight Calculator - Devine, Robinson &amp; Miller Formulas",
+    "description": "Calculate ideal body weight (IBW) based on height and gender using classic medical formulas (Devine, Robinson, Miller, Hamwi)."
+  },
+  "image-blur-pixelate": {
+    "name": "Image Blur & Sensitive Area Pixelator",
+    "title": "Image Blur &amp; Sensitive Area Pixelator - Redact Faces &amp; Details",
+    "description": "Blur or pixelate faces, license plates, credit card numbers, and credentials to protect sensitive private information before sharing."
+  },
+  "image-border-frame": {
+    "name": "Image Border & Frame Studio",
+    "title": "Image Border &amp; Frame Studio - Custom Picture Borders",
+    "description": "Add solid borders, vintage polaroid picture frames with customizable captions, or wooden passe-partout matting to your photos."
+  },
+  "image-cropper": {
+    "name": "Image Cropper (Social & Custom Ratios)",
+    "title": "Image Cropper - Custom &amp; Social Aspect Ratios",
+    "description": "Crop images with live interactive canvas drag handles or standard social presets: 1:1 Square, 16:9 Landscape, 9:16 Story/Reels, 4:5 Instagram Portrait."
+  },
+  "image-converter": {
+    "name": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter",
+    "title": "Image Format Converter - JPG, PNG, WEBP, SVG Bulk Converter | MultiTools Hub",
+    "description": "Convert images between JPG, PNG, WEBP formats in bulk. Embed raster images as scalable SVG, or rasterize SVG vectors to high-DPI PNG/JPG at 1x, 2x, or 3x. 100% client-side, zero uploads."
+  },
+  "image-to-ascii-art": {
+    "name": "Image to ASCII Art Generator",
+    "title": "Image to ASCII Art Generator - Convert Photos to Text Art",
+    "description": "Transform photos and logos into detailed ASCII character art with customizable character density, resolution width, and inverted contrast."
+  },
+  "image-to-base64": {
+    "name": "Image to Base64 Encoder",
+    "title": "Image to Base64 Encoder - Data URI &amp; HTML Embed Generator",
+    "description": "Convert any uploaded image (PNG, JPG, SVG, WebP, GIF) into standard Base64 Data URI strings, CSS background-image rules, and HTML img tags."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "Image Watermark & EXIF Metadata Cleaner",
+    "title": "Image Watermark & EXIF Metadata Cleaner",
+    "description": "Strip hidden GPS coordinates and EXIF camera metadata cleanly in your browser. Apply custom copyright or tiled watermarks for microstock proofing. 100% private."
+  },
+  "incoterms-cost-helper": {
+    "name": "Incoterms Cost Breakdown Helper",
+    "title": "Incoterms 2020 Responsibility Matrix &amp; Cost Breakdown Helper",
+    "description": "Determine buyer vs seller shipping obligations, freight costs, export customs, and risk transfer points across all 11 official Incoterms 2020 standards."
+  },
+  "inflation-calculator": {
+    "name": "Inflation & Purchasing Power Calculator",
+    "title": "Inflation &amp; Purchasing Power Calculator - CPI Historical Value",
+    "description": "Calculate purchasing power degradation and equivalent dollar values over time using cumulative inflation rate compounding."
+  },
+  "instagram-grid-splitter": {
+    "name": "Instagram 3x3 / 3x4 Grid Splitter",
+    "title": "Instagram 3x3 / 3x4 Grid Splitter - Giant Profile Feed Grid",
+    "description": "Slice panoramic photos into 3x1 banners, 3x3 squares (9 tiles), or 3x4 grids (12 tiles) for seamless giant Instagram profile layout feeds."
+  },
+  "instagram-caption-spacer": {
+    "name": "Instagram Caption Line-Break & Spacer Tool",
+    "title": "Instagram Caption Line-Break &amp; Spacer Tool - Clean Spacing",
+    "description": "Insert clean invisible spacing characters into Instagram captions to prevent paragraphs from collapsing into an unreadable wall of text."
+  },
+  "paper-size-converter": {
+    "name": "International Paper Size Converter",
+    "title": "International Paper Size Converter - ISO 216 (A4, A3) &amp; US Standards",
+    "description": "Convert standard paper dimensions between ISO 216 series (A0 to A8, B, C envelopes) and North American sizes (Letter, Legal, Tabloid) in mm, inches, and 300 DPI pixels."
+  },
+  "plug-voltage-guide": {
+    "name": "International Plug & Voltage Guide",
+    "title": "International Electrical Plug &amp; Voltage Directory - Types A to N",
+    "description": "Look up electrical plug types (A through N), mains voltages (110V vs 220-240V), and frequencies (50Hz vs 60Hz) for over 50 popular travel destinations."
+  },
+  "travel-budget-planner": {
+    "name": "International Roaming & Travel Budget Planner",
+    "title": "International Travel Budget &amp; eSIM Roaming Planner",
+    "description": "Calculate international trip budgets: daily hotel lodging, food, sightseeing, local transit, eSIM roaming mobile data costs, and emergency cushions."
+  },
+  "iso-country-code-lookup": {
+    "name": "ISO Country Code Lookup",
+    "title": "ISO 3166 Country Code Directory - Alpha-2, Alpha-3 &amp; Calling Codes",
+    "description": "Searchable directory of ISO 3166 country codes (Alpha-2, Alpha-3, Numeric), international dialing phone calling codes (+1, +44), and internet TLDs."
+  },
+  "js-beautifier-minifier": {
+    "name": "JavaScript Beautifier & Minifier",
+    "title": "JavaScript Beautifier &amp; Minifier - Online JS Code Formatter",
+    "description": "Format and indent JavaScript code with syntax spacing or safely compress scripts by stripping spaces and comments."
+  },
+  "jpg-to-avif": {
+    "name": "JPG to AVIF Converter",
+    "title": "JPG to AVIF Converter - Convert JPG to AVIF Online Free",
+    "description": "Convert JPG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-bmp": {
+    "name": "JPG to BMP Converter",
+    "title": "JPG to BMP Converter - Convert JPG to BMP Online Free",
+    "description": "Convert JPG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-gif": {
+    "name": "JPG to GIF Converter",
+    "title": "JPG to GIF Converter - Convert JPG to GIF Online Free",
+    "description": "Convert JPG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-ico": {
+    "name": "JPG to ICO Converter",
+    "title": "JPG to ICO Converter - Convert JPG to ICO Online Free",
+    "description": "Convert JPG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG to PDF",
+    "title": "JPG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert JPG/JPEG photos and scans into clean A4-fitted PDF documents directly in your browser."
+  },
+  "jpg-to-png": {
+    "name": "JPG to PNG Converter",
+    "title": "JPG to PNG Converter - Convert JPG to PNG Online Free",
+    "description": "Convert JPG images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-tiff": {
+    "name": "JPG to TIFF Converter",
+    "title": "JPG to TIFF Converter - Convert JPG to TIFF Online Free",
+    "description": "Convert JPG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "jpg-to-webp": {
+    "name": "JPG to WebP Converter",
+    "title": "JPG to WebP Converter - Convert JPG to WebP Online Free",
+    "description": "Convert JPG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "json-yaml-converter": {
+    "name": "JSON / YAML Converter",
+    "title": "JSON to YAML &amp; YAML to JSON Converter - Online Config Switcher",
+    "description": "Bidirectional converter between JSON and YAML configuration formats with nested object indentation and validation."
+  },
+  "json-formatter-validator": {
+    "name": "JSON Formatter, Validator & Tree Viewer",
+    "title": "JSON Formatter, Validator &amp; Tree Viewer - Online JSON Beautifier",
+    "description": "Format, validate, beautify, and inspect JSON with syntax error detection, node count, and custom indentation."
+  },
+  "json-key-flattener": {
+    "name": "JSON Key Flattener & Unflattener",
+    "title": "JSON Key Flattener &amp; Unflattener - Convert Nested JSON to Dot Notation",
+    "description": "Transform deeply nested JSON objects into flat dot-notation key-value pairs or reverse flat key-value pairs back into nested hierarchical JSON structures."
+  },
+  "json-minifier": {
+    "name": "JSON Minifier & Compressor",
+    "title": "JSON Minifier &amp; Compressor - Strip JSON Whitespace Online",
+    "description": "Compress and minify JSON data by stripping all whitespace and indentation, reducing payload transfer size."
+  },
+  "json-schema-validator": {
+    "name": "JSON Schema Validator & Sample Generator",
+    "title": "JSON Schema Validator &amp; Sample Data Generator - Draft-07 &amp; 2020-12",
+    "description": "Validate JSON payloads against JSON Schema specifications, inspect detailed validation errors with JSON pointers, and auto-generate mock samples conforming to schemas."
+  },
+  "json-to-csv": {
+    "name": "JSON to CSV Converter",
+    "title": "JSON to CSV Converter - Convert JSON Array to Excel CSV Table",
+    "description": "Transform JSON arrays of objects into RFC 4180 compliant CSV tables with automatic header detection and download."
+  },
+  "json-ld-schema-generator": {
+    "name": "JSON-LD Schema Generator",
+    "title": "JSON-LD Schema Generator - Structured Data for Article, FAQ, Product",
+    "description": "Create Google-compliant Schema.org JSON-LD structured data for WebApplications, Articles, FAQs, and Products."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "JWT Expiry & Claim Inspector",
+    "title": "JWT Token Expiry &amp; Claim Inspector - Client-Side Payload Decoder",
+    "description": "Inspect JSON Web Tokens (JWT) client-side: view decoded header &amp; payload claims (iat, exp, nbf), calculate time until expiration, and audit token validity safely."
+  },
+  "jwt-payload-decoder": {
+    "name": "JWT Payload Decoder & Inspector",
+    "title": "JWT Payload Decoder &amp; Inspector - Online JSON Web Token Debugger",
+    "description": "Inspect and decode JSON Web Tokens (JWT) locally to view header algorithms, payload claims, expiration dates, and issued timestamps."
+  },
+  "keyboard-event-tester": {
+    "name": "Keyboard KeyCode & Event Tester",
+    "title": "Keyboard KeyCode &amp; Event Tester - Online Key Event Inspector",
+    "description": "Inspect JavaScript keyboard events (event.key, event.code, keyCode, which, location, modifier keys) by pressing any key."
+  },
+  "keyword-density-analyzer": {
+    "name": "Keyword Density & Word Frequency Analyzer",
+    "title": "Keyword Density &amp; Frequency Analyzer - Content SEO Optimizer",
+    "description": "Analyze keyword density percentages, total word count, and 1-word, 2-word, and 3-word phrase frequencies in real-time."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "Keyword Match Type Wrapper",
+    "title": "Keyword Match Type Wrapper - Broad, Phrase &amp; Exact Match for Google Ads",
+    "description": "Transform lists of search keywords into Broad Match, &quot;Phrase Match&quot;, [Exact Match], and +Modified match formats for Google and Bing Ads."
+  },
+  "keyword-permutation-generator": {
+    "name": "Keyword Permutation Generator",
+    "title": "Keyword Combination &amp; Permutation Matrix - Long-Tail Keyword Multiplier",
+    "description": "Combine multiple lists of prefixes, core terms, and locations into all possible keyword combinations for SEO and PPC campaigns."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX to PDF",
+    "title": "LaTeX to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Compile academic LaTeX and scientific math markup text into clean PDF documents."
+  },
+  "length-converter": {
+    "name": "Length & Distance Converter",
+    "title": "Length &amp; Distance Converter - Metric &amp; Imperial Unit Calculator",
+    "description": "Convert between meters, kilometers, feet, inches, miles, yards, and nautical miles with high-precision calculation."
+  },
+  "line-break-remover-joiner": {
+    "name": "Line Break Remover & Paragraph Joiner",
+    "title": "Line Break Remover &amp; Paragraph Joiner - Fix PDF Copy Spacing",
+    "description": "Merge broken lines into smooth sentences, remove unwanted PDF hard returns, or join lines with custom delimiters."
+  },
+  "linux-chmod-calculator": {
+    "name": "Linux chmod Permission Calculator",
+    "title": "Linux chmod Permission Calculator - Octal &amp; Symbolic Converter",
+    "description": "Calculate Linux and Unix file permissions with interactive visual checkboxes, octal notation (e.g. 755, 644), and symbolic commands."
+  },
+  "live-currency-converter": {
+    "name": "Live / Configurable Currency Converter",
+    "title": "Live &amp; Configurable Currency Converter - Multi-Currency Exchange Calculator",
+    "description": "Convert between USD, EUR, GBP, JPY, CAD, AUD, CHF, and INR with manual custom exchange rates, timestamp verification, and reverse calculations."
+  },
+  "storage-benchmark-viewer": {
+    "name": "LocalStorage / SessionStorage Benchmark & Viewer",
+    "title": "Browser LocalStorage &amp; SessionStorage Performance Benchmark Tool",
+    "description": "Safely test and benchmark your browser’s localStorage and sessionStorage write speed, throughput (MB/sec), and inspect local origin capacity limitations."
+  },
+  "log-to-pdf": {
+    "name": "LOG to PDF",
+    "title": "LOG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert server system logs, debug traces, and audit logs into monospaced PDF reports."
+  },
+  "dummy-user-json-generator": {
+    "name": "Lorem Ipsum / Dummy User JSON Generator",
+    "title": "Dummy User &amp; Mock Data JSON Generator - Realistic Mock API Records",
+    "description": "Generate customizable arrays of mock user records (ID, UUID, name, email, avatar, role, company, phone) with instant copy and JSON download."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Lorem Ipsum Dummy Text Generator",
+    "title": "Lorem Ipsum &amp; Dummy Text Generator - Placeholder Copy Tool",
+    "description": "Generate standard Latin Lorem Ipsum placeholder paragraphs, sentences, words, and list items for mockups and UI prototypes."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "MAC Address Formatter & Vendor OUI Lookup",
+    "title": "MAC Address Formatter &amp; Hardware Vendor OUI Lookup Tool",
+    "description": "Format MAC addresses into standard colon, hyphen, or Cisco dotted formats, inspect multicast/unicast status, and lookup IEEE Organizationally Unique Identifiers (OUI)."
+  },
+  "macro-split-calculator": {
+    "name": "Macronutrient Split Calculator",
+    "title": "Macronutrient Split Calculator - Carbs, Protein &amp; Fat Grams by Goal",
+    "description": "Calculate daily target grams of Protein, Carbohydrates, and Fats based on total calorie goals and dietary preferences (Balanced, Low Carb, Keto, High Protein)."
+  },
+  "markdown-table-generator": {
+    "name": "Markdown Table Generator",
+    "title": "Markdown Table Generator - Interactive Editor &amp; CSV Converter",
+    "description": "Create, edit, align columns, and convert CSV data into perfectly formatted GitHub-flavored Markdown tables with copyable markdown and HTML preview."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Markdown to HTML Live Previewer",
+    "title": "Markdown to HTML Live Previewer - Real-Time Markdown Parser &amp; Renderer",
+    "description": "Write Markdown with instant HTML markup translation, formatted visual preview, and one-click HTML copy."
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown to PDF",
+    "title": "Markdown to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render GitHub Flavored Markdown (headings, lists, code, quotes) into formatted PDF."
+  },
+  "meme-caption-generator": {
+    "name": "Meme Caption & Top/Bottom Text Generator",
+    "title": "Meme Caption &amp; Top/Bottom Text Generator - Classic Meme Maker",
+    "description": "Generate classic viral memes with bold Impact font, black stroke outlines, uppercase top/bottom text, and custom font sizing."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "Metric vs. Imperial Conversion Cheat-Sheet Tool",
+    "title": "Metric vs. Imperial Quick Conversion Cheat-Sheet &amp; Lookup Tool",
+    "description": "Instant multi-metric conversion cheat sheet for length (km/miles), mass (kg/lbs), volume (liters/gallons), temperature, and pressure."
+  },
+  "morse-code-translator": {
+    "name": "Morse Code Translator & Audio Player",
+    "title": "Morse Code Translator &amp; Audio Player - Encode, Decode &amp; Play Beeps",
+    "description": "Translate plain text to Morse code and decode dots and dashes to readable English with integrated Web Audio API sound playback."
+  },
+  "accented-character-helper": {
+    "name": "Multilingual Character & Accented Letter Helper",
+    "title": "Multilingual Character &amp; Accented Letter Helper - Quick Diacritics Copy",
+    "description": "Quick click-to-copy keyboard utility for accented vowels, umlauts, circumflexes, cedillas, tildes, and foreign punctuation marks across Spanish, French, and German."
+  },
+  "net-worth-calculator": {
+    "name": "Net Worth Calculator",
+    "title": "Net Worth Calculator - Assets vs. Liabilities Balance Sheet",
+    "description": "Calculate your true net worth balance sheet by summarizing financial assets (cash, investments, real estate) minus liabilities (mortgages, credit card debt)."
+  },
+  "number-base-converter": {
+    "name": "Number Base Converter (Binary, Hex, Dec)",
+    "title": "Number Base Converter - Binary (Base 2), Octal, Decimal &amp; Hexadecimal",
+    "description": "Convert integer numbers between Decimal (Base 10), Binary (Base 2), Hexadecimal (Base 16), and Octal (Base 8)."
+  },
+  "number-to-words-converter": {
+    "name": "Number to Words & Currency Converter",
+    "title": "Number to Words &amp; Currency Converter - Check Writing &amp; Legal Numbers",
+    "description": "Convert numeric values (e.g. 1,452.50) into formal English words and currency text for checks, contracts, and invoices."
+  },
+  "open-graph-generator": {
+    "name": "Open Graph Meta Generator",
+    "title": "Open Graph Meta Tag Generator - Facebook, LinkedIn &amp; Discord Preview",
+    "description": "Generate Open Graph (og:title, og:image, og:url, og:description) meta tags for rich social media cards."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "Ovulation & Fertile Window Calculator",
+    "title": "Ovulation &amp; Fertile Window Calculator - Conception Calendar Planner",
+    "description": "Calculate your probable ovulation day and 6-day fertile window based on average menstrual cycle length."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "Paint & Wallpaper Roll Coverage Calculator",
+    "title": "Paint &amp; Wallpaper Roll Coverage Calculator - Wall Area Estimator",
+    "description": "Calculate square footage of walls, subtract window and door cutouts, and determine exact gallons of paint or wallpaper rolls required."
+  },
+  "palindrome-anagram-checker": {
+    "name": "Palindrome & Anagram Checker",
+    "title": "Palindrome &amp; Anagram Checker - Word Play &amp; Letter Frequency Tool",
+    "description": "Check whether words or phrases are palindromes (reads identical backwards) or anagrams of another phrase."
+  },
+  "password-strength-analyzer": {
+    "name": "Password Strength Analyzer & Generator",
+    "title": "Password Strength Analyzer &amp; Generator - Secure Entropy Checker",
+    "description": "Test password security, crack-time estimates, and entropy bits, or generate strong random passwords with custom symbols."
+  },
+  "pdf-to-avif": {
+    "name": "PDF to AVIF",
+    "title": "PDF to AVIF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF document pages into next-gen high-efficiency AVIF images."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF to BMP",
+    "title": "PDF to BMP - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render PDF document pages into uncompressed 24-bit Windows Bitmap (BMP) images."
+  },
+  "pdf-to-gif": {
+    "name": "PDF to GIF",
+    "title": "PDF to GIF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render pages of PDF files into standard GIF image files with color quantization."
+  },
+  "pdf-to-ico": {
+    "name": "PDF to ICO",
+    "title": "PDF to ICO - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract PDF page graphics into multi-resolution Windows Favicon ICO files."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF to JPG",
+    "title": "PDF to JPG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract and render PDF pages into high-resolution JPG images with batch ZIP export."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF to Markdown",
+    "title": "PDF to Markdown - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF document structure and text into clean GitHub Flavored Markdown."
+  },
+  "pdf-to-png": {
+    "name": "PDF to PNG",
+    "title": "PDF to PNG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Render high-clarity crisp PNG image graphics from any multi-page PDF document."
+  },
+  "pdf-to-srt": {
+    "name": "PDF to SRT",
+    "title": "PDF to SRT - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract timestamped subtitle lines and dialogue from PDF script documents into SRT."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF to TIFF",
+    "title": "PDF to TIFF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into baseline uncompressed TIFF image format for printing and archival."
+  },
+  "pdf-to-txt": {
+    "name": "PDF to TXT",
+    "title": "PDF to TXT - Free Online Browser Tool | MultiTools Hub",
+    "description": "Extract pure plain text content from any PDF document with full Unicode preservation."
+  },
+  "pdf-to-webp": {
+    "name": "PDF to WebP",
+    "title": "PDF to WebP - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into lightweight, high-performance WebP images for the web."
+  },
+  "photo-brightness-contrast": {
+    "name": "Photo Brightness, Contrast & Saturation Tuner",
+    "title": "Photo Brightness, Contrast &amp; Saturation Tuner - Online Photo Adjuster",
+    "description": "Fine-tune image exposure, brightness, contrast, color saturation, and hue rotation in real time using HTML5 Canvas pixel manipulation."
+  },
+  "photo-collage-maker": {
+    "name": "Photo Collage & Grid Maker",
+    "title": "Photo Collage &amp; Grid Maker - Multi-Photo Canvas Layouts",
+    "description": "Combine multiple photos into 2x2 grids, side-by-side comparisons, 3-photo layouts, and 6-photo storyboards with customizable spacing."
+  },
+  "placeholder-image-url-builder": {
+    "name": "Placeholder Image URL Builder",
+    "title": "Placeholder Image URL Builder - Lorem Picsum, Placehold.co &amp; Dummy Images",
+    "description": "Generate customized dummy and placeholder image URLs with exact dimensions, custom text, background color, blur, and grayscale filters with one-click copy."
+  },
+  "png-to-avif": {
+    "name": "PNG to AVIF Converter",
+    "title": "PNG to AVIF Converter - Convert PNG to AVIF Online Free",
+    "description": "Convert PNG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-bmp": {
+    "name": "PNG to BMP Converter",
+    "title": "PNG to BMP Converter - Convert PNG to BMP Online Free",
+    "description": "Convert PNG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-gif": {
+    "name": "PNG to GIF Converter",
+    "title": "PNG to GIF Converter - Convert PNG to GIF Online Free",
+    "description": "Convert PNG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-ico": {
+    "name": "PNG to ICO Converter",
+    "title": "PNG to ICO Converter - Convert PNG to ICO Online Free",
+    "description": "Convert PNG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-jpg": {
+    "name": "PNG to JPG Converter",
+    "title": "PNG to JPG Converter - Convert PNG to JPG Online Free",
+    "description": "Convert PNG images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-pdf": {
+    "name": "PNG to PDF",
+    "title": "PNG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PNG graphics with transparency preservation or custom background into PDF pages."
+  },
+  "png-to-tiff": {
+    "name": "PNG to TIFF Converter",
+    "title": "PNG to TIFF Converter - Convert PNG to TIFF Online Free",
+    "description": "Convert PNG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "png-to-webp": {
+    "name": "PNG to WebP Converter",
+    "title": "PNG to WebP Converter - Convert PNG to WebP Online Free",
+    "description": "Convert PNG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "pomodoro-focus-timer": {
+    "name": "Pomodoro Focus Timer",
+    "title": "Pomodoro Focus Timer - 25/5 Productivity Interval Tool with Audio Alert",
+    "description": "Boost focus and productivity with classic 25-minute Pomodoro sprints and 5-minute restorative breaks with chime audio."
+  },
+  "power-converter": {
+    "name": "Power Converter",
+    "title": "Power Converter - Watts, Kilowatts (kW), Horsepower (hp) &amp; Metric hp",
+    "description": "Convert mechanical and electrical power ratings between Watts (W), Kilowatts (kW), Mechanical Horsepower (hp), and Metric Horsepower (PS)."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "Pregnancy Due Date Calculator",
+    "title": "Pregnancy Due Date Calculator - Estimated Date of Delivery (EDD)",
+    "description": "Calculate your estimated date of delivery (EDD) and current gestational age in weeks and days using Naegele&#039;s Rule."
+  },
+  "pressure-converter": {
+    "name": "Pressure Converter",
+    "title": "Pressure Converter - psi, bar, kPa, atm, mmHg &amp; Pascals",
+    "description": "Convert pressure units across pounds per square inch (psi), bar, kilopascals (kPa), atmospheres (atm), and millimeters of mercury (mmHg)."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "Print-on-Demand Mockup Text & Badge Generator",
+    "title": "Print-on-Demand Mockup Text &amp; Badge Generator - T-Shirt Graphic Maker",
+    "description": "Design vintage circular badges, curved t-shirt text, and sticker labels with customizable slogans, stars, and transparent PNG download."
+  },
+  "privacy-policy-generator": {
+    "name": "Privacy Policy Generator",
+    "title": "Privacy Policy Generator - GDPR &amp; CCPA Compliant Web Template",
+    "description": "Generate standard, customizable Privacy Policy agreements for websites, web apps, and SaaS platforms in seconds."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "Profit Margin, Gross Margin & Markup Calculator",
+    "title": "Profit Margin, Gross Margin &amp; Markup Calculator - Retail Pricing",
+    "description": "Calculate gross profit margin %, markup %, total profit dollar amount, and optimal retail sale price from unit costs."
+  },
+  "px-to-rem-converter": {
+    "name": "PX to REM / EM / VW Converter",
+    "title": "PX to REM / EM / VW CSS Converter - Web Typography Unit Scaler",
+    "description": "Convert CSS pixel units (px) to responsive REM, EM, and viewport width (VW) units with custom root base font size."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "QR Code Scanner / Decoder (Image & Camera)",
+    "title": "QR Code Scanner / Decoder (Image &amp; Camera) - Scan QR Codes Online",
+    "description": "Scan and decode QR codes directly from uploaded photos, screenshots, or live camera feeds without installing third-party mobile apps."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "Quick Checklist & Task Scratchpad (Local)",
+    "title": "Quick Checklist &amp; Task Scratchpad - Private LocalStorage To-Do Manager",
+    "description": "Fast, lightweight local task manager with categories, completion checkboxes, strike-through, progress indicators, and instant Markdown export stored 100% in your browser."
+  },
+  "local-scratchpad-notes": {
+    "name": "Quick Scratchpad & Local Notes Memo",
+    "title": "Quick Scratchpad &amp; Local Notes Memo - Browser Offline Scratchpad",
+    "description": "Instant, private scratchpad that autosaves text locally to browser localStorage with export and character statistics."
+  },
+  "random-wheel-spinner": {
+    "name": "Random Choice Decision Wheel Spinner",
+    "title": "Random Choice Decision Wheel Spinner - 360° Canvas Picker Wheel",
+    "description": "Spin a colorful customizable decision wheel to pick random winners, contest entries, or everyday choices."
+  },
+  "random-number-lottery-generator": {
+    "name": "Random Number & Lottery Generator",
+    "title": "Random Number &amp; Lottery Generator - Cryptographically True Random Numbers",
+    "description": "Generate true random numbers in any custom range (min/max), or generate lottery picks (Powerball, Mega Millions) using Web Crypto."
+  },
+  "readability-score-checker": {
+    "name": "Readability Score Checker (Flesch Reading Ease)",
+    "title": "Readability Score Checker - Flesch Reading Ease &amp; Grade Level",
+    "description": "Calculate Flesch Reading Ease score, Flesch-Kincaid Grade Level, average sentence length, and syllable counts for your content."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "Receipt & Packing Slip Generator (PDF)",
+    "title": "Receipt &amp; Packing Slip Generator (PDF) - Shipping Slips",
+    "description": "Generate itemized warehouse packing slips, purchase receipts, and delivery notes with tracking numbers, SKUs, and quantities in downloadable PDF format."
+  },
+  "recipe-serving-scaler": {
+    "name": "Recipe Serving Multiplier & Scaler",
+    "title": "Recipe Serving Multiplier &amp; Scaler - Scale Ingredient Quantities",
+    "description": "Scale cooking recipes up or down based on guest count or available servings with automatic fractional quantities."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Regex Cheatsheet & Common Pattern Tester",
+    "title": "Regular Expression (Regex) Cheatsheet &amp; Interactive Pattern Tester",
+    "description": "Test regular expressions against production patterns: Email, URL, IPv4, Phone, UUID, Hex Colors, and Slug with real-time match highlights."
+  },
+  "regex-tester": {
+    "name": "Regex Tester & Matcher",
+    "title": "Regular Expression (Regex) Tester - Online Regex Matcher &amp; Explainer",
+    "description": "Test, debug, and evaluate regular expressions in real-time with match highlighting, capture groups, and flag configuration (g, i, m, s)."
+  },
+  "remove-duplicate-lines": {
+    "name": "Remove Duplicate Lines Tool",
+    "title": "Remove Duplicate Lines Tool - Online Text Deduplicator &amp; Sorter",
+    "description": "Instantly remove duplicate lines from lists, log files, email rosters, or database dumps with case-sensitivity options."
+  },
+  "remove-empty-lines": {
+    "name": "Remove Empty & Whitespace Lines",
+    "title": "Remove Empty Lines Tool - Strip Blank Rows Online",
+    "description": "Clean up text files and code blocks by stripping blank lines, whitespace-only rows, and leading/trailing indentation."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "Rent vs. Buy Home Calculator",
+    "title": "Rent vs. Buy Home Calculator - 5, 10 &amp; 30-Year Wealth Comparison",
+    "description": "Compare financial outcomes of buying a home vs renting and investing the difference, considering equity appreciation, maintenance, and property tax."
+  },
+  "reverse-text-flip": {
+    "name": "Reverse Text & Words Tool",
+    "title": "Reverse Text &amp; Words Tool - Mirror, Invert &amp; Flip Text Online",
+    "description": "Reverse entire text strings, reverse word order, invert letters upside-down, or mirror text backwards."
+  },
+  "roas-cpa-calculator": {
+    "name": "RoAS & CPA Ad Campaign Calculator",
+    "title": "RoAS &amp; CPA Ad Campaign Calculator - Marketing ROI &amp; CPC",
+    "description": "Calculate Return on Ad Spend (ROAS), Cost Per Acquisition (CPA), Cost Per Click (CPC), and Click-Through Rate (CTR) for digital ad campaigns."
+  },
+  "robots-txt-generator": {
+    "name": "robots.txt Generator",
+    "title": "robots.txt Generator - Search Crawler Directives &amp; Sitemap Linker",
+    "description": "Build valid robots.txt directives for Googlebot, Bingbot, and AI scrapers with custom crawl delays and sitemap links."
+  },
+  "roman-numeral-converter": {
+    "name": "Roman Numerals Converter",
+    "title": "Roman Numerals Converter - Arabic (1-3999) to Roman (I, V, X, L, C, D, M)",
+    "description": "Convert Arabic numbers to Roman numerals and parse Roman numerals back to integers with subtractive notation."
+  },
+  "rot13-caesar-cipher": {
+    "name": "ROT13 & Caesar Cipher Tool",
+    "title": "ROT13 &amp; Caesar Cipher Encoder / Decoder - Substitution Cipher Tool",
+    "description": "Encode and decode ROT13, Caesar cipher shifts (1-25), and basic substitution ciphers for spoilers and puzzles."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Roth IRA vs. Traditional IRA Comparison Tool",
+    "title": "Roth IRA vs. Traditional IRA Comparison Tool - Tax Now vs. Tax Later",
+    "description": "Compare whether a Roth IRA or Traditional IRA provides more after-tax retirement spending based on your current tax bracket vs expected retirement bracket."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "Rounded Corners & Drop Shadow Maker",
+    "title": "Rounded Corners &amp; Drop Shadow Maker - Elegant UI Screenshots",
+    "description": "Add modern rounded corners (border-radius), soft elevation drop shadows, and transparent padding to photos and app screenshots."
+  },
+  "rss-to-pdf": {
+    "name": "RSS to PDF",
+    "title": "RSS to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert RSS / Atom syndicated news feeds and blog feeds into compiled PDF digests."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "Running Pace, Distance & Finish Time Calculator",
+    "title": "Running Pace, Distance &amp; Finish Time Calculator - 5K, 10K, Half &amp; Marathon",
+    "description": "Calculate running pace (min/mile or min/km), distance, and finish time for 5K, 10K, Half Marathon, and Full Marathon races."
+  },
+  "sat-act-score-converter": {
+    "name": "SAT / ACT Score Percentile & Target Planner",
+    "title": "SAT to ACT Score Converter &amp; National Percentile Concordance Tool",
+    "description": "Convert between SAT (400-1600) and ACT (1-36) scores using official College Board and ACT concordance guidelines, with national percentile benchmarks."
+  },
+  "schengen-calculator": {
+    "name": "Schengen 90/180 Day Stay Calculator",
+    "title": "Schengen 90/180 Day Visa Stay Calculator - Rolling Window Compliance",
+    "description": "Track entry and exit dates across the European Schengen Area to verify legal compliance with the strict 90-day limit within any 180-day rolling window."
+  },
+  "screen-viewport-checker": {
+    "name": "Screen & Viewport Size Checker",
+    "title": "Screen, Window &amp; Viewport Size Checker - Real-Time Display Dimensions",
+    "description": "Monitor display resolution, viewport inner width/height, device pixel ratio (Retina), orientation, and CSS media query breakpoints in real-time."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "Screen Aspect Ratio & Resolution Helper",
+    "title": "Screen Aspect Ratio &amp; Resolution Helper - 16:9, 4:3, 21:9 &amp; Custom",
+    "description": "Find matching aspect ratios (16:9, 4:3, 21:9, 1:1, 9:16) and calculate missing width or height dimensions."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "Screenshot Frame & Gradient Backdrop Maker",
+    "title": "Screenshot Frame &amp; Gradient Backdrop Maker - Marketing Mockups",
+    "description": "Wrap app screenshots in sleek macOS window headers (red, yellow, green buttons), browser address bars, and vibrant gradient backdrops."
+  },
+  "semver-comparer-bump": {
+    "name": "SemVer Comparer & Bump Tool",
+    "title": "SemVer Comparer &amp; Version Bump Tool - Semantic Versioning Helper",
+    "description": "Validate semantic version strings (SemVer 2.0.0), compare precedence between two versions, and calculate major, minor, patch, and prerelease version bumps."
+  },
+  "sentence-shuffler": {
+    "name": "Sentence Shuffler & Paragraph Formatter",
+    "title": "Sentence Shuffler &amp; Paragraph Formatter - Randomize &amp; Restructure Text",
+    "description": "Randomize sentence orders, shuffle bullet lists, reverse sequence, remove empty lines, and format paragraphs with clean spacing and bullets."
+  },
+  "simple-interest-calculator": {
+    "name": "Simple Interest Calculator",
+    "title": "Simple Interest Calculator - I = P × r × t Formula",
+    "description": "Calculate simple interest, total repayment amounts, and interest accrued on loans, promissory notes, and short-term debt."
+  },
+  "sleep-cycle-calculator": {
+    "name": "Sleep Cycle & Bedtime Wake-Up Calculator",
+    "title": "Sleep Cycle Calculator - 90-Minute Circadian Sleep Wave Planner",
+    "description": "Calculate the optimal time to fall asleep or wake up feeling refreshed, based on natural 90-minute REM sleep cycles."
+  },
+  "social-media-fancy-fonts": {
+    "name": "Social Media Bio Fancy Font Generator",
+    "title": "Social Media Bio Fancy Font Generator - 20+ Unicode Styles",
+    "description": "Transform normal text into 20+ fancy Unicode fonts: 𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ for Instagram bio and Twitter posts."
+  },
+  "safe-zone-checker": {
+    "name": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok",
+    "title": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "Check 9:16 vertical video and image safe zones for YouTube Shorts, Instagram Reels, and TikTok. Test UI button cutoffs, caption zones, and download composite guides client-side."
+  },
+  "sort-lines": {
+    "name": "Sort Text Lines (A-Z, Z-A, Length)",
+    "title": "Sort Text Lines - Alphabetical, Reverse &amp; Length Sorting Tool",
+    "description": "Sort lists and text lines alphabetically (A-Z or Z-A), natural alphanumeric order, or by line character length."
+  },
+  "speed-converter": {
+    "name": "Speed & Velocity Converter",
+    "title": "Speed &amp; Velocity Converter - mph, km/h, knots, m/s",
+    "description": "Convert speeds and velocities across miles per hour (mph), kilometers per hour (km/h), knots, and meters per second (m/s)."
+  },
+  "sql-in-clause-formatter": {
+    "name": "SQL IN Clause & Bulk Value List Formatter",
+    "title": "SQL IN Clause Formatter - Convert Lists to Quoted SQL Queries",
+    "description": "Transform lists of IDs, SKUs, or strings from spreadsheets into properly formatted SQL `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` clauses with batch chunking."
+  },
+  "sql-query-formatter": {
+    "name": "SQL Query Formatter",
+    "title": "SQL Query Formatter - Online SQL Beautifier &amp; Keyword Capitalizer",
+    "description": "Format complex SQL queries with standard indentation, uppercase keywords, and clean clause alignment."
+  },
+  "srt-to-pdf": {
+    "name": "SRT to PDF",
+    "title": "SRT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert movie and video SRT subtitles into formatted, timestamped PDF script transcripts."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "Stopwatch & Lap Split Recorder",
+    "title": "Stopwatch &amp; Lap Split Recorder - Millisecond Precision Timing",
+    "description": "Track split lap times with millisecond precision, record interval differences, and export lap logs."
+  },
+  "html-tag-stripper": {
+    "name": "Strip HTML Tags to Plain Text",
+    "title": "Strip HTML Tags to Plain Text - Online HTML Cleaner &amp; Tag Remover",
+    "description": "Strip all HTML markup tags, scripts, and CSS styling from formatted web pages, extracting pure unformatted text."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Stripe, PayPal & Payment Gateway Fee Calculator",
+    "title": "Stripe, PayPal &amp; Payment Gateway Fee Calculator - Net Payout",
+    "description": "Calculate merchant processing fees and net payouts across Stripe (2.9% + $0.30), PayPal, and Shopify Payments for domestic and international sales."
+  },
+  "svg-minifier-beautifier": {
+    "name": "SVG Code Minifier & Beautifier",
+    "title": "SVG Code Minifier &amp; Beautifier - Clean Vector Code",
+    "description": "Minify SVG markup to strip metadata, comments, and empty tags to reduce file size, or beautify SVG with proper indentation."
+  },
+  "svg-color-changer": {
+    "name": "SVG Color Changer & PNG Exporter - Recolor Vectors Online",
+    "title": "SVG Color Changer & PNG Exporter - Recolor Vectors Online | MultiTools Hub",
+    "description": "Recolor SVG vector files and export high-resolution PNGs (1x, 2x, 4x) directly in your browser. Automatic fill & stroke color detection, live preview, 100% private."
+  },
+  "svg-to-avif": {
+    "name": "SVG to AVIF Converter",
+    "title": "SVG to AVIF Converter - Convert SVG to AVIF Online Free",
+    "description": "Convert SVG images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-bmp": {
+    "name": "SVG to BMP Converter",
+    "title": "SVG to BMP Converter - Convert SVG to BMP Online Free",
+    "description": "Convert SVG images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-data-uri": {
+    "name": "SVG to Data URI / CSS Background Generator",
+    "title": "SVG to Data URI / CSS Background Generator - Inline Vector Code",
+    "description": "Convert SVG code into URL-encoded Data URIs, Base64 strings, CSS background-image rules, and HTML img tags for inline web development."
+  },
+  "svg-to-gif": {
+    "name": "SVG to GIF Converter",
+    "title": "SVG to GIF Converter - Convert SVG to GIF Online Free",
+    "description": "Convert SVG images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-ico": {
+    "name": "SVG to ICO Converter",
+    "title": "SVG to ICO Converter - Convert SVG to ICO Online Free",
+    "description": "Convert SVG images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-jpg": {
+    "name": "SVG to JPG Converter",
+    "title": "SVG to JPG Converter - Convert SVG to JPG Online Free",
+    "description": "Convert SVG images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "pdf-to-svg": {
+    "name": "PDF to SVG",
+    "title": "PDF to SVG - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert PDF pages into high-precision scalable vector SVG graphics directly in your browser."
+  },
+  "svg-to-pdf": {
+    "name": "SVG to PDF",
+    "title": "SVG to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Rasterize and compile vector SVG illustrations into high-clarity PDF pages."
+  },
+  "svg-to-png": {
+    "name": "SVG to PNG Converter",
+    "title": "SVG to PNG Converter - Convert SVG to PNG Online Free",
+    "description": "Convert SVG images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-tiff": {
+    "name": "SVG to TIFF Converter",
+    "title": "SVG to TIFF Converter - Convert SVG to TIFF Online Free",
+    "description": "Convert SVG images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "svg-to-webp": {
+    "name": "SVG to WebP Converter",
+    "title": "SVG to WebP Converter - Convert SVG to WebP Online Free",
+    "description": "Convert SVG images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "temperature-converter": {
+    "name": "Temperature Converter",
+    "title": "Temperature Converter - Celsius (°C), Fahrenheit (°F), Kelvin (K)",
+    "description": "Convert temperatures between Celsius, Fahrenheit, and Kelvin with standard scientific thermodynamic formulas."
+  },
+  "terms-disclaimer-generator": {
+    "name": "Terms of Service & Disclaimer Generator",
+    "title": "Terms of Service &amp; Legal Disclaimer Generator - Website Agreement Template",
+    "description": "Create standard Terms of Service, liability limitation disclaimers, and user agreements for websites and online utilities."
+  },
+  "text-diff-checker": {
+    "name": "Text Diff & Comparison Tool",
+    "title": "Text Diff / Comparison Tool - Online Side-by-Side Difference Checker",
+    "description": "Compare two text snippets or code blocks side by side, highlighting added, deleted, and modified lines in real-time."
+  },
+  "text-slug-generator": {
+    "name": "Text Slug & URL Permalink Generator",
+    "title": "Text Slug &amp; URL Permalink Generator - Clean SEO URL Strings",
+    "description": "Transform article headlines and titles into clean, lowercase, hyphenated URL slugs with unicode transliteration."
+  },
+  "text-to-speech-reader": {
+    "name": "Text-to-Speech (TTS) Reader",
+    "title": "Text-to-Speech (TTS) Reader - Browser Voice Synthesizer",
+    "description": "Listen to articles, proofread text, and convert written copy into speech using your browser native SpeechSynthesis API."
+  },
+  "tiff-to-bmp": {
+    "name": "TIFF to BMP Converter",
+    "title": "TIFF to BMP Converter - Convert TIFF to BMP Online Free",
+    "description": "Convert TIFF images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "tiff-to-gif": {
+    "name": "TIFF to GIF Converter",
+    "title": "TIFF to GIF Converter - Convert TIFF to GIF Online Free",
+    "description": "Convert TIFF images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "tiff-to-jpg": {
+    "name": "TIFF to JPG Converter",
+    "title": "TIFF to JPG Converter - Convert TIFF to JPG Online Free",
+    "description": "Convert TIFF images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF to PDF",
+    "title": "TIFF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert desktop publishing TIFF images and multi-strip scans into unified PDF files."
+  },
+  "tiff-to-png": {
+    "name": "TIFF to PNG Converter",
+    "title": "TIFF to PNG Converter - Convert TIFF to PNG Online Free",
+    "description": "Convert TIFF images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "tiff-to-webp": {
+    "name": "TIFF to WebP Converter",
+    "title": "TIFF to WebP Converter - Convert TIFF to WebP Online Free",
+    "description": "Convert TIFF images to WebP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "TikTok / Reels Hook & CTA Idea Formatter",
+    "title": "TikTok / Reels Hook &amp; CTA Idea Formatter - Viral Video Hooks",
+    "description": "Explore 50+ viral 3-second hook formulas and call-to-action prompts categorized by niche: Tech, Business, Finance, Lifestyle, and Education."
+  },
+  "time-unit-converter": {
+    "name": "Time Unit Converter",
+    "title": "Time Unit Converter - Milliseconds, Seconds, Minutes, Hours, Days, Weeks",
+    "description": "Convert between milliseconds (ms), seconds (s), minutes (min), hours (hr), days, weeks, and years with high precision."
+  },
+  "timezone-meeting-overlap": {
+    "name": "Time Zone Meeting Overlap Finder",
+    "title": "Time Zone Meeting Overlap Finder - Multi-City Global Working Hours",
+    "description": "Find overlapping business working hours across multiple global time zones (New York, London, Tokyo, Sydney) to schedule international team meetings."
+  },
+  "tip-split-bill-calculator": {
+    "name": "Tip & Split Bill Calculator (Quick Dining)",
+    "title": "Tip &amp; Split Bill Calculator (Quick Dining) - Restaurant Gratuity",
+    "description": "Calculate restaurant gratuity tips (15%, 18%, 20%, 25%), split bills evenly across party guests, and round up totals."
+  },
+  "tsv-to-csv-converter": {
+    "name": "TSV to CSV Converter",
+    "title": "TSV to CSV &amp; CSV to TSV Converter - Fast Tab Delimiter Transformer",
+    "description": "Quickly convert Tab-Separated Values (TSV) to Comma-Separated Values (CSV) or vice-versa with customizable delimiters and quote escaping."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Twitch / Stream Overlay Safe Zone Guide",
+    "title": "Twitch / Stream Overlay Safe Zone Guide - 1080p Stream Layouts",
+    "description": "Verify webcam overlays, chat boxes, follower alerts, and game HUD UI safe zones on a 1920x1080 canvas for Twitch, Kick, and YouTube Live."
+  },
+  "twitter-card-generator": {
+    "name": "Twitter / X Card Tag Generator",
+    "title": "Twitter Card Meta Tag Generator - Rich Social Cards for X",
+    "description": "Create Twitter/X card meta tags (summary, summary_large_image, player) with creator handles and image previews."
+  },
+  "txt-to-pdf": {
+    "name": "TXT to PDF",
+    "title": "TXT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert plain text files with clean formatting and pagination into styled PDF."
+  },
+  "unix-timestamp-converter": {
+    "name": "Unix Timestamp & Epoch Converter",
+    "title": "Unix Timestamp Converter &amp; Epoch Date Formatter - Seconds &amp; Milliseconds",
+    "description": "Convert Unix epoch timestamps to human-readable dates (UTC and local) or parse dates into 10-digit seconds and 13-digit milliseconds."
+  },
+  "url-encoder-decoder": {
+    "name": "URL Encoder & Decoder",
+    "title": "URL Encoder &amp; Decoder - Online Percent Encoding Tool",
+    "description": "Encode strings into percent-encoded URI components (%20, %2F) or decode encoded URLs back to human-readable strings."
+  },
+  "passport-photo-maker": {
+    "name": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator",
+    "title": "US 2x2 Passport & Visa Photo Maker - Print Sheet Generator | MultiTools Hub",
+    "description": "Free US 2x2 inch Passport and Visa Photo Maker. Crop, align biometric eye & head guidelines, and download single 600x600 px (300 DPI) photos or 4x6 print sheets holding 6 photos for CVS, Walgreens, or Walmart. 100% private."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "US 401(k) Retirement Growth & Employer Match Calculator",
+    "title": "US 401(k) Retirement Growth &amp; Employer Match Calculator",
+    "description": "Project your retirement nest egg with 401(k) employee salary deferrals, employer matching contributions, annual market compounding, and retirement projections."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "US Area Code & ZIP Code Lookup & Validator",
+    "title": "US Area Code & ZIP Code Lookup & Validator | MultiTools Hub",
+    "description": "Instant offline search for all US phone area codes (e.g. 212 NYC, 310 LA) and 5-digit postal ZIP code format validation with state, capital, and time zone data."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "US Auto Lease vs. Finance Comparison Tool",
+    "title": "US Auto Lease vs. Loan Comparison Calculator - Monthly Payment &amp; Total Cost",
+    "description": "Compare leasing vs buying a new car with monthly payments, money factor conversions, residual values, depreciation, and 3-year net cost comparison."
+  },
+  "baby-name-initials-checker": {
+    "name": "US Baby Name Syllable & Initials Checker",
+    "title": "Baby Name Monogram Initials &amp; Syllable Rhythm Checker",
+    "description": "Verify baby name combinations to avoid embarrassing acronym initials, inspect monogram letter orders, and analyze phonetic syllable rhythms."
+  },
+  "baking-pan-size-converter": {
+    "name": "US Baking Pan Equivalent Size Converter",
+    "title": "US Baking Pan Equivalent Size &amp; Volume Converter - Cake Pan Substitutions",
+    "description": "Convert recipes between 9x13 inch rectangle, 8x8 square, and 9-inch round cake pans by calculating exact surface area and ingredient multiplier ratios."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "US Capital Gains Tax Estimator",
+    "title": "US Capital Gains Tax Estimator - Short-Term vs Long-Term Gains",
+    "description": "Calculate federal taxes owed on stock, crypto, and real estate sales using IRS 0%, 15%, and 20% long-term brackets or ordinary short-term rates."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "US Child Tax Credit & Dependent Care Estimator",
+    "title": "US Child Tax Credit (CTC) &amp; Dependent Care Credit Estimator",
+    "description": "Estimate your Child Tax Credit ($2,000 per qualifying child under 17), refundable Additional Child Tax Credit (ACTC), and AGI phase-out thresholds."
+  },
+  "us-closing-costs-calculator": {
+    "name": "US Closing Costs Estimator for Buyers & Sellers",
+    "title": "US Closing Costs Estimator - Loan Fees, Title Insurance &amp; Escrow Prepaids",
+    "description": "Estimate typical buyer and seller closing costs (2% to 5% of home price) including origination fees, appraisal, title search, transfer taxes, and escrow prepaids."
+  },
+  "us-college-gpa-converter": {
+    "name": "US College GPA to 4.0 Scale Converter",
+    "title": "US College GPA to 4.0 Scale Converter - Letter, Percentage &amp; 10.0 Scale",
+    "description": "Convert percentage grades, letter marks, and international 10.0 or 20.0 grading systems into standard US university 4.0 cumulative GPA scale."
+  },
+  "us-cover-letter-builder": {
+    "name": "US Cover Letter Section Builder",
+    "title": "US Cover Letter Section Builder - Professional Business Letter Formatter",
+    "description": "Assemble a tailored, professional US corporate cover letter with header contact blocks, hiring manager salutations, hook paragraphs, achievement bullet points, and CTA sign-offs."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "US Credit Card Payoff & Interest Calculator",
+    "title": "US Credit Card Payoff &amp; Interest Calculator - Minimum vs Fixed Payoff Strategy",
+    "description": "Discover how long it will take to pay off credit card debt making minimum payments vs fixed monthly payments, and calculate total interest saved."
+  },
+  "dst-shift-calculator": {
+    "name": "US Daylight Saving Time Shift Calculator",
+    "title": "US Daylight Saving Time Shift Calculator - Spring Forward &amp; Fall Back Dates",
+    "description": "Find exact dates and times for US Daylight Saving Time (DST) clock changes for current and future years, with exemptions for Arizona and Hawaii."
+  },
+  "signature-generator": {
+    "name": "US Digital Signature & Initials Maker - Transparent PNG & SVG",
+    "title": "US Digital Signature & Initials Maker - Transparent PNG & SVG | MultiTools Hub",
+    "description": "Create realistic digital signatures and initials online. Draw with mouse or stylus, or type in elegant cursive calligraphy fonts. Download high-resolution transparent PNG and vector SVG. 100% private."
+  },
+  "oven-temperature-converter": {
+    "name": "US Fahrenheit to Celsius Kitchen Oven Converter",
+    "title": "US Oven Temperature Converter - Fahrenheit, Celsius, Gas Mark &amp; Fan Convection",
+    "description": "Convert baking temperatures between US Fahrenheit (°F), European Celsius (°C), UK Gas Marks, and automatically apply the -25°F convection fan adjustment."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "US Federal Holidays & Long Weekend Calendar Helper",
+    "title": "US Federal Holidays &amp; Long Weekend Calendar - Official Public Holiday Planner",
+    "description": "Inspect all 11 official US Federal Public Holidays for any year, check observed dates, and plan strategic vacation days to create 4-day and 5-day long weekends."
+  },
+  "us-home-affordability-calculator": {
+    "name": "US Home Affordability (28/36 Rule) Calculator",
+    "title": "US Home Affordability Calculator - 28/36 Debt-to-Income (DTI) Rule",
+    "description": "Determine maximum home purchase price and loan limits using standard mortgage underwriting guidelines (28% front-end and 36% back-end DTI ratios)."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "US HSA Contribution Tracker",
+    "title": "US HSA Contribution Tracker - Triple-Tax-Advantaged Health Savings Calculator",
+    "description": "Track annual Health Savings Account (HSA) contributions against IRS statutory limits ($4,300 self / $8,550 family for 2025) and calculate triple-tax savings."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "US Kindergarten & School Cut-Off Date Checker",
+    "title": "US Kindergarten &amp; Elementary Cut-Off Date Eligibility Checker",
+    "description": "Determine which academic school year your child qualifies for kindergarten entrance based on their birth date and state statutory age cut-off dates."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "US Lawn, Paint, Concrete & Mulch DIY Estimator",
+    "title": "US Lawn, Paint, Concrete & Mulch DIY Estimator | MultiTools Hub",
+    "description": "Calculate accurate home improvement material quantities in standard US customary units: paint gallons, garden mulch cubic yards (2 & 3 cu ft bags), concrete slabs (60 & 80 lb bags), and grass seed."
+  },
+  "business-card-letterhead-maker": {
+    "name": "US Letterhead & Business Card Print Layout Maker (PDF)",
+    "title": "US Letterhead & Business Card Print Layout Maker (PDF) | MultiTools Hub",
+    "description": "Generate 10-up standard 3.5x2 inch US business cards on 8.5x11 inch US Letter sheets (Avery 5371 compatible) and official corporate letterhead PDFs directly in your browser."
+  },
+  "us-vin-decoder-validator": {
+    "name": "US License Plate & VIN Format Decoder / Validator",
+    "title": "US License Plate & VIN Format Decoder / Validator | MultiTools Hub",
+    "description": "Validate any 17-character US Vehicle Identification Number (VIN) offline using official NHTSA Modulo-11 check digit verification, country of origin, make, model year, and 50-state license plate format guide."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "US Mileage Deduction Calculator",
+    "title": "US Mileage Deduction Calculator - IRS Standard Mileage Rates (2025/2026)",
+    "description": "Calculate deductible business, medical, moving, and charity driving expenses using official IRS standard mileage rates to reduce taxable income."
+  },
+  "military-time-date-calculator": {
+    "name": "US Military Time (24-Hour) & Date Duration Calculator",
+    "title": "US Military Time (24-Hour) & Date Duration Calculator | MultiTools Hub",
+    "description": "Convert 12-hour AM/PM to 24-hour US military time with phonetic pronunciation, calculate exact date durations, business days excluding weekends, and add/subtract calendar dates."
+  },
+  "mortgage-loan-calculator": {
+    "name": "US Mortgage & Loan Calculator - Monthly Payment & Amortization",
+    "title": "US Mortgage & Loan Calculator - Monthly Payment & Amortization | MultiTools Hub",
+    "description": "Free US Mortgage & Loan Calculator. Real-time monthly payment breakdown for Principal & Interest, Property Taxes, Homeowners Insurance, and PMI. Amortization schedule with CSV export. 100% private."
+  },
+  "moving-box-truck-estimator": {
+    "name": "US Moving Box & Truck Size Estimator",
+    "title": "US Moving Box &amp; Rental Truck Estimator - U-Haul / Penske Truck Sizing",
+    "description": "Estimate required moving boxes (small, medium, wardrobe) and determine the ideal moving truck size (10ft, 15ft, 20ft, 26ft) based on bedroom count."
+  },
+  "overtime-pay-calculator": {
+    "name": "US Overtime Pay & Shift Differential Calculator",
+    "title": "US Overtime Pay Calculator - FLSA Time-and-a-Half &amp; Double Time",
+    "description": "Calculate federal Fair Labor Standards Act (FLSA) overtime pay (1.5x after 40 hours per week), weekend shift differentials, and double-time holiday earnings."
+  },
+  "us-paycheck-calculator": {
+    "name": "US Paycheck Take-Home Estimator",
+    "title": "US Paycheck Take-Home Estimator - Federal &amp; FICA Tax Calculator",
+    "description": "Estimate your take-home pay after Federal income taxes, Social Security (6.2%), Medicare (1.45%), and state taxes with bi-weekly, semi-monthly, and monthly paystub breakdowns."
+  },
+  "pet-age-in-human-years": {
+    "name": "US Pet Age in Human Years Calculator",
+    "title": "Pet Age in Human Years Calculator - AAHA Dog &amp; Cat Life Stage Standards",
+    "description": "Calculate your dog or cat age in human equivalent years using modern veterinary formulas (accounting for small, medium, and giant dog breed lifespans)."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "US Property Tax & Escrow Estimator",
+    "title": "US Property Tax &amp; Escrow Estimator - Monthly Mortgage Impound Breakdown",
+    "description": "Calculate monthly property tax escrow and homeowners insurance impound payments using local county tax rates, millage rates, and home market value."
+  },
+  "real-estate-commission-calculator": {
+    "name": "US Real Estate Commission & Agent Split Calculator",
+    "title": "US Real Estate Commission & Agent Split Calculator | MultiTools Hub",
+    "description": "Calculate real estate agent commission splits, listing vs buyer brokerage shares, franchise royalty fees, desk fees, and net take-home earnings after self-employment taxes."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "US Refinance Break-Even Calculator",
+    "title": "US Mortgage Refinance Break-Even Calculator - Closing Costs vs Monthly Savings",
+    "description": "Calculate the exact number of months needed to recoup refinance closing costs and analyze total interest savings between your current mortgage and a new loan rate."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "US Rental Yield & Cap Rate Calculator",
+    "title": "US Rental Property Yield &amp; Capitalization Rate (Cap Rate) Calculator",
+    "description": "Analyze real estate investment properties: Net Operating Income (NOI), Capitalization Rate (Cap Rate %), Gross Rental Yield, and Cash-on-Cash returns."
+  },
+  "resume-action-verb-checker": {
+    "name": "US Resume Action Verb & Keyword Checker",
+    "title": "Resume Action Verb &amp; Power Word Checker - ATS Impact Optimizer",
+    "description": "Scan resume bullet points for weak or passive language and replace them with high-impact action verbs across Leadership, Engineering, and Growth."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "US Road Trip Gas & Rest Stop Time Estimator",
+    "title": "US Road Trip Gas &amp; Travel Time Estimator - Fuel Cost &amp; Rest Stops",
+    "description": "Calculate fuel expenses, gallons needed, driving time, and recommended rest stops for cross-country highway travel based on vehicle MPG and gas price."
+  },
+  "salary-to-hourly-converter": {
+    "name": "US Salary to Hourly Wage Converter",
+    "title": "US Salary to Hourly Wage Converter - Annual, Monthly, Weekly &amp; Hourly Breakdown",
+    "description": "Convert annual salaries into exact hourly pay rates, daily earnings, weekly compensation, and overtime multipliers based on standard 2,080 working hours per year."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "US Sales Tax & Tip Split Calculator",
+    "title": "US Sales Tax & Tip Split Calculator | MultiTools Hub",
+    "description": "Calculate accurate US state sales tax, restaurant dining tip percentages (15%, 18%, 20%, 25%), and split bills evenly with friends. 100% private, client-side."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "US Sales Tax Reverse Calculator",
+    "title": "US Sales Tax Reverse Calculator - Extract Pre-Tax Subtotal from Receipt Total",
+    "description": "Reverse calculate pre-tax amounts, net price, and exact sales tax paid from a final receipt total with custom state and city tax percentages."
+  },
+  "grade-percentage-to-letter": {
+    "name": "US School Grade Percentage to Letter Grade",
+    "title": "US Grade Percentage to Letter Grade Converter - Standard &amp; High School Scales",
+    "description": "Convert percentage test marks into letter grades (A+, A, A-, B+, B, C, D, F) with GPA quality points, pass/fail thresholds, and academic honor designations."
+  },
+  "us-lease-proration-calculator": {
+    "name": "US Security Deposit & Lease Proration Calculator",
+    "title": "US Security Deposit &amp; Lease Proration Calculator - Mid-Month Move-In Rent",
+    "description": "Calculate exact prorated rent for mid-month move-in days (banker 30-day method vs actual calendar days) and total move-in costs including security deposit."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "US Self-Employment (1099) Tax & Quarterly Payment Estimator",
+    "title": "US Self-Employment (1099) Tax &amp; Quarterly Estimated Payment Estimator",
+    "description": "Calculate Schedule SE self-employment tax (15.3%), net profit adjustments (92.35%), and IRS quarterly estimated tax payment voucher amounts (1040-ES)."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "US Shoe, Shirt & Ring Size Converter",
+    "title": "US Shoe, Clothing &amp; Ring Size International Converter",
+    "description": "Convert US footwear to UK, EU, and Japanese CM shoe sizes, and convert finger diameter/circumference millimeters into standard US ring sizes."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "US Small Business Startup Cost Estimator",
+    "title": "US Small Business Startup Cost Estimator - Capital &amp; Working Runway Planner",
+    "description": "Calculate one-time capital expenditures, LLC registration, initial inventory, and 6-month operational working capital cash runway for new businesses."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160)",
+    "title": "US Standard Envelope & Shipping Label Printer (4x6 & Avery 5160) | MultiTools Hub",
+    "description": "Generate 4x6 inch direct thermal shipping labels, Avery 5160 peel-and-stick address sheets (30 per US Letter page), and #10 business envelope PDFs for instant local printing."
+  },
+  "us-student-loan-calculator": {
+    "name": "US Student Loan Repayment & Amortization Calculator",
+    "title": "US Student Loan Repayment &amp; Amortization Calculator - Standard vs IDR Plans",
+    "description": "Calculate monthly student loan payments, total interest over 10 to 25 year amortization schedules, and compare standard repayment against income-driven plans."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "US Time Zone Meeting Planner (EST, CST, MST, PST)",
+    "title": "US Time Zone Meeting Planner (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "Coordinate remote team meetings and client calls across all 6 US time zones (Eastern, Central, Mountain, Pacific, Alaska, Hawaii). Visual business hour overlap & 1-click invite copy."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "US Tipping Etiquette & Service Charge Guide",
+    "title": "US Tipping Etiquette &amp; Gratuity Calculator - Dining, Delivery &amp; Rideshare",
+    "description": "Calculate fair gratuities for US restaurants (18%, 20%, 22%), food delivery, rideshares, bartenders, and hair salons with split bill sharing."
+  },
+  "wedding-budget-allocator": {
+    "name": "US Wedding / Event Budget Allocator",
+    "title": "US Wedding &amp; Event Budget Allocator - Industry Standard Expense Splits",
+    "description": "Allocate your total wedding or banquet budget across reception venue, catering, photography, floral decor, attire, and emergency reserve funds."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "US Yard, Square Foot & Acreage Converter",
+    "title": "US Land Area Converter - Square Feet, Square Yards, Acres &amp; Hectares",
+    "description": "Convert property and real estate land dimensions between Square Feet (sq ft), Square Yards, Acres (43,560 sq ft), and metric Hectares."
+  },
+  "user-agent-inspector": {
+    "name": "User-Agent & Browser Inspector",
+    "title": "User-Agent &amp; Browser Capability Inspector - Client Environment Checker",
+    "description": "Inspect your browser navigator user-agent string, platform, engine, language, cookies, and modern HTML5 Web API capabilities."
+  },
+  "utm-campaign-url-builder": {
+    "name": "UTM Campaign URL Builder",
+    "title": "UTM Campaign URL Builder - Google Analytics Campaign Tracking",
+    "description": "Add standard Google Analytics UTM tracking parameters (utm_source, utm_medium, utm_campaign, utm_term, utm_content) to URLs."
+  },
+  "uuid-nanoid-generator": {
+    "name": "UUID & NanoID Generator",
+    "title": "UUID &amp; NanoID Generator - Cryptographically Secure Unique IDs",
+    "description": "Generate bulk cryptographically secure v4 UUIDs and URL-safe NanoIDs using native browser Web Crypto."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "VAT Reverse Charge & Cross-Border Rate Helper",
+    "title": "EU VAT Reverse Charge &amp; Cross-Border B2B Tax Rate Calculator",
+    "description": "Calculate European Union cross-border Value Added Tax (VAT), apply B2B Reverse Charge exemptions (Article 196), and extract net vs gross invoice totals."
+  },
+  "vcard-qr-generator": {
+    "name": "vCard Contact QR Generator",
+    "title": "vCard Contact QR Generator - Digital Business Card QR",
+    "description": "Generate standard vCard 3.0 QR codes containing your name, phone number, email, website, and company for instant phone address book saving."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF to PDF",
+    "title": "VCF to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert vCard (.vcf) address book contacts and phone records into a readable PDF directory."
+  },
+  "vintage-sepia-filter": {
+    "name": "Vintage, Sepia & Film Tone Filter",
+    "title": "Vintage, Sepia &amp; Film Tone Filter - Retro Photo Aesthetics",
+    "description": "Apply warm sepia, 70s retro film tone, nostalgic Polaroid warmth, and subtle vignette shadows to your photos."
+  },
+  "volume-converter": {
+    "name": "Volume & Liquid Capacity Converter",
+    "title": "Volume &amp; Liquid Converter - Liters, Gallons, Cups, Milliliters &amp; Fl Oz",
+    "description": "Convert liquid volumes between liters, US gallons, fluid ounces, cups, tablespoons, milliliters, and cubic meters."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT to PDF",
+    "title": "VTT to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Convert WebVTT web video subtitle files into formatted reading scripts in PDF."
+  },
+  "webp-to-avif": {
+    "name": "WebP to AVIF Converter",
+    "title": "WebP to AVIF Converter - Convert WebP to AVIF Online Free",
+    "description": "Convert WebP images to AVIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-bmp": {
+    "name": "WebP to BMP Converter",
+    "title": "WebP to BMP Converter - Convert WebP to BMP Online Free",
+    "description": "Convert WebP images to BMP format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-gif": {
+    "name": "WebP to GIF Converter",
+    "title": "WebP to GIF Converter - Convert WebP to GIF Online Free",
+    "description": "Convert WebP images to GIF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-ico": {
+    "name": "WebP to ICO Converter",
+    "title": "WebP to ICO Converter - Convert WebP to ICO Online Free",
+    "description": "Convert WebP images to ICO format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-jpg": {
+    "name": "WebP to JPG Converter",
+    "title": "WebP to JPG Converter - Convert WebP to JPG Online Free",
+    "description": "Convert WebP images to JPG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-pdf": {
+    "name": "WebP to PDF",
+    "title": "WebP to PDF - Free Online Browser Tool | MultiTools Hub",
+    "description": "Transform modern WebP web graphics into high-resolution printable PDF documents."
+  },
+  "webp-to-png": {
+    "name": "WebP to PNG Converter",
+    "title": "WebP to PNG Converter - Convert WebP to PNG Online Free",
+    "description": "Convert WebP images to PNG format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "webp-to-tiff": {
+    "name": "WebP to TIFF Converter",
+    "title": "WebP to TIFF Converter - Convert WebP to TIFF Online Free",
+    "description": "Convert WebP images to TIFF format online for free. Fast, high-quality batch conversion with adjustable quality, transparency control, and instant ZIP download."
+  },
+  "weight-mass-converter": {
+    "name": "Weight & Mass Converter",
+    "title": "Weight &amp; Mass Converter - kg, lbs, oz, stone, g, metric ton",
+    "description": "Convert between kilograms, pounds, ounces, grams, milligrams, stone, and metric tons with instant bidirectional calculation."
+  },
+  "weighted-grade-calculator": {
+    "name": "Weighted Final Grade Target Calculator",
+    "title": "Weighted Final Grade Target Calculator - What Do I Need on the Final?",
+    "description": "Calculate the minimum final exam score required to pass a course or secure your target letter grade (A, B, C)."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Wi-Fi QR Code Card Generator",
+    "title": "Wi-Fi QR Code Card Generator - Printable Guest WiFi Cards",
+    "description": "Generate printable Wi-Fi access tent cards with QR codes so guests and customers can instantly connect by pointing their phone camera."
+  },
+  "word-character-counter": {
+    "name": "Word, Character & Sentence Counter",
+    "title": "Word, Character, Sentence &amp; Paragraph Counter - Real-Time Text Stats",
+    "description": "Calculate total words, characters (with and without spaces), sentences, paragraphs, reading time, and speaking time in real-time."
+  },
+  "world-clock-timezone-converter": {
+    "name": "World Clock & Time Zone Converter",
+    "title": "World Clock &amp; Time Zone Converter - Global Meeting Time Coordinator",
+    "description": "Coordinate meetings across global timezones (New York, London, Tokyo, Sydney, San Francisco, Dubai) with live clocks."
+  },
+  "world-currency-symbols": {
+    "name": "World Currency Symbol & Code Reference",
+    "title": "World Currency Symbols &amp; ISO 4217 Codes Quick Reference",
+    "description": "Comprehensive directory of world currency symbols, ISO 4217 three-letter codes (USD, EUR, GBP, JPY), HTML character entities, and formatting conventions."
+  },
+  "xml-formatter-validator": {
+    "name": "XML Formatter & Validator",
+    "title": "XML Formatter &amp; Validator - Online XML Beautifier &amp; Syntax Check",
+    "description": "Format, indent, beautify, and validate XML documents with DOMParser error detection and tag indentation."
+  },
+  "xml-sitemap-generator": {
+    "name": "XML Sitemap Generator",
+    "title": "XML Sitemap Generator from URLs - Google Search Console XML Builder",
+    "description": "Generate valid, standards-compliant sitemap.xml files from a list of URLs with custom changefreq and priority tags."
+  },
+  "yaml-toml-json-converter": {
+    "name": "YAML / TOML / JSON Config Converter",
+    "title": "YAML, TOML &amp; JSON Multi-Format Configuration Converter",
+    "description": "Convert structured software configurations between YAML, TOML, and JSON with client-side syntax formatting and error detection."
+  },
+  "thumbnail-previewer": {
+    "name": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups",
+    "title": "YouTube & Reels Thumbnail Previewer - Test CTR & Mobile Feed Mockups | MultiTools Hub",
+    "description": "Test your YouTube thumbnail CTR, title contrast, and readability across live Desktop, Mobile, and Dark Mode feed mockups. 100% free client-side tool."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "YouTube Hashtag & Keyword Formatter",
+    "title": "YouTube Hashtag &amp; Keyword Formatter - Clean #Tags",
+    "description": "Clean, format, and deduplicate YouTube hashtags with # prefixes, remove punctuation, camelCase multi-word tags, and limit to the 3 featured hashtag spots."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "YouTube Title, Description & Tag Counter",
+    "title": "YouTube Title, Description &amp; Tag Counter - Live Character Limits",
+    "description": "Track official YouTube character limits in real time: Title (100 max, 70 sweet spot), Description (5000 max, 150 snippet preview), and Tags (500 max)."
+  }
+}

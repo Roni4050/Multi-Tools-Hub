@@ -10,10 +10,10 @@
       function analyze() {
         const text = input.value;
         if (!text.trim()) {
-          adjCount.textContent = '0 found';
+          adjCount.textContent = (window.MTH_T?window.MTH_T("0 found"):'0 found');
           adjList.innerHTML = '<span class="text-slate-400 italic">No text entered.</span>';
           freqList.innerHTML = '';
-          totalWordsEl.textContent = '0 total words';
+          totalWordsEl.textContent = (window.MTH_T?window.MTH_T("0 total words"):'0 total words');
           highlightDisp.innerHTML = '';
           return;
         }

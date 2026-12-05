@@ -45,8 +45,8 @@
               statusEl.textContent = isExpired ? 'EXPIRED' : 'ACTIVE';
               statusEl.className = isExpired ? 'px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold' : 'px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold';
             } else {
-              expEl.textContent = 'No exp claim';
-              statusEl.textContent = 'NO EXPIRATION';
+              expEl.textContent = (window.MTH_T?window.MTH_T("No exp claim"):'No exp claim');
+              statusEl.textContent = (window.MTH_T?window.MTH_T("NO EXPIRATION"):'NO EXPIRATION');
               statusEl.className = 'px-2 py-0.5 rounded bg-slate-200 text-slate-800 font-bold';
             }
 

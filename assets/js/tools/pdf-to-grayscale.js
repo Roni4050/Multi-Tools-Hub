@@ -1,7 +1,7 @@
 
       document.addEventListener('DOMContentLoaded', () => {
         if (window.pdfjsLib) {
-          pdfjsLib.GlobalWorkerOptions.workerSrc = '../assets/js/vendor/pdf.worker.min.js';
+          pdfjsLib.GlobalWorkerOptions.workerSrc = window.location.protocol === 'file:' ? '../assets/js/vendor/pdf.worker.min.js' : '/assets/js/vendor/pdf.worker.min.js';
         }
         let pdfBytes = null;
         let totalPages = 0;

@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Outil en ligne gratuit | MultiTools Hub",
+  "tool.welcomeTpl": "Bienvenue sur l'outil en ligne gratuit {name}. Conçu pour la rapidité et la confidentialité, tout le traitement s'effectue à 100 % localement dans votre navigateur — aucun fichier ni paramètre sensible n'est jamais envoyé vers un serveur. Gérez facilement vos tâches {name} avec des résultats instantanés et fiables.",
+  "tool.metaEnjoyTpl": "Outil en ligne gratuit {name}. Traitement rapide et sécurisé dans le navigateur, sans envoi serveur et avec téléchargement instantané.",
+  "tool.uploadDragTitleTpl": "Importer ou glisser-déposer des fichiers {name}",
+  "tool.supportedInputsTpl": "Formats d'entrée pris en charge : {inputs} • Sortie : {output} • Plusieurs fichiers pris en charge",
+  "tool.processConvertBtnTpl": "Traiter et convertir avec {name}",
+  "tool.howWorksTpl": "Comment fonctionne {name}",
+  "tool.faqKeepPrivateQ": "Comment la conversion avec {name} préserve-t-elle la confidentialité de mes fichiers ?",
+  "tool.faqKeepPrivateA": "Tout le décodage et l'encodage s'exécutent à 100 % localement dans votre navigateur web à l'aide de JavaScript et WebAssembly. Vos fichiers ne sont jamais envoyés sur des serveurs externes ni stockés dans le cloud.",
+  "tool.faqBatchQ": "Puis-je convertir plusieurs fichiers {fmt} par lot ?",
+  "tool.faqBatchA": "Oui. Vous pouvez placer plusieurs fichiers {fmt} en file d'attente simultanément, télécharger chaque fichier converti individuellement ou cliquer sur « Tout télécharger en ZIP » pour un export groupé.",
+  "tool.faqDetailsQ": "Quels sont les détails et limites de format pour {name} ?",
+  "tool.viewAll300": "Voir les 300 outils",
+  "tool.relatedUtilities": "Utilitaires associés"
+}

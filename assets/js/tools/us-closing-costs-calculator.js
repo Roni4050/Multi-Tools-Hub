@@ -33,10 +33,10 @@
           resTotal.textContent = fmt(total);
           resPct.textContent = `Approx. ${((total / price) * 100).toFixed(1)}% of purchase price`;
 
-          l1.textContent = 'Lender Origination (1%):'; v1.textContent = fmt(origination);
-          l2.textContent = 'Title Search & Insurance:'; v2.textContent = fmt(title);
-          l3.textContent = 'Appraisal & Recording:'; v3.textContent = fmt(appraisal);
-          l4.textContent = 'Prepaid Escrows (Taxes/Ins):'; v4.textContent = fmt(prepaids);
+          l1.textContent = (window.MTH_T?window.MTH_T("Lender Origination (1%):"):'Lender Origination (1%):'); v1.textContent = fmt(origination);
+          l2.textContent = (window.MTH_T?window.MTH_T("Title Search & Insurance:"):'Title Search & Insurance:'); v2.textContent = fmt(title);
+          l3.textContent = (window.MTH_T?window.MTH_T("Appraisal & Recording:"):'Appraisal & Recording:'); v3.textContent = fmt(appraisal);
+          l4.textContent = (window.MTH_T?window.MTH_T("Prepaid Escrows (Taxes/Ins):"):'Prepaid Escrows (Taxes/Ins):'); v4.textContent = fmt(prepaids);
         } else {
           const commission = price * 0.05; // 5% real estate agent commission
           const transferTax = price * 0.01;
@@ -47,10 +47,10 @@
           resTotal.textContent = fmt(total);
           resPct.textContent = `Approx. ${((total / price) * 100).toFixed(1)}% of sales price`;
 
-          l1.textContent = 'Agent Commission (5%):'; v1.textContent = fmt(commission);
-          l2.textContent = 'Transfer Taxes / Stamps:'; v2.textContent = fmt(transferTax);
-          l3.textContent = 'Owner Title Policy:'; v3.textContent = fmt(sellerTitle);
-          l4.textContent = 'Escrow & Settlement Fees:'; v4.textContent = fmt(escrowFees);
+          l1.textContent = (window.MTH_T?window.MTH_T("Agent Commission (5%):"):'Agent Commission (5%):'); v1.textContent = fmt(commission);
+          l2.textContent = (window.MTH_T?window.MTH_T("Transfer Taxes / Stamps:"):'Transfer Taxes / Stamps:'); v2.textContent = fmt(transferTax);
+          l3.textContent = (window.MTH_T?window.MTH_T("Owner Title Policy:"):'Owner Title Policy:'); v3.textContent = fmt(sellerTitle);
+          l4.textContent = (window.MTH_T?window.MTH_T("Escrow & Settlement Fees:"):'Escrow & Settlement Fees:'); v4.textContent = fmt(escrowFees);
         }
       }
 

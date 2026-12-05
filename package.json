@@ -6,7 +6,15 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "serve": "node server.js"
+    "serve": "node server.js",
+    "build:css": "node ./node_modules/tailwindcss/lib/cli.js -i assets/css/tailwind-input.css -o assets/css/tailwind.min.css --minify",
+    "build:i18n": "node scripts/assemble-locales.js",
+    "build:site": "node scripts/build-i18n-site.js",
+    "build:sitemap": "node build_sitemap.js",
+    "build": "npm run build:i18n && npm run build:css && npm run build:site && npm run build:sitemap",
+    "test": "node verify_production_integrity.js",
+    "test:seo": "node scripts/verify-multilingual-seo.js",
+    "test:all": "node verify_production_integrity.js && node scripts/verify-multilingual-seo.js"
   },
   "keywords": [
     "pdf",

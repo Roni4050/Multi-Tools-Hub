@@ -31,7 +31,7 @@
         try {
           sObj = JSON.parse(schemaIn.value);
         } catch (e) {
-          statusBadge.textContent = 'Schema Syntax Error';
+          statusBadge.textContent = (window.MTH_T?window.MTH_T("Schema Syntax Error"):'Schema Syntax Error');
           statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800';
           errorsList.innerHTML = `<span class="text-rose-500">Schema JSON is invalid: ${e.message}</span>`;
           return;
@@ -40,7 +40,7 @@
         try {
           dObj = JSON.parse(dataIn.value);
         } catch (e) {
-          statusBadge.textContent = 'Data Syntax Error';
+          statusBadge.textContent = (window.MTH_T?window.MTH_T("Data Syntax Error"):'Data Syntax Error');
           statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800';
           errorsList.innerHTML = `<span class="text-rose-500">Payload JSON is invalid: ${e.message}</span>`;
           return;
@@ -75,7 +75,7 @@
         }
 
         if (errors.length === 0) {
-          statusBadge.textContent = 'Valid';
+          statusBadge.textContent = (window.MTH_T?window.MTH_T("Valid"):'Valid');
           statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-300';
           errorsList.innerHTML = '<span class="text-emerald-600 dark:text-emerald-400">✓ JSON data strictly satisfies all schema rules!</span>';
         } else {

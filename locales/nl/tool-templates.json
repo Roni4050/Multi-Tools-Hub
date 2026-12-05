@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Gratis online tool | MultiTools Hub",
+  "tool.welcomeTpl": "Welkom bij de gratis online {name}. Ontworpen voor snelheid en privacy: alle verwerking draait 100% lokaal in je browser — bestanden of gevoelige parameters worden nooit naar een server geüpload. Voer {name}-taken eenvoudig uit met direct en betrouwbaar resultaat.",
+  "tool.metaEnjoyTpl": "Gratis online {name}. Snelle, veilige browserverwerking zonder serveruploads en met directe downloads.",
+  "tool.uploadDragTitleTpl": "Upload of sleep & zet {name}-bestanden neer",
+  "tool.supportedInputsTpl": "Ondersteunde invoer: {inputs} • Uitvoer: {output} • Meerdere bestanden ondersteund",
+  "tool.processConvertBtnTpl": "Verwerken & converteren met {name}",
+  "tool.howWorksTpl": "Hoe {name} werkt",
+  "tool.faqKeepPrivateQ": "Hoe houdt de {name}-conversie mijn bestanden privé?",
+  "tool.faqKeepPrivateA": "Alle decodering en codering draaien 100% lokaal in je webbrowser met behulp van JavaScript en WebAssembly. Je bestanden worden nooit geüpload naar externe servers of opgeslagen in de cloud.",
+  "tool.faqBatchQ": "Kan ik meerdere {fmt}-bestanden in bulk converteren?",
+  "tool.faqBatchA": "Ja. Je kunt meerdere {fmt}-bestanden tegelijk in de wachtrij plaatsen, elk geconverteerd bestand afzonderlijk downloaden of op \"Alles downloaden als ZIP\" klikken voor bulkexport.",
+  "tool.faqDetailsQ": "Wat zijn de formaatdetails en beperkingen voor {name}?",
+  "tool.viewAll300": "Alle 300 tools bekijken",
+  "tool.relatedUtilities": "Gerelateerde hulpmiddelen"
+}

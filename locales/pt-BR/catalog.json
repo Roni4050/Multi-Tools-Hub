@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": "Gerador de Regras de Redirecionamento .htaccess",
+    "title": "Gerador de Regras de Redirecionamento 301/302 .htaccess - Reescrita de URL Apache",
+    "description": "Gere regras Apache .htaccess para redirecionamentos permanentes 301 e temporários 302, redirecionamento forçado de HTTP para HTTPS e regras de WWW."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "Calculadora para Somar ou Subtrair Dias de uma Data",
+    "title": "Somar ou Subtrair Dias de uma Data - Calculadora de Datas Futuras &amp; Passadas",
+    "description": "Adicione ou subtraia qualquer número de dias, semanas, meses ou anos a partir de uma data inicial para determinar datas futuras ou passadas exatas."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "Adicionar Prefixo e Sufixo em Linhas",
+    "title": "Adicionar Prefixo &amp; Sufixo em Linhas - Ferramenta em Lote",
+    "description": "Adicione prefixos no início, sufixos no final ou envolva linhas de texto com aspas, colchetes ou tags HTML em massa."
+  },
+  "age-calculator": {
+    "name": "Calculadora de Idade e Contagem Regressiva de Aniversário",
+    "title": "Calculadora de Idade - Anos, Meses, Dias Exatos &amp; Próximo Aniversário",
+    "description": "Calcule sua idade exata em anos, meses, dias, horas e minutos, além da contagem regressiva para o seu próximo aniversário."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Calculadora de Sangria Amazon KDP e Impressão - Lombada e Gabarito de Capa",
+    "title": "Calculadora de Sangria Amazon KDP e Impressão - Lombada e Gabarito de Capa | MultiTools Hub",
+    "description": "Calcule as dimensões exatas de capa do Amazon KDP, largura da lombada e margens de sangria de 0,125 polegadas em polegadas e pixels a 300 DPI. Gerador visual interativo de gabarito."
+  },
+  "angle-converter": {
+    "name": "Conversor de Ângulos",
+    "title": "Conversor de Ângulos - Graus, Radianos &amp; Grados",
+    "description": "Converta ângulos geométricos e trigonométricos entre Graus (°), Radianos (rad), Grados (grad) e Minutos de arco."
+  },
+  "area-converter": {
+    "name": "Conversor de Área",
+    "title": "Conversor de Área - Pés Quadrados, Metros Quadrados, Acres &amp; Hectares",
+    "description": "Converta áreas de imóveis, terrenos e superfícies entre pés quadrados (sq ft), metros quadrados (m²), acres e hectares."
+  },
+  "aspect-ratio-calculator": {
+    "name": "Calculadora de Proporção de Tela e Resolução 4MP",
+    "title": "Calculadora de Proporção de Tela e Resolução para Upscale 4MP",
+    "description": "Calcule proporções exatas (16:9, 9:16, 4:5), total de Megapixels, verifique limites mínimos de 4MP para bancos de imagem (Adobe Stock, Shutterstock) e calcule dimensões de upscale instantaneamente."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "Visualizador de Caixa com Proporção Bloqueada",
+    "title": "Calculadora de Proporção Bloqueada &amp; Visualizador Responsivo de Tela",
+    "description": "Calcule dimensões proporcionais para formatos padrão 16:9, 4:3, 1:1, 21:9 e 9:16 com pré-visualização responsiva em tempo real e geração de código CSS."
+  },
+  "auto-loan-calculator": {
+    "name": "Calculadora de Financiamento e Parcela de Veículo",
+    "title": "Calculadora de Financiamento de Veículo - Parcela Mensal &amp; Impostos",
+    "description": "Calcule parcelas mensais de financiamento automotivo considerando valor do veículo, entrada, valor de troca, alíquota de imposto, taxa de juros anual (APR) e prazo."
+  },
+  "avery-5160-label-maker": {
+    "name": "Gerador de Etiquetas de Remetente em Lote Avery 5160",
+    "title": "Gerador de Etiquetas Avery 5160 - Folhas com 30 Etiquetas",
+    "description": "Formate e imprima folhas de 30 etiquetas de remetente padrão Avery 5160 em papel Carta (8,5x11 pol.) diretamente pelo seu navegador."
+  },
+  "avif-to-bmp": {
+    "name": "Conversor de AVIF para BMP",
+    "title": "Conversor de AVIF para BMP - Converter AVIF para BMP Online Grátis",
+    "description": "Converta imagens AVIF para o formato BMP online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "avif-to-gif": {
+    "name": "Conversor de AVIF para GIF",
+    "title": "Conversor de AVIF para GIF - Converter AVIF para GIF Online Grátis",
+    "description": "Converta imagens AVIF para o formato GIF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "avif-to-jpg": {
+    "name": "Conversor de AVIF para JPG",
+    "title": "Conversor de AVIF para JPG - Converter AVIF para JPG Online Grátis",
+    "description": "Converta imagens AVIF para o formato JPG online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF para PDF",
+    "title": "AVIF para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta imagens AVIF de última geração em documentos PDF compatíveis com qualquer visualizador."
+  },
+  "avif-to-png": {
+    "name": "Conversor de AVIF para PNG",
+    "title": "Conversor de AVIF para PNG - Converter AVIF para PNG Online Grátis",
+    "description": "Converta imagens AVIF para o formato PNG online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "avif-to-webp": {
+    "name": "Conversor de AVIF para WebP",
+    "title": "Conversor de AVIF para WebP - Converter AVIF para WebP Online Grátis",
+    "description": "Converta imagens AVIF para o formato WebP online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "barcode-generator": {
+    "name": "Gerador de Código de Barras (Code128, EAN-13, UPC-A)",
+    "title": "Gerador de Código de Barras - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "Gere códigos de barras em alta resolução para varejo e estoque (Code128, EAN-13, UPC-A, Code39) com verificação de dígito verificador e download em SVG/PNG."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Gerador de Data URL Base64 para Arquivos e Fontes",
+    "title": "Gerador de Data URL Base64 - Imagens, Fontes, PDFs &amp; Ícones",
+    "description": "Converta imagens locais (PNG, SVG, JPG, WebP), fontes web (WOFF2, TTF) e documentos em Data URLs Base64 inline e trechos prontos de @font-face em CSS ou tags HTML &lt;img&gt;."
+  },
+  "base64-to-image": {
+    "name": "Decodificador de String Base64 para Imagem",
+    "title": "Decodificador de Base64 para Imagem - Visualizar &amp; Baixar",
+    "description": "Decodifique strings Base64 puras ou data URIs em arquivos de imagem para download com detecção automática de tipo MIME (PNG, JPEG, WebP, SVG, GIF)."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Codificador e Decodificador de Texto Base64",
+    "title": "Codificador &amp; Decodificador de Texto Base64 - Ferramenta UTF-8 Online",
+    "description": "Codifique texto simples para Base64 ou decodifique strings Base64 para UTF-8 com suporte completo a caracteres Unicode internacionais."
+  },
+  "binary-octal-hex-translator": {
+    "name": "Tradutor de Texto Binário, Octal e Hexadecimal",
+    "title": "Tradutor de Texto Binário, Octal &amp; Hex - Codificações ASCII &amp; Bytes",
+    "description": "Converta texto simples em representações binárias (01001000), hexadecimais e octais com decodificação instantânea."
+  },
+  "bmp-to-avif": {
+    "name": "Conversor de BMP para AVIF",
+    "title": "Conversor de BMP para AVIF - Converter BMP para AVIF Online Grátis",
+    "description": "Converta imagens BMP para o formato AVIF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "bmp-to-gif": {
+    "name": "Conversor de BMP para GIF",
+    "title": "Conversor de BMP para GIF - Converter BMP para GIF Online Grátis",
+    "description": "Converta imagens BMP para o formato GIF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "bmp-to-jpg": {
+    "name": "Conversor de BMP para JPG",
+    "title": "Conversor de BMP para JPG - Converter BMP para JPG Online Grátis",
+    "description": "Converta imagens BMP para o formato JPG online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP para PDF",
+    "title": "BMP para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta gráficos Windows Bitmap (BMP) sem compressão em documentos PDF padronizados."
+  },
+  "bmp-to-tiff": {
+    "name": "Conversor de BMP para TIFF",
+    "title": "Conversor de BMP para TIFF - Converter BMP para TIFF Online Grátis",
+    "description": "Converta imagens BMP para o formato TIFF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "bmr-tdee-calculator": {
+    "name": "Calculadora de BMR e Gasto Calórico Diário (TDEE)",
+    "title": "Calculadora de BMR &amp; TDEE - Taxa Metabólica Basal &amp; Calorias de Manutenção",
+    "description": "Calcule sua Taxa Metabólica Basal (BMR) e seu Gasto Energético Total Diário (TDEE) usando a fórmula de Mifflin-St Jeor."
+  },
+  "body-fat-calculator": {
+    "name": "Calculadora de Percentual de Gordura Corporal",
+    "title": "Calculadora de Gordura Corporal - Método da Fita Métrica da Marinha dos EUA",
+    "description": "Estime o percentual de gordura corporal e a massa muscular magra usando as fórmulas oficiais de circunferência da Marinha dos EUA."
+  },
+  "bmi-calculator": {
+    "name": "Calculadora de Índice de Massa Corporal (BMI / IMC)",
+    "title": "Calculadora de BMI (IMC) &amp; Faixa de Peso Ideal - Padrões da OMS",
+    "description": "Calcule seu BMI (IMC), classificação (Abaixo do peso, Normal, Sobrepeso, Obesidade) e faixa de peso saudável recomendada segundo as diretrizes da OMS."
+  },
+  "break-even-calculator": {
+    "name": "Calculadora de Ponto de Equilíbrio",
+    "title": "Calculadora de Ponto de Equilíbrio - Análise de Unidades &amp; Receita",
+    "description": "Calcule o número exato de unidades de produto ou horas de serviço necessárias para atingir o ponto de equilíbrio com base nos custos fixos e variáveis."
+  },
+  "browser-storage-inspector": {
+    "name": "Inspetor de LocalStorage e Cookies do Navegador",
+    "title": "Inspetor de LocalStorage &amp; Cookies - Uso de Armazenamento &amp; Chaves de Origem",
+    "description": "Inspecione com segurança chaves de origem, estime o tamanho em bytes de localStorage e sessionStorage, adicione ou exclua chaves de teste e entenda as políticas de segurança de origem do navegador."
+  },
+  "bulk-image-resizer": {
+    "name": "Redimensionador e Cortador de Imagens em Massa - Ferramenta Grátis",
+    "title": "Redimensionador e Cortador de Imagens em Massa - Ferramenta Grátis | MultiTools Hub",
+    "description": "Redimensione e corte dezenas de imagens simultaneamente no seu navegador. Mantenha a proporção, defina dimensões personalizadas em pixels, corte centralizado e baixe tudo em ZIP. 100% privado."
+  },
+  "bulk-webp-converter": {
+    "name": "Conversor WebP em Massa - Comprimir e Converter para WebP, JPG, PNG",
+    "title": "Conversor WebP em Massa - Comprimir e Converter para WebP, JPG, PNG | MultiTools Hub",
+    "description": "Converta até 50 imagens para WebP, JPEG ou PNG em lote. Calculadora de economia de tamanho em tempo real, controle deslizante de qualidade e download ZIP com um clique. 100% no cliente."
+  },
+  "business-days-calculator": {
+    "name": "Calculadora de Dias Úteis",
+    "title": "Calculadora de Dias Úteis - Excluir Fins de Semana &amp; Feriados",
+    "description": "Calcule os dias úteis entre duas datas, excluindo automaticamente sábados, domingos e feriados opcionais."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Gerador de Tags Canonical e hreflang",
+    "title": "Gerador de Tags Canonical &amp; hreflang - Conteúdo Duplicado &amp; SEO Multilíngue",
+    "description": "Evite penalidades por conteúdo duplicado e configure atributos internacionais multilíngues hreflang para SEO global."
+  },
+  "case-converter": {
+    "name": "Conversor de Maiúsculas e Minúsculas",
+    "title": "Conversor de Maiúsculas e Minúsculas - UPPERCASE, lowercase, Title Case, camelCase, snake_case",
+    "description": "Transforme a capitalização do texto entre UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case e kebab-case."
+  },
+  "char-encoding-byte-checker": {
+    "name": "Verificador de Codificação de Caracteres e Tamanho em Bytes",
+    "title": "Verificador de Codificação &amp; Bytes - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "Inspecione o tamanho exato em bytes nas codificações UTF-8, UTF-16 e ASCII, detecte emojis multibyte e examine codepoints Unicode."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "Calculadora de Sub-rede CIDR e Faixa IPv4",
+    "title": "Calculadora de Sub-rede CIDR &amp; IPv4 - Máscara, Hosts Utilizáveis &amp; Broadcast",
+    "description": "Calcule máscaras de sub-rede CIDR IPv4, endereços de rede, IPs de broadcast, faixas de hosts utilizáveis e máscaras curinga (wildcard) para engenharia de redes e VPCs na nuvem."
+  },
+  "coin-flip-dice-roller": {
+    "name": "Cara ou Coroa e Rolador de Dados Multi-Lados",
+    "title": "Cara ou Coroa &amp; Rolador de Dados - d6, d20, d100 &amp; Animação CSS 3D",
+    "description": "Jogue uma moeda virtual (Cara/Coroa) ou role dados de RPG de mesa com vários lados (d4, d6, d8, d10, d12, d20, d100) com registro de histórico."
+  },
+  "final-grade-exam-calculator": {
+    "name": "Calculadora de Nota Final para Faculdade e Ensino Médio",
+    "title": "Calculadora de Nota Final para Faculdade e Ensino Médio | MultiTools Hub",
+    "description": "Calcule qual nota você precisa na prova final para passar ou garantir conceito A, B ou C. Inclui calculadora de média ponderada semestral e conversão para GPA 4.0 dos EUA."
+  },
+  "color-blindness-simulator": {
+    "name": "Simulador de Daltonismo",
+    "title": "Simulador de Daltonismo - Verificação de Paleta para Protanopia, Deuteranopia &amp; Tritanopia",
+    "description": "Simule como as cores da sua marca e paletas de design aparecem para pessoas com Protanopia (daltonismo ao vermelho), Deuteranopia (ao verde) e Tritanopia (ao azul)."
+  },
+  "color-contrast-checker": {
+    "name": "Verificador de Contraste de Cores (WCAG AA/AAA)",
+    "title": "Verificador de Contraste de Cores (WCAG AA/AAA) - Teste de Acessibilidade",
+    "description": "Calcule a taxa exata de contraste de luminância entre as cores do texto e do fundo para verificar a conformidade com os padrões de acessibilidade WCAG 2.1 AA e AAA."
+  },
+  "color-palette-extractor": {
+    "name": "Extrator de Paleta de Cores e HEX - Cores Dominantes",
+    "title": "Extrator de Paleta de Cores e HEX - Cores Dominantes | MultiTools Hub",
+    "description": "Extraia as 8 principais cores dominantes e harmoniosas de qualquer imagem. Copie valores HEX, RGB e HSL com um clique, exporte variáveis CSS e abra direto no nosso editor de cores SVG."
+  },
+  "color-shade-tint-generator": {
+    "name": "Gerador de Tonalidades, Sombras e Escala Monocromática",
+    "title": "Gerador de Tonalidades &amp; Sombras - Estúdio de Paletas Hex",
+    "description": "Gere 10 tonalidades claras (tints, misturadas com branco) e 10 sombras escuras (shades, misturadas com preto) a partir de qualquer cor Hex base com cópia em um clique."
+  },
+  "compound-interest-calculator": {
+    "name": "Calculadora de Juros Compostos e Crescimento de Investimentos",
+    "title": "Calculadora de Juros Compostos &amp; Investimentos - Acúmulo de Patrimônio",
+    "description": "Calcule o crescimento com juros compostos ao longo do tempo considerando depósito inicial, aportes mensais regulares, taxa de juros anual e frequência de capitalização."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "Calculadora de Volume de Concreto, Brita e Cobertura Vegetal",
+    "title": "Calculadora de Concreto, Brita &amp; Cobertura - Materiais de Paisagismo",
+    "description": "Calcule jardas cúbicas, pés cúbicos e sacos de 60 lb / 80 lb de concreto, brita e cobertura vegetal (mulch) necessários para pátios, lajes e canteiros."
+  },
+  "csp-header-builder": {
+    "name": "Construtor de Cabeçalho Content Security Policy (CSP)",
+    "title": "Construtor de Cabeçalho Content Security Policy (CSP) - Gerador de Defesa contra XSS",
+    "description": "Configure e gere cabeçalhos HTTP Content-Security-Policy robustos e meta tags HTML com diretivas para default-src, script-src, img-src e frame-ancestors."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "Calculadora de Taxa de Conversão e Taxa de Rejeição",
+    "title": "Calculadora de Taxa de Conversão &amp; Rejeição - Análise de Funil",
+    "description": "Calcule taxas de conversão do site (CR %), taxas de rejeição (bounce rate) e porcentagens de captação de leads em diferentes grupos de tráfego web."
+  },
+  "cooking-measurement-converter": {
+    "name": "Conversor de Medidas Culinárias",
+    "title": "Conversor de Medidas &amp; Volume Culinário - Xícaras, Colheres &amp; Gramas",
+    "description": "Converta medidas de cozinha entre xícaras, colheres de sopa, colheres de chá, mililitros e onças com consulta de densidade por ingrediente."
+  },
+  "cors-header-explainer": {
+    "name": "Explicador de Cabeçalhos CORS e Preflight",
+    "title": "Explicador de Cabeçalhos CORS &amp; Preflight - Assistente de Cross-Origin Resource Sharing",
+    "description": "Diagnostique e configure cabeçalhos Cross-Origin Resource Sharing (CORS): Access-Control-Allow-Origin, Methods, Headers e simule requisições OPTIONS de preflight."
+  },
+  "countdown-event-widget": {
+    "name": "Configurador de Widget de Contagem Regressiva para Eventos",
+    "title": "Configurador de Widget de Contagem Regressiva - Dias, Horas &amp; HTML Incorporável",
+    "description": "Crie contadores regressivos ao vivo personalizáveis para lançamentos de produtos, promoções de Black Friday, casamentos ou provas com trechos HTML/CSS responsivos incorporáveis."
+  },
+  "countdown-timer-alarm": {
+    "name": "Temporizador Regressivo com Alarme Sonoro",
+    "title": "Temporizador Regressivo &amp; Alarme - Timer em Tela Cheia para Cozinha e Reuniões",
+    "description": "Defina temporizadores personalizados em minutos e segundos com modo em tela cheia e alarmes sonoros repetitivos via Web Audio."
+  },
+  "cron-expression-builder": {
+    "name": "Construtor e Pré-visualizador de Expressões Cron",
+    "title": "Construtor de Expressões Cron &amp; Prévia de Agendamento - Crontab Legível",
+    "description": "Monte agendamentos na sintaxe cron de 5 campos com seletores visuais intuitivos e visualize as próximas datas de execução em linguagem clara."
+  },
+  "css-beautifier-minifier": {
+    "name": "Formatador e Minificador de CSS",
+    "title": "Formatador &amp; Minificador de CSS - Otimizador de CSS Online",
+    "description": "Formate folhas de estilo desorganizadas com chaves e indentação estruturadas ou minifique o CSS para acelerar o carregamento das páginas web."
+  },
+  "css-border-radius-generator": {
+    "name": "Gerador de Border-Radius CSS",
+    "title": "Gerador de Border-Radius CSS - Criador Visual de Cantos Suaves de 8 Pontos",
+    "description": "Crie formas orgânicas curvadas, pílulas e designs assimétricos personalizados de border-radius CSS de 8 pontos com tela interativa de arrastar e gerador de código."
+  },
+  "css-box-shadow-generator": {
+    "name": "Gerador de Box-Shadow CSS",
+    "title": "Gerador de Box-Shadow CSS - Designer Visual de Sombras em Múltiplas Camadas",
+    "description": "Crie sombras CSS modernas e elegantes com pré-visualização interativa ao vivo, múltiplas camadas de sombra, opção inset, desfoque, espalhamento, cor e código CSS instantâneo."
+  },
+  "css-clip-path-generator": {
+    "name": "Criador de Formas Clip-Path CSS",
+    "title": "Criador de Formas Clip-Path CSS - Gerador de Polígonos, Círculos &amp; Triângulos",
+    "description": "Crie formas personalizadas de clip-path CSS incluindo polígonos, círculos, estrelas, chevrons, hexágonos e balões de fala com prévia visual ao vivo e exportação de código CSS."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "Assistente Interativo de Flexbox e Grid CSS",
+    "title": "Playground Interativo de CSS Flexbox &amp; CSS Grid &amp; Gerador de Layout",
+    "description": "Experimente flex-direction, justify-content, align-items, gap e layouts de CSS grid-template com manipulação visual interativa e CSS gerado em tempo real."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "Limpador e Removedor de Duplicatas de Colunas CSV / TSV",
+    "title": "Limpador, Removedor de Duplicatas &amp; Higienizador de Colunas CSV &amp; TSV",
+    "description": "Limpe planilhas CSV e TSV bagunçadas: remova espaços extras nas células, exclua linhas vazias, elimine duplicatas por colunas-chave e corrija aspas quebradas."
+  },
+  "csv-column-extractor": {
+    "name": "Extrator e Visualizador de Colunas CSV",
+    "title": "Extrator &amp; Visualizador de Colunas CSV - Filtrar, Reordenar &amp; Exportar Colunas",
+    "description": "Extraia colunas específicas de conjuntos de dados CSV, reordene colunas, filtre linhas, visualize tabelas formatadas e exporte arquivos CSV ou JSON personalizados totalmente offline."
+  },
+  "csv-to-json": {
+    "name": "Conversor de CSV para JSON",
+    "title": "Conversor de CSV para JSON - Converter Planilhas CSV em Array JSON",
+    "description": "Transforme dados de planilhas CSV ou TSV em arrays JSON limpos e estruturados de objetos com detecção automática de tipos."
+  },
+  "qr-code-generator": {
+    "name": "Gerador de QR Code Personalizado - SVG Vetorial e PNG em Alta Resolução",
+    "title": "Gerador de QR Code Personalizado - SVG Vetorial e PNG em Alta Resolução | MultiTools Hub",
+    "description": "Gere QR codes em alta resolução para sites, redes Wi-Fi, vCards e e-mails. Cores personalizadas, níveis de correção de erro e exportação nítida em SVG e PNG. 100% gratuito."
+  },
+  "customs-duty-calculator": {
+    "name": "Estimador de Imposto de Importação e Custo Total (Landed Cost)",
+    "title": "Estimador de Imposto Aduaneiro &amp; Custo Total - Tarifas de Importação &amp; Taxas Portuárias",
+    "description": "Estime o custo total de mercadorias comerciais importadas incluindo valor CIF dos produtos, tarifas de importação, despacho aduaneiro e taxas portuárias."
+  },
+  "daily-water-intake-calculator": {
+    "name": "Calculadora de Consumo Diário de Água",
+    "title": "Calculadora de Consumo Diário de Água - Hidratação por Peso, Atividade &amp; Clima",
+    "description": "Calcule sua recomendação diária de hidratação em litros, onças fluidas e copos com base no peso corporal e na intensidade dos treinos."
+  },
+  "data-transfer-speed-converter": {
+    "name": "Conversor de Velocidade de Transferência de Dados",
+    "title": "Conversor de Velocidade de Transferência - Mbps, MB/s, Gbps &amp; Tempo de Download",
+    "description": "Converta entre largura de banda de rede (Megabits/seg) e velocidade real de download de arquivos (Megabytes/seg) com cálculo de tempo de download."
+  },
+  "date-difference-calculator": {
+    "name": "Calculadora de Diferença e Dias Entre Datas",
+    "title": "Calculadora de Diferença Entre Datas - Dias, Semanas e Meses Entre Duas Datas",
+    "description": "Calcule o número exato de dias, semanas, meses e anos entre quaisquer duas datas do calendário com detalhamento de dias úteis."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "Planejador de Quitação de Dívidas: Bola de Neve vs. Avalanche",
+    "title": "Planejador de Quitação de Dívidas: Bola de Neve vs. Avalanche - Saia das Dívidas Mais Rápido",
+    "description": "Compare o impulso psicológico do método Bola de Neve com a economia matemática de juros do método Avalanche na quitação de dívidas."
+  },
+  "digital-storage-converter": {
+    "name": "Conversor de Armazenamento Digital",
+    "title": "Conversor de Armazenamento Digital - Bytes, KB, MB, GB, TB &amp; PB (Binário vs Decimal)",
+    "description": "Converta capacidades de armazenamento de dados entre Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes e Petabytes."
+  },
+  "discount-sale-price-calculator": {
+    "name": "Calculadora de Descontos, Cupons e Preço Promocional",
+    "title": "Calculadora de Descontos, Cupons &amp; Preço Promocional - Descontos Acumulados",
+    "description": "Calcule preços finais após porcentagens de desconto, cupons promocionais acumuláveis, liquidações e impostos locais sobre vendas."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "Calculadora de DPI e Dimensões de Impressão",
+    "title": "Calculadora de DPI &amp; Dimensões de Impressão - Pixels para Polegadas &amp; CM",
+    "description": "Calcule dimensões de impressão em polegadas e centímetros a partir da resolução em pixels a 300 DPI (impressão fotográfica), 150 DPI (pôsteres) e 72 DPI (telas web)."
+  },
+  "duplicate-word-finder": {
+    "name": "Localizador de Palavras Duplicadas em Parágrafo",
+    "title": "Localizador de Palavras Duplicadas - Destacar Palavras Adjacentes Repetidas &amp; Frequentes",
+    "description": "Encontre palavras duplicadas acidentais (por exemplo, &quot;o o&quot;, &quot;em em&quot;), frases adjacentes repetidas e analise ocorrências de alta frequência no texto com destaque visual ao vivo."
+  },
+  "electricity-cost-calculator": {
+    "name": "Calculadora de Consumo Elétrico e Custo Mensal",
+    "title": "Calculadora de Potência &amp; Custo Mensal de Energia - Consumo de Aparelhos",
+    "description": "Calcule os custos diários, mensais e anuais de energia elétrica para computadores, equipamentos de mineração, aparelhos de ar-condicionado e eletrodomésticos."
+  },
+  "emergency-fund-calculator": {
+    "name": "Calculadora de Meta para Reserva de Emergência",
+    "title": "Calculadora de Reserva de Emergência - Colchão de Segurança de 3, 6 &amp; 12 Meses",
+    "description": "Calcule exatamente suas metas de reserva de emergência para 3, 6 e 12 meses com base em aluguel, alimentação, contas essenciais e parcelas de dívidas mensais."
+  },
+  "energy-converter": {
+    "name": "Conversor de Energia e Calor",
+    "title": "Conversor de Energia &amp; Calor - Joules, Calorias, Quilowatts-hora (kWh), BTU",
+    "description": "Converta quantidades de energia e calor entre Joules (J), quilojoules (kJ), Calorias (kcal), Quilowatts-hora (kWh) e Unidades Térmicas Britânicas (BTU)."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Verificador de Título e Tags para Anúncios na Etsy",
+    "title": "Verificador de Título &amp; Tags da Etsy - 140 Caracteres &amp; 13 Tags",
+    "description": "Confira a contagem de caracteres do título de anúncios na Etsy (máximo 140) e valide todas as 13 tags de busca com limite estrito de 20 caracteres por tag e detecção de duplicatas."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Calculadora de Taxas e Lucro Etsy, eBay e Amazon FBA (EUA)",
+    "title": "Calculadora de Taxas e Lucro Etsy, eBay e Amazon FBA (EUA) | MultiTools Hub",
+    "description": "Calcule com precisão as taxas de venda de 2026 da Etsy, eBay e Amazon FBA, margem de lucro líquido, retorno sobre o investimento (ROI) e preço de equilíbrio. 100% gratuito, em tempo real e no cliente."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "Criador de Ingressos de Eventos e Cartões RSVP",
+    "title": "Criador de Ingressos &amp; Cartões RSVP - Ingressos com Canhoto Picotado",
+    "description": "Crie ingressos de entrada com canhotos picotados, numeração sequencial de assentos, códigos de barras e detalhes de data/local do evento."
+  },
+  "extract-emails-from-text": {
+    "name": "Extrair Endereços de E-mail de Texto",
+    "title": "Extrair E-mails de Texto - Extrator &amp; Filtro de E-mails em Lote",
+    "description": "Encontre, extraia e remova duplicatas de todos os endereços de e-mail válidos a partir de textos sem formatação, logs, documentos e blocos de código."
+  },
+  "extract-phone-numbers": {
+    "name": "Extrair Números de Telefone de Texto",
+    "title": "Extrair Números de Telefone de Texto - Extrator &amp; Formatador",
+    "description": "Encontre, analise e extraia números de telefone internacionais e dos EUA a partir de textos sem formatação, e-mails e registros de contato."
+  },
+  "extract-urls-from-text": {
+    "name": "Extrair URLs de Texto e HTML",
+    "title": "Extrair URLs de Texto &amp; HTML - Extrator &amp; Exportador de Links em Lote",
+    "description": "Extraia todos os endereços web HTTP, HTTPS e FTP de textos desorganizados, logs ou marcação HTML com remoção automática de duplicatas."
+  },
+  "favicon-generator": {
+    "name": "Gerador de Favicon e Ícones de App PWA - Construtor de Pacote ZIP",
+    "title": "Gerador de Favicon e Ícones de App PWA - Construtor de Pacote ZIP | MultiTools Hub",
+    "description": "Gerador gratuito de Favicon e Ícones de App PWA. Converta qualquer imagem ou logotipo em ícones de 16x16, 32x32, 48x48, Apple Touch 180x180, 192x192 e 512x512 PWA com site.webmanifest e download ZIP em 1 clique."
+  },
+  "find-and-replace-text": {
+    "name": "Localizar e Substituir Texto",
+    "title": "Localizar &amp; Substituir Texto Online - Regex &amp; Correspondência de Maiúsculas/Minúsculas",
+    "description": "Pesquise e substitua palavras ou padrões Regex em documentos e textos com diferenciação de maiúsculas/minúsculas e substituição global."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "Planejador de Tempo de Voo e Recuperação de Jet Lag",
+    "title": "Planejador de Tempo de Voo &amp; Jet Lag - Ajuste de Sono &amp; Ritmo Circadiano",
+    "description": "Calcule diferenças de fuso horário, horários de chegada de voos e monte planos personalizados de exposição à luz, melatonina e sono para voos longos para leste e oeste."
+  },
+  "flip-rotate-image-batch": {
+    "name": "Ferramenta em Lote para Espelhar e Girar Imagens",
+    "title": "Espelhar &amp; Girar Imagens em Lote - Horizontal, Vertical &amp; 90°",
+    "description": "Inverta fotos horizontalmente (espelho), verticalmente ou gire em 90°, 180° e 270° em tempo real diretamente em HTML5 Canvas com exportação instantânea em lote."
+  },
+  "invoice-receipt-generator": {
+    "name": "Gerador Gratuito de Faturas e Recibos em PDF (Padrão Comercial EUA)",
+    "title": "Gerador Gratuito de Faturas e Recibos em PDF (Padrão Comercial EUA) | MultiTools Hub",
+    "description": "Gere faturas (invoices) e recibos profissionais em PDF no formato Carta dos EUA (8,5x11 pol.) com identidade visual personalizada, impostos sobre vendas, descontos e itens discriminados. 100% grátis, privado e gerado no navegador."
+  },
+  "freelance-rate-calculator": {
+    "name": "Calculadora de Valor Hora e Projeto para Freelancer",
+    "title": "Calculadora de Valor Hora &amp; Projeto Freelancer - Renda Alvo",
+    "description": "Calcule quanto você precisa cobrar por hora como freelancer com base na meta de renda anual, despesas comerciais, horas faturáveis e reserva para impostos."
+  },
+  "fuel-economy-converter": {
+    "name": "Conversor de Consumo de Combustível",
+    "title": "Conversor de Consumo de Combustível - MPG EUA, MPG Reino Unido, L/100km &amp; km/L",
+    "description": "Converta índices de eficiência de combustível de veículos entre Milhas por Galão dos EUA (MPG), MPG Imperial do Reino Unido, Litros por 100 km (L/100km) e km/L."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "Calculadora de Custo de Combustível para Viagem e MPG",
+    "title": "Calculadora de Custo de Combustível &amp; MPG - Consumo em Viagens de Carro",
+    "description": "Calcule gastos com gasolina na viagem, quantidade de combustível necessária e divida o custo por passageiro com base na distância, rendimento (MPG) e preço do combustível."
+  },
+  "gif-to-pdf": {
+    "name": "GIF para PDF",
+    "title": "GIF para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta imagens GIF e quadros estáticos em arquivos PDF de uma ou várias páginas."
+  },
+  "gif-to-tiff": {
+    "name": "Conversor de GIF para TIFF",
+    "title": "Conversor de GIF para TIFF - Converter GIF para TIFF Online Grátis",
+    "description": "Converta imagens GIF para o formato TIFF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "gift-voucher-maker": {
+    "name": "Criador de Vale-Presente e Layout de Certificado",
+    "title": "Criador de Vale-Presente &amp; Certificado - Vouchers Imprimíveis",
+    "description": "Crie elegantes vales-presente imprimíveis, vouchers de desconto e cupons de recompensa com valores personalizados, códigos promocionais e bordas."
+  },
+  "git-command-builder": {
+    "name": "Construtor e Guia Rápido de Comandos Git",
+    "title": "Construtor de Comandos Git &amp; Referência Rápida - Guia Interativo de CLI",
+    "description": "Construtor interativo de comandos Git para cenários comuns de desenvolvedores: desfazer commits, criar branches, stash, rebase, remotes e correções de emergência com cópia em um clique."
+  },
+  "google-serp-previewer": {
+    "name": "Pré-visualizador de Snippet SERP do Google",
+    "title": "Pré-visualizador de Snippet SERP do Google &amp; Largura em Pixels - Simulação Desktop &amp; Mobile",
+    "description": "Simule páginas de resultados de busca do Google (SERP) em tempo real, medindo a largura do título em pixels (limite de 600px) e o corte da descrição."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "Calculadora de GPA e CGPA Acumulado",
+    "title": "Calculadora de GPA &amp; CGPA Acumulado - Escala de Notas 4.0 / 4.3",
+    "description": "Calcule sua média semestral Grade Point Average (GPA) e o CGPA acumulado com créditos ponderados por disciplina."
+  },
+  "gradient-css-generator": {
+    "name": "Gerador de Gradiente CSS e PNG",
+    "title": "Gerador de Gradiente CSS &amp; PNG - Gradientes Lineares &amp; Radiais",
+    "description": "Crie gradientes lineares e radiais com múltiplas paradas de cor, ajuste ângulos de rotação, copie código CSS puro ou baixe um papel de parede PNG em alta resolução."
+  },
+  "graphql-rest-query-builder": {
+    "name": "Construtor de Query String GraphQL / REST",
+    "title": "Construtor de Parâmetros de Consulta URL GraphQL &amp; REST",
+    "description": "Monte consultas GraphQL aninhadas ou codifique parâmetros complexos de URL REST com suporte a indexação de arrays e codificação de colchetes."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "Filtro de Imagem em Tons de Cinza e Preto e Branco",
+    "title": "Filtro de Imagem Tons de Cinza &amp; P&amp;B - Monocromático de Alto Contraste",
+    "description": "Transforme fotos em preto e branco artístico, monocromático de alto contraste ou esboço de traço fino com controles personalizáveis de limiar."
+  },
+  "group-expense-splitter": {
+    "name": "Divisor de Contas e Despesas em Grupo",
+    "title": "Divisor de Despesas &amp; Contas em Grupo - Rateio de Custos &amp; Gorjeta",
+    "description": "Divida contas de restaurantes, despesas de viagens em grupo ou custos compartilhados de apartamento igualmente com porcentagens personalizadas de imposto e gorjeta."
+  },
+  "hash-generator": {
+    "name": "Gerador de Hash (SHA-1, SHA-256, SHA-512)",
+    "title": "Gerador de Hash (SHA-1, SHA-256, SHA-384, SHA-512) - Hashes Web Crypto",
+    "description": "Calcule somas de verificação criptográficas (hashes) de strings de texto nos algoritmos SHA-1, SHA-256, SHA-384 e SHA-512 em tempo real."
+  },
+  "heic-to-bmp": {
+    "name": "Conversor de HEIC para BMP",
+    "title": "Conversor de HEIC para BMP - Converter HEIC para BMP Online Grátis",
+    "description": "Converta imagens HEIC para o formato BMP online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "heic-to-ico": {
+    "name": "Conversor de HEIC para ICO",
+    "title": "Conversor de HEIC para ICO - Converter HEIC para ICO Online Grátis",
+    "description": "Converta imagens HEIC para o formato ICO online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC para PDF",
+    "title": "HEIC para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta fotos HEIC e HEIF do Apple iPhone em documentos PDF padrão diretamente no seu navegador."
+  },
+  "heic-to-tiff": {
+    "name": "Conversor de HEIC para TIFF",
+    "title": "Conversor de HEIC para TIFF - Converter HEIC para TIFF Online Grátis",
+    "description": "Converta imagens HEIC para o formato TIFF online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "heic-to-webp": {
+    "name": "Conversor de HEIC para WebP",
+    "title": "Conversor de HEIC para WebP - Converter HEIC para WebP Online Grátis",
+    "description": "Converta imagens HEIC para o formato WebP online gratuitamente. Conversão em lote rápida e de alta qualidade, com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "Calculadora de GPA Ponderado vs. Não Ponderado do Ensino Médio",
+    "title": "Calculadora de GPA Ponderado vs. Não Ponderado - Bônus de Disciplinas AP &amp; Honors",
+    "description": "Calcule seu GPA do ensino médio nas escalas não ponderada (4.0) e ponderada (5.0) com bônus automáticos de nível para turmas Honors (+0,5) e AP/IB (+1,0)."
+  },
+  "html-beautifier-minifier": {
+    "name": "Formatador e Minificador de HTML",
+    "title": "Formatador &amp; Minificador de HTML - Formatador de Código HTML Online",
+    "description": "Formate HTML desorganizado e sem indentação com tabulações limpas ou minifique o HTML removendo espaços e comentários redundantes."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "Codificador e Decodificador de Entidades HTML",
+    "title": "Codificador &amp; Decodificador de Entidades HTML - Escapar &amp; Desescapar HTML",
+    "description": "Converta caracteres HTML especiais (&amp;, &lt;, &gt;, &quot;, &#039;) em nomes de entidades (&amp;amp;, &amp;lt;) ou códigos hexadecimais para prevenir ataques XSS."
+  },
+  "html-meta-tag-generator": {
+    "name": "Gerador de Meta Tags HTML",
+    "title": "Gerador de Meta Tags HTML - Tags de Cabeçalho Padrão &amp; Snippets de SEO",
+    "description": "Gere meta tags padrão de SEO, charset, viewport, author, description, keywords e robots para seus documentos HTML."
+  },
+  "html-table-generator": {
+    "name": "Gerador de Tabela HTML a partir de CSV/Texto",
+    "title": "Gerador de Tabela HTML - Converter CSV, TSV &amp; Texto Tabular em Tabelas HTML Semânticas",
+    "description": "Transforme CSV bruto, linhas do Excel ou texto tabular simples em tabelas HTML acessíveis, semânticas e bem estilizadas com linhas alternadas, estados hover e código pronto para copiar."
+  },
+  "html-to-pdf": {
+    "name": "HTML para PDF",
+    "title": "HTML para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta páginas HTML, marcações estilizadas e CSS em documentos PDF padronizados."
+  },
+  "http-header-status-explorer": {
+    "name": "Explorador de Cabeçalhos HTTP e Códigos de Status",
+    "title": "Explorador de Códigos de Status HTTP &amp; Cabeçalhos Padrão - Referência 1xx a 5xx",
+    "description": "Explore códigos de status de resposta HTTP (200, 301, 401, 403, 404, 500), semântica de cache e cabeçalhos padrão de requisição/resposta com notas sobre o comportamento dos navegadores."
+  },
+  "http-status-codes": {
+    "name": "Consulta de Códigos de Status HTTP",
+    "title": "Referência &amp; Consulta de Códigos de Status HTTP - Guia de Status de API REST Online",
+    "description": "Consulta instantânea e guia interativo para todos os códigos de status HTTP padrão RFC nas classes 1xx, 2xx, 3xx, 4xx e 5xx."
+  },
+  "iban-swift-validator": {
+    "name": "Validador de Formato IBAN e SWIFT/BIC",
+    "title": "Validador de Formato de Número Internacional de Conta Bancária (IBAN) &amp; SWIFT/BIC",
+    "description": "Verifique números internacionais de conta bancária (IBAN) usando o algoritmo de checksum MOD-97 (ISO 7064) e valide códigos bancários SWIFT / BIC."
+  },
+  "ico-to-pdf": {
+    "name": "ICO para PDF",
+    "title": "ICO para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta arquivos de ícone do Windows (ICO) e favicons de aplicativos em formato PDF pronto para impressão."
+  },
+  "ics-to-pdf": {
+    "name": "ICS para PDF",
+    "title": "ICS para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta convites de reunião iCalendar (.ics), agendas de eventos e cronogramas em PDF."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "Calculadora de Peso Corporal Ideal",
+    "title": "Calculadora de Peso Corporal Ideal - Fórmulas de Devine, Robinson &amp; Miller",
+    "description": "Calcule o peso corporal ideal (IBW) com base na altura e no sexo usando fórmulas médicas clássicas (Devine, Robinson, Miller, Hamwi)."
+  },
+  "image-blur-pixelate": {
+    "name": "Desfocar Imagem e Pixelizar Áreas Sensíveis",
+    "title": "Desfoque de Imagem &amp; Pixelizador de Áreas Sensíveis - Ocultar Rostos &amp; Detalhes",
+    "description": "Desfoque ou pixelize rostos, placas de veículos, números de cartão de crédito e credenciais para proteger informações privadas sensíveis antes de compartilhar."
+  },
+  "image-border-frame": {
+    "name": "Estúdio de Bordas e Molduras para Imagens",
+    "title": "Estúdio de Bordas &amp; Molduras - Bordas Personalizadas para Fotos",
+    "description": "Adicione bordas sólidas, molduras estilo polaroid retrô com legendas personalizáveis ou paspatur amadeirado às suas fotos."
+  },
+  "image-cropper": {
+    "name": "Cortador de Imagens (Proporções Sociais e Personalizadas)",
+    "title": "Cortador de Imagens - Proporções Personalizadas &amp; para Redes Sociais",
+    "description": "Corte imagens com alças interativas ao vivo no canvas ou predefinições padrão para redes sociais: 1:1 Quadrado, 16:9 Paisagem, 9:16 Story/Reels, 4:5 Retrato do Instagram."
+  },
+  "image-converter": {
+    "name": "Conversor de Formatos de Imagem - Conversor em Massa JPG, PNG, WEBP, SVG",
+    "title": "Conversor de Formatos de Imagem - Conversor em Massa JPG, PNG, WEBP, SVG | MultiTools Hub",
+    "description": "Converta imagens entre os formatos JPG, PNG e WEBP em lote. Incorpore imagens raster como SVG escalável ou rasterize vetores SVG para PNG/JPG em alta resolução (1x, 2x ou 3x). 100% no cliente, sem envios."
+  },
+  "image-to-ascii-art": {
+    "name": "Gerador de Imagem para Arte ASCII",
+    "title": "Gerador de Imagem para Arte ASCII - Converter Fotos em Arte de Texto",
+    "description": "Transforme fotos e logotipos em arte detalhada de caracteres ASCII com densidade de caracteres, largura de resolução e inversão de contraste personalizáveis."
+  },
+  "image-to-base64": {
+    "name": "Codificador de Imagem para Base64",
+    "title": "Codificador de Imagem para Base64 - Gerador de Data URI &amp; Incorporação HTML",
+    "description": "Converta qualquer imagem enviada (PNG, JPG, SVG, WebP, GIF) em strings Data URI Base64 padrão, regras CSS background-image e tags HTML img."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "Marca d'Água em Imagens e Limpador de Metadados EXIF",
+    "title": "Marca d'Água em Imagens e Limpador de Metadados EXIF",
+    "description": "Remova coordenadas GPS ocultas e metadados EXIF da câmera de forma limpa no seu navegador. Aplique marcas d'água de direitos autorais ou em mosaico personalizadas para provas de bancos de imagem. 100% privado."
+  },
+  "incoterms-cost-helper": {
+    "name": "Assistente de Detalhamento de Custos Incoterms",
+    "title": "Matriz de Responsabilidades Incoterms 2020 &amp; Assistente de Custos",
+    "description": "Determine as obrigações de envio entre comprador e vendedor, custos de frete, despacho de exportação e pontos de transferência de risco em todos os 11 padrões oficiais Incoterms 2020."
+  },
+  "inflation-calculator": {
+    "name": "Calculadora de Inflação e Poder de Compra",
+    "title": "Calculadora de Inflação e Poder de Compra - Valor Histórico (CPI)",
+    "description": "Calcule a perda do poder de compra e os valores equivalentes ao longo do tempo usando a capitalização acumulada da taxa de inflação."
+  },
+  "instagram-grid-splitter": {
+    "name": "Divisor de Grade 3x3 / 3x4 para Instagram",
+    "title": "Divisor de Grade 3x3 / 3x4 para Instagram - Grade Gigante para Feed",
+    "description": "Fatie fotos panorâmicas em banners 3x1, quadrados 3x3 (9 blocos) ou grades 3x4 (12 blocos) para criar feeds contínuos no perfil do Instagram."
+  },
+  "instagram-caption-spacer": {
+    "name": "Espaçador e Quebra de Linha para Legendas do Instagram",
+    "title": "Espaçador e Quebra de Linha para Legendas do Instagram - Espaçamento Limpo",
+    "description": "Insira caracteres invisíveis limpos nas legendas do Instagram para evitar que os parágrafos se juntem em um bloco de texto ilegível."
+  },
+  "paper-size-converter": {
+    "name": "Conversor Internacional de Tamanhos de Papel",
+    "title": "Conversor Internacional de Tamanhos de Papel - ISO 216 (A4, A3) &amp; Padrões EUA",
+    "description": "Converta dimensões padrão de papel entre a série ISO 216 (A0 a A8, envelopes B e C) e tamanhos norte-americanos (Letter, Legal, Tabloid) em mm, polegadas e pixels a 300 DPI."
+  },
+  "plug-voltage-guide": {
+    "name": "Guia Internacional de Tomadas e Voltagem",
+    "title": "Diretório Internacional de Tomadas e Voltagem - Tipos A a N",
+    "description": "Consulte os tipos de tomadas elétricas (A até N), voltagens da rede (110V vs 220-240V) e frequências (50Hz vs 60Hz) de mais de 50 destinos de viagem populares."
+  },
+  "travel-budget-planner": {
+    "name": "Planejador de Orçamento de Viagem e Roaming Internacional",
+    "title": "Planejador de Orçamento de Viagem Internacional &amp; Roaming eSIM",
+    "description": "Calcule orçamentos de viagens internacionais: diárias de hotel, alimentação, passeios, transporte local, custos de dados móveis em roaming eSIM e reserva de emergência."
+  },
+  "iso-country-code-lookup": {
+    "name": "Consulta de Códigos de Países ISO",
+    "title": "Diretório de Códigos de Países ISO 3166 - Alpha-2, Alpha-3 &amp; DDI",
+    "description": "Diretório pesquisável de códigos de países ISO 3166 (Alpha-2, Alpha-3, Numérico), códigos de discagem internacional DDI (+1, +44) e TLDs da internet."
+  },
+  "js-beautifier-minifier": {
+    "name": "Formatador e Minificador de JavaScript",
+    "title": "Formatador e Minificador de JavaScript - Formatador de Código JS Online",
+    "description": "Formate e indente código JavaScript com espaçamento de sintaxe ou comprima scripts com segurança removendo espaços e comentários."
+  },
+  "jpg-to-avif": {
+    "name": "Conversor de JPG para AVIF",
+    "title": "Conversor de JPG para AVIF - Converter JPG para AVIF Online Grátis",
+    "description": "Converta imagens JPG para o formato AVIF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-bmp": {
+    "name": "Conversor de JPG para BMP",
+    "title": "Conversor de JPG para BMP - Converter JPG para BMP Online Grátis",
+    "description": "Converta imagens JPG para o formato BMP online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-gif": {
+    "name": "Conversor de JPG para GIF",
+    "title": "Conversor de JPG para GIF - Converter JPG para GIF Online Grátis",
+    "description": "Converta imagens JPG para o formato GIF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-ico": {
+    "name": "Conversor de JPG para ICO",
+    "title": "Conversor de JPG para ICO - Converter JPG para ICO Online Grátis",
+    "description": "Converta imagens JPG para o formato ICO online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG para PDF",
+    "title": "JPG para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta fotos e digitalizações JPG/JPEG em documentos PDF limpos ajustados ao formato A4 diretamente no seu navegador."
+  },
+  "jpg-to-png": {
+    "name": "Conversor de JPG para PNG",
+    "title": "Conversor de JPG para PNG - Converter JPG para PNG Online Grátis",
+    "description": "Converta imagens JPG para o formato PNG online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-tiff": {
+    "name": "Conversor de JPG para TIFF",
+    "title": "Conversor de JPG para TIFF - Converter JPG para TIFF Online Grátis",
+    "description": "Converta imagens JPG para o formato TIFF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "jpg-to-webp": {
+    "name": "Conversor de JPG para WebP",
+    "title": "Conversor de JPG para WebP - Converter JPG para WebP Online Grátis",
+    "description": "Converta imagens JPG para o formato WebP online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "json-yaml-converter": {
+    "name": "Conversor de JSON / YAML",
+    "title": "Conversor de JSON para YAML &amp; YAML para JSON - Conversor de Config Online",
+    "description": "Conversor bidirecional entre os formatos de configuração JSON e YAML com indentação de objetos aninhados e validação."
+  },
+  "json-formatter-validator": {
+    "name": "Formatador, Validador e Visualizador em Árvore de JSON",
+    "title": "Formatador, Validador e Visualizador em Árvore de JSON - Beautifier Online",
+    "description": "Formate, valide, embeleze e inspecione JSON com detecção de erros de sintaxe, contagem de nós e indentação personalizada."
+  },
+  "json-key-flattener": {
+    "name": "Achatador e Desachatador de Chaves JSON",
+    "title": "Achatador e Desachatador de Chaves JSON - Converter JSON Aninhado para Notação de Ponto",
+    "description": "Transforme objetos JSON profundamente aninhados em pares chave-valor planos com notação de ponto ou reverta pares chave-valor planos em estruturas JSON hierárquicas aninhadas."
+  },
+  "json-minifier": {
+    "name": "Minificador e Compressor de JSON",
+    "title": "Minificador e Compressor de JSON - Remover Espaços em Branco do JSON Online",
+    "description": "Comprima e minifique dados JSON removendo todos os espaços em branco e indentação, reduzindo o tamanho do payload de transferência."
+  },
+  "json-schema-validator": {
+    "name": "Validador de JSON Schema e Gerador de Exemplos",
+    "title": "Validador de JSON Schema &amp; Gerador de Dados de Exemplo - Draft-07 &amp; 2020-12",
+    "description": "Valide payloads JSON contra especificações JSON Schema, inspecione erros detalhados de validação com ponteiros JSON e gere automaticamente exemplos fictícios em conformidade com os schemas."
+  },
+  "json-to-csv": {
+    "name": "Conversor de JSON para CSV",
+    "title": "Conversor de JSON para CSV - Converter Array JSON em Tabela CSV para Excel",
+    "description": "Transforme arrays JSON de objetos em tabelas CSV compatíveis com a RFC 4180, com detecção automática de cabeçalhos e download."
+  },
+  "json-ld-schema-generator": {
+    "name": "Gerador de Schema JSON-LD",
+    "title": "Gerador de Schema JSON-LD - Dados Estruturados para Artigos, FAQ e Produtos",
+    "description": "Crie dados estruturados JSON-LD do Schema.org compatíveis com o Google para WebApplications, Artigos, FAQs e Produtos."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "Inspetor de Expiração e Claims de JWT",
+    "title": "Inspetor de Expiração e Claims de Token JWT - Decodificador Client-Side",
+    "description": "Inspecione JSON Web Tokens (JWT) no lado do cliente: visualize claims decodificadas do cabeçalho e payload (iat, exp, nbf), calcule o tempo restante até a expiração e audite a validade do token com segurança."
+  },
+  "jwt-payload-decoder": {
+    "name": "Decodificador e Inspetor de Payload JWT",
+    "title": "Decodificador e Inspetor de Payload JWT - Depurador Online de JSON Web Token",
+    "description": "Inspecione e decodifique JSON Web Tokens (JWT) localmente para visualizar algoritmos de cabeçalho, claims de payload, datas de expiração e timestamps de emissão."
+  },
+  "keyboard-event-tester": {
+    "name": "Testador de KeyCode e Eventos de Teclado",
+    "title": "Testador de KeyCode e Eventos de Teclado - Inspetor Online de Eventos de Tecla",
+    "description": "Inspecione eventos de teclado em JavaScript (event.key, event.code, keyCode, which, location, teclas modificadoras) pressionando qualquer tecla."
+  },
+  "keyword-density-analyzer": {
+    "name": "Analisador de Densidade de Palavras-Chave e Frequência",
+    "title": "Analisador de Densidade de Palavras-Chave &amp; Frequência - Otimizador SEO de Conteúdo",
+    "description": "Analise percentuais de densidade de palavras-chave, contagem total de palavras e frequências de expressões de 1, 2 e 3 palavras em tempo real."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "Formatador de Tipos de Correspondência de Palavras-Chave",
+    "title": "Formatador de Correspondência de Palavras-Chave - Ampla, Frase &amp; Exata para Google Ads",
+    "description": "Transforme listas de palavras-chave de pesquisa nos formatos de Correspondência Ampla, &quot;Correspondência de Frase&quot;, [Correspondência Exata] e +Modificada para Google e Bing Ads."
+  },
+  "keyword-permutation-generator": {
+    "name": "Gerador de Permutação de Palavras-Chave",
+    "title": "Matriz de Combinação e Permutação de Palavras-Chave - Multiplicador de Cauda Longa",
+    "description": "Combine múltiplas listas de prefixos, termos principais e localizações em todas as combinações possíveis de palavras-chave para campanhas de SEO e PPC."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX para PDF",
+    "title": "LaTeX para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Compile textos acadêmicos em LaTeX e marcações matemáticas científicas em documentos PDF limpos."
+  },
+  "length-converter": {
+    "name": "Conversor de Comprimento e Distância",
+    "title": "Conversor de Comprimento e Distância - Calculadora Métrica &amp; Imperial",
+    "description": "Converta entre metros, quilômetros, pés, polegadas, milhas, jardas e milhas náuticas com cálculo de alta precisão."
+  },
+  "line-break-remover-joiner": {
+    "name": "Removedor de Quebras de Linha e Unificador de Parágrafos",
+    "title": "Removedor de Quebras de Linha &amp; Unificador de Parágrafos - Corrigir Texto de PDF",
+    "description": "Una linhas quebradas em frases contínuas, remova quebras rígidas indesejadas de PDFs ou junte linhas com delimitadores personalizados."
+  },
+  "linux-chmod-calculator": {
+    "name": "Calculadora de Permissões chmod do Linux",
+    "title": "Calculadora de Permissões chmod do Linux - Conversor Octal &amp; Simbólico",
+    "description": "Calcule permissões de arquivos Linux e Unix com caixas de seleção visuais interativas, notação octal (ex.: 755, 644) e comandos simbólicos."
+  },
+  "live-currency-converter": {
+    "name": "Conversor de Moedas em Tempo Real / Configurável",
+    "title": "Conversor de Moedas em Tempo Real &amp; Configurável - Calculadora Multimoedas",
+    "description": "Converta entre USD, EUR, GBP, JPY, CAD, AUD, CHF e INR com taxas de câmbio manuais personalizadas, verificação de data/hora e cálculos reversos."
+  },
+  "storage-benchmark-viewer": {
+    "name": "Benchmark e Visualizador de LocalStorage / SessionStorage",
+    "title": "Ferramenta de Benchmark de Desempenho de LocalStorage &amp; SessionStorage",
+    "description": "Teste e avalie com segurança a velocidade de gravação e a taxa de transferência (MB/seg) do localStorage e sessionStorage do seu navegador, e inspecione os limites de capacidade da origem local."
+  },
+  "log-to-pdf": {
+    "name": "LOG para PDF",
+    "title": "LOG para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta logs de sistema de servidores, rastreamentos de depuração e logs de auditoria em relatórios PDF monoespaçados."
+  },
+  "dummy-user-json-generator": {
+    "name": "Gerador de JSON de Usuários Fictícios / Lorem Ipsum",
+    "title": "Gerador de JSON de Usuários Fictícios &amp; Mock Data - Registros de API Realistas",
+    "description": "Gere arrays personalizáveis de registros fictícios de usuários (ID, UUID, nome, e-mail, avatar, cargo, empresa, telefone) com cópia instantânea e download em JSON."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Gerador de Texto Fictício Lorem Ipsum",
+    "title": "Gerador de Texto Fictício &amp; Lorem Ipsum - Ferramenta de Texto de Marcação",
+    "description": "Gere parágrafos, frases, palavras e itens de lista padrão em latim Lorem Ipsum para mockups e protótipos de UI."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "Formatador de Endereço MAC e Consulta OUI de Fabricante",
+    "title": "Formatador de Endereço MAC &amp; Ferramenta de Consulta OUI de Fabricante",
+    "description": "Formate endereços MAC nos padrões com dois-pontos, hífen ou pontos da Cisco, inspecione o status multicast/unicast e consulte Identificadores Únicos Organizacionais (OUI) do IEEE."
+  },
+  "macro-split-calculator": {
+    "name": "Calculadora de Divisão de Macronutrientes",
+    "title": "Calculadora de Divisão de Macronutrientes - Gramas de Carboidratos, Proteínas &amp; Gorduras",
+    "description": "Calcule as metas diárias em gramas de Proteínas, Carboidratos e Gorduras com base nas metas calóricas totais e preferências alimentares (Equilibrada, Low Carb, Cetogênica, Rica em Proteína)."
+  },
+  "markdown-table-generator": {
+    "name": "Gerador de Tabelas Markdown",
+    "title": "Gerador de Tabelas Markdown - Editor Interativo &amp; Conversor de CSV",
+    "description": "Crie, edite, alinhe colunas e converta dados CSV em tabelas GitHub-flavored Markdown perfeitamente formatadas com markdown copiável e pré-visualização em HTML."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Visualizador ao Vivo de Markdown para HTML",
+    "title": "Visualizador ao Vivo de Markdown para HTML - Parser &amp; Renderizador em Tempo Real",
+    "description": "Escreva em Markdown com tradução instantânea para marcação HTML, pré-visualização visual formatada e cópia de HTML com um clique."
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown para PDF",
+    "title": "Markdown para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Renderize GitHub Flavored Markdown (títulos, listas, código, citações) em um PDF formatado."
+  },
+  "meme-caption-generator": {
+    "name": "Gerador de Legendas e Texto Superior/Inferior para Memes",
+    "title": "Gerador de Legendas &amp; Texto Superior/Inferior - Criador Clássico de Memes",
+    "description": "Crie memes virais clássicos com fonte Impact em negrito, contorno preto, texto superior/inferior em maiúsculas e tamanho de fonte personalizado."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "Tabela Rápida de Conversão Métrico vs. Imperial",
+    "title": "Tabela Rápida de Conversão Métrico vs. Imperial &amp; Ferramenta de Consulta",
+    "description": "Guia rápido instantâneo de conversão multimétrica para comprimento (km/milhas), massa (kg/libras), volume (litros/galões), temperatura e pressão."
+  },
+  "morse-code-translator": {
+    "name": "Tradutor de Código Morse e Reprodutor de Áudio",
+    "title": "Tradutor de Código Morse &amp; Reprodutor de Áudio - Codificar, Decodificar &amp; Ouvir",
+    "description": "Traduza texto simples para código Morse e decodifique pontos e traços para texto legível com reprodução de áudio integrada via Web Audio API."
+  },
+  "accented-character-helper": {
+    "name": "Assistente de Caracteres Multilíngues e Letras Acentuadas",
+    "title": "Assistente de Caracteres Multilíngues e Letras Acentuadas - Cópia Rápida de Diacríticos",
+    "description": "Utilitário de teclado de clique para copiar vogais acentuadas, tremas, circunflexos, cedilhas, tis e sinais de pontuação estrangeiros em espanhol, francês e alemão."
+  },
+  "net-worth-calculator": {
+    "name": "Calculadora de Patrimônio Líquido",
+    "title": "Calculadora de Patrimônio Líquido - Balanço de Ativos vs. Passivos",
+    "description": "Calcule o balanço real do seu patrimônio líquido somando ativos financeiros (dinheiro, investimentos, imóveis) menos os passivos (financiamentos, dívidas de cartão de crédito)."
+  },
+  "number-base-converter": {
+    "name": "Conversor de Bases Numéricas (Binário, Hex, Dec)",
+    "title": "Conversor de Bases Numéricas - Binário (Base 2), Octal, Decimal &amp; Hexadecimal",
+    "description": "Converta números inteiros entre Decimal (Base 10), Binário (Base 2), Hexadecimal (Base 16) e Octal (Base 8)."
+  },
+  "number-to-words-converter": {
+    "name": "Conversor de Números para Extenso e Moeda",
+    "title": "Conversor de Números para Extenso &amp; Moeda - Preenchimento de Cheques e Contratos",
+    "description": "Converta valores numéricos (ex.: 1,452.50) em texto por extenso em inglês e valores monetários formais para cheques, contratos e faturas."
+  },
+  "open-graph-generator": {
+    "name": "Gerador de Meta Tags Open Graph",
+    "title": "Gerador de Meta Tags Open Graph - Prévia para Facebook, LinkedIn &amp; Discord",
+    "description": "Gere meta tags Open Graph (og:title, og:image, og:url, og:description) para cartões enriquecidos em redes sociais."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "Calculadora de Ovulação e Período Fértil",
+    "title": "Calculadora de Ovulação e Período Fértil - Planejador de Calendário de Concepção",
+    "description": "Calcule seu dia provável de ovulação e a janela fértil de 6 dias com base na duração média do ciclo menstrual."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "Calculadora de Rendimento de Tinta e Papel de Parede",
+    "title": "Calculadora de Rendimento de Tinta &amp; Papel de Parede - Estimador de Área de Parede",
+    "description": "Calcule a área das paredes, subtraia vãos de janelas e portas e determine a quantidade exata de galões de tinta ou rolos de papel de parede necessários."
+  },
+  "palindrome-anagram-checker": {
+    "name": "Verificador de Palíndromos e Anagramas",
+    "title": "Verificador de Palíndromos e Anagramas - Ferramenta de Jogos de Palavras e Frequência de Letras",
+    "description": "Verifique se palavras ou frases são palíndromos (lidas igualmente de trás para frente) ou anagramas de outra frase."
+  },
+  "password-strength-analyzer": {
+    "name": "Analisador de Força de Senha e Gerador",
+    "title": "Analisador de Força de Senha &amp; Gerador - Verificador Seguro de Entropia",
+    "description": "Teste a segurança de senhas, estimativas de tempo de quebra e bits de entropia, ou gere senhas aleatórias fortes com símbolos personalizados."
+  },
+  "pdf-to-avif": {
+    "name": "PDF para AVIF",
+    "title": "PDF para AVIF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta páginas de documentos PDF em imagens AVIF de alta eficiência e última geração."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF para BMP",
+    "title": "PDF para BMP - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Renderize páginas de documentos PDF em imagens Windows Bitmap (BMP) de 24 bits sem compressão."
+  },
+  "pdf-to-gif": {
+    "name": "PDF para GIF",
+    "title": "PDF para GIF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Renderize páginas de arquivos PDF em arquivos de imagem GIF padrão com quantização de cores."
+  },
+  "pdf-to-ico": {
+    "name": "PDF para ICO",
+    "title": "PDF para ICO - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Extraia gráficos de páginas PDF em arquivos Favicon ICO do Windows em múltiplas resoluções."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF para JPG",
+    "title": "PDF para JPG - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Extraia e renderize páginas PDF em imagens JPG de alta resolução com exportação em lote via ZIP."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF para Markdown",
+    "title": "PDF para Markdown - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta a estrutura e o texto de documentos PDF em GitHub Flavored Markdown limpo."
+  },
+  "pdf-to-png": {
+    "name": "PDF para PNG",
+    "title": "PDF para PNG - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Renderize gráficos de imagem PNG nítidos e de alta definição a partir de qualquer documento PDF de várias páginas."
+  },
+  "pdf-to-srt": {
+    "name": "PDF para SRT",
+    "title": "PDF para SRT - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Extraia linhas de legendas com marcação de tempo e diálogos de roteiros em PDF para SRT."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF para TIFF",
+    "title": "PDF para TIFF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta páginas PDF para o formato de imagem TIFF padrão sem compressão para impressão e arquivamento."
+  },
+  "pdf-to-txt": {
+    "name": "PDF para TXT",
+    "title": "PDF para TXT - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Extraia conteúdo em texto simples puro de qualquer documento PDF com preservação total de Unicode."
+  },
+  "pdf-to-webp": {
+    "name": "PDF para WebP",
+    "title": "PDF para WebP - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta páginas PDF em imagens WebP leves e de alto desempenho para a web."
+  },
+  "photo-brightness-contrast": {
+    "name": "Ajustador de Brilho, Contraste e Saturação de Fotos",
+    "title": "Ajustador de Brilho, Contraste &amp; Saturação - Editor de Fotos Online",
+    "description": "Ajuste com precisão a exposição, brilho, contraste, saturação de cores e rotação de matiz em tempo real usando manipulação de pixels via HTML5 Canvas."
+  },
+  "photo-collage-maker": {
+    "name": "Criador de Colagens e Grades de Fotos",
+    "title": "Criador de Colagens &amp; Grades de Fotos - Layouts em Canvas para Múltiplas Fotos",
+    "description": "Combine várias fotos em grades 2x2, comparações lado a lado, layouts de 3 fotos e storyboards de 6 fotos com espaçamento personalizável."
+  },
+  "placeholder-image-url-builder": {
+    "name": "Construtor de URL de Imagem Placeholder",
+    "title": "Construtor de URL de Imagem Placeholder - Lorem Picsum, Placehold.co &amp; Imagens Fictícias",
+    "description": "Gere URLs personalizadas de imagens fictícias e placeholders com dimensões exatas, texto personalizado, cor de fundo, desfoque e filtros em tons de cinza com cópia em um clique."
+  },
+  "png-to-avif": {
+    "name": "Conversor de PNG para AVIF",
+    "title": "Conversor de PNG para AVIF - Converter PNG para AVIF Online Grátis",
+    "description": "Converta imagens PNG para o formato AVIF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-bmp": {
+    "name": "Conversor de PNG para BMP",
+    "title": "Conversor de PNG para BMP - Converter PNG para BMP Online Grátis",
+    "description": "Converta imagens PNG para o formato BMP online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-gif": {
+    "name": "Conversor de PNG para GIF",
+    "title": "Conversor de PNG para GIF - Converter PNG para GIF Online Grátis",
+    "description": "Converta imagens PNG para o formato GIF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-ico": {
+    "name": "Conversor de PNG para ICO",
+    "title": "Conversor de PNG para ICO - Converter PNG para ICO Online Grátis",
+    "description": "Converta imagens PNG para o formato ICO online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-jpg": {
+    "name": "Conversor de PNG para JPG",
+    "title": "Conversor de PNG para JPG - Converter PNG para JPG Online Grátis",
+    "description": "Converta imagens PNG para o formato JPG online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-pdf": {
+    "name": "PNG para PDF",
+    "title": "PNG para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta gráficos PNG preservando a transparência ou com fundo personalizado em páginas PDF."
+  },
+  "png-to-tiff": {
+    "name": "Conversor de PNG para TIFF",
+    "title": "Conversor de PNG para TIFF - Converter PNG para TIFF Online Grátis",
+    "description": "Converta imagens PNG para o formato TIFF online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "png-to-webp": {
+    "name": "Conversor de PNG para WebP",
+    "title": "Conversor de PNG para WebP - Converter PNG para WebP Online Grátis",
+    "description": "Converta imagens PNG para o formato WebP online gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "pomodoro-focus-timer": {
+    "name": "Temporizador de Foco Pomodoro",
+    "title": "Temporizador de Foco Pomodoro - Ferramenta de Intervalos 25/5 com Alerta Sonoro",
+    "description": "Aumente o foco e a produtividade com sprints clássicos Pomodoro de 25 minutos e pausas restauradoras de 5 minutos com aviso sonoro."
+  },
+  "power-converter": {
+    "name": "Conversor de Potência",
+    "title": "Conversor de Potência - Watts, Quilowatts (kW), Cavalos-Vapor (hp) &amp; cv Métrico",
+    "description": "Converta medições de potência mecânica e elétrica entre Watts (W), Quilowatts (kW), Cavalo-Vapor Mecânico (hp) e Cavalo-Vapor Métrico (PS)."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "Calculadora de Data Provável do Parto",
+    "title": "Calculadora de Data Provável do Parto - Estimativa de Parto (DPP)",
+    "description": "Calcule sua data provável do parto (DPP) e a idade gestacional atual em semanas e dias usando a Regra de Naegele."
+  },
+  "pressure-converter": {
+    "name": "Conversor de Pressão",
+    "title": "Conversor de Pressão - psi, bar, kPa, atm, mmHg &amp; Pascals",
+    "description": "Converta unidades de pressão entre libras por polegada quadrada (psi), bar, quilopascals (kPa), atmosferas (atm) e milímetros de mercúrio (mmHg)."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "Gerador de Texto e Selos para Mockups Print-on-Demand",
+    "title": "Gerador de Texto e Selos para Print-on-Demand - Criador de Estampas de Camisetas",
+    "description": "Crie selos circulares vintage, textos curvados para camisetas e etiquetas de adesivos com slogans personalizáveis, estrelas e download em PNG transparente."
+  },
+  "privacy-policy-generator": {
+    "name": "Gerador de Política de Privacidade",
+    "title": "Gerador de Política de Privacidade - Modelo Web em Conformidade com GDPR &amp; CCPA",
+    "description": "Gere termos de Política de Privacidade padrão e personalizáveis para sites, aplicativos web e plataformas SaaS em segundos."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "Calculadora de Margem de Lucro, Margem Bruta e Markup",
+    "title": "Calculadora de Margem de Lucro, Margem Bruta &amp; Markup - Precificação de Varejo",
+    "description": "Calcule a porcentagem de margem de lucro bruto, porcentagem de markup, valor total do lucro e o preço ideal de venda no varejo a partir dos custos unitários."
+  },
+  "px-to-rem-converter": {
+    "name": "Conversor de PX para REM / EM / VW",
+    "title": "Conversor CSS de PX para REM / EM / VW - Escalonador de Tipografia Web",
+    "description": "Converta unidades de pixel CSS (px) em unidades responsivas REM, EM e largura de viewport (VW) com tamanho de fonte base raiz personalizado."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "Leitor e Decodificador de QR Code (Imagem e Câmera)",
+    "title": "Leitor / Decodificador de QR Code (Imagem &amp; Câmera) - Escanear QR Codes Online",
+    "description": "Escaneie e decodifique QR codes diretamente de fotos enviadas, capturas de tela ou transmissões ao vivo da câmera sem instalar aplicativos de terceiros."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "Checklist Rápido e Bloco de Tarefas (Local)",
+    "title": "Checklist Rápido &amp; Bloco de Tarefas - Gerenciador de Tarefas Privado no LocalStorage",
+    "description": "Gerenciador de tarefas local rápido e leve com categorias, caixas de seleção, texto riscado, indicadores de progresso e exportação instantânea em Markdown armazenado 100% no seu navegador."
+  },
+  "local-scratchpad-notes": {
+    "name": "Bloco de Notas Rápidas e Rascunhos Locais",
+    "title": "Bloco de Notas Rápidas &amp; Rascunhos Locais - Bloco Offline no Navegador",
+    "description": "Bloco de rascunhos instantâneo e privado que salva automaticamente o texto localmente no localStorage do navegador com exportação e estatísticas de caracteres."
+  },
+  "random-wheel-spinner": {
+    "name": "Roleta Aleatória de Decisões",
+    "title": "Roleta Aleatória de Decisões - Roda Seletora 360° em Canvas",
+    "description": "Gire uma roleta de decisões colorida e personalizável para sortear vencedores, participantes de concursos ou escolhas do dia a dia."
+  },
+  "random-number-lottery-generator": {
+    "name": "Gerador de Números Aleatórios e Loteria",
+    "title": "Gerador de Números Aleatórios &amp; Loteria - Números Aleatórios Criptográficos Reais",
+    "description": "Gere números aleatórios verdadeiros em qualquer intervalo personalizado (mín/máx) ou gere palpites de loteria (Powerball, Mega Millions) usando Web Crypto."
+  },
+  "readability-score-checker": {
+    "name": "Verificador de Índice de Legibilidade (Flesch Reading Ease)",
+    "title": "Verificador de Índice de Legibilidade - Flesch Reading Ease &amp; Nível Escolar",
+    "description": "Calcule a pontuação Flesch Reading Ease, o nível escolar Flesch-Kincaid, o comprimento médio das frases e a contagem de sílabas do seu conteúdo."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "Gerador de Recibos e Guias de Remessa (PDF)",
+    "title": "Gerador de Recibos &amp; Guias de Remessa (PDF) - Romaneios de Envio",
+    "description": "Gere romaneios de separação detalhados, recibos de compra e notas de entrega com códigos de rastreamento, SKUs e quantidades em formato PDF para download."
+  },
+  "recipe-serving-scaler": {
+    "name": "Multiplicador e Ajustador de Porções de Receitas",
+    "title": "Multiplicador &amp; Ajustador de Porções de Receitas - Escalar Quantidades de Ingredientes",
+    "description": "Ajuste receitas culinárias para mais ou para menos com base no número de convidados ou porções disponíveis, com quantidades fracionadas automáticas."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Guia Rápido de Regex e Testador de Padrões Comuns",
+    "title": "Guia Rápido de Expressões Regulares (Regex) &amp; Testador Interativo de Padrões",
+    "description": "Teste expressões regulares contra padrões de produção: E-mail, URL, IPv4, Telefone, UUID, Cores Hex e Slug com destaque de correspondências em tempo real."
+  },
+  "regex-tester": {
+    "name": "Testador e Analisador de Regex",
+    "title": "Testador de Expressões Regulares (Regex) - Testador &amp; Explicador de Regex Online",
+    "description": "Teste, depure e avalie expressões regulares em tempo real com destaque de correspondências, grupos de captura e configuração de flags (g, i, m, s)."
+  },
+  "remove-duplicate-lines": {
+    "name": "Ferramenta para Remover Linhas Duplicadas",
+    "title": "Ferramenta para Remover Linhas Duplicadas - Desduplicador &amp; Ordenador de Texto Online",
+    "description": "Remova instantaneamente linhas duplicadas de listas, arquivos de log, listas de e-mails ou dumps de banco de dados com opções de diferenciação entre maiúsculas e minúsculas."
+  },
+  "remove-empty-lines": {
+    "name": "Remover Linhas Vazias e Espaços em Branco",
+    "title": "Ferramenta para Remover Linhas Vazias - Limpar Linhas em Branco Online",
+    "description": "Limpe arquivos de texto e blocos de código removendo linhas em branco, linhas contendo apenas espaços e indentação inicial/final."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "Calculadora de Alugar vs. Comprar Imóvel",
+    "title": "Calculadora de Alugar vs. Comprar Imóvel - Comparação Patrimonial de 5, 10 e 30 Anos",
+    "description": "Compare os resultados financeiros de comprar um imóvel versus alugar e investir a diferença, considerando valorização patrimonial, manutenção e imposto predial."
+  },
+  "reverse-text-flip": {
+    "name": "Ferramenta para Inverter Texto e Palavras",
+    "title": "Ferramenta para Inverter Texto &amp; Palavras - Espelhar e Virar Texto Online",
+    "description": "Inverta strings de texto inteiras, inverta a ordem das palavras, vire letras de cabeça para baixo ou espelhe texto ao contrário."
+  },
+  "roas-cpa-calculator": {
+    "name": "Calculadora de RoAS e CPA para Campanhas de Anúncios",
+    "title": "Calculadora de RoAS &amp; CPA para Anúncios - ROI de Marketing &amp; CPC",
+    "description": "Calcule o Retorno sobre o Investimento em Anúncios (ROAS), Custo por Aquisição (CPA), Custo por Clique (CPC) e Taxa de Cliques (CTR) para campanhas digitais."
+  },
+  "robots-txt-generator": {
+    "name": "Gerador de robots.txt",
+    "title": "Gerador de robots.txt - Diretivas para Rastreadores de Busca &amp; Link de Sitemap",
+    "description": "Crie diretivas robots.txt válidas para Googlebot, Bingbot e rastreadores de IA com atrasos de rastreamento personalizados e links de sitemap."
+  },
+  "roman-numeral-converter": {
+    "name": "Conversor de Algarismos Romanos",
+    "title": "Conversor de Algarismos Romanos - Arábicos (1-3999) para Romanos (I, V, X, L, C, D, M)",
+    "description": "Converta números arábicos para algarismos romanos e converta algarismos romanos de volta para inteiros com notação subtrativa."
+  },
+  "rot13-caesar-cipher": {
+    "name": "Ferramenta de Cifra ROT13 e Cifra de César",
+    "title": "Codificador / Decodificador ROT13 &amp; Cifra de César - Ferramenta de Cifra de Substituição",
+    "description": "Codifique e decodifique ROT13, deslocamentos da cifra de César (1-25) e cifras de substituição básicas para spoilers e enigmas."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Ferramenta de Comparação Roth IRA vs. Traditional IRA",
+    "title": "Comparador Roth IRA vs. Traditional IRA - Imposto Agora vs. Imposto Depois",
+    "description": "Compare se uma conta Roth IRA ou Traditional IRA proporciona maior renda líquida na aposentadoria com base na sua faixa de imposto atual versus a faixa esperada na aposentadoria."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "Criador de Cantos Arredondados e Sombra Projetada",
+    "title": "Criador de Cantos Arredondados &amp; Sombra Projetada - Capturas de Tela de UI Elegantes",
+    "description": "Adicione cantos arredondados modernos (border-radius), sombras suaves de elevação e preenchimento transparente a fotos e capturas de tela de aplicativos."
+  },
+  "rss-to-pdf": {
+    "name": "RSS para PDF",
+    "title": "RSS para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta feeds de notícias e blogs sindicalizados em RSS / Atom em resumos compilados em PDF."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "Calculadora de Ritmo (Pace), Distância e Tempo Final de Corrida",
+    "title": "Calculadora de Ritmo, Distância &amp; Tempo Final - 5K, 10K, Meia e Maratona",
+    "description": "Calcule o ritmo de corrida (min/milha ou min/km), distância e tempo de conclusão para provas de 5K, 10K, Meia Maratona e Maratona Completa."
+  },
+  "sat-act-score-converter": {
+    "name": "Conversor de Pontuação SAT / ACT e Planejador de Metas",
+    "title": "Conversor de Pontuação SAT para ACT &amp; Ferramenta de Concordância de Percentil Nacional",
+    "description": "Converta entre pontuações do SAT (400-1600) e ACT (1-36) usando as diretrizes oficiais de concordância do College Board e ACT, com referências de percentis nacionais."
+  },
+  "schengen-calculator": {
+    "name": "Calculadora de Permanência 90/180 Dias no Espaço Schengen",
+    "title": "Calculadora de Visto 90/180 Dias Schengen - Conformidade de Janela Móvel",
+    "description": "Acompanhe datas de entrada e saída no Espaço Schengen Europeu para verificar a conformidade legal com o limite rigoroso de 90 dias em qualquer janela móvel de 180 dias."
+  },
+  "screen-viewport-checker": {
+    "name": "Verificador de Tamanho de Tela e Viewport",
+    "title": "Verificador de Tamanho de Tela, Janela &amp; Viewport - Dimensões em Tempo Real",
+    "description": "Monitore a resolução da tela, largura/altura interna da viewport, proporção de pixels do dispositivo (Retina), orientação e breakpoints de media queries CSS em tempo real."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "Assistente de Proporção de Tela (Aspect Ratio) e Resolução",
+    "title": "Assistente de Proporção de Tela &amp; Resolução - 16:9, 4:3, 21:9 &amp; Personalizado",
+    "description": "Encontre proporções correspondentes (16:9, 4:3, 21:9, 1:1, 9:16) e calcule dimensões de largura ou altura ausentes."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "Criador de Moldura e Fundo Gradiente para Capturas de Tela",
+    "title": "Criador de Moldura &amp; Fundo Gradiente para Capturas de Tela - Mockups de Marketing",
+    "description": "Envolva capturas de tela de aplicativos em cabeçalhos elegantes de janela do macOS (botões vermelho, amarelo e verde), barras de endereço de navegador e fundos gradientes vibrantes."
+  },
+  "semver-comparer-bump": {
+    "name": "Comparador e Incrementador de SemVer",
+    "title": "Comparador de SemVer &amp; Incrementador de Versão - Assistente de Versionamento Semântico",
+    "description": "Valide strings de versionamento semântico (SemVer 2.0.0), compare a precedência entre duas versões e calcule incrementos de versão major, minor, patch e prerelease."
+  },
+  "sentence-shuffler": {
+    "name": "Embaralhador de Frases e Formatador de Parágrafos",
+    "title": "Embaralhador de Frases &amp; Formatador de Parágrafos - Randomizar e Reestruturar Texto",
+    "description": "Randomize a ordem das frases, embaralhe listas com marcadores, inverta sequências, remova linhas vazias e formate parágrafos com espaçamento limpo e marcadores."
+  },
+  "simple-interest-calculator": {
+    "name": "Calculadora de Juros Simples",
+    "title": "Calculadora de Juros Simples - Fórmula J = P × i × t",
+    "description": "Calcule juros simples, valores totais de pagamento e juros acumulados em empréstimos, notas promissórias e dívidas de curto prazo."
+  },
+  "sleep-cycle-calculator": {
+    "name": "Calculadora de Ciclo do Sono e Horário de Dormir/Acordar",
+    "title": "Calculadora de Ciclo do Sono - Planejador de Ondas Circadianas de 90 Minutos",
+    "description": "Calcule o horário ideal para adormecer ou acordar sentindo-se descansado, com base nos ciclos naturais de sono REM de 90 minutos."
+  },
+  "social-media-fancy-fonts": {
+    "name": "Gerador de Fontes Estilizadas para Bio de Redes Sociais",
+    "title": "Gerador de Fontes Estilizadas para Bio de Redes Sociais - 20+ Estilos Unicode",
+    "description": "Transforme texto normal em mais de 20 fontes Unicode estilizadas: 𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ para bio do Instagram e postagens no Twitter."
+  },
+  "safe-zone-checker": {
+    "name": "Verificador de Zona Segura para Redes Sociais - YouTube Shorts, Reels, TikTok",
+    "title": "Verificador de Zona Segura para Redes Sociais - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "Verifique as zonas seguras de vídeo e imagem vertical 9:16 para YouTube Shorts, Instagram Reels e TikTok. Teste cortes por botões da interface, áreas de legenda e baixe guias compostos no lado do cliente."
+  },
+  "sort-lines": {
+    "name": "Ordenar Linhas de Texto (A-Z, Z-A, Comprimento)",
+    "title": "Ordenar Linhas de Texto - Ferramenta de Ordenação Alfabética, Reversa &amp; por Comprimento",
+    "description": "Ordene listas e linhas de texto em ordem alfabética (A-Z ou Z-A), ordem alfanumérica natural ou pelo número de caracteres da linha."
+  },
+  "speed-converter": {
+    "name": "Conversor de Velocidade",
+    "title": "Conversor de Velocidade - mph, km/h, nós, m/s",
+    "description": "Converta velocidades entre milhas por hora (mph), quilômetros por hora (km/h), nós e metros por segundo (m/s)."
+  },
+  "sql-in-clause-formatter": {
+    "name": "Formatador de Cláusula SQL IN e Listas de Valores em Lote",
+    "title": "Formatador de Cláusula SQL IN - Converter Listas em Consultas SQL com Aspas",
+    "description": "Transforme listas de IDs, SKUs ou strings de planilhas em cláusulas SQL devidamente formatadas `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` com divisão em lotes."
+  },
+  "sql-query-formatter": {
+    "name": "Formatador de Consultas SQL",
+    "title": "Formatador de Consultas SQL - Embelezador de SQL Online &amp; Capitalizador de Palavras-Chave",
+    "description": "Formate consultas SQL complexas com indentação padrão, palavras-chave em maiúsculas e alinhamento limpo de cláusulas."
+  },
+  "srt-to-pdf": {
+    "name": "SRT para PDF",
+    "title": "SRT para PDF - Ferramenta Online Grátis no Navegador | MultiTools Hub",
+    "description": "Converta legendas SRT de filmes e vídeos em transcrições de roteiro em PDF formatadas e com marcação de tempo."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "Cronômetro e Gravador de Voltas (Laps)",
+    "title": "Cronômetro &amp; Gravador de Voltas - Cronometragem com Precisão de Milissegundos",
+    "description": "Acompanhe tempos parciais de voltas com precisão de milissegundos, registre diferenças de intervalos e exporte registros de voltas."
+  },
+  "html-tag-stripper": {
+    "name": "Remover Tags HTML para Texto Simples",
+    "title": "Remover Tags HTML para Texto Simples - Limpador de HTML &amp; Removedor de Tags Online",
+    "description": "Remova todas as tags de marcação HTML, scripts e estilos CSS de páginas web formatadas, extraindo texto puro sem formatação."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Calculadora de Taxas do Stripe, PayPal e Gateways de Pagamento",
+    "title": "Calculadora de Taxas do Stripe, PayPal &amp; Gateways de Pagamento - Valor Líquido",
+    "description": "Calcule as taxas de processamento e os valores líquidos recebidos no Stripe (2,9% + US$ 0,30), PayPal e Shopify Payments para vendas nacionais e internacionais."
+  },
+  "svg-minifier-beautifier": {
+    "name": "Minificador e Formatador de Código SVG",
+    "title": "Minificador &amp; Formatador de Código SVG - Código Vetorial Limpo",
+    "description": "Minifique marcações SVG para remover metadados, comentários e tags vazias e reduzir o tamanho do arquivo, ou formate o SVG com indentação adequada."
+  },
+  "svg-color-changer": {
+    "name": "Alterador de Cores SVG e Exportador PNG - Recolorir Vetores Online",
+    "title": "Alterador de Cores SVG e Exportador PNG - Recolorir Vetores Online | MultiTools Hub",
+    "description": "Recolora arquivos vetoriais SVG e exporte PNGs em alta resolução (1x, 2x, 4x) diretamente no navegador. Detecção automática de cores de preenchimento e traço, pré-visualização em tempo real e 100% privado."
+  },
+  "svg-to-avif": {
+    "name": "Conversor de SVG para AVIF",
+    "title": "Conversor de SVG para AVIF - Converter SVG para AVIF Online Grátis",
+    "description": "Converta imagens SVG para o formato AVIF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-bmp": {
+    "name": "Conversor de SVG para BMP",
+    "title": "Conversor de SVG para BMP - Converter SVG para BMP Online Grátis",
+    "description": "Converta imagens SVG para o formato BMP online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-data-uri": {
+    "name": "Gerador de SVG para Data URI / Fundo CSS",
+    "title": "Gerador de SVG para Data URI / Fundo CSS - Código Vetorial Inline",
+    "description": "Converta código SVG em Data URIs codificados para URL, strings Base64, regras CSS background-image e tags HTML img para desenvolvimento web inline."
+  },
+  "svg-to-gif": {
+    "name": "Conversor de SVG para GIF",
+    "title": "Conversor de SVG para GIF - Converter SVG para GIF Online Grátis",
+    "description": "Converta imagens SVG para o formato GIF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-ico": {
+    "name": "Conversor de SVG para ICO",
+    "title": "Conversor de SVG para ICO - Converter SVG para ICO Online Grátis",
+    "description": "Converta imagens SVG para o formato ICO online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-jpg": {
+    "name": "Conversor de SVG para JPG",
+    "title": "Conversor de SVG para JPG - Converter SVG para JPG Online Grátis",
+    "description": "Converta imagens SVG para o formato JPG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "pdf-to-svg": {
+    "name": "PDF para SVG",
+    "title": "PDF para SVG - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Converta páginas PDF em gráficos vetoriais escaláveis SVG de alta precisão diretamente no seu navegador."
+  },
+  "svg-to-pdf": {
+    "name": "SVG para PDF",
+    "title": "SVG para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Rasterize e compile ilustrações vetoriais SVG em páginas PDF de alta nitidez."
+  },
+  "svg-to-png": {
+    "name": "Conversor de SVG para PNG",
+    "title": "Conversor de SVG para PNG - Converter SVG para PNG Online Grátis",
+    "description": "Converta imagens SVG para o formato PNG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-tiff": {
+    "name": "Conversor de SVG para TIFF",
+    "title": "Conversor de SVG para TIFF - Converter SVG para TIFF Online Grátis",
+    "description": "Converta imagens SVG para o formato TIFF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "svg-to-webp": {
+    "name": "Conversor de SVG para WebP",
+    "title": "Conversor de SVG para WebP - Converter SVG para WebP Online Grátis",
+    "description": "Converta imagens SVG para o formato WebP online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "temperature-converter": {
+    "name": "Conversor de Temperatura",
+    "title": "Conversor de Temperatura - Celsius (°C), Fahrenheit (°F), Kelvin (K)",
+    "description": "Converta temperaturas entre Celsius, Fahrenheit e Kelvin com fórmulas termodinâmicas científicas padrão."
+  },
+  "terms-disclaimer-generator": {
+    "name": "Gerador de Termos de Uso e Aviso Legal",
+    "title": "Gerador de Termos de Uso &amp; Aviso Legal - Modelo de Contrato para Sites",
+    "description": "Crie Termos de Uso padrão, cláusulas de isenção e limitação de responsabilidade e contratos de usuário para sites e utilitários online."
+  },
+  "text-diff-checker": {
+    "name": "Comparador e Diff de Textos",
+    "title": "Comparador / Diff de Textos - Verificador de Diferenças Lado a Lado Online",
+    "description": "Compare dois trechos de texto ou blocos de código lado a lado, destacando linhas adicionadas, removidas e modificadas em tempo real."
+  },
+  "text-slug-generator": {
+    "name": "Gerador de Slug de Texto e Permalink de URL",
+    "title": "Gerador de Slug de Texto &amp; Permalink de URL - URLs Limpas para SEO",
+    "description": "Transforme títulos e manchetes de artigos em slugs de URL limpos, em minúsculas e separados por hífen, com transliteração Unicode."
+  },
+  "text-to-speech-reader": {
+    "name": "Leitor de Texto para Voz (TTS)",
+    "title": "Leitor de Texto para Voz (TTS) - Sintetizador de Voz no Navegador",
+    "description": "Ouça artigos, revise textos e converta conteúdos escritos em fala usando a API nativa SpeechSynthesis do seu navegador."
+  },
+  "tiff-to-bmp": {
+    "name": "Conversor de TIFF para BMP",
+    "title": "Conversor de TIFF para BMP - Converter TIFF para BMP Online Grátis",
+    "description": "Converta imagens TIFF para o formato BMP online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "tiff-to-gif": {
+    "name": "Conversor de TIFF para GIF",
+    "title": "Conversor de TIFF para GIF - Converter TIFF para GIF Online Grátis",
+    "description": "Converta imagens TIFF para o formato GIF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "tiff-to-jpg": {
+    "name": "Conversor de TIFF para JPG",
+    "title": "Conversor de TIFF para JPG - Converter TIFF para JPG Online Grátis",
+    "description": "Converta imagens TIFF para o formato JPG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF para PDF",
+    "title": "TIFF para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Converta imagens TIFF de editoração eletrônica e digitalizações em múltiplas faixas em arquivos PDF unificados."
+  },
+  "tiff-to-png": {
+    "name": "Conversor de TIFF para PNG",
+    "title": "Conversor de TIFF para PNG - Converter TIFF para PNG Online Grátis",
+    "description": "Converta imagens TIFF para o formato PNG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "tiff-to-webp": {
+    "name": "Conversor de TIFF para WebP",
+    "title": "Conversor de TIFF para WebP - Converter TIFF para WebP Online Grátis",
+    "description": "Converta imagens TIFF para o formato WebP online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "Formatador de Ganchos e CTAs para TikTok / Reels",
+    "title": "Formatador de Ganchos &amp; CTAs para TikTok / Reels - Ganchos Virais de Vídeo",
+    "description": "Explore mais de 50 fórmulas virais de ganchos de 3 segundos e chamadas para ação organizadas por nicho: Tecnologia, Negócios, Finanças, Estilo de Vida e Educação."
+  },
+  "time-unit-converter": {
+    "name": "Conversor de Unidades de Tempo",
+    "title": "Conversor de Unidades de Tempo - Milissegundos, Segundos, Minutos, Horas, Dias, Semanas",
+    "description": "Converta entre milissegundos (ms), segundos (s), minutos (min), horas (h), dias, semanas e anos com alta precisão."
+  },
+  "timezone-meeting-overlap": {
+    "name": "Localizador de Horários em Comum por Fuso Horário",
+    "title": "Localizador de Horários em Comum por Fuso Horário - Horário Comercial Global",
+    "description": "Encontre horários comerciais coincidentes entre vários fusos horários globais (Nova York, Londres, Tóquio, Sydney) para agendar reuniões de equipes internacionais."
+  },
+  "tip-split-bill-calculator": {
+    "name": "Calculadora de Gorjeta e Divisão de Conta (Restaurantes)",
+    "title": "Calculadora de Gorjeta &amp; Divisão de Conta (Restaurantes) - Taxa de Serviço",
+    "description": "Calcule gorjetas de restaurante (15%, 18%, 20%, 25%), divida a conta igualmente entre os participantes e arredonde os valores totais."
+  },
+  "tsv-to-csv-converter": {
+    "name": "Conversor de TSV para CSV",
+    "title": "Conversor de TSV para CSV &amp; CSV para TSV - Transformador Rápido de Delimitadores",
+    "description": "Converta rapidamente arquivos TSV (valores separados por tabulação) para CSV (valores separados por vírgula) ou vice-versa, com delimitadores personalizáveis e escape de aspas."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Guia de Zona Segura para Overlay da Twitch / Lives",
+    "title": "Guia de Zona Segura para Overlay da Twitch / Lives - Layouts em 1080p",
+    "description": "Verifique zonas seguras de webcam, caixas de chat, alertas de seguidores e HUD de jogos em uma tela de 1920x1080 para Twitch, Kick e YouTube Live."
+  },
+  "twitter-card-generator": {
+    "name": "Gerador de Tags de Twitter / X Card",
+    "title": "Gerador de Meta Tags Twitter Card - Cards Sociais Avançados para o X",
+    "description": "Crie meta tags de Twitter/X Card (summary, summary_large_image, player) com perfis de autor e pré-visualização de imagem."
+  },
+  "txt-to-pdf": {
+    "name": "TXT para PDF",
+    "title": "TXT para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Converta arquivos de texto simples com formatação limpa e paginação em PDFs estilizados."
+  },
+  "unix-timestamp-converter": {
+    "name": "Conversor de Unix Timestamp e Epoch",
+    "title": "Conversor de Unix Timestamp &amp; Formatador de Data Epoch - Segundos &amp; Milissegundos",
+    "description": "Converta timestamps Unix epoch em datas legíveis (UTC e hora local) ou converta datas em segundos de 10 dígitos e milissegundos de 13 dígitos."
+  },
+  "url-encoder-decoder": {
+    "name": "Codificador e Decodificador de URL",
+    "title": "Codificador &amp; Decodificador de URL - Ferramenta Online de Percent-Encoding",
+    "description": "Codifique textos em componentes de URI com percent-encoding (%20, %2F) ou decodifique URLs codificadas de volta para texto legível."
+  },
+  "passport-photo-maker": {
+    "name": "Criador de Foto 2x2 para Passaporte e Visto dos EUA - Folha de Impressão",
+    "title": "Criador de Foto 2x2 para Passaporte e Visto dos EUA - Folha de Impressão | MultiTools Hub",
+    "description": "Criador gratuito de fotos 2x2 polegadas para passaporte e visto dos EUA. Recorte, alinhe com guias biométricas de olhos e cabeça e baixe fotos avulsas de 600x600 px (300 DPI) ou folhas 4x6 com 6 fotos para CVS, Walgreens ou Walmart. 100% privado."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "Calculadora de Aposentadoria 401(k) dos EUA e Contribuição da Empresa",
+    "title": "Calculadora de Crescimento 401(k) dos EUA &amp; Contribuição Patronal",
+    "description": "Projete sua reserva de aposentadoria com aportes salariais no plano 401(k), contrapartida do empregador, juros compostos anuais de mercado e projeções de longo prazo."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "Consulta e Validador de Código de Área e ZIP Code dos EUA",
+    "title": "Consulta e Validador de Código de Área e ZIP Code dos EUA | MultiTools Hub",
+    "description": "Pesquisa offline instantânea de todos os códigos de área telefônicos dos EUA (ex.: 212 NYC, 310 LA) e validação de formato de código postal ZIP de 5 dígitos com dados de estado, capital e fuso horário."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "Comparador de Leasing vs. Financiamento de Veículos nos EUA",
+    "title": "Calculadora de Leasing vs. Financiamento Automotivo nos EUA - Parcela &amp; Custo Total",
+    "description": "Compare leasing e compra de um carro novo com parcelas mensais, conversão de money factor, valor residual, depreciação e custo líquido em 3 anos."
+  },
+  "baby-name-initials-checker": {
+    "name": "Verificador de Sílabas e Iniciais de Nome de Bebê (EUA)",
+    "title": "Verificador de Iniciais de Monograma &amp; Ritmo Silábico de Nome de Bebê",
+    "description": "Verifique combinações de nomes de bebê para evitar siglas embaraçosas nas iniciais, confira a ordem das letras do monograma e analise o ritmo fonético das sílabas."
+  },
+  "baking-pan-size-converter": {
+    "name": "Conversor de Tamanho Equivalente de Assadeira (Padrão EUA)",
+    "title": "Conversor de Tamanho &amp; Volume Equivalente de Assadeira (EUA) - Substituição de Formas",
+    "description": "Adapte receitas entre formas retangulares de 9x13 pol, quadradas de 8x8 pol e redondas de 9 pol calculando a área exata e os fatores multiplicadores dos ingredientes."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "Simulador de Imposto sobre Ganho de Capital nos EUA",
+    "title": "Simulador de Imposto sobre Ganho de Capital nos EUA - Curto vs. Longo Prazo",
+    "description": "Calcule impostos federais devidos sobre vendas de ações, criptomoedas e imóveis usando as faixas de longo prazo do IRS (0%, 15% e 20%) ou as alíquotas ordinárias de curto prazo."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "Simulador de Child Tax Credit e Auxílio-Creche nos EUA",
+    "title": "Simulador de Child Tax Credit (CTC) &amp; Crédito para Cuidados com Dependentes nos EUA",
+    "description": "Estime seu Child Tax Credit (US$ 2.000 por filho elegível menor de 17 anos), o Additional Child Tax Credit (ACTC) reembolsável e os limites de redução por AGI."
+  },
+  "us-closing-costs-calculator": {
+    "name": "Simulador de Custos de Fechamento Imobiliário nos EUA (Comprador e Vendedor)",
+    "title": "Simulador de Custos de Fechamento nos EUA - Taxas de Financiamento, Seguro de Título &amp; Escrow",
+    "description": "Estime custos típicos de fechamento para compradores e vendedores (2% a 5% do valor do imóvel), incluindo taxas de originação, avaliação, pesquisa de título, impostos de transferência e adiantamentos de escrow."
+  },
+  "us-college-gpa-converter": {
+    "name": "Conversor de Notas Universitárias para a Escala GPA 4.0 dos EUA",
+    "title": "Conversor de GPA Universitário dos EUA para Escala 4.0 - Conceitos, Porcentagem &amp; Escala 10.0",
+    "description": "Converta notas em porcentagem, conceitos por letra e sistemas internacionais de 10.0 ou 20.0 pontos para a escala universitária padrão de GPA acumulado 4.0 dos EUA."
+  },
+  "us-cover-letter-builder": {
+    "name": "Construtor de Seções de Carta de Apresentação (Padrão EUA)",
+    "title": "Construtor de Seções de Carta de Apresentação (EUA) - Formatador Profissional de Carta Comercial",
+    "description": "Monte uma carta de apresentação corporativa profissional no padrão dos EUA com bloco de contato no cabeçalho, saudação ao recrutador, parágrafo de abertura, tópicos de conquistas e encerramento com chamada para ação."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "Calculadora de Quitação e Juros de Cartão de Crédito (EUA)",
+    "title": "Calculadora de Quitação &amp; Juros de Cartão de Crédito (EUA) - Pagamento Mínimo vs. Fixo",
+    "description": "Descubra quanto tempo levará para quitar a dívida do cartão de crédito fazendo pagamentos mínimos versus parcelas mensais fixas e calcule o total de juros economizados."
+  },
+  "dst-shift-calculator": {
+    "name": "Calculadora de Mudança do Horário de Verão dos EUA (DST)",
+    "title": "Calculadora de Horário de Verão dos EUA (DST) - Datas de Adiantar &amp; Atrasar o Relógio",
+    "description": "Encontre as datas e horários exatos das mudanças do Horário de Verão nos EUA (DST) para anos atuais e futuros, incluindo as exceções do Arizona e do Havaí."
+  },
+  "signature-generator": {
+    "name": "Criador de Assinatura Digital e Rubrica (EUA) - PNG Transparente e SVG",
+    "title": "Criador de Assinatura Digital e Rubrica (EUA) - PNG Transparente e SVG | MultiTools Hub",
+    "description": "Crie assinaturas digitais e rubricas realistas online. Desenhe com mouse ou caneta stylus, ou digite em fontes caligráficas cursivas elegantes. Baixe em PNG transparente de alta resolução e SVG vetorial. 100% privado."
+  },
+  "oven-temperature-converter": {
+    "name": "Conversor de Temperatura de Forno de Fahrenheit para Celsius (EUA)",
+    "title": "Conversor de Temperatura de Forno (EUA) - Fahrenheit, Celsius, Gas Mark &amp; Convecção",
+    "description": "Converta temperaturas de cozimento entre Fahrenheit dos EUA (°F), Celsius europeu (°C) e Gas Mark do Reino Unido, aplicando automaticamente o ajuste de -25°F para forno com ventilação (convecção)."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "Calendário de Feriados Federais e Feriadões dos EUA",
+    "title": "Calendário de Feriados Federais &amp; Feriados Prolongados dos EUA - Planejador Oficial",
+    "description": "Consulte todos os 11 feriados públicos federais oficiais dos EUA para qualquer ano, confira as datas observadas e planeje folgas estratégicas para criar feriados prolongados de 4 e 5 dias."
+  },
+  "us-home-affordability-calculator": {
+    "name": "Calculadora de Capacidade de Compra de Imóvel nos EUA (Regra 28/36)",
+    "title": "Calculadora de Capacidade de Compra de Imóvel nos EUA - Regra 28/36 de DTI",
+    "description": "Determine o valor máximo de compra de imóvel e limite de financiamento usando diretrizes padrão de análise hipotecária (índices de comprometimento de renda de 28% frontal e 36% total)."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "Rastreador de Contribuições HSA dos EUA",
+    "title": "Rastreador de Contribuições HSA dos EUA - Calculadora de Poupança Saúde com Triplo Benefício Fiscal",
+    "description": "Acompanhe as contribuições anuais à conta Health Savings Account (HSA) em relação aos limites legais do IRS (US$ 4.300 individual / US$ 8.550 familiar em 2025) e calcule a economia tributária tripla."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "Verificador de Data de Corte Escolar e Jardim de Infância (EUA)",
+    "title": "Verificador de Data de Corte para Jardim de Infância &amp; Ensino Fundamental nos EUA",
+    "description": "Descubra em qual ano letivo seu filho está elegível para ingressar no jardim de infância (kindergarten) com base na data de nascimento e nas datas de corte legais de cada estado."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "Estimador DIY de Gramado, Tinta, Concreto e Cobertura Vegetal (EUA)",
+    "title": "Estimador DIY de Gramado, Tinta, Concreto e Cobertura Vegetal (EUA) | MultiTools Hub",
+    "description": "Calcule quantidades precisas de materiais para reformas domésticas nas unidades tradicionais dos EUA: galões de tinta, jardas cúbicas de mulch (sacos de 2 e 3 pés cúbicos), lajes de concreto (sacos de 60 e 80 lb) e sementes de grama."
+  },
+  "business-card-letterhead-maker": {
+    "name": "Criador de Papel Timbrado e Cartão de Visita para Impressão (EUA / PDF)",
+    "title": "Criador de Papel Timbrado e Cartão de Visita para Impressão (EUA / PDF) | MultiTools Hub",
+    "description": "Gere folhas padrão Carta dos EUA (8,5x11 pol) com 10 cartões de visita de 3,5x2 pol (compatível com Avery 5371) e PDFs corporativos de papel timbrado diretamente no navegador."
+  },
+  "us-vin-decoder-validator": {
+    "name": "Decodificador e Validador de Placa e Chassi VIN dos EUA",
+    "title": "Decodificador e Validador de Placa e Chassi VIN dos EUA | MultiTools Hub",
+    "description": "Valide offline qualquer número de identificação veicular (VIN) dos EUA de 17 caracteres usando a verificação oficial do dígito Módulo-11 da NHTSA, país de origem, fabricante, ano-modelo e guia de formatos de placas dos 50 estados."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "Calculadora de Dedução de Quilometragem nos EUA (IRS)",
+    "title": "Calculadora de Dedução de Milhagem nos EUA - Taxas Padrão do IRS (2025/2026)",
+    "description": "Calcule despesas dedutíveis de deslocamento para negócios, saúde, mudança e caridade usando as taxas padrão oficiais de milhagem do IRS para reduzir a renda tributável."
+  },
+  "military-time-date-calculator": {
+    "name": "Calculadora de Horário Militar (24h) e Duração entre Datas (EUA)",
+    "title": "Calculadora de Horário Militar (24h) e Duração entre Datas (EUA) | MultiTools Hub",
+    "description": "Converta horários de 12 horas (AM/PM) para o formato militar de 24 horas dos EUA com pronúncia fonética, calcule durações exatas entre datas, dias úteis sem fins de semana e some ou subtraia datas do calendário."
+  },
+  "mortgage-loan-calculator": {
+    "name": "Calculadora de Hipoteca e Empréstimo dos EUA - Parcela Mensal e Amortização",
+    "title": "Calculadora de Hipoteca e Empréstimo dos EUA - Parcela Mensal e Amortização | MultiTools Hub",
+    "description": "Calculadora gratuita de hipoteca e empréstimo dos EUA. Detalhamento em tempo real da parcela mensal para Principal e Juros, Imposto Predial, Seguro Residencial e PMI. Tabela de amortização com exportação em CSV. 100% privada."
+  },
+  "moving-box-truck-estimator": {
+    "name": "Estimador de Caixas de Mudança e Tamanho de Caminhão (EUA)",
+    "title": "Estimador de Caixas &amp; Caminhão de Mudança (EUA) - Dimensionamento U-Haul / Penske",
+    "description": "Estime a quantidade necessária de caixas de mudança (pequenas, médias, guarda-roupa) e determine o tamanho ideal do caminhão (10, 15, 20 ou 26 pés) com base no número de quartos."
+  },
+  "overtime-pay-calculator": {
+    "name": "Calculadora de Horas Extras e Adicional de Turno (EUA)",
+    "title": "Calculadora de Horas Extras nos EUA - Hora e Meia &amp; Hora em Dobro pela FLSA",
+    "description": "Calcule o pagamento de horas extras segundo a lei federal FLSA (1,5x após 40 horas semanais), adicionais de turno de fim de semana e remuneração em dobro em feriados."
+  },
+  "us-paycheck-calculator": {
+    "name": "Simulador de Salário Líquido dos EUA (Paycheck)",
+    "title": "Simulador de Salário Líquido nos EUA - Calculadora de Imposto Federal &amp; FICA",
+    "description": "Estime seu salário líquido após imposto de renda federal, Social Security (6,2%), Medicare (1,45%) e impostos estaduais, com detalhamento quinzenal, semimensal e mensal."
+  },
+  "pet-age-in-human-years": {
+    "name": "Calculadora de Idade do Pet em Anos Humanos (Padrão EUA)",
+    "title": "Calculadora de Idade do Pet em Anos Humanos - Padrões AAHA para Cães &amp; Gatos",
+    "description": "Calcule a idade equivalente do seu cão ou gato em anos humanos usando fórmulas veterinárias modernas (considerando a expectativa de vida de raças pequenas, médias e gigantes)."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "Simulador de Imposto Predial e Escrow nos EUA",
+    "title": "Simulador de Imposto Predial &amp; Escrow nos EUA - Detalhamento Mensal da Hipoteca",
+    "description": "Calcule os pagamentos mensais de reserva (escrow) para imposto predial e seguro residencial usando alíquotas municipais, taxas millage e valor de mercado do imóvel."
+  },
+  "real-estate-commission-calculator": {
+    "name": "Calculadora de Comissão Imobiliária e Divisão entre Corretores (EUA)",
+    "title": "Calculadora de Comissão Imobiliária e Divisão entre Corretores (EUA) | MultiTools Hub",
+    "description": "Calcule divisões de comissão de corretores imobiliários, parcelas da imobiliária captadora e compradora, taxas de franquia, taxas operacionais e ganho líquido após impostos de autônomo."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "Calculadora de Ponto de Equilíbrio de Refinanciamento nos EUA",
+    "title": "Calculadora de Ponto de Equilíbrio de Refinanciamento Imobiliário nos EUA - Custos vs. Economia Mensal",
+    "description": "Calcule o número exato de meses necessários para recuperar os custos de fechamento do refinanciamento e analise a economia total de juros entre sua hipoteca atual e uma nova taxa."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "Calculadora de Rentabilidade de Aluguel e Cap Rate (EUA)",
+    "title": "Calculadora de Rentabilidade Imobiliária &amp; Cap Rate nos EUA",
+    "description": "Analise imóveis para investimento: Receita Operacional Líquida (NOI), Taxa de Capitalização (Cap Rate %), Rendimento Bruto de Aluguel e retorno Cash-on-Cash."
+  },
+  "resume-action-verb-checker": {
+    "name": "Verificador de Verbos de Ação e Palavras-Chave para Currículo (EUA)",
+    "title": "Verificador de Verbos de Ação &amp; Palavras de Impacto para Currículo - Otimizador para ATS",
+    "description": "Analise os tópicos do seu currículo em busca de linguagem fraca ou passiva e substitua-os por verbos de ação de alto impacto em Liderança, Engenharia e Crescimento."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "Estimador de Combustível e Paradas para Viagem de Carro (EUA)",
+    "title": "Estimador de Combustível &amp; Tempo de Viagem (EUA) - Gasto com Gasolina &amp; Paradas",
+    "description": "Calcule despesas com combustível, galões necessários, tempo de direção e paradas recomendadas para viagens rodoviárias com base no consumo (MPG) do veículo e no preço da gasolina."
+  },
+  "salary-to-hourly-converter": {
+    "name": "Conversor de Salário Anual para Valor por Hora (EUA)",
+    "title": "Conversor de Salário Anual para Valor por Hora (EUA) - Detalhamento Anual, Mensal, Semanal &amp; por Hora",
+    "description": "Converta salários anuais em valores exatos por hora, ganhos diários, remuneração semanal e multiplicadores de hora extra com base no padrão de 2.080 horas anuais de trabalho."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "Calculadora de Imposto sobre Vendas (Sales Tax) e Gorjeta nos EUA",
+    "title": "Calculadora de Imposto sobre Vendas (Sales Tax) e Gorjeta nos EUA | MultiTools Hub",
+    "description": "Calcule com precisão o imposto estadual sobre vendas (sales tax) dos EUA, porcentagens de gorjeta em restaurantes (15%, 18%, 20%, 25%) e divida contas igualmente com amigos. 100% privado, no navegador."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "Calculadora Reversa de Sales Tax dos EUA",
+    "title": "Calculadora Reversa de Sales Tax dos EUA - Extrair Subtotal sem Imposto do Recibo",
+    "description": "Faça o cálculo reverso do valor antes dos impostos, preço líquido e valor exato de sales tax pago a partir do total de um recibo, com alíquotas estaduais e municipais personalizadas."
+  },
+  "grade-percentage-to-letter": {
+    "name": "Conversor de Nota em Porcentagem para Conceito por Letra (EUA)",
+    "title": "Conversor de Nota em Porcentagem para Conceito por Letra (EUA) - Escalas Padrão &amp; Ensino Médio",
+    "description": "Converta notas de provas em porcentagem para conceitos por letra (A+, A, A-, B+, B, C, D, F) com pontos de qualidade GPA, critérios de aprovação e distinções acadêmicas."
+  },
+  "us-lease-proration-calculator": {
+    "name": "Calculadora de Depósito Caução e Aluguel Proporcional (EUA)",
+    "title": "Calculadora de Depósito Caução &amp; Aluguel Proporcional (EUA) - Entrada no Meio do Mês",
+    "description": "Calcule o aluguel proporcional exato para mudanças no meio do mês (método bancário de 30 dias vs. dias reais do calendário) e o custo total de entrada incluindo o depósito caução."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "Simulador de Imposto de Autônomo (1099) e Pagamento Trimestral nos EUA",
+    "title": "Simulador de Imposto de Autônomo (1099) &amp; Pagamento Trimestral Estimado nos EUA",
+    "description": "Calcule o imposto de autônomo do Schedule SE (15,3%), ajustes de lucro líquido (92,35%) e os valores das guias trimestrais de imposto estimado do IRS (1040-ES)."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "Conversor de Tamanho de Calçados, Roupas e Anéis (Padrão EUA)",
+    "title": "Conversor Internacional de Tamanhos de Calçados, Roupas &amp; Anéis (EUA)",
+    "description": "Converta numeração de calçados dos EUA para os padrões do Reino Unido, União Europeia e centímetros do Japão, e converta milímetros de diâmetro/circunferência do dedo para a numeração padrão de anéis dos EUA."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "Estimador de Custo Inicial para Pequenas Empresas nos EUA",
+    "title": "Estimador de Custo Inicial para Pequenas Empresas nos EUA - Planejador de Capital &amp; Caixa",
+    "description": "Calcule investimentos iniciais únicos, registro de LLC, estoque inicial e reserva de capital de giro operacional para 6 meses para novos negócios."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "Gerador de Etiqueta de Envio e Envelope Padrão EUA (4x6 e Avery 5160)",
+    "title": "Gerador de Etiqueta de Envio e Envelope Padrão EUA (4x6 e Avery 5160) | MultiTools Hub",
+    "description": "Gere etiquetas térmicas diretas de envio de 4x6 polegadas, folhas de endereçamento adesivas Avery 5160 (30 por página Carta dos EUA) e PDFs de envelopes comerciais #10 para impressão local imediata."
+  },
+  "us-student-loan-calculator": {
+    "name": "Calculadora de Empréstimo Estudantil e Amortização nos EUA",
+    "title": "Calculadora de Pagamento &amp; Amortização de Empréstimo Estudantil nos EUA - Planos Padrão vs. IDR",
+    "description": "Calcule parcelas mensais de empréstimos estudantis, juros totais em cronogramas de amortização de 10 a 25 anos e compare o pagamento padrão com planos baseados na renda (IDR)."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "Planejador de Reuniões por Fuso Horário dos EUA (EST, CST, MST, PST)",
+    "title": "Planejador de Reuniões por Fuso Horário dos EUA (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "Coordene reuniões remotas e chamadas com clientes nos 6 fusos horários dos EUA (Eastern, Central, Mountain, Pacific, Alasca, Havaí). Visualização de sobreposição comercial e cópia de convite em 1 clique."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "Guia de Etiqueta de Gorjetas e Taxa de Serviço nos EUA",
+    "title": "Guia de Etiqueta de Gorjetas &amp; Calculadora nos EUA - Restaurantes, Entregas &amp; Transporte por App",
+    "description": "Calcule gorjetas justas nos EUA para restaurantes (18%, 20%, 22%), entregas de comida, carros por aplicativo, bartenders e salões de beleza com divisão de conta."
+  },
+  "wedding-budget-allocator": {
+    "name": "Distribuidor de Orçamento para Casamento e Eventos (EUA)",
+    "title": "Distribuidor de Orçamento para Casamento &amp; Eventos (EUA) - Divisões Padrão do Setor",
+    "description": "Distribua o orçamento total do casamento ou evento entre local da recepção, buffet, fotografia, decoração floral, vestuário e reserva de emergência."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "Conversor de Jardas, Pés Quadrados e Acres (EUA)",
+    "title": "Conversor de Área de Terrenos dos EUA - Pés Quadrados, Jardas Quadradas, Acres &amp; Hectares",
+    "description": "Converta dimensões de imóveis e terrenos entre Pés Quadrados (sq ft), Jardas Quadradas, Acres (43.560 sq ft) e Hectares métricos."
+  },
+  "user-agent-inspector": {
+    "name": "Inspetor de User-Agent e Navegador",
+    "title": "Inspetor de User-Agent &amp; Recursos do Navegador - Verificador de Ambiente do Cliente",
+    "description": "Inspecione a string User-Agent do navegador, plataforma, motor, idioma, cookies e recursos modernos das Web APIs de HTML5."
+  },
+  "utm-campaign-url-builder": {
+    "name": "Construtor de URL de Campanha UTM",
+    "title": "Construtor de URL de Campanha UTM - Rastreamento de Campanhas no Google Analytics",
+    "description": "Adicione parâmetros padrão de rastreamento UTM do Google Analytics (utm_source, utm_medium, utm_campaign, utm_term, utm_content) às URLs."
+  },
+  "uuid-nanoid-generator": {
+    "name": "Gerador de UUID e NanoID",
+    "title": "Gerador de UUID &amp; NanoID - IDs Únicos Criptograficamente Seguros",
+    "description": "Gere em lote UUIDs v4 e NanoIDs seguros para URL criptograficamente seguros usando a API Web Crypto nativa do navegador."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "Calculadora de Autoliquidação de IVA (Reverse Charge) e Alíquotas Internacionais",
+    "title": "Calculadora de Autoliquidação de IVA da UE &amp; Alíquotas B2B Internacionais",
+    "description": "Calcule o Imposto sobre Valor Agregado (IVA/VAT) transfronteiriço da União Europeia, aplique isenções de Reverse Charge B2B (Artigo 196) e extraia totais líquidos e brutos de faturas."
+  },
+  "vcard-qr-generator": {
+    "name": "Gerador de QR Code de Contato vCard",
+    "title": "Gerador de QR Code de Contato vCard - QR de Cartão de Visita Digital",
+    "description": "Gere códigos QR padrão vCard 3.0 com seu nome, telefone, e-mail, site e empresa para salvar instantaneamente na agenda do celular."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF para PDF",
+    "title": "VCF para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Converta contatos da agenda em vCard (.vcf) e registros telefônicos em um diretório PDF legível."
+  },
+  "vintage-sepia-filter": {
+    "name": "Filtro Vintage, Sépia e Tons de Filme",
+    "title": "Filtro Vintage, Sépia &amp; Tons de Filme - Estética Retrô para Fotos",
+    "description": "Aplique tons sépia quentes, estética de filme retrô dos anos 70, calor nostálgico estilo Polaroid e vinhetas sutis às suas fotos."
+  },
+  "volume-converter": {
+    "name": "Conversor de Volume e Capacidade de Líquidos",
+    "title": "Conversor de Volume &amp; Líquidos - Litros, Galões, Xícaras, Mililitros &amp; Onças Fluidas",
+    "description": "Converta volumes líquidos entre litros, galões americanos, onças fluidas, xícaras, colheres de sopa, mililitros e metros cúbicos."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT para PDF",
+    "title": "VTT para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Converta arquivos de legenda de vídeo web WebVTT em roteiros de leitura formatados em PDF."
+  },
+  "webp-to-avif": {
+    "name": "Conversor de WebP para AVIF",
+    "title": "Conversor de WebP para AVIF - Converter WebP para AVIF Online Grátis",
+    "description": "Converta imagens WebP para o formato AVIF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-bmp": {
+    "name": "Conversor de WebP para BMP",
+    "title": "Conversor de WebP para BMP - Converter WebP para BMP Online Grátis",
+    "description": "Converta imagens WebP para o formato BMP online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-gif": {
+    "name": "Conversor de WebP para GIF",
+    "title": "Conversor de WebP para GIF - Converter WebP para GIF Online Grátis",
+    "description": "Converta imagens WebP para o formato GIF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-ico": {
+    "name": "Conversor de WebP para ICO",
+    "title": "Conversor de WebP para ICO - Converter WebP para ICO Online Grátis",
+    "description": "Converta imagens WebP para o formato ICO online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-jpg": {
+    "name": "Conversor de WebP para JPG",
+    "title": "Conversor de WebP para JPG - Converter WebP para JPG Online Grátis",
+    "description": "Converta imagens WebP para o formato JPG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-pdf": {
+    "name": "WebP para PDF",
+    "title": "WebP para PDF - Ferramenta Online Gratuita no Navegador | MultiTools Hub",
+    "description": "Transforme gráficos web modernos em WebP em documentos PDF de alta resolução prontos para impressão."
+  },
+  "webp-to-png": {
+    "name": "Conversor de WebP para PNG",
+    "title": "Conversor de WebP para PNG - Converter WebP para PNG Online Grátis",
+    "description": "Converta imagens WebP para o formato PNG online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "webp-to-tiff": {
+    "name": "Conversor de WebP para TIFF",
+    "title": "Conversor de WebP para TIFF - Converter WebP para TIFF Online Grátis",
+    "description": "Converta imagens WebP para o formato TIFF online e gratuitamente. Conversão em lote rápida e de alta qualidade com ajuste de qualidade, controle de transparência e download instantâneo em ZIP."
+  },
+  "weight-mass-converter": {
+    "name": "Conversor de Peso e Massa",
+    "title": "Conversor de Peso &amp; Massa - kg, lbs, oz, stone, g, tonelada métrica",
+    "description": "Converta entre quilogramas, libras, onças, gramas, miligramas, stone e toneladas métricas com cálculo bidirecional instantâneo."
+  },
+  "weighted-grade-calculator": {
+    "name": "Calculadora de Nota Final Ponderada Necessária",
+    "title": "Calculadora de Nota Final Ponderada Necessária - Quanto Preciso Tirar na Prova Final?",
+    "description": "Calcule a nota mínima necessária na prova final para ser aprovado em uma disciplina ou alcançar seu conceito-alvo (A, B, C)."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Gerador de Cartão com QR Code de Wi-Fi",
+    "title": "Gerador de Cartão com QR Code de Wi-Fi - Cartões Imprimíveis para Convidados",
+    "description": "Gere displays de mesa imprimíveis para acesso Wi-Fi com códigos QR para que convidados e clientes se conectem instantaneamente apontando a câmera do celular."
+  },
+  "word-character-counter": {
+    "name": "Contador de Palavras, Caracteres e Frases",
+    "title": "Contador de Palavras, Caracteres, Frases &amp; Parágrafos - Estatísticas de Texto em Tempo Real",
+    "description": "Calcule em tempo real o total de palavras, caracteres (com e sem espaços), frases, parágrafos, tempo de leitura e tempo de fala."
+  },
+  "world-clock-timezone-converter": {
+    "name": "Relógio Mundial e Conversor de Fuso Horário",
+    "title": "Relógio Mundial &amp; Conversor de Fuso Horário - Coordenador Global de Horários",
+    "description": "Coordene reuniões em fusos horários globais (Nova York, Londres, Tóquio, Sydney, São Francisco, Dubai) com relógios ao vivo."
+  },
+  "world-currency-symbols": {
+    "name": "Referência de Símbolos e Códigos de Moedas Mundiais",
+    "title": "Referência Rápida de Símbolos de Moedas Mundiais &amp; Códigos ISO 4217",
+    "description": "Diretório completo com símbolos de moedas mundiais, códigos de três letras ISO 4217 (USD, EUR, GBP, JPY), entidades de caracteres HTML e convenções de formatação."
+  },
+  "xml-formatter-validator": {
+    "name": "Formatador e Validador de XML",
+    "title": "Formatador &amp; Validador de XML - Embelezador &amp; Verificador de Sintaxe XML Online",
+    "description": "Formate, indente, embeleze e valide documentos XML com detecção de erros via DOMParser e indentação de tags."
+  },
+  "xml-sitemap-generator": {
+    "name": "Gerador de Sitemap XML",
+    "title": "Gerador de Sitemap XML a partir de URLs - Criador XML para Google Search Console",
+    "description": "Gere arquivos sitemap.xml válidos e em conformidade com os padrões a partir de uma lista de URLs, com tags personalizadas de changefreq e priority."
+  },
+  "yaml-toml-json-converter": {
+    "name": "Conversor de Configuração YAML / TOML / JSON",
+    "title": "Conversor Multiformato de Configuração YAML, TOML &amp; JSON",
+    "description": "Converta configurações estruturadas de software entre YAML, TOML e JSON com formatação de sintaxe e detecção de erros no navegador."
+  },
+  "thumbnail-previewer": {
+    "name": "Pré-visualizador de Miniaturas do YouTube e Reels - Teste CTR e Mockups no Feed Móvel",
+    "title": "Pré-visualizador de Miniaturas do YouTube e Reels - Teste CTR e Mockups no Feed Móvel | MultiTools Hub",
+    "description": "Teste o CTR, o contraste do título e a legibilidade da sua miniatura do YouTube em mockups de feed ao vivo para Desktop, Celular e Modo Escuro. Ferramenta 100% gratuita no navegador."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "Formatador de Hashtags e Palavras-chave para YouTube",
+    "title": "Formatador de Hashtags &amp; Palavras-chave para YouTube - #Tags Limpas",
+    "description": "Limpe, formate e remova duplicatas de hashtags do YouTube com prefixos #, elimine pontuações, aplique camelCase em tags de várias palavras e limite aos 3 espaços de hashtag em destaque."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "Contador de Título, Descrição e Tags do YouTube",
+    "title": "Contador de Título, Descrição &amp; Tags do YouTube - Limites de Caracteres em Tempo Real",
+    "description": "Acompanhe em tempo real os limites oficiais de caracteres do YouTube: Título (máx. 100, ideal até 70), Descrição (máx. 5000, prévia de 150) e Tags (máx. 500)."
+  }
+}

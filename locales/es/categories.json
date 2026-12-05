@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Inicio",
+    "categories": "Categorías",
+    "inBrowserToolsCount": "{count} herramientas en el navegador",
+    "filterPlaceholder": "Filtrar {count} herramientas de {name}...",
+    "clearFilter": "Limpiar filtro",
+    "showingAll": "Mostrando las {count} herramientas",
+    "showingFiltered": "Mostrando {matched} de {total} herramientas",
+    "inBrowserBadge": "100 % en el navegador",
+    "noMatchTitle": "No hay herramientas coincidentes en {name}",
+    "noMatchDesc": "Prueba con otro término de búsqueda o explora otras categorías a continuación.",
+    "resetFilter": "Restablecer filtro",
+    "exploreTitle": "Explorar otras suites especializadas",
+    "exploreDesc": "363 herramientas gratuitas del lado del cliente en 13 suites especializadas.",
+    "allTools": "Todas las herramientas",
+    "pageTitleSuffix": "({count} herramientas online gratuitas) | MultiTools Hub",
+    "metaDescSuffix": "Explora {count} herramientas gratuitas en el navegador. Sin subidas, rápidas y 100 % privadas.",
+    "collectionSuffix": "Colección de herramientas de {name}"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "Suite PDF",
+      "name": "Suite PDF",
+      "h1": "Herramientas PDF online gratuitas y conversores de documentos",
+      "homeDesc": "Convierte, comprime, extrae, combina y divide documentos PDF.",
+      "description": "Convierte, comprime, combina, divide y extrae documentos PDF directamente en tu navegador. Procesamiento del lado del cliente rápido, seguro y 100 % privado."
+    },
+    "converters": {
+      "shortName": "Conversores",
+      "name": "Suite de Conversores",
+      "h1": "Conversores online gratuitos de archivos, unidades y formatos",
+      "homeDesc": "Transforma imágenes, unidades, divisas, medidas y archivos.",
+      "description": "Utilidades universales de conversión para imágenes, formatos de vídeo, unidades, medidas, divisas y estructuras de datos con conversión instantánea en el navegador."
+    },
+    "developer": {
+      "shortName": "Desarrollo",
+      "name": "Suite de Desarrollo",
+      "h1": "Utilidades y formateadores online esenciales para desarrolladores",
+      "homeDesc": "Formateadores de JSON, JWT, SQL, probadores de Regex, UUID y herramientas dev.",
+      "description": "Formatea, valida, depura e inspecciona JSON, JWT, SQL, expresiones Regex, UUID y datos de red sin telemetría de servidor."
+    },
+    "utility": {
+      "shortName": "Utilidades",
+      "name": "Suite de Utilidades",
+      "h1": "Calculadoras prácticas y herramientas online para el día a día",
+      "homeDesc": "Códigos QR, códigos de barras, contraseñas, temporizadores, calculadoras y asistentes.",
+      "description": "Prácticas utilidades cotidianas que incluyen generadores de códigos QR, analizadores de contraseñas, códigos de barras, calculadoras de fechas y herramientas rápidas."
+    },
+    "finance": {
+      "shortName": "Finanzas e Impuestos",
+      "name": "Suite de Finanzas e Impuestos",
+      "h1": "Calculadoras online gratuitas de finanzas, préstamos e impuestos",
+      "homeDesc": "Impuesto sobre las ventas, IVA, interés compuesto, préstamos y calculadoras de facturas.",
+      "description": "Calcula impuestos sobre las ventas, IVA, interés compuesto, cuotas hipotecarias, préstamos de vehículos, márgenes de beneficio y facturas comerciales internacionales."
+    },
+    "image": {
+      "shortName": "Herramientas de Imagen",
+      "name": "Suite de Herramientas de Imagen",
+      "h1": "Herramientas gratuitas de edición y redimensionamiento de imágenes en el navegador",
+      "homeDesc": "Redimensiona, recorta, comprime, extrae paletas y edita imágenes.",
+      "description": "Redimensiona, recorta, convierte, extrae paletas de colores y optimiza imágenes directamente en tu dispositivo con tecnología de lienzo de alto rendimiento en el navegador."
+    },
+    "creator": {
+      "shortName": "Creadores",
+      "name": "Suite para Creadores y Redes",
+      "h1": "Utilidades especializadas para creadores digitales y editores",
+      "homeDesc": "Sangrado de Amazon KDP, etiquetas de YouTube, comisiones de Etsy y creadores de etiquetas.",
+      "description": "Herramientas diseñadas para editores de Amazon KDP, vendedores de Etsy, editores de vídeo y creadores digitales para calcular sangrados, comisiones, etiquetas y zonas seguras."
+    },
+    "text": {
+      "shortName": "Texto y Listas",
+      "name": "Suite de Texto y Listas",
+      "h1": "Herramientas de manipulación de texto, comparación diff y limpieza de listas",
+      "homeDesc": "Comparación diff, detección de duplicados, conversión de mayúsculas y contadores de palabras.",
+      "description": "Compara diferencias de texto, elimina duplicados, ordena líneas, convierte mayúsculas y minúsculas, cuenta palabras y limpia cadenas formateadas en lote."
+    },
+    "productivity": {
+      "shortName": "Productividad",
+      "name": "Suite de Productividad",
+      "h1": "Herramientas de enfoque, gestión del tiempo y productividad",
+      "homeDesc": "Temporizadores Pomodoro, calculadoras de fechas y planificadores de reuniones.",
+      "description": "Maximiza tu rendimiento diario con temporizadores Pomodoro, calculadoras de días hábiles, programadores de reuniones y utilidades de seguimiento del tiempo."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "Suite de SEO y Webmasters",
+      "h1": "Utilidades SEO online gratuitas y herramientas para webmasters",
+      "homeDesc": "Vistas previas SERP, metaetiquetas, mapas del sitio, robots.txt y redirecciones.",
+      "description": "Genera mapas del sitio XML, robots.txt, reglas de redirección .htaccess, etiquetas canónicas y previsualiza resultados SERP de Google."
+    },
+    "usa-lifestyle": {
+      "shortName": "Estándares de EE. UU.",
+      "name": "Suite de Estándares de EE. UU.",
+      "h1": "Calculadoras de estándares, tallas e impuestos de Estados Unidos",
+      "homeDesc": "Etiquetas Avery, estimadores de impuestos W-2 y cálculos de tallas de EE. UU.",
+      "description": "Calculadoras y plantillas calibradas específicamente para estándares de EE. UU., diseños de etiquetas Avery, estimaciones fiscales W-2 y dimensiones imperiales."
+    },
+    "health": {
+      "shortName": "Salud",
+      "name": "Suite de Salud y Fitness",
+      "h1": "Calculadoras de salud, nutrición y métricas corporales",
+      "homeDesc": "Herramientas de BMI, BMR, TDEE, grasa corporal, gasto calórico e hidratación.",
+      "description": "Calcula BMI, BMR, TDEE, porcentaje de grasa corporal, frecuencia cardíaca objetivo y gasto calórico diario con fórmulas fisiológicas verificadas."
+    },
+    "global": {
+      "shortName": "Comercio Global",
+      "name": "Suite de Comercio Global",
+      "h1": "Calculadoras de comercio internacional, aranceles y derechos aduaneros",
+      "homeDesc": "Códigos HS, aranceles de importación, derechos de aduana y consultas Incoterms.",
+      "description": "Consulta códigos HS, estima aranceles de importación, explora las reglas Incoterms 2020 y realiza cálculos de comercio internacional."
+    }
+  }
+}

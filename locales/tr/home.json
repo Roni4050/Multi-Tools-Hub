@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – Günlük İşler İçin 363 Ücretsiz Çevrimiçi Araç",
+    "description": "PDF dönüştürme, görüntü düzenleme, hesap makineleri ve metin yardımcı programlarına yönelik 363 ücretsiz çevrimiçi aracı keşfedin. İndirme veya kayıt gerekmez. Hızlı, kolay ve ücretsiz.",
+    "ogAlt": "MultiTools Hub Çevrimiçi Araç Platformu"
+  },
+  "hero": {
+    "eyebrow": "363 tarayıcı içi araç · İstemci taraflı çalıştırma · Sıfır yükleme",
+    "h1": "Günlük İşler İçin Ücretsiz Çevrimiçi Araçlar",
+    "searchAriaLabel": "363 ücretsiz çevrimiçi aracın tümünde ara",
+    "searchPlaceholder": "363 araç arasında ara...",
+    "clearSearch": "Aramayı temizle",
+    "matchingTools": "Eşleşen Araçlar",
+    "dismiss": "Kapat",
+    "allMatchingShown": "Eşleşen tüm araçlar gösteriliyor",
+    "kbdNavigate": "gezin",
+    "kbdOpen": "aç",
+    "kbdClose": "kapat",
+    "tryLabel": "Deneyin:",
+    "subtext": "PDF dönüştürme, görüntü düzenleme, hesap makineleri ve metin yardımcı programlarına yönelik 363 ücretsiz çevrimiçi aracı keşfedin. İndirme veya kayıt gerekmez. Hızlı, kolay ve ücretsiz."
+  },
+  "recents": {
+    "title": "Son kullanılan araçlar",
+    "clearHistory": "Geçmişi Temizle",
+    "clearedToast": "Son kullanılan araçlar geçmişi temizlendi"
+  },
+  "popular": {
+    "eyebrow": "Özenle seçilmiş",
+    "heading": "Popüler Günlük Araçlar"
+  },
+  "categories": {
+    "eyebrow": "13 özel araç seti",
+    "heading": "Kategoriye Göre Göz Atın",
+    "subtext": "363 aracın tamamı, statik ve taranabilir sayfalarla 13 özel araç seti altında düzenlenmiştir.",
+    "toolsBadge": "{count} Araç",
+    "exploreSuite": "Seti Keşfet"
+  },
+  "featured": {
+    "eyebrow": "Uzman araçlar",
+    "heading": "Öne Çıkan Uzman Araçlar",
+    "subtext": "Dijital yayıncılar, medya editörleri ve sistem mühendisleri için özel yardımcı araçlar."
+  },
+  "directory": {
+    "eyebrow": "Göz at ve filtrele",
+    "heading": "Tüm Araçlar Dizini",
+    "showingInitial": "363 araçtan 24 tanesi gösteriliyor",
+    "showingRange": "{total} araçtan {shown} tanesi gösteriliyor",
+    "showingRangeInCat": "{category} kategorisindeki {total} araçtan {shown} tanesi gösteriliyor",
+    "zeroToolsFound": "Ölçütlerinize uyan 0 araç bulundu",
+    "sortBy": "Sıralama:",
+    "sortRecommended": "Önerilen",
+    "sortNameAsc": "Ada Göre (A–Z)",
+    "sortNameDesc": "Ada Göre (Z–A)",
+    "sortCategory": "Kategori",
+    "resetFilters": "Filtreleri Sıfırla",
+    "scrollLeft": "Kategorileri sola kaydır",
+    "scrollRight": "Kategorileri sağa kaydır",
+    "noResultsTitle": "Eşleşen Araç Bulunamadı",
+    "noResultsDesc": "Yazım hatalarını kontrol etmeyi veya geçerli kategori filtrenizi sıfırlamayı deneyin.",
+    "resetFilterAndSearch": "Filtreyi ve Aramayı Sıfırla",
+    "loadMore": "Daha Fazla Araç Yükle (+24)",
+    "favorites": "Favoriler",
+    "allTools": "Tüm Araçlar"
+  },
+  "searchDropdown": {
+    "recentSearches": "Son Aramalar",
+    "clearAll": "Tümünü Temizle",
+    "removeQuery": "{query} aramasını kaldır",
+    "quickCategoryFilters": "Hızlı kategori filtreleri",
+    "tipPrefix": "İpucu: Kategori filtresi için",
+    "tipMiddle": "veya",
+    "tipSuffix": "yazın",
+    "escToClose": "kapatmak için",
+    "searchOrSelect": "Arayın veya kategori seçin",
+    "totalAvailable": "Toplam 363 araç kullanılabilir",
+    "oneToolFound": "1 araç bulundu",
+    "toolsFoundFor": "\"{query}\" için {count} araç bulundu",
+    "matchingRanked": "Alaka düzeyine göre sıralanmış {count} eşleşen araç",
+    "noToolsMatching": "\"{query}\" ile eşleşen araç bulunamadı",
+    "noToolsHint": "Genel bir biçime göre aramayı deneyin (örn. PDF, JPG, PNG, JSON, QR, Vergi) veya 13 kategorimize göz atın.",
+    "clearSearch": "Aramayı Temizle"
+  },
+  "architecture": {
+    "eyebrow": "İstemci taraflı mimari",
+    "heading": "Tarayıcı Tabanlı Araçlar. Dosyalarınız Üzerinde Tam Kontrol.",
+    "subtext": "MultiTools Hub araçları doğrudan tarayıcınızda çalıştırır. Dosya dönüştürme, belge düzenleme ve hesaplamaları kendi makinenizde yerel olarak gerçekleştirin.",
+    "card1Title": "WebAssembly ve Web Workers",
+    "card1Desc": "Modern WebAssembly ve eşzamansız arka plan çalışanları kullanarak yoğun hesaplama ve dönüştürmeleri doğrudan tarayıcınızda yürütün.",
+    "card2Title": "Sunucuya Sıfır Dosya Yükleme",
+    "card2Desc": "Desteklenen araçlar belgeleri, görselleri ve verileri cihazınızda yerel olarak işler. Dosyalarınız asla uzak sunuculara yüklenmez.",
+    "card3Title": "Kurulum Gerektirmez",
+    "card3Desc": "Masaüstü ve mobil tarayıcılarda anında erişim. Yazılım kurulumu, abonelik veya hesap oluşturma gerekmez.",
+    "card4Title": "Varsayılan Olarak Gizlilik",
+    "card4Desc": "Yer imleriniz ve geçmişiniz yalnızca tarayıcınızın yerel depolama alanında kalır ve harici telemetri hizmetlerine asla gönderilmez."
+  }
+}

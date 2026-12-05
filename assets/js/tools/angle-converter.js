@@ -23,7 +23,7 @@
           else if (uTo === 'grad') res = rad * (200 / Math.PI);
 
           toVal.value = parseFloat(res.toFixed(6));
-          formulaEl.textContent = 'Result: ' + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Result:")+" ":'Result: ') + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

@@ -45,11 +45,11 @@
             }
             output.value = JSON.stringify(results, null, 2);
             status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-            status.textContent = 'Parsed ' + results.length + ' records successfully.';
+            status.textContent = (window.MTH_T?window.MTH_T("Parsed")+" ":'Parsed ') + results.length + ' records successfully.';
             if (window.showToast) window.showToast('CSV converted to JSON!', 'success');
           } catch (e) {
             status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800';
-            status.textContent = 'Parsing error: ' + e.message;
+            status.textContent = (window.MTH_T?window.MTH_T("Parsing error:")+" ":'Parsing error: ') + e.message;
           }
         }
 

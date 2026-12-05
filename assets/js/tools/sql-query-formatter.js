@@ -33,7 +33,7 @@
           if (!val) return;
           output.value = formatSql(val);
           status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-          status.textContent = 'SQL formatted with uppercase keywords and clause alignment.';
+          status.textContent = (window.MTH_T?window.MTH_T("SQL formatted with uppercase keywords and clause alignment."):'SQL formatted with uppercase keywords and clause alignment.');
           if (window.showToast) window.showToast('SQL formatted successfully!', 'success');
         });
 

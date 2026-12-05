@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 일상 작업을 위한 363개 무료 온라인 도구",
+    "description": "PDF 변환, 이미지 편집, 계산기 및 텍스트 유틸리티를 위한 363개의 무료 온라인 도구를 살펴보세요. 다운로드나 등록이 필요하지 않습니다. 빠르고, 쉽고, 무료입니다.",
+    "ogAlt": "MultiTools Hub 온라인 유틸리티 모음"
+  },
+  "hero": {
+    "eyebrow": "363개 브라우저 내 유틸리티 · 클라이언트 측 실행 · 업로드 없음",
+    "h1": "일상 작업을 위한 무료 온라인 도구",
+    "searchAriaLabel": "363개 무료 온라인 도구 전체 검색",
+    "searchPlaceholder": "363개 도구 검색...",
+    "clearSearch": "검색어 지우기",
+    "matchingTools": "일치하는 도구",
+    "dismiss": "닫기",
+    "allMatchingShown": "일치하는 도구를 모두 표시했습니다",
+    "kbdNavigate": "이동",
+    "kbdOpen": "열기",
+    "kbdClose": "닫기",
+    "tryLabel": "추천 검색어:",
+    "subtext": "PDF 변환, 이미지 편집, 계산기 및 텍스트 유틸리티를 위한 363개의 무료 온라인 도구를 살펴보세요. 다운로드나 등록이 필요하지 않습니다. 빠르고, 쉽고, 무료입니다."
+  },
+  "recents": {
+    "title": "최근 사용한 도구",
+    "clearHistory": "기록 지우기",
+    "clearedToast": "최근 사용한 도구 기록이 삭제되었습니다"
+  },
+  "popular": {
+    "eyebrow": "엄선된 도구",
+    "heading": "자주 쓰는 인기 도구"
+  },
+  "categories": {
+    "eyebrow": "13개 전용 도구 모음",
+    "heading": "카테고리별 찾아보기",
+    "subtext": "363개 모든 도구가 검색 엔진 크롤링이 가능한 정적 페이지 기반의 13개 전용 도구 모음으로 체계적으로 분류되어 있습니다.",
+    "toolsBadge": "{count}개 도구",
+    "exploreSuite": "모음 살펴보기"
+  },
+  "featured": {
+    "eyebrow": "전문가용 유틸리티",
+    "heading": "추천 전문 도구",
+    "subtext": "디지털 퍼블리셔, 미디어 편집자 및 시스템 엔지니어를 위한 전용 유틸리티입니다."
+  },
+  "directory": {
+    "eyebrow": "탐색 및 필터",
+    "heading": "전체 도구 디렉토리",
+    "showingInitial": "총 363개 도구 중 24개 표시 중",
+    "showingRange": "총 {total}개 도구 중 {shown}개 표시 중",
+    "showingRangeInCat": "{category} 내 총 {total}개 도구 중 {shown}개 표시 중",
+    "zeroToolsFound": "조건과 일치하는 도구를 찾지 못했습니다 (0개)",
+    "sortBy": "정렬 기준:",
+    "sortRecommended": "추천순",
+    "sortNameAsc": "이름순 (A–Z)",
+    "sortNameDesc": "이름 역순 (Z–A)",
+    "sortCategory": "카테고리순",
+    "resetFilters": "필터 초기화",
+    "scrollLeft": "카테고리 왼쪽으로 스크롤",
+    "scrollRight": "카테고리 오른쪽으로 스크롤",
+    "noResultsTitle": "일치하는 도구가 없습니다",
+    "noResultsDesc": "오타가 없는지 확인하거나 현재 카테고리 필터를 초기화해 보세요.",
+    "resetFilterAndSearch": "필터 및 검색 초기화",
+    "loadMore": "도구 더 불러오기 (+24)",
+    "favorites": "즐겨찾기",
+    "allTools": "전체 도구"
+  },
+  "searchDropdown": {
+    "recentSearches": "최근 검색어",
+    "clearAll": "모두 지우기",
+    "removeQuery": "{query} 삭제",
+    "quickCategoryFilters": "빠른 카테고리 필터",
+    "tipPrefix": "팁:",
+    "tipMiddle": "또는",
+    "tipSuffix": "입력으로 카테고리 필터링",
+    "escToClose": "키로 닫기",
+    "searchOrSelect": "검색하거나 카테고리를 선택하세요",
+    "totalAvailable": "총 363개 도구 사용 가능",
+    "oneToolFound": "1개 도구 검색됨",
+    "toolsFoundFor": "\"{query}\" 검색 결과 {count}개",
+    "matchingRanked": "관련도순 일치 도구 {count}개",
+    "noToolsMatching": "\"{query}\"와 일치하는 도구를 찾을 수 없습니다",
+    "noToolsHint": "일반 형식(예: PDF, JPG, PNG, JSON, QR, 세금)으로 검색하거나 13개 카테고리를 둘러보세요.",
+    "clearSearch": "검색어 지우기"
+  },
+  "architecture": {
+    "eyebrow": "클라이언트 측 아키텍처",
+    "heading": "브라우저 기반 도구. 파일에 대한 완벽한 제어권.",
+    "subtext": "MultiTools Hub는 브라우저에서 직접 유틸리티를 실행합니다. 파일 변환, 문서 편집 및 계산을 사용자 기기에서 로컬로 수행하세요.",
+    "card1Title": "WebAssembly 및 Web Workers",
+    "card1Desc": "최신 WebAssembly와 비동기 백그라운드 워커를 사용해 까다로운 연산과 변환을 브라우저에서 직접 처리합니다.",
+    "card2Title": "서버 파일 업로드 제로",
+    "card2Desc": "지원되는 도구는 문서, 이미지 및 데이터를 기기에서 로컬로 처리합니다. 파일이 원격 서버로 업로드되는 일은 결코 없습니다.",
+    "card3Title": "설치 불필요",
+    "card3Desc": "데스크톱 및 모바일 브라우저에서 즉시 이용할 수 있습니다. 소프트웨어 설치, 구독 또는 계정 생성이 필요 없습니다.",
+    "card4Title": "기본 제공 개인정보 보호",
+    "card4Desc": "북마크와 기록은 브라우저의 로컬 저장소 내부에만 엄격히 보관되며 외부 원격 분석 서비스로 전송되지 않습니다."
+  }
+}

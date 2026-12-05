@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Beranda",
+    "categories": "Kategori",
+    "inBrowserToolsCount": "{count} Alat di Browser",
+    "filterPlaceholder": "Saring {count} alat {name}...",
+    "clearFilter": "Hapus filter",
+    "showingAll": "Menampilkan semua {count} alat",
+    "showingFiltered": "Menampilkan {matched} dari {total} alat",
+    "inBrowserBadge": "100% di Browser",
+    "noMatchTitle": "Tidak Ada Alat yang Cocok di {name}",
+    "noMatchDesc": "Coba istilah pencarian lain atau jelajahi kategori lainnya di bawah ini.",
+    "resetFilter": "Atur Ulang Filter",
+    "exploreTitle": "Jelajahi Rangkaian Khusus Lainnya",
+    "exploreDesc": "363 alat sisi klien gratis dalam 13 rangkaian yang terarah.",
+    "allTools": "Semua Alat",
+    "pageTitleSuffix": "({count} Alat Online Gratis) | MultiTools Hub",
+    "metaDescSuffix": "Jelajahi {count} alat gratis di browser. Tanpa unggahan, cepat, dan 100% privat.",
+    "collectionSuffix": "Koleksi Alat {name}"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "Rangkaian PDF",
+      "name": "Rangkaian PDF",
+      "h1": "Alat PDF & Konverter Dokumen Online Gratis",
+      "homeDesc": "Konversi, kompres, ekstrak, gabungkan, dan pisahkan dokumen PDF.",
+      "description": "Konversi, kompres, gabungkan, pisahkan, dan ekstrak dokumen PDF langsung di browser Anda. Pemrosesan sisi klien yang cepat, aman, dan 100% privat."
+    },
+    "converters": {
+      "shortName": "Konverter",
+      "name": "Rangkaian Konverter",
+      "h1": "Konverter File, Satuan & Format Online Gratis",
+      "homeDesc": "Ubah gambar, satuan, mata uang, pengukuran, dan file.",
+      "description": "Utilitas konversi universal untuk gambar, format video, satuan, pengukuran, mata uang, dan struktur data dengan konversi instan di browser."
+    },
+    "developer": {
+      "shortName": "Pengembang",
+      "name": "Rangkaian Pengembang",
+      "h1": "Utilitas & Pemformat Pengembang Online Esensial",
+      "homeDesc": "Pemformat JSON, JWT, SQL, penguji Regex, UUID, dan alat dev.",
+      "description": "Format, validasi, debug, dan periksa JSON, JWT, SQL, pola Regex, UUID, dan data jaringan tanpa telemetri server."
+    },
+    "utility": {
+      "shortName": "Utilitas",
+      "name": "Rangkaian Utilitas",
+      "h1": "Kalkulator & Alat Online Praktis Sehari-hari",
+      "homeDesc": "Kode QR, kode batang, kata sandi, pengatur waktu, kalkulator, dan alat bantu.",
+      "description": "Alat bantu sehari-hari serbaguna termasuk pembuat kode QR, penganalisis kata sandi, kode batang, kalkulator tanggal, dan utilitas cepat."
+    },
+    "finance": {
+      "shortName": "Keuangan & Pajak",
+      "name": "Rangkaian Keuangan & Pajak",
+      "h1": "Kalkulator Keuangan, Pinjaman & Pajak Online Gratis",
+      "homeDesc": "Pajak penjualan, PPN, bunga majemuk, pinjaman, dan kalkulator faktur.",
+      "description": "Hitung pajak penjualan, PPN, bunga majemuk, cicilan hipotek, kredit kendaraan, margin keuntungan, dan faktur komersial lintas negara."
+    },
+    "image": {
+      "shortName": "Alat Gambar",
+      "name": "Rangkaian Alat Gambar",
+      "h1": "Alat Edit & Ubah Ukuran Gambar Berbasis Browser Gratis",
+      "homeDesc": "Ubah ukuran, potong, kompres, ekstrak palet warna, dan edit gambar.",
+      "description": "Ubah ukuran, potong, konversi, ekstrak palet warna, dan optimalkan gambar langsung di perangkat Anda dengan teknologi kanvas browser berkinerja tinggi."
+    },
+    "creator": {
+      "shortName": "Kreator",
+      "name": "Rangkaian Kreator & Sosial",
+      "h1": "Utilitas Khusus untuk Kreator Digital & Penerbit",
+      "homeDesc": "Bleed Amazon KDP, tag YouTube, biaya Etsy, dan pembuat label.",
+      "description": "Alat yang dirancang khusus untuk penerbit Amazon KDP, penjual Etsy, editor video, dan kreator digital guna menghitung bleed, biaya, tag, dan area aman."
+    },
+    "text": {
+      "shortName": "Teks & Daftar",
+      "name": "Rangkaian Teks & Daftar",
+      "h1": "Alat Manipulasi Teks, Perbandingan Diff & Pembersihan Daftar",
+      "homeDesc": "Bandingkan diff, pencari duplikat, pengubah huruf besar/kecil, dan penghitung kata.",
+      "description": "Bandingkan diff teks, hapus duplikat, urutkan baris, ubah huruf besar/kecil, hitung kata, dan bersihkan string terformat secara massal."
+    },
+    "productivity": {
+      "shortName": "Produktivitas",
+      "name": "Rangkaian Produktivitas",
+      "h1": "Alat Fokus, Manajemen Waktu & Produktivitas Alur Kerja",
+      "homeDesc": "Pengatur waktu fokus Pomodoro, kalkulator tanggal, dan perencana rapat.",
+      "description": "Maksimalkan hasil kerja harian dengan pengatur waktu Pomodoro, kalkulator hari kerja, penjadwal rapat, dan utilitas pelacak waktu terfokus."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "Rangkaian SEO & Webmaster",
+      "h1": "Utilitas SEO & Alat Webmaster Online Gratis",
+      "homeDesc": "Pratinjau SERP, tag meta, peta situs, robots.txt, dan pengalihan.",
+      "description": "Buat peta situs XML, robots.txt, aturan pengalihan .htaccess, tag kanonis, dan pratinjau peringkat cuplikan Google SERP."
+    },
+    "usa-lifestyle": {
+      "shortName": "Standar AS",
+      "name": "Rangkaian Standar AS",
+      "h1": "Kalkulator Standar, Ukuran & Pajak Amerika Serikat",
+      "homeDesc": "Label Avery, estimator pajak W-2, dan perhitungan ukuran AS.",
+      "description": "Kalkulator dan templat yang dikalibrasi khusus untuk standar AS, tata letak label Avery, estimasi pajak W-2, dan dimensi imperial."
+    },
+    "health": {
+      "shortName": "Kesehatan",
+      "name": "Rangkaian Kesehatan & Kebugaran",
+      "h1": "Kalkulator Kesehatan, Nutrisi & Metrik Tubuh",
+      "homeDesc": "Alat BMI, BMR, TDEE, lemak tubuh, pembakaran kalori, dan hidrasi.",
+      "description": "Hitung BMI, BMR, TDEE, persentase lemak tubuh, detak jantung target, dan pembakaran kalori harian dengan rumus fisiologis terverifikasi."
+    },
+    "global": {
+      "shortName": "Perdagangan Global",
+      "name": "Rangkaian Perdagangan Global",
+      "h1": "Kalkulator Perdagangan Internasional, Bea Masuk & Tarif",
+      "homeDesc": "Kode HS, tarif impor, bea masuk, dan pencarian Incoterms.",
+      "description": "Cari kode HS, perkirakan bea masuk impor, pahami aturan Incoterms 2020, dan lakukan perhitungan perdagangan internasional."
+    }
+  }
+}

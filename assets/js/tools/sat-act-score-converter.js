@@ -40,7 +40,7 @@
 
       function update() {
         if (currentMode === 'sat') {
-          lblTitle.textContent = 'Equivalent ACT Composite';
+          lblTitle.textContent = (window.MTH_T?window.MTH_T("Equivalent ACT Composite"):'Equivalent ACT Composite');
           const s = parseInt(satIn.value, 10) || 1200;
           let match = concordance.find(c => s >= c.sat) || concordance[concordance.length - 1];
           resEquiv.textContent = match.act;
@@ -48,7 +48,7 @@
           resPctVal.textContent = match.pct + '%';
           resTier.textContent = match.pct >= 95 ? 'Ivy / Highly Selective' : match.pct >= 80 ? 'Competitive Selective' : 'State Flagship Average';
         } else {
-          lblTitle.textContent = 'Equivalent SAT Score';
+          lblTitle.textContent = (window.MTH_T?window.MTH_T("Equivalent SAT Score"):'Equivalent SAT Score');
           const a = parseInt(actIn.value, 10) || 25;
           let match = concordance.find(c => a >= c.act) || concordance[concordance.length - 1];
           resEquiv.textContent = match.sat;

@@ -20,7 +20,7 @@
           const result = sec / toSeconds[uTo];
 
           toVal.value = parseFloat(result.toFixed(6));
-          formulaEl.textContent = 'Result: ' + v.toLocaleString() + ' ' + uFrom + ' = ' + toVal.value.toLocaleString() + ' ' + uTo;
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Result:")+" ":'Result: ') + v.toLocaleString() + ' ' + uFrom + ' = ' + toVal.value.toLocaleString() + ' ' + uTo;
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

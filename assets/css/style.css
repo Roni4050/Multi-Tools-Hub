@@ -734,3 +734,76 @@ body {
     touch-action: manipulation;
   }
 }
+
+/* ==========================================================================
+   RTL LAYOUT SUPPORT (Arabic & Urdu)
+   Preserves LTR directionality for code, URLs, numbers, and technical inputs
+   ========================================================================== */
+[dir="rtl"] code,
+[dir="rtl"] pre,
+[dir="rtl"] kbd,
+[dir="rtl"] .font-mono,
+[dir="rtl"] input[type="url"],
+[dir="rtl"] input[type="email"],
+[dir="rtl"] input[type="tel"],
+[dir="rtl"] input[type="number"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+[dir="rtl"] #toast-container {
+  right: auto;
+  left: 1.5rem;
+}
+
+[dir="rtl"] #saved-tools-drawer,
+[dir="rtl"] #mobile-menu-drawer {
+  right: auto;
+  left: 0;
+  border-left: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[dir="rtl"] #saved-tools-drawer.translate-x-full,
+[dir="rtl"] #mobile-menu-drawer.translate-x-full {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] #tool-search-input {
+  padding-left: 6rem;
+  padding-right: 2.75rem;
+}
+
+[dir="rtl"] .left-3\.5:has(+ #tool-search-input),
+[dir="rtl"] .left-3\.5:has(+ #category-search-input),
+[dir="rtl"] .left-3\.5:has(+ #blog-search-input) {
+  left: auto;
+  right: 0.875rem;
+}
+
+[dir="rtl"] #tool-search-input ~ .right-3,
+[dir="rtl"] #category-search-input ~ .right-3,
+[dir="rtl"] #blog-search-input ~ .right-3 {
+  right: auto;
+  left: 0.75rem;
+}
+
+[dir="rtl"] #category-search-input,
+[dir="rtl"] #blog-search-input,
+[dir="rtl"] #saved-tools-search {
+  padding-left: 2.25rem;
+  padding-right: 2.5rem;
+}
+
+[dir="rtl"] #directory-sort {
+  padding-left: 2rem;
+  padding-right: 0.75rem;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .sm\:text-right {
+  text-align: left;
+}

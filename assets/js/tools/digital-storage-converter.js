@@ -24,7 +24,7 @@
           const result = bytes / toBytes[uTo];
 
           toVal.value = parseFloat(result.toFixed(4));
-          formulaEl.textContent = 'Result: ' + v + ' ' + uFrom.toUpperCase() + ' = ' + toVal.value.toLocaleString() + ' ' + uTo.toUpperCase();
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Result:")+" ":'Result: ') + v + ' ' + uFrom.toUpperCase() + ' = ' + toVal.value.toLocaleString() + ' ' + uTo.toUpperCase();
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

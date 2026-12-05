@@ -18,29 +18,29 @@
           if (years <= 1) humanAge = years * 15;
           else if (years <= 2) humanAge = 15 + ((years - 1) * 9);
           else humanAge = 24 + ((years - 2) * 4);
-          resSenior.textContent = 'Begins at ~10 years';
+          resSenior.textContent = (window.MTH_T?window.MTH_T("Begins at ~10 years"):'Begins at ~10 years');
         } else if (spec === 'dog-small') {
           // Small dogs
           if (years <= 1) humanAge = 15;
           else if (years <= 2) humanAge = 24;
           else humanAge = 24 + ((years - 2) * 4);
-          resSenior.textContent = 'Begins at ~10-11 years';
+          resSenior.textContent = (window.MTH_T?window.MTH_T("Begins at ~10-11 years"):'Begins at ~10-11 years');
         } else if (spec === 'dog-med') {
           if (years <= 1) humanAge = 15;
           else if (years <= 2) humanAge = 24;
           else humanAge = 24 + ((years - 2) * 5);
-          resSenior.textContent = 'Begins at ~8-9 years';
+          resSenior.textContent = (window.MTH_T?window.MTH_T("Begins at ~8-9 years"):'Begins at ~8-9 years');
         } else if (spec === 'dog-large') {
           if (years <= 1) humanAge = 14;
           else if (years <= 2) humanAge = 22;
           else humanAge = 22 + ((years - 2) * 6);
-          resSenior.textContent = 'Begins at ~7 years';
+          resSenior.textContent = (window.MTH_T?window.MTH_T("Begins at ~7 years"):'Begins at ~7 years');
         } else {
           // Giant dog
           if (years <= 1) humanAge = 12;
           else if (years <= 2) humanAge = 22;
           else humanAge = 22 + ((years - 2) * 8);
-          resSenior.textContent = 'Begins at ~5-6 years';
+          resSenior.textContent = (window.MTH_T?window.MTH_T("Begins at ~5-6 years"):'Begins at ~5-6 years');
         }
 
         resHum.textContent = Math.round(humanAge) + ' Years Old';

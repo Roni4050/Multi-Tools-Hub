@@ -43,7 +43,7 @@
           if (items.length < 2) return;
 
           isSpinning = true;
-          winnerEl.textContent = 'Spinning...';
+          winnerEl.textContent = (window.MTH_T?window.MTH_T("Spinning..."):'Spinning...');
 
           const spinDuration = 3000;
           const spinRotations = 5 + Math.random() * 5;
@@ -67,7 +67,7 @@
               const normalized = (2 * Math.PI - (angle % (2 * Math.PI))) % (2 * Math.PI);
               const idx = Math.floor(normalized / arc);
               const winner = items[idx % items.length];
-              winnerEl.textContent = '🎉 Winner: ' + winner + '!';
+              winnerEl.textContent = (window.MTH_T?window.MTH_T("🎉 Winner:")+" ":'🎉 Winner: ') + winner + '!';
               if (window.showToast) window.showToast('Selected: ' + winner, 'success');
             }
           }

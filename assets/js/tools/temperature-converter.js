@@ -24,7 +24,7 @@
           else if (uTo === 'k') res = c + 273.15;
 
           toVal.value = parseFloat(res.toFixed(2));
-          formulaEl.textContent = 'Converted: ' + v + '°' + uFrom.toUpperCase() + ' = ' + toVal.value + '°' + uTo.toUpperCase();
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Converted:")+" ":'Converted: ') + v + '°' + uFrom.toUpperCase() + ' = ' + toVal.value + '°' + uTo.toUpperCase();
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

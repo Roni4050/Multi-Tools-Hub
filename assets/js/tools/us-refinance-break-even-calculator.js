@@ -38,8 +38,8 @@
           resBe.textContent = months + ' Months';
           resYrs.textContent = `Recouped in ${(months / 12).toFixed(1)} years`;
         } else {
-          resBe.textContent = 'Never';
-          resYrs.textContent = 'New payment is higher or equal to current payment';
+          resBe.textContent = (window.MTH_T?window.MTH_T("Never"):'Never');
+          resYrs.textContent = (window.MTH_T?window.MTH_T("New payment is higher or equal to current payment"):'New payment is higher or equal to current payment');
         }
       }
 

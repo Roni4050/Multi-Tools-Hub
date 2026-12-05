@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Home",
+    "categories": "Categories",
+    "inBrowserToolsCount": "{count} In-Browser Tools",
+    "filterPlaceholder": "Filter {count} {name} tools...",
+    "clearFilter": "Clear filter",
+    "showingAll": "Showing all {count} tools",
+    "showingFiltered": "Showing {matched} of {total} tools",
+    "inBrowserBadge": "100% In-Browser",
+    "noMatchTitle": "No Matching Tools in {name}",
+    "noMatchDesc": "Try a different search term or browse other categories below.",
+    "resetFilter": "Reset Filter",
+    "exploreTitle": "Explore Other Specialized Suites",
+    "exploreDesc": "363 free client-side tools across 13 purposeful suites.",
+    "allTools": "All Tools",
+    "pageTitleSuffix": "({count} Free Online Tools) | MultiTools Hub",
+    "metaDescSuffix": "Explore {count} free in-browser tools. No uploads, fast, and 100% private.",
+    "collectionSuffix": "{name} Tools Collection"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "PDF Suite",
+      "name": "PDF Suite",
+      "h1": "Free Online PDF Tools & Document Converters",
+      "homeDesc": "Convert, compress, extract, merge, and split PDF documents.",
+      "description": "Convert, compress, merge, split, and extract PDF documents directly in your browser. Fast, secure, and 100% private client-side processing."
+    },
+    "converters": {
+      "shortName": "Converters",
+      "name": "Converters Suite",
+      "h1": "Free Online File, Unit & Format Converters",
+      "homeDesc": "Transform images, units, currencies, measurements, and files.",
+      "description": "Universal conversion utilities for images, video formats, units, measurements, currencies, and data structures with instant browser conversion."
+    },
+    "developer": {
+      "shortName": "Developer",
+      "name": "Developer Suite",
+      "h1": "Essential Online Developer Utilities & Formatters",
+      "homeDesc": "JSON, JWT, SQL formatters, regex testers, UUIDs, and dev tools.",
+      "description": "Format, validate, debug, and inspect JSON, JWT, SQL, regex patterns, UUIDs, and network data with zero server telemetry."
+    },
+    "utility": {
+      "shortName": "Utilities",
+      "name": "Utilities Suite",
+      "h1": "Everyday Practical Calculators & Online Tools",
+      "homeDesc": "QR codes, barcodes, passwords, timers, calculators, and helpers.",
+      "description": "High-utility everyday helpers including QR code generators, password analyzers, barcodes, date calculators, and quick utilities."
+    },
+    "finance": {
+      "shortName": "Finance & Tax",
+      "name": "Finance & Tax Suite",
+      "h1": "Free Online Financial, Loan & Tax Calculators",
+      "homeDesc": "Sales tax, VAT, compound interest, loans, and invoice calculators.",
+      "description": "Calculate sales tax, VAT, compound interest, mortgage payments, auto loans, profit margins, and cross-border commercial invoices."
+    },
+    "image": {
+      "shortName": "Image Tools",
+      "name": "Image Tools Suite",
+      "h1": "Free Browser-Based Image Editing & Resizing Tools",
+      "homeDesc": "Resize, crop, compress, extract palettes, and edit images.",
+      "description": "Resize, crop, convert, extract color palettes, and optimize images directly on your device with high-performance browser canvas technology."
+    },
+    "creator": {
+      "shortName": "Creator",
+      "name": "Creator & Social Suite",
+      "h1": "Specialized Utilities for Digital Creators & Publishers",
+      "homeDesc": "Amazon KDP bleed, YouTube tags, Etsy fees, and label makers.",
+      "description": "Tools tailored for Amazon KDP publishers, Etsy merchants, video editors, and digital creators to calculate bleed, fees, tags, and safe zones."
+    },
+    "text": {
+      "shortName": "Text & Lists",
+      "name": "Text & Lists Suite",
+      "h1": "Text Manipulation, Diffing & List Cleaning Tools",
+      "homeDesc": "Diff compare, duplicate finders, case converters, and word counters.",
+      "description": "Compare text diffs, remove duplicates, sort lines, convert character case, count words, and clean formatted strings in bulk."
+    },
+    "productivity": {
+      "shortName": "Productivity",
+      "name": "Productivity Suite",
+      "h1": "Focus, Time Management & Workflow Productivity Tools",
+      "homeDesc": "Pomodoro focus timers, date calculators, and meeting planners.",
+      "description": "Maximize daily output with Pomodoro timers, business days calculators, meeting schedulers, and focused time-tracking utilities."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "SEO & Webmasters Suite",
+      "h1": "Free Online SEO Utilities & Webmaster Tools",
+      "homeDesc": "SERP previews, meta tags, sitemaps, robots.txt, and redirects.",
+      "description": "Generate XML sitemaps, robots.txt, .htaccess redirect rules, canonical tags, and preview Google SERP snippet rankings."
+    },
+    "usa-lifestyle": {
+      "shortName": "USA Standards",
+      "name": "USA Standards Suite",
+      "h1": "United States Standards, Sizing & Tax Calculators",
+      "homeDesc": "Avery labels, W-2 tax estimators, and US sizing calculations.",
+      "description": "Calculators and templates specifically calibrated for US standards, Avery label layouts, W-2 tax estimates, and imperial dimensions."
+    },
+    "health": {
+      "shortName": "Health",
+      "name": "Health & Fitness Suite",
+      "h1": "Health, Nutrition & Body Metric Calculators",
+      "homeDesc": "BMI, BMR, TDEE, body fat, caloric burn, and hydration tools.",
+      "description": "Calculate BMI, BMR, TDEE, body fat percentage, target heart rate, and daily caloric burn with verified physiological formulas."
+    },
+    "global": {
+      "shortName": "Global Trade",
+      "name": "Global Trade Suite",
+      "h1": "International Trade, Customs Duty & Tariff Calculators",
+      "homeDesc": "HS codes, import tariffs, customs duty, and Incoterms lookups.",
+      "description": "Look up HS codes, estimate import customs duty, navigate Incoterms 2020 rules, and perform international trade calculations."
+    }
+  }
+}

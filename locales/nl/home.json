@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 363 gratis online tools voor dagelijkse taken",
+    "description": "Ontdek 363 gratis online tools voor PDF-conversie, beeldbewerking, rekenmachines en teksthulpprogramma's. Geen downloads of registratie vereist. Snel, gemakkelijk en gratis.",
+    "ogAlt": "MultiTools Hub Online Toolsuite"
+  },
+  "hero": {
+    "eyebrow": "363 browsertools · Client-side uitvoering · Geen uploads",
+    "h1": "Gratis online tools voor dagelijkse taken",
+    "searchAriaLabel": "Zoek door alle 363 gratis online tools",
+    "searchPlaceholder": "Zoek 363 tools...",
+    "clearSearch": "Zoekopdracht wissen",
+    "matchingTools": "Overeenkomende tools",
+    "dismiss": "Sluiten",
+    "allMatchingShown": "Alle overeenkomende tools weergegeven",
+    "kbdNavigate": "navigeren",
+    "kbdOpen": "openen",
+    "kbdClose": "sluiten",
+    "tryLabel": "Probeer:",
+    "subtext": "Ontdek 363 gratis online tools voor PDF-conversie, beeldbewerking, rekenmachines en teksthulpprogramma's. Geen downloads of registratie vereist. Snel, gemakkelijk en gratis."
+  },
+  "recents": {
+    "title": "Recent gebruikte tools",
+    "clearHistory": "Geschiedenis wissen",
+    "clearedToast": "Geschiedenis van recente tools gewist"
+  },
+  "popular": {
+    "eyebrow": "Zorgvuldige selectie",
+    "heading": "Populaire dagelijkse tools"
+  },
+  "categories": {
+    "eyebrow": "13 gespecialiseerde suites",
+    "heading": "Bladeren per categorie",
+    "subtext": "Alle 363 tools georganiseerd in 13 gespecialiseerde suites met statische, indexeerbare pagina's.",
+    "toolsBadge": "{count} tools",
+    "exploreSuite": "Suite verkennen"
+  },
+  "featured": {
+    "eyebrow": "Gespecialiseerde hulpmiddelen",
+    "heading": "Uitgelichte specialistische tools",
+    "subtext": "Specifieke hulpmiddelen voor digitale uitgevers, mediabewerkers en systeemingenieurs."
+  },
+  "directory": {
+    "eyebrow": "Bladeren & filteren",
+    "heading": "Overzicht van alle tools",
+    "showingInitial": "24 van 363 tools weergegeven",
+    "showingRange": "{shown} van {total} tools weergegeven",
+    "showingRangeInCat": "{shown} van {total} tools in {category} weergegeven",
+    "zeroToolsFound": "0 tools gevonden die aan je criteria voldoen",
+    "sortBy": "Sorteren op:",
+    "sortRecommended": "Aanbevolen",
+    "sortNameAsc": "Naam (A–Z)",
+    "sortNameDesc": "Naam (Z–A)",
+    "sortCategory": "Categorie",
+    "resetFilters": "Filters resetten",
+    "scrollLeft": "Categorieën naar links scrollen",
+    "scrollRight": "Categorieën naar rechts scrollen",
+    "noResultsTitle": "Geen overeenkomende tools gevonden",
+    "noResultsDesc": "Controleer op typefouten of reset het huidige categoriefilter.",
+    "resetFilterAndSearch": "Filter & zoekopdracht resetten",
+    "loadMore": "Meer tools laden (+24)",
+    "favorites": "Favorieten",
+    "allTools": "Alle tools"
+  },
+  "searchDropdown": {
+    "recentSearches": "Recente zoekopdrachten",
+    "clearAll": "Alles wissen",
+    "removeQuery": "{query} verwijderen",
+    "quickCategoryFilters": "Snelle categoriefilters",
+    "tipPrefix": "Tip: Typ",
+    "tipMiddle": "of",
+    "tipSuffix": "voor categoriefilter",
+    "escToClose": "om te sluiten",
+    "searchOrSelect": "Zoek of selecteer een categorie",
+    "totalAvailable": "363 tools in totaal beschikbaar",
+    "oneToolFound": "1 tool gevonden",
+    "toolsFoundFor": "{count} tools gevonden voor \"{query}\"",
+    "matchingRanked": "{count} overeenkomende tools gesorteerd op relevantie",
+    "noToolsMatching": "Geen tools gevonden voor \"{query}\"",
+    "noToolsHint": "Probeer te zoeken op algemeen formaat (bijv. PDF, JPG, PNG, JSON, QR, Belasting) of blader door onze 13 categorieën.",
+    "clearSearch": "Zoekopdracht wissen"
+  },
+  "architecture": {
+    "eyebrow": "Client-side architectuur",
+    "heading": "Browsergebaseerde tools. Volledige controle over je bestanden.",
+    "subtext": "MultiTools Hub voert hulpmiddelen rechtstreeks in je browser uit. Voer bestandsconversies, documentbewerkingen en berekeningen lokaal op je eigen apparaat uit.",
+    "card1Title": "WebAssembly & Web Workers",
+    "card1Desc": "Voer veeleisende berekeningen en conversies rechtstreeks in je browser uit met moderne WebAssembly en asynchrone achtergrondprocessen.",
+    "card2Title": "Geen bestandsuploads naar servers",
+    "card2Desc": "Ondersteunde tools verwerken documenten, afbeeldingen en gegevens lokaal op je apparaat. Je bestanden worden nooit naar externe servers geüpload.",
+    "card3Title": "Geen installatie vereist",
+    "card3Desc": "Directe toegang via desktop- en mobiele browsers. Geen software-installatie, abonnementen of accountregistratie nodig.",
+    "card4Title": "Standaard privacy",
+    "card4Desc": "Je bladwijzers en geschiedenis blijven strikt in de lokale opslag van je browser en worden nooit naar externe telemetriediensten verzonden."
+  }
+}

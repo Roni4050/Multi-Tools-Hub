@@ -11,7 +11,7 @@
       const resSpread = document.getElementById('res-curr-spread');
       const timeEl = document.getElementById('curr-timestamp');
 
-      timeEl.textContent = 'Reference Rates (Q1 2026 Baseline)';
+      timeEl.textContent = (window.MTH_T?window.MTH_T("Reference Rates (Q1 2026 Baseline)"):'Reference Rates (Q1 2026 Baseline)');
 
       // Baseline rates relative to USD
       const usdRates = {

@@ -300,7 +300,7 @@ document.addEventListener('DOMContentLoaded', () => {
       downloadAllBtn.disabled = true;
       progressContainer.classList.remove('hidden');
       progressBar.style.width = '20%';
-      progressText.textContent = 'Zipping converted files...';
+      progressText.textContent = (window.MTH_T?window.MTH_T("Zipping converted files..."):'Zipping converted files...');
 
       try {
         const zip = new window.JSZip();
@@ -323,7 +323,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => URL.revokeObjectURL(url), 5000);
 
         progressBar.style.width = '100%';
-        progressText.textContent = 'ZIP download ready!';
+        progressText.textContent = (window.MTH_T?window.MTH_T("ZIP download ready!"):'ZIP download ready!');
         window.showToast(`Downloaded all ${items.length} images in ZIP!`, 'success');
       } catch (err) {
         console.error('ZIP error:', err);

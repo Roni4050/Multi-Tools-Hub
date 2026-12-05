@@ -27,11 +27,11 @@
           const parseError = doc.querySelector('parsererror');
           if (parseError) {
             status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800';
-            status.textContent = 'XML Error: ' + parseError.textContent.split('\n')[0];
+            status.textContent = (window.MTH_T?window.MTH_T("XML Error:")+" ":'XML Error: ') + parseError.textContent.split('\n')[0];
             output.value = '';
           } else {
             status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-            status.textContent = 'Valid XML document formatted successfully.';
+            status.textContent = (window.MTH_T?window.MTH_T("Valid XML document formatted successfully."):'Valid XML document formatted successfully.');
             output.value = formatXml(raw);
             if (window.showToast) window.showToast('XML formatted cleanly!', 'success');
           }

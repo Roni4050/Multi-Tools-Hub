@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "首页",
+    "categories": "分类",
+    "inBrowserToolsCount": "{count} 款浏览器端工具",
+    "filterPlaceholder": "在 {count} 款 {name} 工具中筛选...",
+    "clearFilter": "清除筛选",
+    "showingAll": "显示全部 {count} 款工具",
+    "showingFiltered": "显示 {matched} / {total} 款工具",
+    "inBrowserBadge": "100% 浏览器端",
+    "noMatchTitle": "{name} 中未找到匹配工具",
+    "noMatchDesc": "请尝试其他搜索关键词，或浏览下方的其他分类。",
+    "resetFilter": "重置筛选",
+    "exploreTitle": "探索其他专业套件",
+    "exploreDesc": "13 个功能明确的套件，共涵盖 363 款免费客户端工具。",
+    "allTools": "全部工具",
+    "pageTitleSuffix": "（{count} 款免费在线工具）| MultiTools Hub",
+    "metaDescSuffix": "探索 {count} 款免费浏览器端工具。无需上传、极速响应且 100% 保护隐私。",
+    "collectionSuffix": "{name}工具合集"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "PDF 套件",
+      "name": "PDF 套件",
+      "h1": "免费在线 PDF 工具与文档转换器",
+      "homeDesc": "转换、压缩、提取、合并与拆分 PDF 文档。",
+      "description": "直接在浏览器中转换、压缩、合并、拆分与提取 PDF 文档。快速、安全，100% 隐私保护的客户端处理。"
+    },
+    "converters": {
+      "shortName": "格式转换",
+      "name": "格式转换套件",
+      "h1": "免费在线文件、单位与格式转换器",
+      "homeDesc": "转换图像、单位、货币、度量衡与各类文件。",
+      "description": "通用转换实用工具，支持图像、视频格式、单位、度量衡、货币及数据结构的浏览器端即时转换。"
+    },
+    "developer": {
+      "shortName": "开发者工具",
+      "name": "开发者工具套件",
+      "h1": "必备在线开发者实用工具与格式化器",
+      "homeDesc": "JSON、JWT、SQL 格式化、Regex 测试、UUID 及各类开发工具。",
+      "description": "零服务器遥测，安全格式化、验证、调试和检查 JSON、JWT、SQL、Regex 模式、UUID 与网络数据。"
+    },
+    "utility": {
+      "shortName": "实用工具",
+      "name": "实用工具套件",
+      "h1": "日常实用计算器与在线小工具",
+      "homeDesc": "QR 码、条形码、密码工具、计时器、计算器及日常助手。",
+      "description": "高实用性日常助手，涵盖 QR 码生成器、密码强度分析器、条形码、日期计算器与快捷工具。"
+    },
+    "finance": {
+      "shortName": "金融与税务",
+      "name": "金融与税务套件",
+      "h1": "免费在线金融、贷款与税务计算器",
+      "homeDesc": "销售税、增值税 (VAT)、复利、贷款与发票计算器。",
+      "description": "精准计算销售税、增值税 (VAT)、复利、按揭月供、汽车贷款、利润率与跨境商业发票。"
+    },
+    "image": {
+      "shortName": "图像工具",
+      "name": "图像工具套件",
+      "h1": "免费浏览器端图像编辑与尺寸调整工具",
+      "homeDesc": "调整尺寸、裁剪、压缩、提取色板与编辑图像。",
+      "description": "借助高性能浏览器 Canvas 技术，直接在本地设备上调整尺寸、裁剪、转换格式、提取配色方案并优化图像。"
+    },
+    "creator": {
+      "shortName": "创作者工具",
+      "name": "创作者与社交套件",
+      "h1": "专为数字创作者与出版商打造的专业工具",
+      "homeDesc": "Amazon KDP 出血位、YouTube 标签、Etsy 费用与标签制作器。",
+      "description": "为 Amazon KDP 出版商、Etsy 卖家、视频剪辑师及数字创作者量身定制，用于计算出血位、平台手续费、标签与安全区域。"
+    },
+    "text": {
+      "shortName": "文本与列表",
+      "name": "文本与列表套件",
+      "h1": "文本处理、差异对比与列表清理工具",
+      "homeDesc": "文本差异对比、去重工具、大小写转换与字数统计。",
+      "description": "批量对比文本差异、去除重复行、文本排序、转换字母大小写、统计字数及清理格式化字符串。"
+    },
+    "productivity": {
+      "shortName": "效率工具",
+      "name": "效率工具套件",
+      "h1": "专注力、时间管理与工作流效率工具",
+      "homeDesc": "番茄钟计时器、日期计算器与会议日程规划工具。",
+      "description": "借助番茄钟计时器、工作日计算器、会议排期工具与专注计时器，全面提升日常工作效率。"
+    },
+    "seo": {
+      "shortName": "SEO 工具",
+      "name": "SEO 与站长套件",
+      "h1": "免费在线 SEO 工具与站长实用工具",
+      "homeDesc": "SERP 预览、Meta 标签、网站地图、robots.txt 与重定向规则。",
+      "description": "生成 XML 网站地图、robots.txt、.htaccess 重定向规则、规范标签 (Canonical)，并预览 Google SERP 搜索结果摘要。"
+    },
+    "usa-lifestyle": {
+      "shortName": "美国标准",
+      "name": "美国标准套件",
+      "h1": "美国标准规范、尺码与税务计算器",
+      "homeDesc": "Avery 标签模板、W-2 税额估算及美制尺寸换算。",
+      "description": "专为美国标准校准的计算器与模板，涵盖 Avery 标签排版、W-2 税务估算与英制尺寸换算。"
+    },
+    "health": {
+      "shortName": "健康工具",
+      "name": "健康与健身套件",
+      "h1": "健康、营养与身体指标计算器",
+      "homeDesc": "BMI、BMR、TDEE、体脂率、热量消耗与饮水计算工具。",
+      "description": "使用经过验证的生理学公式计算 BMI、BMR、TDEE、体脂率、目标心率及每日热量消耗。"
+    },
+    "global": {
+      "shortName": "全球贸易",
+      "name": "全球贸易套件",
+      "h1": "国际贸易、海关关税与税率计算器",
+      "homeDesc": "HS 编码、进口关税、海关税费及国际贸易术语查询。",
+      "description": "查询 HS 编码、估算进口海关关税、浏览 Incoterms 2020 国际贸易术语规则并执行跨境贸易计算。"
+    }
+  }
+}

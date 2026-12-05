@@ -21,7 +21,7 @@
         if (!text.trim()) {
           strongCount.textContent = '0';
           weakCount.textContent = '0';
-          ratingEl.textContent = 'Empty';
+          ratingEl.textContent = (window.MTH_T?window.MTH_T("Empty"):'Empty');
           display.innerHTML = '<span class="text-slate-400 italic">No text analyzed yet.</span>';
           return;
         }
@@ -52,13 +52,13 @@
         weakCount.textContent = weakFound;
 
         if (strongFound >= 3 && weakFound === 0) {
-          ratingEl.textContent = 'Executive Tier 🌟';
+          ratingEl.textContent = (window.MTH_T?window.MTH_T("Executive Tier 🌟"):'Executive Tier 🌟');
           ratingEl.className = 'text-sm font-bold text-emerald-600 mt-2 block';
         } else if (weakFound > 0) {
-          ratingEl.textContent = 'Replace Weak Phrases';
+          ratingEl.textContent = (window.MTH_T?window.MTH_T("Replace Weak Phrases"):'Replace Weak Phrases');
           ratingEl.className = 'text-sm font-bold text-amber-600 mt-2 block';
         } else {
-          ratingEl.textContent = 'Good Start';
+          ratingEl.textContent = (window.MTH_T?window.MTH_T("Good Start"):'Good Start');
           ratingEl.className = 'text-sm font-bold text-indigo-600 mt-2 block';
         }
 

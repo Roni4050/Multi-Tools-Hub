@@ -7,6 +7,7 @@
 
 (function UniversalPdfSuite() {
   'use strict';
+  const _t = (k, v) => (typeof window.MTH_T === 'function' ? window.MTH_T(k, v, k) : k.replace(/\{([a-zA-Z0-9_]+)\}/g, (m, p) => (v && p in v ? v[p] : m)));
 
   // ── Dependency Loaders with Local Fallbacks & Caching ────────────────────────
   function loadScriptSources(sources, checkGlobal) {
@@ -45,6 +46,7 @@
   function ensurePdfLib() {
     if (window.PDFLib) return Promise.resolve(window.PDFLib);
     const sources = [
+      '/assets/js/vendor/pdf-lib.min.js',
       '../assets/js/vendor/pdf-lib.min.js',
       'assets/js/vendor/pdf-lib.min.js',
       'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.9/pdf-lib.min.js',
@@ -56,10 +58,14 @@
 
   function configurePdfWorker() {
     if (window.pdfjsLib && !window.pdfjsLib.GlobalWorkerOptions.workerSrc) {
-      const isToolDir = window.location.pathname.includes('/tools/');
-      window.pdfjsLib.GlobalWorkerOptions.workerSrc = isToolDir 
-        ? '../assets/js/vendor/pdf.worker.min.js' 
-        : 'assets/js/vendor/pdf.worker.min.js';
+      if (window.location.protocol !== 'file:') {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = '/assets/js/vendor/pdf.worker.min.js';
+      } else {
+        const isToolDir = window.location.pathname.includes('/tools/');
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = isToolDir
+          ? '../assets/js/vendor/pdf.worker.min.js'
+          : 'assets/js/vendor/pdf.worker.min.js';
+      }
     }
   }
 
@@ -69,6 +75,7 @@
       return Promise.resolve(window.pdfjsLib);
     }
     const sources = [
+      '/assets/js/vendor/pdf.min.js',
       '../assets/js/vendor/pdf.min.js',
       'assets/js/vendor/pdf.min.js',
       'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',
@@ -83,6 +90,7 @@
   function ensureJSZip() {
     if (window.JSZip) return Promise.resolve(window.JSZip);
     const sources = [
+      '/assets/js/vendor/jszip.min.js',
       '../assets/js/vendor/jszip.min.js',
       'assets/js/vendor/jszip.min.js',
       'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js',
@@ -1042,7 +1050,7 @@
         activeFormat = e.target.value.toLowerCase().trim();
         const actionBtn = document.getElementById('action-btn');
         if (actionBtn && activeFormat) {
-          actionBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>Convert to ${activeFormat.toUpperCase()}</span>`;
+          actionBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>${_t('Convert to {fmt}', { fmt: activeFormat.toUpperCase() })}</span>`;
           if (window.lucide) window.lucide.createIcons();
         }
       });
@@ -1129,7 +1137,7 @@
         const origHtml = sampleBtn.innerHTML;
         try {
           sampleBtn.disabled = true;
-          sampleBtn.innerHTML = `${PDF_SVG_LOADER}<span>Generating...</span>`;
+          sampleBtn.innerHTML = `${PDF_SVG_LOADER}<span>${_t('Generating...')}</span>`;
           await new Promise(r => setTimeout(r, 0));
 
           const PDFLib = await ensurePdfLib();
@@ -1142,7 +1150,7 @@
           console.error('Failed to generate sample file:', err);
           sampleBtn.innerHTML = origHtml;
           sampleBtn.disabled = false;
-          alert('Could not generate sample file. Please upload a file manually.');
+          alert(_t('Could not generate sample file. Please upload a file manually.'));
         }
       });
     }
@@ -1191,10 +1199,10 @@
     const PDF_SVG_ARCHIVE = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><rect width="20" height="5" x="2" y="3" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg>';
 
     function getPdfStatusMeta(item) {
-      if (item.status === 'converting') return { text: 'Processing...', cls: 'text-[11px] font-semibold text-amber-500 flex items-center gap-1', title: '' };
-      if (item.status === 'done') return { text: 'Ready', cls: 'text-[11px] font-semibold text-emerald-500 flex items-center gap-1', title: '' };
-      if (item.status === 'error') return { text: 'Failed', cls: 'text-[11px] font-semibold text-rose-500 flex items-center gap-1', title: item.errorMsg || 'Failed' };
-      return { text: 'Queued', cls: 'text-[11px] font-medium text-slate-400', title: '' };
+      if (item.status === 'converting') return { text: _t('Processing...'), cls: 'text-[11px] font-semibold text-amber-500 flex items-center gap-1', title: '' };
+      if (item.status === 'done') return { text: _t('Ready'), cls: 'text-[11px] font-semibold text-emerald-500 flex items-center gap-1', title: '' };
+      if (item.status === 'error') return { text: _t('Failed'), cls: 'text-[11px] font-semibold text-rose-500 flex items-center gap-1', title: item.errorMsg || _t('Failed') };
+      return { text: _t('Queued'), cls: 'text-[11px] font-medium text-slate-400', title: '' };
     }
 
     function updateQueueStatus(item) {
@@ -1218,7 +1226,7 @@
 
       fileQueueSection.classList.remove('hidden');
       if (fileQueueCount) {
-        fileQueueCount.textContent = queuedFiles.length === 1 ? '1 file ready' : `${queuedFiles.length} files ready`;
+        fileQueueCount.textContent = queuedFiles.length === 1 ? _t('1 file ready') : _t('{count} files ready', { count: queuedFiles.length });
       }
 
       if (fileQueueList) {
@@ -1265,8 +1273,8 @@
       const dlZipBtn = document.getElementById('download-zip-btn');
       const convList = document.getElementById('converted-files-list');
 
-      if (resFilename) resFilename.textContent = total > 1 ? `Processing ${total} files...` : 'Processing document...';
-      if (resSize) resSize.textContent = 'Running locally in your browser...';
+      if (resFilename) resFilename.textContent = total > 1 ? _t('Processing {count} files...', { count: total }) : _t('Processing document...');
+      if (resSize) resSize.textContent = _t('Running locally in your browser...');
 
       if (total > 1) {
         if (dlBtn) dlBtn.classList.add('hidden');
@@ -1275,7 +1283,7 @@
           dlZipBtn.disabled = true;
           dlZipBtn.style.minWidth = '196px';
           dlZipBtn.style.minHeight = '38px';
-          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${total})</span>`;
+          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>${_t('Download All as ZIP ({count})', { count: total })}</span>`;
         }
         if (convList) {
           const capPx = Math.min(total, 4) >= 4 ? 260 : total * 60;
@@ -1309,7 +1317,7 @@
         // Reserve progress + result containers synchronously inside click event (hadRecentInput = true -> 0 CLS)
         if (progressWrap) progressWrap.classList.remove('hidden');
         if (progressBar) progressBar.style.width = '5%';
-        if (progressText) progressText.textContent = 'Loading client engines...';
+        if (progressText) progressText.textContent = _t('Loading client engines...');
         reservePdfResultPanelSync(total);
         await new Promise(r => setTimeout(r, 0));
 
@@ -1324,7 +1332,7 @@
 
             const percent = Math.round(((i + 0.1) / total) * 100);
             if (progressBar) progressBar.style.width = `${percent}%`;
-            if (progressText) progressText.textContent = `Converting ${i + 1} of ${total}: ${item.name}...`;
+            if (progressText) progressText.textContent = _t('Converting {current} of {total}: {name}...', { current: i + 1, total, name: item.name });
 
             try {
               const res = await executeToolOperation(toolId, item, queuedFiles, activeFormat, PDFLib, pdfjsLib);
@@ -1333,18 +1341,18 @@
             } catch (err) {
               console.error('File conversion error for', item.name, err);
               item.status = 'error';
-              item.errorMsg = err.message || 'Conversion failed.';
+              item.errorMsg = err.message || _t('Conversion failed.');
             }
 
             updateQueueStatus(item);
           }
 
           if (progressBar) progressBar.style.width = '100%';
-          if (progressText) progressText.textContent = 'Completed!';
+          if (progressText) progressText.textContent = _t('Completed!');
           renderResults();
         } catch (globalErr) {
           console.error('Processing error:', globalErr);
-          alert('Error during conversion: ' + globalErr.message);
+          alert(_t('Error during conversion: {message}', { message: globalErr.message }));
           if (progressWrap) progressWrap.classList.add('hidden');
         } finally {
           isProcessing = false;
@@ -1370,20 +1378,20 @@
       const convList = document.getElementById('converted-files-list');
 
       if (isMultiple) {
-        if (resFilename) resFilename.textContent = 'Batch Conversion Complete';
+        if (resFilename) resFilename.textContent = _t('Batch Conversion Complete');
         if (resSize) {
-          resSize.innerHTML = `<span class="text-emerald-400 font-semibold">${successful.length} files ready</span> <span class="mx-1.5 text-slate-500">&bull;</span> <span class="font-mono text-slate-300">${formatBytes(totalBytes)}</span>`;
+          resSize.innerHTML = `<span class="text-emerald-400 font-semibold">${_t('{count} files ready', { count: successful.length })}</span> <span class="mx-1.5 text-slate-500">&bull;</span> <span class="font-mono text-slate-300">${formatBytes(totalBytes)}</span>`;
         }
         if (dlBtn) dlBtn.classList.add('hidden');
         if (dlZipBtn) {
           dlZipBtn.classList.remove('hidden');
           dlZipBtn.disabled = false;
           dlZipBtn.className = 'w-full sm:w-auto px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-500 text-white shadow-sm flex items-center justify-center gap-2 transition-colors cursor-pointer whitespace-nowrap';
-          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${successful.length})</span>`;
+          dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>${_t('Download All as ZIP ({count})', { count: successful.length })}</span>`;
           dlZipBtn.onclick = async () => {
             try {
               dlZipBtn.disabled = true;
-              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Packaging ZIP (${successful.length})...</span>`;
+              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>${_t('Packaging ZIP ({count})...', { count: successful.length })}</span>`;
 
               const jszip = await ensureJSZip();
               const zip = new jszip();
@@ -1396,13 +1404,13 @@
               }
               const zipBlob = await zip.generateAsync({ type: 'blob' });
               downloadBlob(zipBlob, `MultiTools_${toolId}_${Date.now()}.zip`);
-              if (window.showToast) window.showToast(`Downloaded all ${successful.length} files as ZIP!`, 'success');
+              if (window.showToast) window.showToast(_t('Downloaded all {count} files as ZIP!', { count: successful.length }), 'success');
 
-              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>Download All as ZIP (${successful.length})</span>`;
+              dlZipBtn.innerHTML = `${PDF_SVG_ARCHIVE}<span>${_t('Download All as ZIP ({count})', { count: successful.length })}</span>`;
               dlZipBtn.disabled = false;
             } catch (zipErr) {
               console.error('ZIP package error:', zipErr);
-              alert('Failed to package ZIP archive: ' + zipErr.message);
+              alert(_t('Failed to package ZIP archive: {message}', { message: zipErr.message }));
               dlZipBtn.disabled = false;
             }
           };
@@ -1422,7 +1430,7 @@
               </div>
               <button type="button" class="download-row-btn px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-xs shadow-sm flex items-center gap-1.5 transition-colors flex-shrink-0 cursor-pointer" data-idx="${idx}">
                 ${PDF_SVG_DOWNLOAD}
-                <span>Download</span>
+                <span>${_t('Download')}</span>
               </button>
             </div>
           `).join('');
@@ -1440,7 +1448,7 @@
       } else {
         const single = successful[0];
         if (resFilename) resFilename.textContent = single.result.filename;
-        if (resSize) resSize.textContent = `${formatBytes(single.result.blob.size)} • Ready to download`;
+        if (resSize) resSize.textContent = _t('{size} • Ready to download', { size: formatBytes(single.result.blob.size) });
         if (dlBtn) {
           dlBtn.classList.remove('hidden');
           dlBtn.disabled = false;

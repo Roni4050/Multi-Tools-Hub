@@ -211,7 +211,7 @@
       if (statusEl) statusEl.textContent = `✓ ${fmt(blob.size)}`;
       return { blob, name: baseName(file.name) + '.' + ext };
     } catch (e) {
-      if (statusEl) statusEl.textContent = '✗ Error';
+      if (statusEl) statusEl.textContent = (window.MTH_T?window.MTH_T("✗ Error"):'✗ Error');
       console.error('Convert error:', e); return null;
     }
   }
@@ -219,7 +219,7 @@
   async function convertT1All() {
     if (!state.tab1Files.length) { if (window.showToast) window.showToast('Upload images first', 'info'); return; }
     const btn = document.getElementById('t1-convert-btn');
-    if (btn) { btn.disabled = true; btn.textContent = 'Converting…'; }
+    if (btn) { btn.disabled = true; btn.textContent = (window.MTH_T?window.MTH_T("Converting…"):'Converting…'); }
     const results = [];
     for (let i = 0; i < state.tab1Files.length; i++) {
       const r = await convertT1Single(state.tab1Files[i], i);
@@ -243,7 +243,7 @@
     if (!state.tab1Files.length) { if (window.showToast) window.showToast('No files to ZIP', 'info'); return; }
     if (!window.JSZip) { if (window.showToast) window.showToast('JSZip not loaded. Please refresh.', 'error'); return; }
     const btn = document.getElementById('t1-zip-btn');
-    if (btn) { btn.disabled = true; btn.textContent = 'Zipping…'; }
+    if (btn) { btn.disabled = true; btn.textContent = (window.MTH_T?window.MTH_T("Zipping…"):'Zipping…'); }
     const zip = new window.JSZip();
     const folder = zip.folder('converted-images');
     const fmtEl = document.getElementById('t1-output-format');
@@ -386,7 +386,7 @@
       if (statusEl) statusEl.textContent = `\u2713 ${w}\xd7${h} \u2192 SVG (${fmt(blob.size)})`;
       return { blob, name: baseName(file.name) + '.svg' };
     } catch (e) {
-      if (statusEl) statusEl.textContent = '\u2717 Error';
+      if (statusEl) statusEl.textContent = (window.MTH_T?window.MTH_T("\\u2717 Error"):'\u2717 Error');
       console.error('Raster→SVG error:', e); return null;
     }
   }
@@ -558,7 +558,7 @@
       if (statusEl) statusEl.textContent = `\u2713 ${w}\xd7${h} · ${fmt(outBlob.size)}`;
       return { blob: outBlob, name: `${baseName(file.name)}@${scale}x.${ext}` };
     } catch (e) {
-      if (statusEl) statusEl.textContent = '\u2717 Error';
+      if (statusEl) statusEl.textContent = (window.MTH_T?window.MTH_T("\\u2717 Error"):'\u2717 Error');
       console.error('SVG\u2192Raster error:', e); return null;
     }
   }
@@ -566,7 +566,7 @@
   async function convertT3All() {
     if (!state.tab3Files.length) { if (window.showToast) window.showToast('Upload SVG files first', 'info'); return; }
     const btn = document.getElementById('t3-convert-btn');
-    if (btn) { btn.disabled = true; btn.textContent = 'Converting\u2026'; }
+    if (btn) { btn.disabled = true; btn.textContent = (window.MTH_T?window.MTH_T("Converting\\u2026"):'Converting\u2026'); }
     const results = [];
     for (let i = 0; i < state.tab3Files.length; i++) {
       const r = await svgToRaster(state.tab3Files[i], i);
@@ -590,7 +590,7 @@
     if (!state.tab3Files.length) { if (window.showToast) window.showToast('Upload SVG files first', 'info'); return; }
     if (!window.JSZip) { if (window.showToast) window.showToast('JSZip not loaded', 'error'); return; }
     const btn = document.getElementById('t3-zip-btn');
-    if (btn) { btn.disabled = true; btn.textContent = 'Zipping\u2026'; }
+    if (btn) { btn.disabled = true; btn.textContent = (window.MTH_T?window.MTH_T("Zipping\\u2026"):'Zipping\u2026'); }
     const zip = new window.JSZip();
     const folder = zip.folder('svg-to-raster');
     for (let i = 0; i < state.tab3Files.length; i++) {

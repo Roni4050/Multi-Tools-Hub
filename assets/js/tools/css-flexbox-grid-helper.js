@@ -74,7 +74,7 @@
         const div = document.createElement('div');
         const color = colors[(itemCount - 1) % colors.length];
         div.className = `p-4 rounded-xl ${color} text-white font-bold text-xs flex items-center justify-center`;
-        div.textContent = 'Item ' + itemCount;
+        div.textContent = (window.MTH_T?window.MTH_T("Item")+" ":'Item ') + itemCount;
         stage.appendChild(div);
       });
 

@@ -19,7 +19,7 @@
 
           const gpa = totalCreds > 0 ? (totalPts / totalCreds) : 0;
           resOut.textContent = gpa.toFixed(2);
-          credOut.textContent = 'Total Credits: ' + totalCreds;
+          credOut.textContent = (window.MTH_T?window.MTH_T("Total Credits:")+" ":'Total Credits: ') + totalCreds;
         }
 
         btnAdd.addEventListener('click', () => {

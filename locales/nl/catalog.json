@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": ".htaccess Redirect-regelgenerator",
+    "title": ".htaccess 301/302 Redirect-regelgenerator - Apache URL Rewrite",
+    "description": "Genereer Apache .htaccess 301 permanente en 302 tijdelijke redirects, HTTP-naar-HTTPS-afdwinging en WWW-omleidingsregels."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "Dagen optellen bij of aftrekken van datum",
+    "title": "Dagen optellen of aftrekken van datum - Toekomst- &amp; verledendatumcalculator",
+    "description": "Tel een willekeurig aantal dagen, weken, maanden of jaren op bij een begindatum of trek ze ervan af om exacte toekomstige of historische datums te bepalen."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "Voor- & achtervoegsel aan regels toevoegen",
+    "title": "Voor- &amp; achtervoegsel aan regels toevoegen - Batchtool voor regelbewerking",
+    "description": "Voeg in bulk voorvoegsels toe, plaats achtervoegsels achteraan of omsluit tekstregels met aanhalingstekens, haakjes of HTML-tags."
+  },
+  "age-calculator": {
+    "name": "Leeftijdscalculator & verjaardagsafteller",
+    "title": "Leeftijdscalculator - Exacte jaren, maanden, dagen &amp; volgende verjaardag",
+    "description": "Bereken uw exacte leeftijd in jaren, maanden, dagen, uren en minuten, samen met een afteller tot uw volgende verjaardag."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Amazon KDP & afloopcalculator - Rugbreedte & omslagblauwdruk",
+    "title": "Amazon KDP & afloopcalculator - Rugbreedte & omslagblauwdruk | MultiTools Hub",
+    "description": "Bereken exacte Amazon KDP-omslagafmetingen, rugbreedte en 0,125-inch afloopmarges in inches en 300 DPI-pixels. Interactieve generator voor visuele omslagsjablonen."
+  },
+  "angle-converter": {
+    "name": "Hoekeenheden omrekenen",
+    "title": "Hoekeenheden omrekenen - Graden, radialen &amp; gon",
+    "description": "Reken geometrische en goniometrische hoeken om tussen graden (°), radialen (rad), gon (grad) en boogminuten."
+  },
+  "area-converter": {
+    "name": "Oppervlakte-omrekentool",
+    "title": "Oppervlakte-omrekentool - Vierkante voet, vierkante meter, acres &amp; hectare",
+    "description": "Reken oppervlakten van vastgoed, grond en kamers om tussen vierkante voet (sq ft), vierkante meter (m²), acres en hectare."
+  },
+  "aspect-ratio-calculator": {
+    "name": "Beeldverhouding & 4MP-upscaleresolutiecalculator",
+    "title": "Beeldverhouding & 4MP-upscaleresolutiecalculator",
+    "description": "Bereken exacte beeldverhoudingen (16:9, 9:16, 4:5) en totaal aantal megapixels, controleer de 4MP-minimumeisen voor microstock (Adobe Stock, Shutterstock) en bereken direct upscale-afmetingen."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "Beeldverhouding-vergrendelaar & previewer",
+    "title": "Beeldverhouding-calculator &amp; responsieve canvas-previewer",
+    "description": "Bereken bijpassende afmetingen voor standaard beeldverhoudingen zoals 16:9, 4:3, 1:1, 21:9 en 9:16 met een realtime responsieve kaderpreview en CSS-codegeneratie."
+  },
+  "auto-loan-calculator": {
+    "name": "Autolening- & maandlastencalculator",
+    "title": "Autolening- &amp; maandlastencalculator - Maandbedrag &amp; belasting",
+    "description": "Bereken maandelijkse autoleningsbetalingen op basis van voertuigprijs, aanbetaling, inruilwaarde, btw-/verkoopbelastingtarief, rente (JKP) en looptijd."
+  },
+  "avery-5160-label-maker": {
+    "name": "Avery 5160 / Retouradreslabels Batchtool",
+    "title": "Avery 5160 / Retouradreslabels Batchtool - Vellen met 30 etiketten",
+    "description": "Maak 30-delige Avery 5160 retouradreslabels op standaard 8,5x11 inch US Letter-vellen op en druk ze direct vanuit uw browser af."
+  },
+  "avif-to-bmp": {
+    "name": "AVIF naar BMP Converter",
+    "title": "AVIF naar BMP Converter - Gratis online AVIF naar BMP omzetten",
+    "description": "Zet AVIF-afbeeldingen gratis online om naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "avif-to-gif": {
+    "name": "AVIF naar GIF Converter",
+    "title": "AVIF naar GIF Converter - Gratis online AVIF naar GIF omzetten",
+    "description": "Zet AVIF-afbeeldingen gratis online om naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "avif-to-jpg": {
+    "name": "AVIF naar JPG Converter",
+    "title": "AVIF naar JPG Converter - Gratis online AVIF naar JPG omzetten",
+    "description": "Zet AVIF-afbeeldingen gratis online om naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF naar PDF",
+    "title": "AVIF naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet moderne AVIF-afbeeldingen om in universeel leesbare PDF-documenten."
+  },
+  "avif-to-png": {
+    "name": "AVIF naar PNG Converter",
+    "title": "AVIF naar PNG Converter - Gratis online AVIF naar PNG omzetten",
+    "description": "Zet AVIF-afbeeldingen gratis online om naar PNG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "avif-to-webp": {
+    "name": "AVIF naar WebP Converter",
+    "title": "AVIF naar WebP Converter - Gratis online AVIF naar WebP omzetten",
+    "description": "Zet AVIF-afbeeldingen gratis online om naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "barcode-generator": {
+    "name": "Barcodegenerator (Code128, EAN-13, UPC-A)",
+    "title": "Barcodegenerator - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "Genereer hoge-resolutie winkel- en voorraadbarcodes (Code128, EAN-13, UPC-A, Code39) met controlecijfervalidatie en SVG-/PNG-download."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Base64 Bestand- & Lettertype Data URL-generator",
+    "title": "Base64 Bestand- &amp; Lettertype Data URL-generator - Afbeeldingen, lettertypen, PDF's &amp; iconen",
+    "description": "Converteer lokale afbeeldingen (PNG, SVG, JPG, WebP), weblettertypen (WOFF2, TTF) en documenten naar inline Base64 Data URL's en kant-en-klare CSS @font-face of HTML &lt;img&gt;-tags."
+  },
+  "base64-to-image": {
+    "name": "Base64-tekenreeks naar afbeelding decoderen",
+    "title": "Base64-tekenreeks naar afbeelding decoderen - Voorbeeld &amp; download",
+    "description": "Decodeer ruwe Base64-tekenreeksen of data-URI's naar downloadbare afbeeldingsbestanden met automatische MIME-detectie (PNG, JPEG, WebP, SVG, GIF)."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Base64 Tekst Encoder & Decoder",
+    "title": "Base64 Tekst Encoder &amp; Decoder - Online Base64 UTF-8 Tool",
+    "description": "Codeer platte tekst naar Base64 of decodeer Base64-tekenreeksen naar UTF-8 met volledige ondersteuning voor internationale Unicode-tekens."
+  },
+  "binary-octal-hex-translator": {
+    "name": "Binaire, octale & hexadecimale tekstvertaler",
+    "title": "Binaire, octale &amp; hexadecimale tekstvertaler - ASCII &amp; bytecoderingen",
+    "description": "Zet platte tekst om in binaire (01001000), hexadecimale en octale representaties met directe decodering."
+  },
+  "bmp-to-avif": {
+    "name": "BMP naar AVIF Converter",
+    "title": "BMP naar AVIF Converter - Gratis online BMP naar AVIF omzetten",
+    "description": "Zet BMP-afbeeldingen gratis online om naar AVIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "bmp-to-gif": {
+    "name": "BMP naar GIF Converter",
+    "title": "BMP naar GIF Converter - Gratis online BMP naar GIF omzetten",
+    "description": "Zet BMP-afbeeldingen gratis online om naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "bmp-to-jpg": {
+    "name": "BMP naar JPG Converter",
+    "title": "BMP naar JPG Converter - Gratis online BMP naar JPG omzetten",
+    "description": "Zet BMP-afbeeldingen gratis online om naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP naar PDF",
+    "title": "BMP naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet ongecomprimeerde Windows Bitmap (BMP)-afbeeldingen om in gestandaardiseerde PDF-documenten."
+  },
+  "bmp-to-tiff": {
+    "name": "BMP naar TIFF Converter",
+    "title": "BMP naar TIFF Converter - Gratis online BMP naar TIFF omzetten",
+    "description": "Zet BMP-afbeeldingen gratis online om naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "bmr-tdee-calculator": {
+    "name": "BMR & Dagelijkse Calorieën (TDEE) Calculator",
+    "title": "BMR &amp; TDEE Calculator - Rustmetabolisme &amp; onderhoudscalorieën",
+    "description": "Bereken uw basaal metabolisme (BMR) en totaal dagelijks energieverbruik (TDEE) met behulp van de Mifflin-St Jeor-formule."
+  },
+  "body-fat-calculator": {
+    "name": "Vetpercentagecalculator",
+    "title": "Vetpercentagecalculator - US Navy-meetlintmethode",
+    "description": "Schat uw lichaamsvetpercentage en vetvrije spiermassa met behulp van de officiële US Navy-omtrekformules."
+  },
+  "bmi-calculator": {
+    "name": "Body Mass Index (BMI)-calculator",
+    "title": "Body Mass Index (BMI) &amp; Ideaal Gewicht Calculator - WHO-richtlijnen",
+    "description": "Bereken uw BMI, categorie (ondergewicht, normaal, overgewicht, obesitas) en het aanbevolen gezonde gewichtsbereik volgens de WHO-richtlijnen."
+  },
+  "break-even-calculator": {
+    "name": "Break-evenpuntcalculator",
+    "title": "Break-evenpuntcalculator - Aantallen &amp; omzetanalyse",
+    "description": "Bereken het exacte aantal producten of declarabele uren dat nodig is om break-even te draaien op basis van vaste kosten en variabele kosten per eenheid."
+  },
+  "browser-storage-inspector": {
+    "name": "Browser Lokale opslag en cookie-inspecteur",
+    "title": "Browser LocalStorage &amp; Cookie Inspector - Opslaggebruik &amp; Origin-sleutelviewer",
+    "description": "Inspecteer veilig origin-sleutels, schat het bytegebruik van localStorage en sessionStorage, voeg testsleutels toe of verwijder ze en krijg inzicht in het beveiligingsbeleid van browser-origins."
+  },
+  "bulk-image-resizer": {
+    "name": "Bulk Afbeeldingen Schalen & Bijsnijden - Gratis Batchtool",
+    "title": "Bulk Afbeeldingen Schalen & Bijsnijden - Gratis Batchtool | MultiTools Hub",
+    "description": "Schaal en snijd tientallen afbeeldingen tegelijk bij in uw browser. Behoud beeldverhoudingen, stel exacte pixelafmetingen in, snijd gecentreerd bij en download alles als ZIP. 100% privé."
+  },
+  "bulk-webp-converter": {
+    "name": "Bulk WebP Converter - Comprimeren & omzetten naar WebP, JPG, PNG",
+    "title": "Bulk WebP Converter - Comprimeren & omzetten naar WebP, JPG, PNG | MultiTools Hub",
+    "description": "Zet tot 50 afbeeldingen in bulk om naar WebP, JPEG of PNG. Met realtime besparingscalculator, instelbare kwaliteitsschuifregelaar en ZIP-download met één klik. 100% lokaal in de browser."
+  },
+  "business-days-calculator": {
+    "name": "Werkdagencalculator",
+    "title": "Werkdagencalculator - Exclusief weekenden &amp; feestdagen",
+    "description": "Bereken het aantal werkdagen tussen twee datums, waarbij zaterdagen, zondagen en optionele officiële feestdagen automatisch worden uitgesloten."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Canonieke en hreflang-taggenerator",
+    "title": "Canonical &amp; hreflang Tag Generator - Dubbele content &amp; meertalige SEO",
+    "description": "Voorkom problemen met dubbele content en configureer internationale meertalige hreflang-attributen voor wereldwijde SEO."
+  },
+  "case-converter": {
+    "name": "Hoofdletter- & tekststijlomzetter",
+    "title": "Tekststijl omzetten - UPPERCASE, lowercase, Title Case, camelCase, snake_case",
+    "description": "Zet hoofd- en kleine letters om tussen UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case en kebab-case."
+  },
+  "char-encoding-byte-checker": {
+    "name": "Tekencodering & Bytelengte-controle",
+    "title": "Tekencodering &amp; Bytelengte-controle - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "Controleer de exacte bytelengte in UTF-8-, UTF-16- en ASCII-tekencoderingen, detecteer multi-byte emoji's en inspecteer Unicode-codepunten."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "CIDR Subnet & IPv4-bereikcalculator",
+    "title": "CIDR Subnet &amp; IPv4-bereikcalculator - Netmasker, bruikbare hosts &amp; broadcast",
+    "description": "Bereken IPv4 CIDR-subnetmaskers, netwerkadressen, broadcast-IP's, bruikbare hostbereiken en wildcardmaskers voor netwerkbeheer en cloud-VPC's."
+  },
+  "coin-flip-dice-roller": {
+    "name": "Munt opgooien & Dobbelsteen-simulator",
+    "title": "Munt opgooien &amp; Dobbelsteen-simulator - d6, d20, d100 &amp; 3D CSS-animatie",
+    "description": "Gooi een virtuele munt op (Kop/Munt) of rol veelzijdige tabletop RPG-dobbelstenen (d4, d6, d8, d10, d12, d20, d100) inclusief worpgeschiedenis."
+  },
+  "final-grade-exam-calculator": {
+    "name": "Eindcijfer- & tentamencalculator",
+    "title": "Eindcijfer- & tentamencalculator voor middelbare school & universiteit | MultiTools Hub",
+    "description": "Bereken welk cijfer u moet halen op uw eindexamen of tentamen om te slagen of een A, B of C te behalen. Inclusief gewogen semestergemiddelde en Amerikaanse 4.0 GPA-omrekening."
+  },
+  "color-blindness-simulator": {
+    "name": "Kleurenblindheid-simulator",
+    "title": "Kleurenblindheid-simulator - Protanopie, Deuteranopie &amp; Tritanopie paletcontrole",
+    "description": "Simuleer hoe uw merkkleuren en kleurenpaletten eruitzien voor gebruikers met protanopie (roodblind), deuteranopie (groenblind) en tritanopie (blauwblind)."
+  },
+  "color-contrast-checker": {
+    "name": "Kleurcontrastchecker (WCAG AA/AAA)",
+    "title": "Kleurcontrastchecker (WCAG AA/AAA) - Toegankelijkheidstest",
+    "description": "Bereken exacte luminantie-contrastverhoudingen tussen voorgrondtekst en achtergrondkleuren om te controleren of u voldoet aan de toegankelijkheidsnormen WCAG 2.1 AA en AAA."
+  },
+  "color-palette-extractor": {
+    "name": "Kleurenpalet- & HEX-extractor - Dominante kleuren ophalen",
+    "title": "Kleurenpalet- & HEX-extractor - Dominante kleuren ophalen | MultiTools Hub",
+    "description": "Haal de 8 meest dominante en harmonieuze kleuren uit elke afbeelding. Kopieer HEX-, RGB- en HSL-waarden met één klik, exporteer CSS-variabelen en open direct onze SVG-kleureneditor."
+  },
+  "color-shade-tint-generator": {
+    "name": "Kleurtint-, schaduw- & monochromatische generator",
+    "title": "Kleurtint- &amp; schaduwgenerator - Hex-paletstudio",
+    "description": "Genereer 10 lichte tinten (gemengd met wit) en 10 donkere schaduwen (gemengd met zwart) vanuit elke basis-hexkleur met kopieerfunctie per klik."
+  },
+  "compound-interest-calculator": {
+    "name": "Samengestelde rente- & beleggingsgroeicalculator",
+    "title": "Samengestelde rente- &amp; beleggingsgroeicalculator - Vermogensgroei",
+    "description": "Bereken de groei door samengestelde rente (rente-op-rente) op basis van startinleg, maandelijkse stortingen, jaarlijks rendement en frequentie van rentebijschrijving."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "Beton-, grind- & mulch-volumecalculator",
+    "title": "Beton-, grind- &amp; mulch-volumecalculator - Tuin- &amp; bouwmaterialen",
+    "description": "Bereken hoeveel kubieke yards, kubieke voet en zakken van 60/80 lb beton, grind of tuinmulch nodig zijn voor terrassen, vloeren en borders."
+  },
+  "csp-header-builder": {
+    "name": "Content Security Policy (CSP) Header-builder",
+    "title": "Content Security Policy (CSP) Header-builder - XSS-beveiligingsgenerator",
+    "description": "Configureer en genereer robuuste HTTP Content-Security-Policy-headers en HTML-metatags met richtlijnen voor default-src, script-src, img-src en frame-ancestors."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "Conversiepercentage- & bouncepercentage-calculator",
+    "title": "Conversiepercentage- &amp; bouncepercentage-calculator - Funnelanalyse",
+    "description": "Bereken websiteconversiepercentages (CR %), bouncepercentages en leadacquisitiepercentages over verschillende verkeerssegmenten."
+  },
+  "cooking-measurement-converter": {
+    "name": "Kookmaten-omrekentool",
+    "title": "Kookmaten- &amp; volume-omrekentool - Cups, lepels &amp; grammen",
+    "description": "Reken keukenmaten om tussen cups, eetlepels, theelepels, milliliter en ounces met ondersteuning voor ingrediëntdichtheid."
+  },
+  "cors-header-explainer": {
+    "name": "CORS Header & Preflight Uitlegtool",
+    "title": "CORS Header &amp; Preflight Uitlegtool - Cross-Origin Resource Sharing Helper",
+    "description": "Diagnoseer en configureer Cross-Origin Resource Sharing (CORS)-headers: Access-Control-Allow-Origin, Methods, Headers en simuleer OPTIONS-preflightverzoeken."
+  },
+  "countdown-event-widget": {
+    "name": "Aftel-evenementwidget Configurator",
+    "title": "Aftel-evenementwidget Configurator - Live dagen, uren &amp; insluitbare HTML-snippet",
+    "description": "Maak aanpasbare live aftelklokken voor productlanceringen, Black Friday-acties, bruiloften of examens met responsieve HTML/CSS-codesnippets om in te sluiten."
+  },
+  "countdown-timer-alarm": {
+    "name": "Afteltimer met geluidsalarm",
+    "title": "Afteltimer &amp; Alarm - Volledig scherm keuken- &amp; vergadertimer",
+    "description": "Stel aangepaste timers in minuten en seconden in met volledig-schermweergave en een herhalend Web Audio-alarm."
+  },
+  "cron-expression-builder": {
+    "name": "Cron-expressiebouwer & voorbeeldweergave",
+    "title": "Cron-expressiebouwer &amp; planningsvoorbeeld - Leesbare Crontab",
+    "description": "Stel 5-delige cron-schema's samen met intuïtieve keuzemenu's en bekijk aankomende uitvoertijdstippen in begrijpelijke taal."
+  },
+  "css-beautifier-minifier": {
+    "name": "CSS-verfraaier en -verkleiner",
+    "title": "CSS-verfraaier en -verkleiner - Online CSS-formatter en -optimalisatie",
+    "description": "Maak rommelige stylesheets overzichtelijk met nette inspringing en accolades, of minify CSS voor snellere laadtijden van uw website."
+  },
+  "css-border-radius-generator": {
+    "name": "CSS Border-Radius-generator",
+    "title": "CSS Border-Radius Generator - Visuele 8-punts vloeiende hoekenmaker",
+    "description": "Ontwerp organische gebogen vormen, pill-knoppen en aangepaste asymmetrische 8-punts CSS border-radius-stijlen met een interactief sleepcanvas en codegenerator."
+  },
+  "css-box-shadow-generator": {
+    "name": "CSS Box-Shadow-generator",
+    "title": "CSS Box-Shadow Generator - Visuele meerlaagse schaduwontwerper",
+    "description": "Ontwerp moderne CSS box-shadows met live interactieve preview, meerdere schaduwlagen, inset-opties, vervaging, spreiding, kleur en directe CSS-code-uitvoer."
+  },
+  "css-clip-path-generator": {
+    "name": "CSS Clip-Path Vormenmaker",
+    "title": "CSS Clip-Path Vormenmaker - Veelhoek, cirkel &amp; driehoek generator",
+    "description": "Ontwerp aangepaste CSS clip-path-vormen zoals veelhoeken, cirkels, sterren, chevrons, zeshoeken en tekstballonnen met live preview en CSS-code-export."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "CSS Flexbox & Grid Playground-helper",
+    "title": "CSS Flexbox &amp; CSS Grid Interactieve Playground &amp; Lay-outgenerator",
+    "description": "Experimenteer met flex-direction, justify-content, align-items, gap en CSS grid-template-indelingen met visuele interactie en realtime gegenereerde CSS."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "CSV / TSV Kolomopschoner & Deduplicator",
+    "title": "CSV &amp; TSV Kolomopschoner, Deduplicator &amp; Opschoontool",
+    "description": "Schoon rommelige CSV- en TSV-spreadsheets op: verwijder witruimte in cellen, verwijder lege rijen, ontdubbel op basis van sleutelkolommen en herstel defecte aanhalingstekens."
+  },
+  "csv-column-extractor": {
+    "name": "CSV Kolomextractor & Viewer",
+    "title": "CSV Kolomextractor &amp; Viewer - Kolommen filteren, herordenen &amp; exporteren",
+    "description": "Haal specifieke kolommen uit CSV-datasets, verander de kolomvolgorde, filter rijen, bekijk opgemaakte tabellen en exporteer aangepaste CSV- of JSON-bestanden volledig offline."
+  },
+  "csv-to-json": {
+    "name": "CSV naar JSON Converter",
+    "title": "CSV naar JSON Converter - Zet spreadsheet-CSV om naar een JSON-array",
+    "description": "Zet CSV- of TSV-spreadsheetgegevens om in overzichtelijke, gestructureerde JSON-arrays met objecten en automatische typeherkenning."
+  },
+  "qr-code-generator": {
+    "name": "Aangepaste QR-codegenerator - Vector SVG & Hoge-Resolutie PNG",
+    "title": "Aangepaste QR-codegenerator - Vector SVG & Hoge-Resolutie PNG | MultiTools Hub",
+    "description": "Genereer haarscherpe QR-codes voor websites, Wi-Fi-netwerken, vCards en e-mails. Met eigen kleuren, foutcorrectieniveaus en strakke SVG- & PNG-exports. 100% gratis."
+  },
+  "customs-duty-calculator": {
+    "name": "Douanerechten & Landed Cost Calculator",
+    "title": "Douanerechten &amp; Landed Cost Calculator - Invoertarieven &amp; havenkosten",
+    "description": "Schat de totale gelande kosten (landed cost) van geïmporteerde handelsgoederen inclusief CIF-goederenwaarde, invoerrechten, inklaringskosten en havenheffingen."
+  },
+  "daily-water-intake-calculator": {
+    "name": "Dagelijkse Waterinname Calculator",
+    "title": "Dagelijkse Waterinname Calculator - Hydratatie op basis van gewicht, activiteit &amp; klimaat",
+    "description": "Bereken uw aanbevolen dagelijkse vochtinname in liters, fluid ounces en glazen op basis van lichaamsgewicht en trainingsintensiteit."
+  },
+  "data-transfer-speed-converter": {
+    "name": "Gegevensoverdrachtsnelheid-omzetter",
+    "title": "Gegevensoverdrachtsnelheid-omzetter - Mbps, MB/s, Gbps &amp; downloadtijd",
+    "description": "Reken om tussen netwerkbandbreedte (Megabits/sec) en download-bestandssnelheden (Megabytes/sec) inclusief berekening van de downloadtijd."
+  },
+  "date-difference-calculator": {
+    "name": "Datumverschil & Dagen tussen Datums Calculator",
+    "title": "Datumverschilcalculator - Dagen, weken en maanden tussen twee datums",
+    "description": "Bereken het exacte aantal dagen, weken, maanden en jaren tussen twee willekeurige kalenderdatums inclusief uitsplitsing naar werkdagen."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "Schuldaflossing / Sneeuwbal- vs. Lawinemethode Planner",
+    "title": "Schuldaflossing / Sneeuwbal- vs. Lawinemethode Planner - Sneller schuldenvrij",
+    "description": "Vergelijk de psychologische motivatie van de sneeuwbalmethode (Debt Snowball) met de wiskundige rentebesparing van de lawinemethode (Debt Avalanche)."
+  },
+  "digital-storage-converter": {
+    "name": "Digitale Opslagcapaciteit-omzetter",
+    "title": "Digitale Opslagcapaciteit-omzetter - Bytes, KB, MB, GB, TB &amp; PB (Binair vs Decimaal)",
+    "description": "Reken opslagcapaciteiten om tussen Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes en Petabytes."
+  },
+  "discount-sale-price-calculator": {
+    "name": "Kortings-, Coupon- & Verkoopprijscalculator",
+    "title": "Kortings-, Coupon- &amp; Verkoopprijscalculator - Gestapelde kortingen",
+    "description": "Bereken de uiteindelijke prijs na kortingspercentages, gestapelde promotiecodes, opruimingskortingen en lokale verkoopbelasting."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "DPI & Afdrukformaatcalculator",
+    "title": "DPI &amp; Afdrukformaatcalculator - Pixels naar inches &amp; cm",
+    "description": "Bereken afdrukafmetingen in inches en centimeters vanuit pixelresolutie bij 300 DPI (fotoafdruk), 150 DPI (posters) en 72 DPI (webweergave)."
+  },
+  "duplicate-word-finder": {
+    "name": "Dubbele woordenzoeker in alinea",
+    "title": "Dubbele woordenzoeker - Markeer herhaalde opeenvolgende &amp; veelvoorkomende woorden",
+    "description": "Vind per ongeluk dubbel getypte woorden (zoals &quot;de de&quot;, &quot;in in&quot;) en herhaalde woordcombinaties en analyseer veelvoorkomende woorden in tekst met directe visuele markering."
+  },
+  "electricity-cost-calculator": {
+    "name": "Elektriciteitsverbruik & Maandkosten Calculator",
+    "title": "Elektriciteitsverbruik &amp; Maandkosten Calculator - Energieverbruik apparaten",
+    "description": "Bereken dagelijkse, maandelijkse en jaarlijkse stroomkosten voor computers, mining rigs, airconditioners en huishoudelijke apparaten."
+  },
+  "emergency-fund-calculator": {
+    "name": "Noodfonds- & Bufferdoel Calculator",
+    "title": "Noodfondscalculator - Financiële buffer voor 3, 6 &amp; 12 maanden",
+    "description": "Bereken uw exacte financiële bufferdoel voor 3, 6 en 12 maanden op basis van noodzakelijke maandelijkse kosten zoals huur, boodschappen, nutsvoorzieningen en schuldaflossingen."
+  },
+  "energy-converter": {
+    "name": "Energie- & Warmte-omrekentool",
+    "title": "Energie- &amp; Warmte-omrekentool - Joules, calorieën, kilowattuur (kWh), BTU",
+    "description": "Reken energie- en warmtehoeveelheden om tussen Joules (J), kilojoules (kJ), calorieën (kcal), kilowattuur (kWh) en British Thermal Units (BTU)."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Etsy Titel- & Tag-tekencontrole",
+    "title": "Etsy Titel- &amp; Tag-tekencontrole - 140 tekens &amp; 13 tags",
+    "description": "Controleer het aantal tekens van Etsy-advertentietitels (max. 140) en valideer alle 13 Etsy-zoektags op de limiet van 20 tekens per tag en eventuele duplicaten."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Etsy, eBay & Amazon FBA Kosten- & Winstcalculator (VS)",
+    "title": "Etsy, eBay & Amazon FBA Kosten- & Winstcalculator (VS) | MultiTools Hub",
+    "description": "Bereken nauwkeurige verkoopkosten voor Etsy, eBay en Amazon FBA in 2026, nettowinstmarge, rendement op investering (ROI) en break-evenprijs. 100% gratis, realtime en lokaal in de browser."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "Evenemententicket- & RSVP-kaartmaker",
+    "title": "Evenemententicket- &amp; RSVP-kaartmaker - Tickets met afscheurstrook",
+    "description": "Ontwerp toegangskaarten met geperforeerde afscheurstrook, oplopende stoelnummering, barcodes en datum-/locatiegegevens van het evenement."
+  },
+  "extract-emails-from-text": {
+    "name": "E-mailadressen uit tekst extraheren",
+    "title": "E-mailadressen uit tekst extraheren - Batch E-mail Scraper &amp; Filter",
+    "description": "Vind, extraheer en ontdubbel alle geldige e-mailadressen uit ongestructureerde tekst, logbestanden, documenten en codeblokken."
+  },
+  "extract-phone-numbers": {
+    "name": "Telefoonnummers uit tekst extraheren",
+    "title": "Telefoonnummers uit tekst extraheren - Telefoonnummer Scraper &amp; Formatter",
+    "description": "Vind, verwerk en extraheer internationale en Amerikaanse telefoonnummers uit ongestructureerde tekst, e-mails en contactgegevens."
+  },
+  "extract-urls-from-text": {
+    "name": "URL's uit tekst & HTML extraheren",
+    "title": "URL's uit tekst &amp; HTML extraheren - Batch Link Scraper &amp; Exporter",
+    "description": "Haal alle HTTP-, HTTPS- en FTP-webadressen uit rommelige tekst, logbestanden of HTML-code en verwijder automatisch duplicaten."
+  },
+  "favicon-generator": {
+    "name": "Favicon & PWA App-icoongenerator - ZIP-pakketbouwer",
+    "title": "Favicon & PWA App-icoongenerator - ZIP-pakketbouwer | MultiTools Hub",
+    "description": "Gratis Favicon en PWA App-icoongenerator. Zet elke afbeelding of logo om in 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192 en 512x512 PWA-iconen inclusief site.webmanifest en ZIP-download met 1 klik."
+  },
+  "find-and-replace-text": {
+    "name": "Tekst zoeken & vervangen",
+    "title": "Online tekst zoeken &amp; vervangen - Regex &amp; hoofdlettergevoelig zoeken",
+    "description": "Zoek en vervang woorden of Regex-patronen in documenten en teksten met ondersteuning voor hoofdlettergevoeligheid en globale vervanging."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "Vliegtijd & Jetlag Herstelplanner",
+    "title": "Vliegtijd &amp; Jetlag Herstelplanner - Slaap &amp; circadiaanse aanpassing",
+    "description": "Bereken tijdzoneverschillen en aankomsttijden van vluchten en stel persoonlijke schema's op voor daglichtblootstelling, melatonine en slaap bij lange vluchten naar het oosten of westen."
+  },
+  "flip-rotate-image-batch": {
+    "name": "Batchtool voor spiegelen & roteren van afbeeldingen",
+    "title": "Batchtool voor spiegelen &amp; roteren van afbeeldingen - Horizontaal, verticaal &amp; 90°",
+    "description": "Spiegel foto's horizontaal of verticaal, of roteer ze 90°, 180° en 270° in realtime direct op een HTML5 Canvas met directe batchexport."
+  },
+  "invoice-receipt-generator": {
+    "name": "Gratis PDF Factuur- & Kwitantiegenerator (VS-standaard)",
+    "title": "Gratis PDF Factuur- & Kwitantiegenerator (VS-standaard) | MultiTools Hub",
+    "description": "Genereer professionele US Letter (8,5x11 in) PDF-facturen en kwitanties met eigen huisstijl, belasting, kortingen en gespecificeerde regels. 100% gratis, privé en lokaal in de browser gegenereerd."
+  },
+  "freelance-rate-calculator": {
+    "name": "Freelance Uur- & Projecttariefcalculator",
+    "title": "Freelance Uur- &amp; Projecttariefcalculator - Streefinkomen",
+    "description": "Bereken uw benodigde uurtarief als freelancer op basis van uw gewenste jaarinkomen, bedrijfskosten, declarabele uren en belastingreserveringen."
+  },
+  "fuel-economy-converter": {
+    "name": "Brandstofverbruik-omrekentool",
+    "title": "Brandstofverbruik-omrekentool - US MPG, UK MPG, L/100km &amp; km/L",
+    "description": "Reken brandstofverbruikscijfers van voertuigen om tussen US Miles per Gallon (MPG), UK Imperial MPG, liter per 100 km (L/100km) en km/L."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "Brandstofkosten & Verbruikscalculator per Rit",
+    "title": "Brandstofkosten &amp; Verbruikscalculator - Autovakantie &amp; verbruik",
+    "description": "Bereken brandstofkosten voor een rit, benodigde hoeveelheid brandstof en verdeel de reiskosten per passagier op basis van afstand, verbruik en brandstofprijs."
+  },
+  "gif-to-pdf": {
+    "name": "GIF naar PDF",
+    "title": "GIF naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet GIF-afbeeldingen en losse frames om in PDF-bestanden van één of meerdere pagina's."
+  },
+  "gif-to-tiff": {
+    "name": "GIF naar TIFF Converter",
+    "title": "GIF naar TIFF Converter - Gratis online GIF naar TIFF omzetten",
+    "description": "Zet GIF-afbeeldingen gratis online om naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "gift-voucher-maker": {
+    "name": "Cadeaubon- & Certificaatontwerper",
+    "title": "Cadeaubon- &amp; Certificaatontwerper - Afdrukbare vouchers",
+    "description": "Ontwerp stijlvolle afdrukbare cadeaubonnen, kortingsvouchers en beloningscoupons met aangepaste bedragen, promotiecodes en sierranden."
+  },
+  "git-command-builder": {
+    "name": "Git-commando Referentie & Builder",
+    "title": "Git-commando Builder &amp; Snelle Referentie - Interactieve CLI-spiekbrief",
+    "description": "Interactieve Git-commandobuilder voor veelvoorkomende ontwikkelaarssituaties: commits ongedaan maken, branchen, stashen, rebasen, remotes en snelle herstelacties met kopieerknop."
+  },
+  "google-serp-previewer": {
+    "name": "Google SERP-snippet Previewer",
+    "title": "Google SERP-snippet &amp; Pixellengte Previewer - Desktop &amp; Mobiele simulatie",
+    "description": "Simuleer Google-zoekresultatenpagina's (SERP) in realtime, meet de pixelbreedte van de titel (limiet van 600px) en controleer of de beschrijving wordt afgekapt."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "GPA & Cumulatieve CGPA Calculator",
+    "title": "GPA &amp; Cumulatieve CGPA Calculator - 4.0 / 4.3 schaal cijfercalculator",
+    "description": "Bereken uw gemiddelde cijfer per semester (GPA) en cumulatieve CGPA met gewogen studiepunten."
+  },
+  "gradient-css-generator": {
+    "name": "Kleurverloop CSS & PNG Generator",
+    "title": "Kleurverloop CSS &amp; PNG Generator - Lineaire &amp; radiale kleurverlopen",
+    "description": "Ontwerp lineaire en radiale kleurverlopen met meerdere kleurstops, pas de hoek in graden aan, kopieer zuivere CSS-code of download een hoge-resolutie PNG-achtergrond."
+  },
+  "graphql-rest-query-builder": {
+    "name": "GraphQL / REST-querytekenreeksbouwer",
+    "title": "GraphQL &amp; REST Queryparameter URL String Builder",
+    "description": "Stel geneste GraphQL-queries samen of codeer complexe REST URL-queryparameters met ondersteuning voor array-indexering en blokhaken."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "Grijstinten & Zwart-Wit Afbeeldingsfilter",
+    "title": "Grijstinten &amp; Zwart-Wit Afbeeldingsfilter - Hoog-contrast monochroom",
+    "description": "Transformeer foto's naar artistieke zwart-witafbeeldingen, hoog-contrast monochroom of fijne lijntekeningen met instelbare drempelwaarden."
+  },
+  "group-expense-splitter": {
+    "name": "Groepsuitgaven- & Rekeningsplitter",
+    "title": "Groepsuitgaven- &amp; Rekeningsplitter - Gedeelde kosten &amp; fooicalculator",
+    "description": "Verdeel restaurantrekeningen, groepsreiskosten of gedeelde huishoudkosten eerlijk met aangepaste belasting- en fooipercentages."
+  },
+  "hash-generator": {
+    "name": "Hashgenerator (SHA-1, SHA-256, SHA-512)",
+    "title": "Hashgenerator (SHA-1, SHA-256, SHA-384, SHA-512) - Webcrypto-hashes",
+    "description": "Bereken cryptografische hash-controlegetallen van tekstreeksen met de algoritmen SHA-1, SHA-256, SHA-384 en SHA-512 in realtime."
+  },
+  "heic-to-bmp": {
+    "name": "HEIC naar BMP Converter",
+    "title": "HEIC naar BMP Converter - Gratis online HEIC naar BMP omzetten",
+    "description": "Zet HEIC-afbeeldingen gratis online om naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "heic-to-ico": {
+    "name": "HEIC naar ICO Converter",
+    "title": "HEIC naar ICO Converter - Gratis online HEIC naar ICO omzetten",
+    "description": "Zet HEIC-afbeeldingen gratis online om naar ICO-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC naar PDF",
+    "title": "HEIC naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet Apple iPhone HEIC- en HEIF-foto's om in standaard PDF-documenten in uw browser."
+  },
+  "heic-to-tiff": {
+    "name": "HEIC naar TIFF Converter",
+    "title": "HEIC naar TIFF Converter - Gratis online HEIC naar TIFF omzetten",
+    "description": "Zet HEIC-afbeeldingen gratis online om naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "heic-to-webp": {
+    "name": "HEIC naar WebP Converter",
+    "title": "HEIC naar WebP Converter - Gratis online HEIC naar WebP omzetten",
+    "description": "Zet HEIC-afbeeldingen gratis online om naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "Gewogen vs. Ongewogen High School GPA Calculator",
+    "title": "Gewogen vs. Ongewogen High School GPA Calculator - AP &amp; Honors Bonus",
+    "description": "Bereken uw middelbareschool-GPA op zowel ongewogen (4.0) als gewogen (5.0) schaal met automatische verhoging voor Honors- (+0.5) en AP/IB-vakken (+1.0)."
+  },
+  "html-beautifier-minifier": {
+    "name": "HTML-verfraaier en -verkleiner",
+    "title": "HTML Beautifier &amp; Minifier - Online HTML-codeformatter",
+    "description": "Formatteer rommelige HTML zonder inspringing met overzichtelijke tabstops of minify HTML door overbodige spaties en opmerkingen te verwijderen."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "HTML-entiteiten Encoder / Decoder",
+    "title": "HTML Entities Encoder &amp; Decoder - HTML escapen &amp; unescapen",
+    "description": "Converteer speciale HTML-tekens (&amp;, &lt;, &gt;, &quot;, &#039;) naar entiteitsnamen (&amp;amp;, &amp;lt;) of hexadecimale codes om XSS-aanvallen te voorkomen."
+  },
+  "html-meta-tag-generator": {
+    "name": "HTML-metataggenerator",
+    "title": "HTML Meta Tag Generator - Standaard Head-tags &amp; SEO-snippets",
+    "description": "Genereer standaard SEO-metatags, charset, viewport, auteur, beschrijving, trefwoorden en robots-tags voor uw HTML-documenten."
+  },
+  "html-table-generator": {
+    "name": "HTML Tabelgenerator vanuit CSV/Tekst",
+    "title": "HTML Tabelgenerator - Zet CSV, TSV &amp; tabeltekst om in semantische HTML-tabellen",
+    "description": "Zet ruwe CSV-gegevens, Excel-rijen of platte tabeltekst om in toegankelijke, semantische en netjes gestijlde HTML-tabellen met afwisselende rijen, hover-effecten en kopieerbare code."
+  },
+  "html-to-pdf": {
+    "name": "HTML naar PDF",
+    "title": "HTML naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet HTML-webpagina's, opgemaakte markup en CSS om in gestandaardiseerde PDF-documenten."
+  },
+  "http-header-status-explorer": {
+    "name": "HTTP Header & Statuscode Explorer",
+    "title": "HTTP Statuscode &amp; Standaard Header Explorer - Referentie 1xx t/m 5xx",
+    "description": "Verken HTTP-responsstatuscodes (200, 301, 401, 403, 404, 500), cachingregels en standaard request-/response-headers met toelichting op browsergedrag."
+  },
+  "http-status-codes": {
+    "name": "HTTP Statuscode Naslagwerk",
+    "title": "HTTP Statuscode Referentie &amp; Naslagwerk - Online REST API Statusgids",
+    "description": "Directe opzoektool en interactief overzicht voor alle standaard RFC HTTP-statuscodes binnen de klassen 1xx, 2xx, 3xx, 4xx en 5xx."
+  },
+  "iban-swift-validator": {
+    "name": "IBAN & SWIFT/BIC Formaatvalidator",
+    "title": "International Bank Account Number (IBAN) &amp; SWIFT/BIC Formaatvalidator",
+    "description": "Controleer internationale bankrekeningnummers (IBAN) met behulp van het MOD-97-controlegetalalgoritme (ISO 7064) en valideer SWIFT-/BIC-bankcodes."
+  },
+  "ico-to-pdf": {
+    "name": "ICO naar PDF",
+    "title": "ICO naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet Windows-icoonbestanden (ICO) en app-favicons om in een afdrukbaar PDF-formaat."
+  },
+  "ics-to-pdf": {
+    "name": "ICS naar PDF",
+    "title": "ICS naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet iCalendar (.ics)-vergaderuitnodigingen, agenda's en planningen om naar PDF."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "Ideaal Lichaamsgewicht Calculator",
+    "title": "Ideaal Lichaamsgewicht Calculator - Devine-, Robinson- &amp; Miller-formules",
+    "description": "Bereken uw ideale lichaamsgewicht (IBW) op basis van lengte en geslacht met behulp van klassieke medische formules (Devine, Robinson, Miller, Hamwi)."
+  },
+  "image-blur-pixelate": {
+    "name": "Afbeelding Vervagen & Gevoelige Delen Pixelen",
+    "title": "Afbeelding Vervagen &amp; Pixelen - Gezichten &amp; gegevens anonimiseren",
+    "description": "Vervaag of pixel gezichten, kentekens, creditcardnummers en vertrouwelijke gegevens om gevoelige privégegevens te beschermen voordat u ze deelt."
+  },
+  "image-border-frame": {
+    "name": "Afbeelding Rand- & Lijstenstudio",
+    "title": "Afbeelding Rand- &amp; Lijstenstudio - Aangepaste fotoranden",
+    "description": "Voeg effen randen, vintage polaroidlijsten met aanpasbare onderschriften of houten passe-partout-omlijstingen toe aan uw foto's."
+  },
+  "image-cropper": {
+    "name": "Afbeelding Bijsnijden (Sociale media & eigen verhoudingen)",
+    "title": "Afbeelding Bijsnijden - Aangepaste &amp; sociale beeldverhoudingen",
+    "description": "Snijd afbeeldingen bij met een live interactief sleepkader of standaard presets voor sociale media: 1:1 vierkant, 16:9 liggend, 9:16 Story/Reels, 4:5 Instagram-portret."
+  },
+  "image-converter": {
+    "name": "Afbeeldingsformaat Converter - JPG, PNG, WEBP, SVG Bulkconverter",
+    "title": "Afbeeldingsformaat Converter - JPG, PNG, WEBP, SVG Bulkconverter | MultiTools Hub",
+    "description": "Zet afbeeldingen in bulk om tussen JPG-, PNG- en WEBP-formaten. Sluit rasterafbeeldingen in als schaalbare SVG, of rasteriseer SVG-vectoren naar hoge-DPI PNG/JPG op 1x, 2x of 3x. 100% lokaal, zonder uploads."
+  },
+  "image-to-ascii-art": {
+    "name": "Afbeelding naar ASCII-kunst Generator",
+    "title": "Afbeelding naar ASCII-kunst Generator - Foto's omzetten in tekstkunst",
+    "description": "Zet foto's en logo's om in gedetailleerde ASCII-tekenkunst met instelbare tekendichtheid, resolutiebreedte en omgekeerd contrast."
+  },
+  "image-to-base64": {
+    "name": "Afbeelding naar Base64 Encoder",
+    "title": "Afbeelding naar Base64 Encoder - Data URI &amp; HTML-insluitgenerator",
+    "description": "Zet elke geüploade afbeelding (PNG, JPG, SVG, WebP, GIF) om in standaard Base64 Data URI-tekenreeksen, CSS background-image-regels en HTML img-tags."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "Afbeelding Watermerk & EXIF-metadataverwijderaar",
+    "title": "Afbeelding Watermerk & EXIF-metadataverwijderaar",
+    "description": "Verwijder verborgen GPS-coördinaten en EXIF-cameragegevens netjes in uw browser. Voeg aangepaste copyright- of herhalende watermerken toe voor microstock-proefdrukken. 100% privé."
+  },
+  "incoterms-cost-helper": {
+    "name": "Incoterms Kostenspecificatie Helper",
+    "title": "Incoterms 2020 Verantwoordelijkheidsmatrix &amp; Kostenspecificatie Helper",
+    "description": "Bepaal de verzendverplichtingen van koper versus verkoper, vrachtkosten, uitvoerinklaring en risico-overdrachtspunten voor alle 11 officiële Incoterms 2020-standaarden."
+  },
+  "inflation-calculator": {
+    "name": "Inflatie- en koopkrachtcalculator",
+    "title": "Inflatie- &amp; koopkrachtcalculator - Historische CPI-waarde",
+    "description": "Bereken de afname van koopkracht en gelijkwaardige bedragen door de tijd heen met behulp van cumulatieve samengestelde inflatie."
+  },
+  "instagram-grid-splitter": {
+    "name": "Instagram 3x3 / 3x4 rastersplitser",
+    "title": "Instagram 3x3 / 3x4 rastersplitser - Groot profielraster voor feed",
+    "description": "Snijd panoramafoto's op in 3x1-banners, 3x3-vierkanten (9 tegels) of 3x4-rasters (12 tegels) voor een naadloze, grote Instagram-profielfeed."
+  },
+  "instagram-caption-spacer": {
+    "name": "Instagram-onderschrift regeleinde & witruimte-tool",
+    "title": "Instagram-onderschrift regeleinde &amp; witruimte-tool - Strakke alinea's",
+    "description": "Voeg onzichtbare witruimtetekens toe aan Instagram-onderschriften om te voorkomen dat alinea's samensmelten tot een onleesbaar tekstblok."
+  },
+  "paper-size-converter": {
+    "name": "Internationale papierformaat-converter",
+    "title": "Internationale papierformaat-converter - ISO 216 (A4, A3) &amp; VS-standaarden",
+    "description": "Converteer standaard papierafmetingen tussen de ISO 216-reeks (A0 t/m A8, B-, C-enveloppen) en Noord-Amerikaanse formaten (Letter, Legal, Tabloid) in mm, inch en pixels op 300 DPI."
+  },
+  "plug-voltage-guide": {
+    "name": "Internationale stekker- en spanningsgids",
+    "title": "Internationale gids voor stekkers &amp; netspanning - Type A t/m N",
+    "description": "Zoek stekkertypes (A t/m N), netspanning (110V vs. 220-240V) en frequenties (50Hz vs. 60Hz) op voor meer dan 50 populaire reisbestemmingen."
+  },
+  "travel-budget-planner": {
+    "name": "Internationale roaming- & reisbudgetplanner",
+    "title": "Internationale reisbudget- &amp; eSIM-roamingplanner",
+    "description": "Bereken budgetten voor internationale reizen: dagelijkse hotelkosten, eten, bezienswaardigheden, lokaal vervoer, kosten voor mobiele data via eSIM-roaming en een noodbuffer."
+  },
+  "iso-country-code-lookup": {
+    "name": "ISO-landcode opzoeken",
+    "title": "ISO 3166-landcodeoverzicht - Alpha-2, Alpha-3 &amp; landnummers",
+    "description": "Doorzoekbaar overzicht van ISO 3166-landcodes (Alpha-2, Alpha-3, numeriek), internationale telefoonlandnummers (+1, +44) en internet-TLD's."
+  },
+  "js-beautifier-minifier": {
+    "name": "JavaScript-verfraaier en -verkleiner",
+    "title": "JavaScript Beautifier &amp; Minifier - Online JS-codeformatter",
+    "description": "Formatteer JavaScript-code met nette inspringing en syntaxisopmaak, of comprimeer scripts veilig door spaties en opmerkingen te verwijderen."
+  },
+  "jpg-to-avif": {
+    "name": "JPG naar AVIF-converter",
+    "title": "JPG naar AVIF-converter - Gratis online JPG naar AVIF omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar AVIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-bmp": {
+    "name": "JPG naar BMP-converter",
+    "title": "JPG naar BMP-converter - Gratis online JPG naar BMP omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-gif": {
+    "name": "JPG naar GIF-converter",
+    "title": "JPG naar GIF-converter - Gratis online JPG naar GIF omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-ico": {
+    "name": "JPG naar ICO-converter",
+    "title": "JPG naar ICO-converter - Gratis online JPG naar ICO omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar ICO-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG naar PDF",
+    "title": "JPG naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer JPG/JPEG-foto's en scans rechtstreeks in uw browser naar nette, op A4 passende PDF-documenten."
+  },
+  "jpg-to-png": {
+    "name": "JPG naar PNG-converter",
+    "title": "JPG naar PNG-converter - Gratis online JPG naar PNG omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar PNG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-tiff": {
+    "name": "JPG naar TIFF-converter",
+    "title": "JPG naar TIFF-converter - Gratis online JPG naar TIFF omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "jpg-to-webp": {
+    "name": "JPG naar WebP-converter",
+    "title": "JPG naar WebP-converter - Gratis online JPG naar WebP omzetten",
+    "description": "Converteer JPG-afbeeldingen gratis online naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "json-yaml-converter": {
+    "name": "JSON / YAML-converter",
+    "title": "JSON naar YAML &amp; YAML naar JSON-converter - Online configuratietool",
+    "description": "Tweerichtingsconverter tussen JSON- en YAML-configuratieformaten met inspringing voor geneste objecten en validatie."
+  },
+  "json-formatter-validator": {
+    "name": "JSON-formatter, validator en boomviewer",
+    "title": "JSON Formatter, Validator & Tree Viewer - Online JSON-verfraaiing",
+    "description": "Formatteer, valideer, verfraai en inspecteer JSON met detectie van syntaxisfouten, aantal knooppunten en aanpasbare inspringing."
+  },
+  "json-key-flattener": {
+    "name": "JSON-sleutel Flattener & Unflattener",
+    "title": "JSON-sleutel Flattener &amp; Unflattener - Geneste JSON naar puntnotatie",
+    "description": "Zet diep geneste JSON-objecten om in platte sleutel-waardeparen met puntnotatie, of herstel platte sleutel-waardeparen weer naar een geneste hiërarchische JSON-structuur."
+  },
+  "json-minifier": {
+    "name": "JSON-verkleiner en compressor",
+    "title": "JSON Minifier &amp; Compressor - Verwijder JSON-witruimte online",
+    "description": "Comprimeer en verklein JSON-gegevens door alle witruimte en inspringing te verwijderen, zodat de overdrachtsgrootte afneemt."
+  },
+  "json-schema-validator": {
+    "name": "JSON Schema-validator & voorbeeldgenerator",
+    "title": "JSON Schema-validator &amp; voorbeeldgegevensgenerator - Draft-07 &amp; 2020-12",
+    "description": "Valideer JSON-payloads tegen JSON Schema-specificaties, bekijk gedetailleerde validatiefouten met JSON-pointers en genereer automatisch mock-voorbeelden die aan het schema voldoen."
+  },
+  "json-to-csv": {
+    "name": "JSON naar CSV-converter",
+    "title": "JSON naar CSV-converter - JSON-array omzetten naar Excel CSV-tabel",
+    "description": "Zet JSON-arrays met objecten om in RFC 4180-conforme CSV-tabellen met automatische kolomkopdetectie en directe download."
+  },
+  "json-ld-schema-generator": {
+    "name": "JSON-LD Schemagenerator",
+    "title": "JSON-LD Schemagenerator - Gestructureerde gegevens voor Article, FAQ, Product",
+    "description": "Maak Google-conforme Schema.org JSON-LD gestructureerde gegevens voor WebApplications, Articles, FAQ's en Products."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "JWT-verloopdatum & claim-inspectie",
+    "title": "JWT-token verloopdatum &amp; claim-inspectie - Client-side payloaddecoder",
+    "description": "Inspecteer JSON Web Tokens (JWT) lokaal aan de clientzijde: bekijk gedecodeerde header- &amp; payloadclaims (iat, exp, nbf), bereken de resterende geldigheidsduur en controleer de tokengeldigheid veilig."
+  },
+  "jwt-payload-decoder": {
+    "name": "JWT Payload-decoder & inspectietool",
+    "title": "JWT Payload-decoder &amp; inspectietool - Online JSON Web Token-debugger",
+    "description": "Inspecteer en decodeer JSON Web Tokens (JWT) lokaal om headeralgoritmen, payloadclaims, verloopdatums en aanmaaktijdstempels te bekijken."
+  },
+  "keyboard-event-tester": {
+    "name": "Toetsenbord KeyCode & Event-tester",
+    "title": "Toetsenbord KeyCode &amp; Event-tester - Online toetsgebeurtenisinspectie",
+    "description": "Inspecteer JavaScript-toetsenbordgebeurtenissen (event.key, event.code, keyCode, which, location, modifier-toetsen) door op een willekeurige toets te drukken."
+  },
+  "keyword-density-analyzer": {
+    "name": "Zoekwoorddichtheid & woordfrequentie-analysator",
+    "title": "Zoekwoorddichtheid &amp; frequentie-analysator - SEO-contentoptimizer",
+    "description": "Analyseer zoekwoorddichtheidspercentages, het totale aantal woorden en de frequentie van woordgroepen van 1, 2 en 3 woorden in realtime."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "Zoekwoord-zoektype (Match Type) formatter",
+    "title": "Zoekwoord-zoektype formatter - Breed, Woordgroep &amp; Exact voor Google Ads",
+    "description": "Zet lijsten met zoekwoorden om naar Breed (Broad Match), &quot;Woordgroep&quot; (&quot;Phrase Match&quot;), [Exact] ([Exact Match]) en +Gewijzigde zoektypen voor Google en Bing Ads."
+  },
+  "keyword-permutation-generator": {
+    "name": "Zoekwoord-permutatiegenerator",
+    "title": "Zoekwoordcombinatie- &amp; permutatiematrix - Long-tail zoekwoordgenerator",
+    "description": "Combineer meerdere lijsten met voorvoegsels, kerntermen en locaties tot alle mogelijke zoekwoordcombinaties voor SEO- en PPC-campagnes."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX naar PDF",
+    "title": "LaTeX naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Compileer academische LaTeX-code en wetenschappelijke wiskundige opmaak naar overzichtelijke PDF-documenten."
+  },
+  "length-converter": {
+    "name": "Lengte- & afstandsconverter",
+    "title": "Lengte- &amp; afstandsconverter - Metrische &amp; imperiale eenhedencalculator",
+    "description": "Reken nauwkeurig om tussen meters, kilometers, feet, inches, mijlen, yards en zeemijlen."
+  },
+  "line-break-remover-joiner": {
+    "name": "Regeleinde-verwijderaar & alineasamenvoeger",
+    "title": "Regeleinde-verwijderaar &amp; alineasamenvoeger - Herstel PDF-kopieeropmaak",
+    "description": "Voeg afgebroken regels samen tot vloeiende zinnen, verwijder ongewenste harde regeleinden uit PDF's of verbind regels met een eigen scheidingsteken."
+  },
+  "linux-chmod-calculator": {
+    "name": "Linux chmod-rechten calculator",
+    "title": "Linux chmod-rechten calculator - Octale &amp; symbolische converter",
+    "description": "Bereken Linux- en Unix-bestandsrechten met interactieve selectievakjes, octale notatie (bijv. 755, 644) en symbolische opdrachten."
+  },
+  "live-currency-converter": {
+    "name": "Live / instelbare valutaconverter",
+    "title": "Live &amp; instelbare valutaconverter - Wisselkoerscalculator voor meerdere valuta",
+    "description": "Reken om tussen USD, EUR, GBP, JPY, CAD, AUD, CHF en INR met handmatig instelbare wisselkoersen, tijdstempelcontrole en omgekeerde berekeningen."
+  },
+  "storage-benchmark-viewer": {
+    "name": "LocalStorage / SessionStorage Benchmark & Viewer",
+    "title": "Browser LocalStorage &amp; SessionStorage prestatiebenchmarktool",
+    "description": "Test en benchmark veilig de schrijfsnelheid en doorvoer (MB/sec) van localStorage en sessionStorage in uw browser en bekijk de capaciteitslimieten per origin."
+  },
+  "log-to-pdf": {
+    "name": "LOG naar PDF",
+    "title": "LOG naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet systeemlogboeken van servers, debugtraces en auditlogs om in PDF-rapporten met een monospace-lettertype."
+  },
+  "dummy-user-json-generator": {
+    "name": "Lorem Ipsum / Dummy-gebruiker JSON-generator",
+    "title": "Dummy-gebruiker &amp; mockdata JSON-generator - Realistische mock API-records",
+    "description": "Genereer aanpasbare arrays met mock-gebruikersrecords (ID, UUID, naam, e-mailadres, avatar, rol, bedrijf, telefoonnummer) met directe kopieer- en JSON-downloadoptie."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Lorem Ipsum-tekstgenerator",
+    "title": "Lorem Ipsum &amp; dummytekstgenerator - Tool voor plaatsaanduidingstekst",
+    "description": "Genereer standaard Latijnse Lorem Ipsum-alinea's, zinnen, woorden en lijstitems voor mockups en UI-prototypes."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "MAC-adresformatter & fabrikant OUI-opzoeker",
+    "title": "MAC-adresformatter &amp; hardwarefabrikant OUI-opzoektool",
+    "description": "Formatteer MAC-adressen met dubbele punten, koppeltekens of Cisco-puntennotatie, inspecteer de multicast/unicast-status en zoek IEEE Organizationally Unique Identifiers (OUI) op."
+  },
+  "macro-split-calculator": {
+    "name": "Macronutriëntenverdeling-calculator",
+    "title": "Macronutriëntenverdeling-calculator - Grammen koolhydraten, eiwitten &amp; vetten per doel",
+    "description": "Bereken dagelijkse streefhoeveelheden eiwitten, koolhydraten en vetten in grammen op basis van uw totale caloriedoel en voedingsvoorkeur (Gebalanceerd, Koolhydraatarm, Keto, Eiwitrijk)."
+  },
+  "markdown-table-generator": {
+    "name": "Markdown-tabelgenerator",
+    "title": "Markdown-tabelgenerator - Interactieve editor &amp; CSV-converter",
+    "description": "Maak en bewerk tabellen, lijn kolommen uit en converteer CSV-gegevens naar perfect geformatteerde GitHub-flavored Markdown-tabellen met kopieerbare Markdown en HTML-voorbeeld."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Markdown naar HTML Live Previewer",
+    "title": "Markdown naar HTML Live Previewer - Realtime Markdown-parser &amp; renderer",
+    "description": "Schrijf Markdown met directe vertaling naar HTML-opmaak, een visueel opgemaakt voorbeeld en HTML-kopieerfunctie met één klik."
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown naar PDF",
+    "title": "Markdown naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet GitHub Flavored Markdown (koppen, lijsten, codeblokken, citaten) om in een netjes opgemaakte PDF."
+  },
+  "meme-caption-generator": {
+    "name": "Meme-onderschrift & boven-/ondertekstgenerator",
+    "title": "Meme-onderschrift &amp; boven-/ondertekstgenerator - Klassieke mememaker",
+    "description": "Maak klassieke virale memes met het vette Impact-lettertype, zwarte omlijning, boven- en ondertekst in hoofdletters en aanpasbare lettergrootte."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "Metrisch vs. Imperiaal omrekentabel",
+    "title": "Metrisch vs. Imperiaal snelle omrekentabel &amp; opzoektool",
+    "description": "Directe overzichtstabel voor meerdere eenheden: lengte (km/mijl), massa (kg/lbs), volume (liter/gallon), temperatuur en druk."
+  },
+  "morse-code-translator": {
+    "name": "Morsecode-vertaler & audiospeler",
+    "title": "Morsecode-vertaler &amp; audiospeler - Coderen, decoderen &amp; pieptonen afspelen",
+    "description": "Vertaal platte tekst naar morsecode en decodeer punten en strepen terug naar leesbare tekst met geïntegreerde geluidsweergave via de Web Audio API."
+  },
+  "accented-character-helper": {
+    "name": "Hulpprogramma voor meertalige tekens & letters met accent",
+    "title": "Hulpprogramma voor meertalige tekens &amp; accentletters - Snel diakritische tekens kopiëren",
+    "description": "Handig klik-en-kopieer toetsenbordhulpmiddel voor klinkers met accenten, umlauten, circumflexen, cedilles, tildes en leestekens in het Spaans, Frans en Duits."
+  },
+  "net-worth-calculator": {
+    "name": "Vermogenscalculator (Net Worth)",
+    "title": "Vermogenscalculator - Balans van bezittingen vs. schulden",
+    "description": "Bereken uw werkelijke nettovermogen door financiële bezittingen (spaargeld, beleggingen, vastgoed) op te tellen en schulden (hypotheken, creditcardschuld) af te trekken."
+  },
+  "number-base-converter": {
+    "name": "Talstelselconverter (Binair, Hex, Dec)",
+    "title": "Talstelselconverter - Binair (grondtal 2), Octaal, Decimaal &amp; Hexadecimaal",
+    "description": "Converteer gehele getallen tussen decimaal (grondtal 10), binair (grondtal 2), hexadecimaal (grondtal 16) en octaal (grondtal 8)."
+  },
+  "number-to-words-converter": {
+    "name": "Getallen naar woorden & valutatekst-converter",
+    "title": "Getallen naar woorden &amp; valutaconverter - Voor cheques &amp; juridische documenten",
+    "description": "Zet numerieke waarden (bijv. 1.452,50) om in formele Engelse woorden en valutateksten voor cheques, contracten en facturen."
+  },
+  "open-graph-generator": {
+    "name": "Open Graph-metataggenerator",
+    "title": "Open Graph-metataggenerator - Facebook-, LinkedIn- &amp; Discord-voorbeeld",
+    "description": "Genereer Open Graph-metatags (og:title, og:image, og:url, og:description) voor rijke voorbeeldkaarten op sociale media."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "Ovulatie- & vruchtbare periodecalculator",
+    "title": "Ovulatie- &amp; vruchtbare periodecalculator - Vruchtbaarheidskalender",
+    "description": "Bereken uw waarschijnlijke ovulatiedag en vruchtbare periode van 6 dagen op basis van de gemiddelde duur van uw menstruatiecyclus."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "Verf- & behangrolcalculator",
+    "title": "Verf- &amp; behangrolcalculator - Wandoppervlakte berekenen",
+    "description": "Bereken het muuroppervlak, trek de afmetingen van ramen en deuren af en bepaal exact hoeveel liter verf of rollen behang u nodig heeft."
+  },
+  "palindrome-anagram-checker": {
+    "name": "Palindroom- & anagramchecker",
+    "title": "Palindroom- &amp; anagramchecker - Tool voor woordspelingen &amp; letterfrequentie",
+    "description": "Controleer of woorden of zinnen palindromen zijn (achterstevoren hetzelfde) of een anagram vormen van een andere zin."
+  },
+  "password-strength-analyzer": {
+    "name": "Wachtwoordsterkte-analysator & generator",
+    "title": "Wachtwoordsterkte-analysator &amp; generator - Veilige entropiecontrole",
+    "description": "Test de veiligheid van wachtwoorden, de geschatte kraaktijd en het aantal entropiebits, of genereer sterke willekeurige wachtwoorden met aangepaste symbolen."
+  },
+  "pdf-to-avif": {
+    "name": "PDF naar AVIF",
+    "title": "PDF naar AVIF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet pagina's van PDF-documenten om in moderne, zeer efficiënte AVIF-afbeeldingen."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF naar BMP",
+    "title": "PDF naar BMP - Gratis online browsertool | MultiTools Hub",
+    "description": "Render pagina's van PDF-documenten naar ongecomprimeerde 24-bits Windows Bitmap (BMP)-afbeeldingen."
+  },
+  "pdf-to-gif": {
+    "name": "PDF naar GIF",
+    "title": "PDF naar GIF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet pagina's uit PDF-bestanden om in standaard GIF-afbeeldingen met kleurkwantisatie."
+  },
+  "pdf-to-ico": {
+    "name": "PDF naar ICO",
+    "title": "PDF naar ICO - Gratis online browsertool | MultiTools Hub",
+    "description": "Extraheer afbeeldingen van PDF-pagina's naar Windows Favicon ICO-bestanden met meerdere resoluties."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF naar JPG",
+    "title": "PDF naar JPG - Gratis online browsertool | MultiTools Hub",
+    "description": "Extraheer en render PDF-pagina's als JPG-afbeeldingen in hoge resolutie met ZIP-batchexport."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF naar Markdown",
+    "title": "PDF naar Markdown - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer de structuur en tekst van een PDF-document naar schone GitHub Flavored Markdown."
+  },
+  "pdf-to-png": {
+    "name": "PDF naar PNG",
+    "title": "PDF naar PNG - Gratis online browsertool | MultiTools Hub",
+    "description": "Render haarscherpe PNG-afbeeldingen vanuit elk PDF-document met meerdere pagina's."
+  },
+  "pdf-to-srt": {
+    "name": "PDF naar SRT",
+    "title": "PDF naar SRT - Gratis online browsertool | MultiTools Hub",
+    "description": "Haal ondertitelregels met tijdstempels en dialogen uit PDF-scriptdocumenten en zet ze om in SRT."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF naar TIFF",
+    "title": "PDF naar TIFF - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer PDF-pagina's naar ongecomprimeerd baseline TIFF-afbeeldingsformaat voor drukwerk en archivering."
+  },
+  "pdf-to-txt": {
+    "name": "PDF naar TXT",
+    "title": "PDF naar TXT - Gratis online browsertool | MultiTools Hub",
+    "description": "Extraheer pure platte tekst uit elk PDF-document met volledig behoud van Unicode-tekens."
+  },
+  "pdf-to-webp": {
+    "name": "PDF naar WebP",
+    "title": "PDF naar WebP - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer PDF-pagina's naar lichte, snelle WebP-afbeeldingen voor gebruik op het web."
+  },
+  "photo-brightness-contrast": {
+    "name": "Fotohelderheid, contrast & verzadiging afstellen",
+    "title": "Fotohelderheid, contrast &amp; verzadiging afstellen - Online fotobewerker",
+    "description": "Pas belichting, helderheid, contrast, kleurverzadiging en tintrotatie in realtime aan via pixelmanipulatie met HTML5 Canvas."
+  },
+  "photo-collage-maker": {
+    "name": "Fotocollage & rastermaker",
+    "title": "Fotocollage &amp; rastermaker - Canvasindelingen voor meerdere foto's",
+    "description": "Combineer meerdere foto's in 2x2-rasters, zij-aan-zij vergelijkingen, indelingen voor 3 foto's en storyboards met 6 foto's en aanpasbare tussenruimte."
+  },
+  "placeholder-image-url-builder": {
+    "name": "Placeholder-afbeelding URL-bouwer",
+    "title": "Placeholder-afbeelding URL-bouwer - Lorem Picsum, Placehold.co &amp; dummy-afbeeldingen",
+    "description": "Genereer aangepaste dummy- en placeholder-afbeeldings-URL's met exacte afmetingen, eigen tekst, achtergrondkleur, vervaging en grijstintfilters en kopieer ze met één klik."
+  },
+  "png-to-avif": {
+    "name": "PNG naar AVIF-converter",
+    "title": "PNG naar AVIF-converter - Gratis online PNG naar AVIF omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar AVIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-bmp": {
+    "name": "PNG naar BMP-converter",
+    "title": "PNG naar BMP-converter - Gratis online PNG naar BMP omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-gif": {
+    "name": "PNG naar GIF-converter",
+    "title": "PNG naar GIF-converter - Gratis online PNG naar GIF omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-ico": {
+    "name": "PNG naar ICO-converter",
+    "title": "PNG naar ICO-converter - Gratis online PNG naar ICO omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar ICO-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-jpg": {
+    "name": "PNG naar JPG-converter",
+    "title": "PNG naar JPG-converter - Gratis online PNG naar JPG omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-pdf": {
+    "name": "PNG naar PDF",
+    "title": "PNG naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer PNG-afbeeldingen naar PDF-pagina's met behoud van transparantie of een aangepaste achtergrondkleur."
+  },
+  "png-to-tiff": {
+    "name": "PNG naar TIFF-converter",
+    "title": "PNG naar TIFF-converter - Gratis online PNG naar TIFF omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "png-to-webp": {
+    "name": "PNG naar WebP-converter",
+    "title": "PNG naar WebP-converter - Gratis online PNG naar WebP omzetten",
+    "description": "Converteer PNG-afbeeldingen gratis online naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "pomodoro-focus-timer": {
+    "name": "Pomodoro-focustimer",
+    "title": "Pomodoro-focustimer - 25/5 productiviteitstimer met geluidssignaal",
+    "description": "Verhoog uw focus en productiviteit met klassieke Pomodoro-werksessies van 25 minuten en pauzes van 5 minuten met een helder geluidssignaal."
+  },
+  "power-converter": {
+    "name": "Vermogensconverter",
+    "title": "Vermogensconverter - Watt, kilowatt (kW), paardenkracht (hp) &amp; metrische pk",
+    "description": "Reken mechanisch en elektrisch vermogen om tussen watt (W), kilowatt (kW), mechanische paardenkracht (hp) en metrische paardenkracht (pk)."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "Uitgerekende datum calculator (Zwangerschap)",
+    "title": "Uitgerekende datum calculator - Geschatte bevallingsdatum berekenen",
+    "description": "Bereken uw geschatte bevallingsdatum en de huidige zwangerschapsduur in weken en dagen aan de hand van de regel van Naegele."
+  },
+  "pressure-converter": {
+    "name": "Drukconverter",
+    "title": "Drukconverter - psi, bar, kPa, atm, mmHg &amp; pascal",
+    "description": "Converteer drukeenheden tussen pounds per square inch (psi), bar, kilopascal (kPa), atmosfeer (atm) en millimeter kwik (mmHg)."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "Print-on-Demand Mockup tekst- & badgegenerator",
+    "title": "Print-on-Demand Mockup tekst- &amp; badgegenerator - T-shirt ontwerptool",
+    "description": "Ontwerp vintage ronde badges, gebogen T-shirtteksten en stickerlabels met aanpasbare slogans, sterren en download als transparante PNG."
+  },
+  "privacy-policy-generator": {
+    "name": "Privacybeleidgenerator",
+    "title": "Privacybeleidgenerator - GDPR- &amp; CCPA-conform websjabloon",
+    "description": "Genereer binnen enkele seconden een standaard, aanpasbaar privacybeleid voor websites, webapps en SaaS-platformen."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "Winstmarge-, brutomarge- & opslagcalculator",
+    "title": "Winstmarge-, brutomarge- &amp; opslagcalculator - Verkoopprijs berekenen",
+    "description": "Bereken het brutowinstmargepercentage, het opslagpercentage (markup), de totale winst en de optimale verkoopprijs op basis van de kostprijs per eenheid."
+  },
+  "px-to-rem-converter": {
+    "name": "PX naar REM / EM / VW-converter",
+    "title": "PX naar REM / EM / VW CSS-converter - Webtypografie schaalcalculator",
+    "description": "Reken CSS-pixeleenheden (px) om naar responsieve REM-, EM- en viewportbreedte-eenheden (VW) met een instelbare basislettergrootte."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "QR-codescanner / -decoder (Afbeelding & Camera)",
+    "title": "QR-codescanner / -decoder (Afbeelding &amp; Camera) - QR-codes online scannen",
+    "description": "Scan en decodeer QR-codes rechtstreeks vanuit geüploade foto's, schermafbeeldingen of een live camerabeeld zonder apps van derden te installeren."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "Snelle checklist & takennotitieblok (Lokaal)",
+    "title": "Snelle checklist &amp; takennotitieblok - Privé LocalStorage takenlijst",
+    "description": "Snelle, lichte lokale takenbeheerder met categorieën, selectievakjes, doorstrepen, voortgangsindicatoren en directe Markdown-export, 100% opgeslagen in uw browser."
+  },
+  "local-scratchpad-notes": {
+    "name": "Snel kladblok & lokale notities",
+    "title": "Snel kladblok &amp; lokale notities - Offline browserkladblok",
+    "description": "Direct beschikbaar privékladblok dat tekst automatisch lokaal opslaat in de localStorage van uw browser, met exportfunctie en tekenstatistieken."
+  },
+  "random-wheel-spinner": {
+    "name": "Willekeurig keuzerad (Wheel Spinner)",
+    "title": "Willekeurig keuzerad - 360° Canvas-draairad voor willekeurige keuzes",
+    "description": "Draai aan een kleurrijk, aanpasbaar keuzerad om willekeurige winnaars, deelnemers aan winacties of alledaagse keuzes te selecteren."
+  },
+  "random-number-lottery-generator": {
+    "name": "Willekeurig getal- & loterijgenerator",
+    "title": "Willekeurig getal- &amp; loterijgenerator - Cryptografisch echte willekeurige getallen",
+    "description": "Genereer echte willekeurige getallen binnen elk bereik (min/max) of loterijcombinaties (Powerball, Mega Millions) met behulp van Web Crypto."
+  },
+  "readability-score-checker": {
+    "name": "Leesbaarheidsscore-checker (Flesch Reading Ease)",
+    "title": "Leesbaarheidsscore-checker - Flesch Reading Ease &amp; leesniveau",
+    "description": "Bereken de Flesch Reading Ease-score, het Flesch-Kincaid Grade Level, de gemiddelde zinslengte en het aantal lettergrepen van uw tekst."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "Kassabon- & pakbongenerator (PDF)",
+    "title": "Kassabon- &amp; pakbongenerator (PDF) - Verzendbonnen maken",
+    "description": "Maak gespecificeerde magazijnpakbonnen, aankoopbonnen en afleverbonnen met track-and-tracenummers, SKU's en aantallen in downloadbaar PDF-formaat."
+  },
+  "recipe-serving-scaler": {
+    "name": "Receptportie-vermenigvuldiger & -schaler",
+    "title": "Receptportie-vermenigvuldiger &amp; -schaler - Ingrediëntenhoeveelheden schalen",
+    "description": "Schaal kookrecepten eenvoudig op of af op basis van het aantal gasten of beschikbare porties, met automatische berekening van breuken."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Regex-spiekbriefje & standaardpatronentester",
+    "title": "Reguliere expressies (Regex) spiekbriefje &amp; interactieve patronentester",
+    "description": "Test reguliere expressies op veelgebruikte productiepatronen: e-mail, URL, IPv4, telefoonnummer, UUID, hex-kleuren en slug met realtime markering van overeenkomsten."
+  },
+  "regex-tester": {
+    "name": "Regex-tester & matcher",
+    "title": "Reguliere expressies (Regex) tester - Online Regex-matcher &amp; uitleg",
+    "description": "Test, debug en evalueer reguliere expressies in realtime met markering van overeenkomsten, capture groups en vlagconfiguratie (g, i, m, s)."
+  },
+  "remove-duplicate-lines": {
+    "name": "Dubbele regels verwijderen",
+    "title": "Dubbele regels verwijderen - Online tekstontdubbelaar &amp; sorteerder",
+    "description": "Verwijder direct dubbele regels uit lijsten, logbestanden, e-maillijsten of database-exports met opties voor hoofdlettergevoeligheid."
+  },
+  "remove-empty-lines": {
+    "name": "Lege regels & witruimte verwijderen",
+    "title": "Lege regels verwijderen - Strip lege rijen online",
+    "description": "Schoon tekstbestanden en codeblokken op door lege regels, rijen met alleen witruimte en inspringing aan het begin of einde te verwijderen."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "Huren vs. kopen woningcalculator",
+    "title": "Huren vs. kopen woningcalculator - Vermogensvergelijking over 5, 10 &amp; 30 jaar",
+    "description": "Vergelijk de financiële uitkomst van een huis kopen versus huren en het verschil beleggen, inclusief waardestijging, onderhoudskosten en onroerendezaakbelasting."
+  },
+  "reverse-text-flip": {
+    "name": "Tekst & woorden omdraaien",
+    "title": "Tekst &amp; woorden omdraaien - Tekst spiegelen &amp; omkeren online",
+    "description": "Draai volledige tekstreeksen om, keer de woordvolgorde om, zet letters ondersteboven of spiegel tekst achterstevoren."
+  },
+  "roas-cpa-calculator": {
+    "name": "RoAS & CPA advertentiecampagnecalculator",
+    "title": "RoAS &amp; CPA advertentiecampagnecalculator - Marketing-ROI &amp; CPC",
+    "description": "Bereken Return on Ad Spend (ROAS), Cost Per Acquisition (CPA), Cost Per Click (CPC) en Click-Through Rate (CTR) voor digitale advertentiecampagnes."
+  },
+  "robots-txt-generator": {
+    "name": "robots.txt-generator",
+    "title": "robots.txt-generator - Richtlijnen voor zoekcrawlers &amp; sitemaplinks",
+    "description": "Stel geldige robots.txt-richtlijnen op voor Googlebot, Bingbot en AI-scrapers met aangepaste crawlvertragingen en sitemaplinks."
+  },
+  "roman-numeral-converter": {
+    "name": "Romeinse cijfers converter",
+    "title": "Romeinse cijfers converter - Arabisch (1-3999) naar Romeins (I, V, X, L, C, D, M)",
+    "description": "Zet Arabische getallen om in Romeinse cijfers en lees Romeinse cijfers terug naar gehele getallen volgens de subtractieve notatie."
+  },
+  "rot13-caesar-cipher": {
+    "name": "ROT13 & Caesar-cijfer tool",
+    "title": "ROT13 &amp; Caesar-cijfer codeerder / decodeerder - Substitutieversleutelingstool",
+    "description": "Codeer en decodeer ROT13, Caesar-cijferverschuivingen (1-25) en eenvoudige substitutieversleutelingen voor spoilers en puzzels."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Roth IRA vs. Traditional IRA vergelijkingstool",
+    "title": "Roth IRA vs. Traditional IRA vergelijkingstool - Nu belasting vs. later belasting",
+    "description": "Vergelijk of een Roth IRA of Traditional IRA na belastingen meer pensioenbesteding oplevert op basis van uw huidige belastingschijf versus de verwachte schijf na pensionering."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "Afgeronde hoeken & slagschaduw maker",
+    "title": "Afgeronde hoeken &amp; slagschaduw maker - Strakke UI-screenshots",
+    "description": "Voeg moderne afgeronde hoeken (border-radius), zachte slagschaduwen en transparante witruimte toe aan foto's en app-screenshots."
+  },
+  "rss-to-pdf": {
+    "name": "RSS naar PDF",
+    "title": "RSS naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet gesyndiceerde RSS- / Atom-nieuwsfeeds en blogfeeds om in gebundelde PDF-overzichten."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "Hardlooptempo, afstand & finishtijdcalculator",
+    "title": "Hardlooptempo, afstand &amp; finishtijdcalculator - 5 km, 10 km, halve &amp; hele marathon",
+    "description": "Bereken hardlooptempo (min/mijl of min/km), afstand en finishtijd voor 5 km, 10 km, halve marathon en hele marathon."
+  },
+  "sat-act-score-converter": {
+    "name": "SAT / ACT-score percentiel & streefplanner",
+    "title": "SAT naar ACT-scoreconverter &amp; nationale percentielvergelijking",
+    "description": "Reken om tussen SAT-scores (400-1600) en ACT-scores (1-36) volgens de officiële concordantierichtlijnen van College Board en ACT, met nationale percentielbenchmarks."
+  },
+  "schengen-calculator": {
+    "name": "Schengen 90/180 dagen verblijfscalculator",
+    "title": "Schengen 90/180 dagen visumverblijfcalculator - Controle voortschrijdende periode",
+    "description": "Houd inreis- en uitreisdatums in het Europese Schengengebied bij om te controleren of u voldoet aan de strikte limiet van 90 dagen binnen elke voortschrijdende periode van 180 dagen."
+  },
+  "screen-viewport-checker": {
+    "name": "Scherm- & viewportafmetingen checker",
+    "title": "Scherm-, venster- &amp; viewportafmetingen checker - Realtime weergavegegevens",
+    "description": "Bekijk schermresolutie, binnenbreedte/-hoogte van de viewport, device pixel ratio (Retina), oriëntatie en CSS media query-breekpunten in realtime."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "Schermverhouding & resolutiehulp",
+    "title": "Schermverhouding &amp; resolutiehulp - 16:9, 4:3, 21:9 &amp; aangepast",
+    "description": "Vind bijpassende beeldverhoudingen (16:9, 4:3, 21:9, 1:1, 9:16) en bereken ontbrekende breedte- of hoogteafmetingen."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "Screenshot-kader & verloopachtergrond maker",
+    "title": "Screenshot-kader &amp; verloopachtergrond maker - Marketingmockups",
+    "description": "Plaats app-screenshots in strakke macOS-vensterkoppen (rode, gele, groene knoppen), browseradresbalken en levendige verloopachtergronden."
+  },
+  "semver-comparer-bump": {
+    "name": "SemVer-vergelijker & versieverhogingstool",
+    "title": "SemVer-vergelijker &amp; versieverhogingstool - Semantic Versioning-hulp",
+    "description": "Valideer semantische versiereeksen (SemVer 2.0.0), vergelijk de voorrang tussen twee versies en bereken major-, minor-, patch- en prerelease-verhogingen."
+  },
+  "sentence-shuffler": {
+    "name": "Zinnenschudder & alineaformatter",
+    "title": "Zinnenschudder &amp; alineaformatter - Tekst husselen &amp; herstructureren",
+    "description": "Zet zinnen in willekeurige volgorde, hussel opsommingslijsten, keer de volgorde om, verwijder lege regels en formatteer alinea's met nette witruimte en opsommingstekens."
+  },
+  "simple-interest-calculator": {
+    "name": "Enkelvoudige rentecalculator",
+    "title": "Enkelvoudige rentecalculator - Formule I = P × r × t",
+    "description": "Bereken enkelvoudige rente, totale terugbetalingsbedragen en opgebouwde rente op leningen, promessen en kortlopende schulden."
+  },
+  "sleep-cycle-calculator": {
+    "name": "Slaapcyclus- & bedtijd-/wekkercalculator",
+    "title": "Slaapcycluscalculator - Circadiaanse slaapplanner van 90 minuten",
+    "description": "Bereken het optimale tijdstip om in slaap te vallen of uitgerust wakker te worden op basis van natuurlijke REM-slaapcycli van 90 minuten."
+  },
+  "social-media-fancy-fonts": {
+    "name": "Sierlijke lettertypen-generator voor socialmedia-bio's",
+    "title": "Sierlijke lettertypen-generator voor socialmedia-bio's - 20+ Unicode-stijlen",
+    "description": "Zet gewone tekst om in meer dan 20 sierlijke Unicode-stijlen: 𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ voor Instagram-bio's en X/Twitter-berichten."
+  },
+  "safe-zone-checker": {
+    "name": "Social Media Safe Zone Checker - YouTube Shorts, Reels, TikTok",
+    "title": "Checker voor veilige zones op sociale media - YouTube Shorts, Reels, TikTok | MultiTools-hub",
+    "description": "Controleer de veilige zones voor verticale 9:16-video's en afbeeldingen op YouTube Shorts, Instagram Reels en TikTok. Test afsnijding van UI-knoppen, onderschriftzones en download hulplijnen lokaal in uw browser."
+  },
+  "sort-lines": {
+    "name": "Tekstregels sorteren (A-Z, Z-A, Lengte)",
+    "title": "Tekstregels sorteren - Alfabetisch, omgekeerd &amp; op regellengte sorteren",
+    "description": "Sorteer lijsten en tekstregels alfabetisch (A-Z of Z-A), in natuurlijke alfanumerieke volgorde of op tekenlengte per regel."
+  },
+  "speed-converter": {
+    "name": "Snelheidsconverter",
+    "title": "Snelheidsconverter - mph, km/u, knopen, m/s",
+    "description": "Reken snelheden om tussen mijl per uur (mph), kilometer per uur (km/u), knopen en meter per seconde (m/s)."
+  },
+  "sql-in-clause-formatter": {
+    "name": "SQL IN-clausule & bulkwaardenlijst formatter",
+    "title": "SQL IN-clausule formatter - Lijsten omzetten naar SQL-query's met aanhalingstekens",
+    "description": "Zet lijsten met ID's, SKU's of strings uit spreadsheets om in correct geformatteerde SQL `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)`-clausules met opsplitsing in batches."
+  },
+  "sql-query-formatter": {
+    "name": "SQL-queryformatter",
+    "title": "SQL-queryformatter - Online SQL Beautifier &amp; hoofdletters voor trefwoorden",
+    "description": "Formatteer complexe SQL-query's met standaardinspringing, trefwoorden in hoofdletters en overzichtelijke uitlijning van clausules."
+  },
+  "srt-to-pdf": {
+    "name": "SRT naar PDF",
+    "title": "SRT naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer SRT-ondertitels van films en video's naar overzichtelijk opgemaakte PDF-transcripties met tijdstempels."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "Stopwatch & rondetijdrecorder",
+    "title": "Stopwatch &amp; rondetijdrecorder - Tijdmeting op milliseconden nauwkeurig",
+    "description": "Houd tussentijden op de milliseconde nauwkeurig bij, registreer intervalverschillen en exporteer rondelogboeken."
+  },
+  "html-tag-stripper": {
+    "name": "HTML-tags verwijderen naar platte tekst",
+    "title": "HTML-tags verwijderen naar platte tekst - Online HTML-opschoner &amp; tagverwijderaar",
+    "description": "Verwijder alle HTML-opmaaktags, scripts en CSS-stijlen uit opgemaakte webpagina's en houd uitsluitend pure, niet-opgemaakte tekst over."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Stripe-, PayPal- & betaalproviderkostencalculator",
+    "title": "Stripe-, PayPal- &amp; betaalproviderkostencalculator - Netto-uitbetaling",
+    "description": "Bereken transactiekosten en netto-uitbetalingen voor Stripe (2,9% + $0,30), PayPal en Shopify Payments voor binnenlandse en internationale verkopen."
+  },
+  "svg-minifier-beautifier": {
+    "name": "SVG-code minifier & beautifier",
+    "title": "SVG-code minifier &amp; beautifier - Schone vectorcode",
+    "description": "Minimaliseer SVG-opmaak door metadata, opmerkingen en lege tags te verwijderen om de bestandsgrootte te verkleinen, of maak SVG netjes op met de juiste inspringing."
+  },
+  "svg-color-changer": {
+    "name": "SVG-kleurwisselaar & PNG-exporter - Vectoren online opnieuw inkleuren",
+    "title": "SVG-kleurwisselaar & PNG-exporter - Vectoren online opnieuw inkleuren | MultiTools Hub",
+    "description": "Geef SVG-vectorbestanden nieuwe kleuren en exporteer PNG's in hoge resolutie (1x, 2x, 4x) rechtstreeks in je browser. Automatische detectie van vul- en lijnkleuren, live voorbeeld, 100% privé."
+  },
+  "svg-to-avif": {
+    "name": "SVG naar AVIF Converter",
+    "title": "SVG naar AVIF Converter - Gratis online SVG naar AVIF converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar AVIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-bmp": {
+    "name": "SVG naar BMP Converter",
+    "title": "SVG naar BMP Converter - Gratis online SVG naar BMP converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-data-uri": {
+    "name": "SVG naar Data URI / CSS-achtergrondgenerator",
+    "title": "SVG naar Data URI / CSS-achtergrondgenerator - Inline vectorcode",
+    "description": "Zet SVG-code om in URL-gecodeerde Data URI's, Base64-strings, CSS background-image-regels en HTML img-tags voor inline webontwikkeling."
+  },
+  "svg-to-gif": {
+    "name": "SVG naar GIF Converter",
+    "title": "SVG naar GIF Converter - Gratis online SVG naar GIF converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-ico": {
+    "name": "SVG naar ICO Converter",
+    "title": "SVG naar ICO Converter - Gratis online SVG naar ICO converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar ICO-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-jpg": {
+    "name": "SVG naar JPG Converter",
+    "title": "SVG naar JPG Converter - Gratis online SVG naar JPG converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "pdf-to-svg": {
+    "name": "PDF naar SVG",
+    "title": "PDF naar SVG - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer PDF-pagina's rechtstreeks in je browser naar nauwkeurige, schaalbare SVG-vectorafbeeldingen."
+  },
+  "svg-to-pdf": {
+    "name": "SVG naar PDF",
+    "title": "SVG naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Rasteriseer en bundel SVG-vectorillustraties tot haarscherpe PDF-pagina's."
+  },
+  "svg-to-png": {
+    "name": "SVG naar PNG Converter",
+    "title": "SVG naar PNG Converter - Gratis online SVG naar PNG converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar PNG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-tiff": {
+    "name": "SVG naar TIFF Converter",
+    "title": "SVG naar TIFF Converter - Gratis online SVG naar TIFF converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "svg-to-webp": {
+    "name": "SVG naar WebP Converter",
+    "title": "SVG naar WebP Converter - Gratis online SVG naar WebP converteren",
+    "description": "Converteer SVG-afbeeldingen gratis online naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "temperature-converter": {
+    "name": "Temperatuuromzetter",
+    "title": "Temperatuuromzetter - Celsius (°C), Fahrenheit (°F), Kelvin (K)",
+    "description": "Reken temperaturen om tussen Celsius, Fahrenheit en Kelvin met standaard wetenschappelijke thermodynamische formules."
+  },
+  "terms-disclaimer-generator": {
+    "name": "Generator voor algemene voorwaarden & disclaimer",
+    "title": "Generator voor algemene voorwaarden &amp; juridische disclaimer - Sjabloon voor websiteovereenkomst",
+    "description": "Stel standaard algemene voorwaarden, aansprakelijkheidsdisclaimers en gebruikersovereenkomsten op voor websites en online tools."
+  },
+  "text-diff-checker": {
+    "name": "Tekst-diff & vergelijkingstool",
+    "title": "Tekst-diff / vergelijkingstool - Online verschilcontrole naast elkaar",
+    "description": "Vergelijk twee tekstfragmenten of codeblokken naast elkaar en markeer toegevoegde, verwijderde en gewijzigde regels in realtime."
+  },
+  "text-slug-generator": {
+    "name": "Tekst-slug & URL-permalinkgenerator",
+    "title": "Tekst-slug &amp; URL-permalinkgenerator - Schone SEO-URL-strings",
+    "description": "Zet artikelkoppen en titels om in schone URL-slugs met kleine letters en koppeltekens via Unicode-transliteratie."
+  },
+  "text-to-speech-reader": {
+    "name": "Tekst-naar-spraak (TTS) voorlezer",
+    "title": "Tekst-naar-spraak (TTS) voorlezer - Spraaksynthesizer in de browser",
+    "description": "Luister naar artikelen, controleer teksten auditief en zet geschreven tekst om in spraak via de ingebouwde SpeechSynthesis API van je browser."
+  },
+  "tiff-to-bmp": {
+    "name": "TIFF naar BMP Converter",
+    "title": "TIFF naar BMP Converter - Gratis online TIFF naar BMP converteren",
+    "description": "Converteer TIFF-afbeeldingen gratis online naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "tiff-to-gif": {
+    "name": "TIFF naar GIF Converter",
+    "title": "TIFF naar GIF Converter - Gratis online TIFF naar GIF converteren",
+    "description": "Converteer TIFF-afbeeldingen gratis online naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "tiff-to-jpg": {
+    "name": "TIFF naar JPG Converter",
+    "title": "TIFF naar JPG Converter - Gratis online TIFF naar JPG converteren",
+    "description": "Converteer TIFF-afbeeldingen gratis online naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF naar PDF",
+    "title": "TIFF naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Converteer TIFF-afbeeldingen voor desktoppublishing en meerstrooks scans naar één uniform PDF-bestand."
+  },
+  "tiff-to-png": {
+    "name": "TIFF naar PNG Converter",
+    "title": "TIFF naar PNG Converter - Gratis online TIFF naar PNG converteren",
+    "description": "Converteer TIFF-afbeeldingen gratis online naar PNG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "tiff-to-webp": {
+    "name": "TIFF naar WebP Converter",
+    "title": "TIFF naar WebP Converter - Gratis online TIFF naar WebP converteren",
+    "description": "Converteer TIFF-afbeeldingen gratis online naar WebP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "TikTok / Reels hook- & CTA-ideeënformatter",
+    "title": "TikTok / Reels hook- &amp; CTA-ideeënformatter - Virale videohooks",
+    "description": "Ontdek meer dan 50 virale 3-secondenhooks en call-to-action-prompts per niche: Tech, Zakelijk, Financiën, Lifestyle en Onderwijs."
+  },
+  "time-unit-converter": {
+    "name": "Tijdseenheden-omzetter",
+    "title": "Tijdseenheden-omzetter - Milliseconden, seconden, minuten, uren, dagen, weken",
+    "description": "Reken met hoge precisie om tussen milliseconden (ms), seconden (s), minuten (min), uren (u), dagen, weken en jaren."
+  },
+  "timezone-meeting-overlap": {
+    "name": "Tijdzone-overlapzoeker voor vergaderingen",
+    "title": "Tijdzone-overlapzoeker voor vergaderingen - Wereldwijde kantooruren",
+    "description": "Vind overlappende kantooruren in meerdere wereldwijde tijdzones (New York, Londen, Tokio, Sydney) om internationale teamvergaderingen te plannen."
+  },
+  "tip-split-bill-calculator": {
+    "name": "Fooi- & rekeningsplitcalculator (snel afrekenen)",
+    "title": "Fooi- &amp; rekeningsplitcalculator (snel afrekenen) - Restaurantfooi",
+    "description": "Bereken restaurantfooien (15%, 18%, 20%, 25%), verdeel rekeningen gelijk over alle gasten en rond totaalbedragen naar boven af."
+  },
+  "tsv-to-csv-converter": {
+    "name": "TSV naar CSV Converter",
+    "title": "TSV naar CSV &amp; CSV naar TSV Converter - Snelle tab-scheidingstekenconverter",
+    "description": "Converteer snel Tab-Separated Values (TSV) naar Comma-Separated Values (CSV) of omgekeerd, met aanpasbare scheidingstekens en aanhalingstekens."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Twitch / stream-overlay veilige-zonegids",
+    "title": "Twitch / stream-overlay veilige-zonegids - 1080p-streamlay-outs",
+    "description": "Controleer de veilige zones voor webcamoverlays, chatvakken, volgmeldingen en game-HUD-UI op een 1920x1080-canvas voor Twitch, Kick en YouTube Live."
+  },
+  "twitter-card-generator": {
+    "name": "Twitter / X Card-taggenerator",
+    "title": "Twitter Card-metataggenerator - Rijke sociale kaarten voor X",
+    "description": "Maak Twitter/X Card-metatags (summary, summary_large_image, player) met makershandles en afbeeldingsvoorbeelden."
+  },
+  "txt-to-pdf": {
+    "name": "TXT naar PDF",
+    "title": "TXT naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet platte-tekstbestanden met nette opmaak en paginering om in een gestijlde PDF."
+  },
+  "unix-timestamp-converter": {
+    "name": "Unix-timestamp & Epoch-omzetter",
+    "title": "Unix-timestampomzetter &amp; Epoch-datumformatter - Seconden &amp; milliseconden",
+    "description": "Zet Unix-epochtimestamps om in leesbare datums (UTC en lokaal) of parseer datums naar 10-cijferige seconden en 13-cijferige milliseconden."
+  },
+  "url-encoder-decoder": {
+    "name": "URL-encoder en -decoder",
+    "title": "URL Encoder &amp; Decoder - Online tool voor procentcodering",
+    "description": "Codeer strings naar procentgecodeerde URI-componenten (%20, %2F) of decodeer gecodeerde URL's terug naar leesbare tekst."
+  },
+  "passport-photo-maker": {
+    "name": "VS 2x2 paspoort- & visumfotomaker - Printvelgenerator",
+    "title": "VS 2x2 paspoort- & visumfotomaker - Printvelgenerator | MultiTools Hub",
+    "description": "Gratis VS 2x2 inch paspoort- en visumfotomaker. Snijd bij, lijn biometrische oog- en hoofdlijnen uit en download losse 600x600 px (300 DPI) foto's of 4x6-printvellen met 6 foto's voor CVS, Walgreens of Walmart. 100% privé."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "VS 401(k)-pensioengroei & werkgeversbijdragecalculator",
+    "title": "VS 401(k)-pensioengroei &amp; werkgeversbijdragecalculator",
+    "description": "Bereken je verwachte pensioenkapitaal met 401(k)-werknemersinleg, werkgeversbijdragen (matching), jaarlijks samengesteld marktrendement en pensioenprognoses."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "VS netnummer- & ZIP-postcodezoeker & -validator",
+    "title": "VS netnummer- & ZIP-postcodezoeker & -validator | MultiTools Hub",
+    "description": "Direct offline zoeken voor alle Amerikaanse telefoonnetnummers (bijv. 212 NYC, 310 LA) en validatie van 5-cijferige ZIP-postcodes met staat, hoofdstad en tijdzone."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "VS autolease vs. financiering vergelijkingstool",
+    "title": "VS autolease vs. lening vergelijkingscalculator - Maandlast &amp; totale kosten",
+    "description": "Vergelijk het leasen of kopen van een nieuwe auto op maandlasten, money factor-omrekeningen, restwaarden, afschrijving en nettokosten over 3 jaar."
+  },
+  "baby-name-initials-checker": {
+    "name": "VS babynaam lettergrepen- & initialenchecker",
+    "title": "Babynaam monograminitialen- &amp; lettergreepritmechecker",
+    "description": "Controleer combinaties van babynamen om gênante acroniem-initialen te voorkomen, bekijk de volgorde van monogramletters en analyseer fonetische lettergreepritmes."
+  },
+  "baking-pan-size-converter": {
+    "name": "VS bakvormformaat-omrekenaar",
+    "title": "VS bakvormformaat- &amp; inhoudsomrekenaar - Bakvormvervangingen",
+    "description": "Reken recepten om tussen rechthoekige 9x13 inch-, vierkante 8x8- en ronde 9-inch taartvormen op basis van het exacte oppervlak en vermenigvuldigingsfactoren voor ingrediënten."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "VS vermogenswinstbelastingcalculator",
+    "title": "VS vermogenswinstbelastingcalculator - Korte vs. lange termijn",
+    "description": "Bereken verschuldigde federale belasting op verkoop van aandelen, crypto en vastgoed met de IRS-tarieven van 0%, 15% en 20% voor lange termijn of reguliere tarieven voor korte termijn."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "VS Child Tax Credit & kinderopvangaftrek-calculator",
+    "title": "VS Child Tax Credit (CTC) &amp; Dependent Care Credit-calculator",
+    "description": "Schat je Child Tax Credit ($2.000 per kwalificerend kind onder de 17), de terugbetaalbare Additional Child Tax Credit (ACTC) en de AGI-afbouwdrempels."
+  },
+  "us-closing-costs-calculator": {
+    "name": "VS overdrachts- & afsluitkostenestimator voor kopers & verkopers",
+    "title": "VS afsluitkostenestimator - Leenkosten, eigendomsverzekering &amp; escrow-reserveringen",
+    "description": "Schat gangbare afsluitkosten voor kopers en verkopers (2% tot 5% van de woningprijs), inclusief afsluitprovisie, taxatie, titelonderzoek, overdrachtsbelasting en escrow-reserveringen."
+  },
+  "us-college-gpa-converter": {
+    "name": "VS universitaire GPA-omzetter naar 4.0-schaal",
+    "title": "VS universitaire GPA-omzetter naar 4.0-schaal - Letter-, percentage- &amp; 10.0-schaal",
+    "description": "Zet percentagecijfers, lettercijfers en internationale 10.0- of 20.0-cijfersystemen om naar de standaard Amerikaanse universitaire 4.0 cumulatieve GPA-schaal."
+  },
+  "us-cover-letter-builder": {
+    "name": "VS sollicitatiebrief-sectiebouwer",
+    "title": "VS sollicitatiebrief-sectiebouwer - Zakelijke briefformatter",
+    "description": "Stel een gerichte, professionele Amerikaanse zakelijke sollicitatiebrief samen met contactblok, aanhef voor de hiring manager, openingsalinea, opsommingen van resultaten en afsluiting met CTA."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "VS creditcardaflossing- & rentecalculator",
+    "title": "VS creditcardaflossing- &amp; rentecalculator - Minimum- vs. vaste aflossing",
+    "description": "Ontdek hoe lang het duurt om creditcardschulden af te lossen met minimumbetalingen versus vaste maandbetalingen en bereken de totale rentebesparing."
+  },
+  "dst-shift-calculator": {
+    "name": "VS zomertijd- & wintertijdcalculator",
+    "title": "VS zomertijdcalculator - Data voor klok vooruit &amp; klok achteruit",
+    "description": "Vind de exacte data en tijden waarop de Amerikaanse zomertijd (DST) ingaat en eindigt voor huidige en toekomstige jaren, inclusief uitzonderingen voor Arizona en Hawaï."
+  },
+  "signature-generator": {
+    "name": "VS digitale handtekening- & initialenmaker - Transparante PNG & SVG",
+    "title": "VS digitale handtekening- & initialenmaker - Transparante PNG & SVG | MultiTools Hub",
+    "description": "Maak realistische digitale handtekeningen en initialen online. Teken met muis of stylus, of typ in elegante cursieve kalligrafielettertypen. Download transparante PNG in hoge resolutie en vector-SVG. 100% privé."
+  },
+  "oven-temperature-converter": {
+    "name": "VS Fahrenheit naar Celsius oventemperatuuromzetter",
+    "title": "VS oventemperatuuromzetter - Fahrenheit, Celsius, gasstand &amp; hetelucht",
+    "description": "Reken baktemperaturen om tussen Amerikaans Fahrenheit (°F), Europees Celsius (°C) en Britse gasstanden, en pas automatisch de -25°F heteluchtcorrectie toe."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "VS federale feestdagen & langeweekendenplanner",
+    "title": "VS federale feestdagen &amp; langeweekendenkalender - Officiële feestdagenplanner",
+    "description": "Bekijk alle 11 officiële Amerikaanse federale feestdagen voor elk jaar, controleer geobserveerde data en plan strategisch vakantiedagen voor lange weekenden van 4 of 5 dagen."
+  },
+  "us-home-affordability-calculator": {
+    "name": "VS maximale hypotheekcalculator (28/36-regel)",
+    "title": "VS maximale hypotheekcalculator - 28/36 schuld-inkomensratio (DTI)",
+    "description": "Bepaal de maximale koopprijs van een woning en leenlimieten volgens standaard hypotheeknormen (28% front-end en 36% back-end DTI-ratio's)."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "VS HSA-bijdragetracker",
+    "title": "VS HSA-bijdragetracker - Calculator voor drievoudig belastingvriendelijk zorgsparen",
+    "description": "Volg jaarlijkse inleg op je Health Savings Account (HSA) ten opzichte van wettelijke IRS-limieten ($4.300 individueel / $8.550 gezin voor 2025) en bereken je drievoudige belastingvoordeel."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "VS kleuterschool- & instroomdatumchecker",
+    "title": "VS kleuter- &amp; basisschool instroomdatumchecker",
+    "description": "Bepaal voor welk schooljaar je kind in aanmerking komt voor de kleuterschool (kindergarten) op basis van geboortedatum en wettelijke leeftijdsgrenzen per staat."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "VS gazon-, verf-, beton- & mulch-kluscalculator",
+    "title": "VS gazon-, verf-, beton- & mulch-kluscalculator | MultiTools Hub",
+    "description": "Bereken nauwkeurige materiaalhoeveelheden voor woningverbetering in Amerikaanse eenheden: verf in gallons, tuinmulch in cubic yards (zakken van 2 & 3 cu ft), betonplaten (zakken van 60 & 80 lb) en graszaad."
+  },
+  "business-card-letterhead-maker": {
+    "name": "VS briefpapier- & visitekaartjesprintlay-outmaker (PDF)",
+    "title": "VS briefpapier- & visitekaartjesprintlay-outmaker (PDF) | MultiTools Hub",
+    "description": "Genereer vellen met 10 standaard Amerikaanse visitekaartjes van 3,5x2 inch op 8,5x11 inch US Letter-papier (compatibel met Avery 5371) en officiële PDF's voor zakelijk briefpapier rechtstreeks in je browser."
+  },
+  "us-vin-decoder-validator": {
+    "name": "VS kenteken- & VIN-formaatdecoder / -validator",
+    "title": "VS kenteken- & VIN-formaatdecoder / -validator | MultiTools Hub",
+    "description": "Valideer elk 17-tekens Amerikaans voertuigidentificatienummer (VIN) offline met officiële NHTSA Modulo-11 controlecijferverificatie, land van herkomst, merk, modeljaar en een overzicht van kentekenformaten voor alle 50 staten."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "VS kilometeraftrekcalculator",
+    "title": "VS kilometeraftrekcalculator - Officiële IRS-kilometertarieven (2025/2026)",
+    "description": "Bereken aftrekbare zakelijke, medische, verhuis- en liefdadigheidsritten op basis van officiële IRS-standaardkilometertarieven om het belastbaar inkomen te verlagen."
+  },
+  "military-time-date-calculator": {
+    "name": "VS militaire tijd (24-uurs) & datumduurcalculator",
+    "title": "VS militaire tijd (24-uurs) & datumduurcalculator | MultiTools Hub",
+    "description": "Zet 12-uurs AM/PM-tijd om naar 24-uurs Amerikaanse militaire tijd met fonetische uitspraak, bereken exacte datumintervallen, werkdagen zonder weekenden en tel kalenderdagen op of trek ze af."
+  },
+  "mortgage-loan-calculator": {
+    "name": "VS hypotheek- & leningcalculator - Maandlast & aflossing",
+    "title": "VS hypotheek- & leningcalculator - Maandlast & aflossing | MultiTools Hub",
+    "description": "Gratis VS hypotheek- & leningcalculator. Realtime specificatie van maandlasten voor aflossing en rente, onroerendgoedbelasting, opstalverzekering en PMI. Aflossingsschema met CSV-export. 100% privé."
+  },
+  "moving-box-truck-estimator": {
+    "name": "VS verhuisdoos- & verhuiswagenformaat-estimator",
+    "title": "VS verhuisdoos- &amp; verhuiswagen-estimator - U-Haul / Penske wagenmaten",
+    "description": "Schat het benodigde aantal verhuisdozen (klein, middel, garderobe) en bepaal de ideale grootte van de verhuiswagen (10ft, 15ft, 20ft, 26ft) op basis van het aantal slaapkamers."
+  },
+  "overtime-pay-calculator": {
+    "name": "VS overwerk- & ploegentoeslagcalculator",
+    "title": "VS overwerkcalculator - FLSA anderhalf- &amp; dubbeluurtarief",
+    "description": "Bereken overwerkvergoeding volgens de federale Fair Labor Standards Act (FLSA) (1,5x na 40 uur per week), weekendtoeslagen en dubbele beloning op feestdagen."
+  },
+  "us-paycheck-calculator": {
+    "name": "VS nettoloon- & salarisstrookestimator",
+    "title": "VS nettoloonestimator - Federale &amp; FICA-belastingcalculator",
+    "description": "Schat je nettoloon na federale inkomstenbelasting, Social Security (6,2%), Medicare (1,45%) en staatsbelastingen met tweewekelijkse, halfmaandelijkse en maandelijkse loonspecificaties."
+  },
+  "pet-age-in-human-years": {
+    "name": "VS leeftijd van huisdieren in mensenjaren-calculator",
+    "title": "Leeftijd van huisdieren in mensenjaren-calculator - AAHA-normen voor hond &amp; kat",
+    "description": "Bereken de leeftijd van je hond of kat in mensenjaren met moderne diergeneeskundige formules (rekening houdend met de levensverwachting van kleine, middelgrote en grote hondenrassen)."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "VS onroerendgoedbelasting- & escrow-estimator",
+    "title": "VS onroerendgoedbelasting- &amp; escrow-estimator - Maandelijkse hypotheekreservering",
+    "description": "Bereken maandelijkse escrow-reserveringen voor onroerendgoedbelasting en opstalverzekering op basis van lokale county-belastingtarieven, millage-tarieven en marktwaarde van de woning."
+  },
+  "real-estate-commission-calculator": {
+    "name": "VS makelaarscourtage- & provisieverdelingscalculator",
+    "title": "VS makelaarscourtage- & provisieverdelingscalculator | MultiTools Hub",
+    "description": "Bereken commissieverdelingen voor makelaars, aandelen voor verkopende en kopende makelaardij, franchiseroyalty's, kantoorkosten en netto-inkomen na zelfstandigenbelasting."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "VS hypotheekoversluit-break-evencalculator",
+    "title": "VS hypotheekoversluit-break-evencalculator - Afsluitkosten vs. maandelijkse besparing",
+    "description": "Bereken het exacte aantal maanden dat nodig is om de afsluitkosten van het oversluiten terug te verdienen en analyseer de totale rentebesparing tussen je huidige hypotheek en een nieuw rentetarief."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "VS huurrendement- & Cap Rate-calculator",
+    "title": "VS vastgoedrendement- &amp; Capitalization Rate (Cap Rate) calculator",
+    "description": "Analyseer beleggingspanden: Net Operating Income (NOI), Capitalization Rate (Cap Rate %), bruto huurrendement en Cash-on-Cash-rendement."
+  },
+  "resume-action-verb-checker": {
+    "name": "VS cv-actiewerkwoorden- & trefwoordchecker",
+    "title": "Cv-actiewerkwoorden- &amp; krachtwoordenchecker - ATS-impactoptimalisatie",
+    "description": "Scan opsommingen op je cv op zwak of passief taalgebruik en vervang ze door krachtige actiewerkwoorden voor Leiderschap, Engineering en Groei."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "VS roadtrip-brandstofkosten- & rustpauze-estimator",
+    "title": "VS roadtrip-brandstofkosten- &amp; reistijdestimator - Brandstof &amp; ruststops",
+    "description": "Bereken brandstofkosten, benodigde gallons, rijtijd en aanbevolen rustpauzes voor lange snelwegritten op basis van het MPG-verbruik en de brandstofprijs."
+  },
+  "salary-to-hourly-converter": {
+    "name": "VS jaarsalaris-naar-uurloonomzetter",
+    "title": "VS jaarsalaris-naar-uurloonomzetter - Jaar-, maand-, week- &amp; uurspecificatie",
+    "description": "Zet jaarsalarissen om in exacte uurlonen, daginkomsten, weekbeloning en overwerkmultipliers op basis van de standaard 2.080 werkuren per jaar."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "VS omzetbelasting- & fooisplitcalculator",
+    "title": "VS omzetbelasting- & fooisplitcalculator | MultiTools Hub",
+    "description": "Bereken nauwkeurige Amerikaanse staatsomzetbelasting (sales tax), restaurantfooien (15%, 18%, 20%, 25%) en verdeel rekeningen eerlijk met vrienden. 100% privé, client-side."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "VS omgekeerde omzetbelastingcalculator",
+    "title": "VS omgekeerde omzetbelastingcalculator - Subtotaal vóór belasting uit kassabon berekenen",
+    "description": "Bereken achteraf bedragen exclusief belasting, nettoprijs en exact betaalde omzetbelasting uit een totaalbedrag op de kassabon met aangepaste staats- en stadsbelastingpercentages."
+  },
+  "grade-percentage-to-letter": {
+    "name": "VS schoolcijferpercentage naar lettercijfer",
+    "title": "VS cijferpercentage naar lettercijfer-omzetter - Standaard- &amp; middelbareschoolschalen",
+    "description": "Zet toetsscores in procenten om naar lettercijfers (A+, A, A-, B+, B, C, D, F) met GPA-kwaliteitspunten, slaag-/zakdrempels en academische onderscheidingen."
+  },
+  "us-lease-proration-calculator": {
+    "name": "VS borgsom- & huurpro-ratacalculator",
+    "title": "VS borgsom- &amp; huurpro-ratacalculator - Huur bij verhuizing halverwege de maand",
+    "description": "Bereken de exacte pro-rata huur voor intrekdagen halverwege de maand (30-daagse bankmethode vs. werkelijke kalenderdagen) en de totale verhuiskosten inclusief borg."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "VS zzp-belasting (1099) & kwartaalvoorheffingscalculator",
+    "title": "VS zzp-belasting (1099) &amp; kwartaalvoorheffingscalculator",
+    "description": "Bereken Schedule SE-zelfstandigenbelasting (15,3%), aanpassingen op de nettowinst (92,35%) en driemaandelijkse IRS-voorlopige aanslagbedragen (1040-ES)."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "VS schoen-, overhemd- & ringmaat-omzetter",
+    "title": "VS schoen-, kleding- &amp; ringmaat internationale omzetter",
+    "description": "Zet Amerikaanse schoenmaten om naar Britse (UK), Europese (EU) en Japanse CM-maten, en reken vingerdiameter of -omtrek in millimeters om naar standaard Amerikaanse ringmaten."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "VS opstartkostencalculator voor kleine bedrijven",
+    "title": "VS opstartkostencalculator voor kleine bedrijven - Kapitaal- &amp; kasstroomplanner",
+    "description": "Bereken eenmalige investeringsuitgaven, LLC-registratie, beginvoorraad en 6 maanden operationeel werkkapitaal als financiële buffer voor nieuwe bedrijven."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "VS standaardenvelop- & verzendlabelprinter (4x6 & Avery 5160)",
+    "title": "VS standaardenvelop- & verzendlabelprinter (4x6 & Avery 5160) | MultiTools Hub",
+    "description": "Genereer 4x6 inch directe thermische verzendlabels, Avery 5160 zelfklevende adresvellen (30 per US Letter-pagina) en #10 zakelijke envelop-PDF's om direct lokaal te printen."
+  },
+  "us-student-loan-calculator": {
+    "name": "VS studieleningaflossing- & rentecalculator",
+    "title": "VS studieleningaflossing- &amp; rentecalculator - Standaard vs. IDR-plannen",
+    "description": "Bereken maandelijkse aflossingen voor studieleningen, totale rente over looptijden van 10 tot 25 jaar en vergelijk standaard aflossing met inkomensafhankelijke plannen (IDR)."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "VS tijdzone-vergaderplanner (EST, CST, MST, PST)",
+    "title": "VS tijdzone-vergaderplanner (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "Coördineer vergaderingen op afstand en klantgesprekken in alle 6 Amerikaanse tijdzones (Eastern, Central, Mountain, Pacific, Alaska, Hawaii). Visuele kantooruuroverlap & 1-klik uitnodiging kopiëren."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "VS fooi-etiquette & servicekostengids",
+    "title": "VS fooi-etiquette &amp; fooicalculator - Horeca, bezorging &amp; ritdiensten",
+    "description": "Bereken gepaste fooien voor Amerikaanse restaurants (18%, 20%, 22%), maaltijdbezorging, ritdiensten, barmannen en kapsalons met de optie om de rekening te delen."
+  },
+  "wedding-budget-allocator": {
+    "name": "VS bruilofts- / evenementbudgetverdeler",
+    "title": "VS bruilofts- &amp; evenementbudgetverdeler - Gangbare kostenverdelingen",
+    "description": "Verdeel je totale bruilofts- of feestbudget over feestlocatie, catering, fotografie, bloemdecoratie, kleding en een noodreserve."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "VS yard, vierkante voet & acre-omzetter",
+    "title": "VS grondoppervlakte-omzetter - Vierkante voet, vierkante yards, acres &amp; hectaren",
+    "description": "Reken perceel- en vastgoedoppervlaktes om tussen vierkante voet (sq ft), vierkante yards, acres (43.560 sq ft) en metrische hectaren."
+  },
+  "user-agent-inspector": {
+    "name": "User-Agent & browserinspector",
+    "title": "User-Agent &amp; browsermogelijkheden-inspector - Client-omgevingschecker",
+    "description": "Inspecteer de User-Agent-string van je browser, platform, engine, taal, cookies en moderne HTML5 Web API-mogelijkheden."
+  },
+  "utm-campaign-url-builder": {
+    "name": "UTM-campagne-URL-bouwer",
+    "title": "UTM-campagne-URL-bouwer - Google Analytics-campagnetracking",
+    "description": "Voeg standaard Google Analytics UTM-trackingparameters (utm_source, utm_medium, utm_campaign, utm_term, utm_content) toe aan URL's."
+  },
+  "uuid-nanoid-generator": {
+    "name": "UUID- en NanoID-generator",
+    "title": "UUID &amp; NanoID Generator - Cryptografisch veilige unieke ID's",
+    "description": "Genereer in bulk cryptografisch veilige v4 UUID's en URL-veilige NanoID's met behulp van ingebouwde Web Crypto in de browser."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "Btw-verleggingsregeling & grensoverschrijdend btw-hulpmiddel",
+    "title": "EU btw-verleggingsregeling &amp; grensoverschrijdende B2B-btw-calculator",
+    "description": "Bereken grensoverschrijdende btw in de Europese Unie, pas B2B-verleggingsvrijstellingen toe (Artikel 196) en reken netto- versus brutofactuurbedragen om."
+  },
+  "vcard-qr-generator": {
+    "name": "vCard-contact-QR-generator",
+    "title": "vCard-contact-QR-generator - Digitale visitekaartje-QR",
+    "description": "Genereer standaard vCard 3.0 QR-codes met je naam, telefoonnummer, e-mailadres, website en bedrijf zodat contactgegevens direct in het telefoonadresboek kunnen worden opgeslagen."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF naar PDF",
+    "title": "VCF naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet vCard-adresboekcontacten (.vcf) en telefoonlijsten om in een overzichtelijk PDF-adresboek."
+  },
+  "vintage-sepia-filter": {
+    "name": "Vintage, sepia & filmtoonfilter",
+    "title": "Vintage, sepia &amp; filmtoonfilter - Retro-foto-esthetiek",
+    "description": "Pas warme sepiatinten, retro jaren 70-filmtonen, nostalgische Polaroid-warmte en subtiele vignettering toe op je foto's."
+  },
+  "volume-converter": {
+    "name": "Volume- & vloeistofinhoud-omzetter",
+    "title": "Volume- &amp; vloeistofomzetter - Liters, gallons, cups, milliliters &amp; Fl Oz",
+    "description": "Reken vloeistofvolumes om tussen liters, Amerikaanse gallons, fluid ounces, cups, eetlepels, milliliters en kubieke meters."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT naar PDF",
+    "title": "VTT naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet WebVTT-ondertitelingsbestanden voor webvideo's om in netjes opgemaakte leesscripts in PDF."
+  },
+  "webp-to-avif": {
+    "name": "WebP naar AVIF Converter",
+    "title": "WebP naar AVIF Converter - Gratis online WebP naar AVIF converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar AVIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-bmp": {
+    "name": "WebP naar BMP Converter",
+    "title": "WebP naar BMP Converter - Gratis online WebP naar BMP converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar BMP-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-gif": {
+    "name": "WebP naar GIF Converter",
+    "title": "WebP naar GIF Converter - Gratis online WebP naar GIF converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar GIF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-ico": {
+    "name": "WebP naar ICO Converter",
+    "title": "WebP naar ICO Converter - Gratis online WebP naar ICO converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar ICO-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-jpg": {
+    "name": "WebP naar JPG Converter",
+    "title": "WebP naar JPG Converter - Gratis online WebP naar JPG converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar JPG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-pdf": {
+    "name": "WebP naar PDF",
+    "title": "WebP naar PDF - Gratis online browsertool | MultiTools Hub",
+    "description": "Zet moderne WebP-webafbeeldingen om in afdrukbare PDF-documenten van hoge resolutie."
+  },
+  "webp-to-png": {
+    "name": "WebP naar PNG Converter",
+    "title": "WebP naar PNG Converter - Gratis online WebP naar PNG converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar PNG-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "webp-to-tiff": {
+    "name": "WebP naar TIFF Converter",
+    "title": "WebP naar TIFF Converter - Gratis online WebP naar TIFF converteren",
+    "description": "Converteer WebP-afbeeldingen gratis online naar TIFF-formaat. Snelle batchconversie van hoge kwaliteit met instelbare kwaliteit, transparantiebeheer en directe ZIP-download."
+  },
+  "weight-mass-converter": {
+    "name": "Gewicht- & massa-omzetter",
+    "title": "Gewicht- &amp; massa-omzetter - kg, lbs, oz, stone, g, metrische ton",
+    "description": "Reken met directe tweerichtingsberekening om tussen kilogram, pond (lbs), ounces, gram, milligram, stone en metrische ton."
+  },
+  "weighted-grade-calculator": {
+    "name": "Gewogen eindcijfer-doelcalculator",
+    "title": "Gewogen eindcijfer-doelcalculator - Wat moet ik halen voor het tentamen?",
+    "description": "Bereken de minimale tentamenscore die nodig is om een vak te halen of je beoogde eindcijfer (A, B, C) veilig te stellen."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Wifi-QR-codekaartgenerator",
+    "title": "Wifi-QR-codekaartgenerator - Afdrukbare gasten-wificards",
+    "description": "Genereer afdrukbare wifi-tafelkaartjes met QR-codes zodat gasten en klanten direct verbinding kunnen maken door hun telefooncamera erop te richten."
+  },
+  "word-character-counter": {
+    "name": "Woorden-, tekens- & zinnenteller",
+    "title": "Woorden-, tekens-, zinnen- &amp; alineateller - Realtime tekststatistieken",
+    "description": "Bereken in realtime het totale aantal woorden, tekens (met en zonder spaties), zinnen, alinea's, leestijd en spreektijd."
+  },
+  "world-clock-timezone-converter": {
+    "name": "Wereldklok & tijdzone-omzetter",
+    "title": "Wereldklok &amp; tijdzone-omzetter - Wereldwijde vergadertijdcoördinator",
+    "description": "Stem vergaderingen af tussen wereldwijde tijdzones (New York, Londen, Tokio, Sydney, San Francisco, Dubai) met live klokken."
+  },
+  "world-currency-symbols": {
+    "name": "Wereldvalutasymbolen & -codes naslagwerk",
+    "title": "Wereldvalutasymbolen &amp; ISO 4217-codes snelgids",
+    "description": "Uitgebreid overzicht van wereldwijde valutasymbolen, drieletterige ISO 4217-codes (USD, EUR, GBP, JPY), HTML-tekenentiteiten en opmaakconventies."
+  },
+  "xml-formatter-validator": {
+    "name": "XML-formatter en validator",
+    "title": "XML Formatter &amp; Validator - Online XML-beautifier &amp; syntaxcontrole",
+    "description": "Formatteer, spring in, verfraai en valideer XML-documenten met foutdetectie via DOMParser en tag-inspringing."
+  },
+  "xml-sitemap-generator": {
+    "name": "XML-sitemapgenerator",
+    "title": "XML-sitemapgenerator vanuit URL's - Google Search Console XML-bouwer",
+    "description": "Genereer geldige sitemap.xml-bestanden die voldoen aan de standaarden op basis van een lijst URL's met aangepaste changefreq- en priority-tags."
+  },
+  "yaml-toml-json-converter": {
+    "name": "YAML / TOML / JSON-configuratieconverter",
+    "title": "YAML, TOML &amp; JSON multiformaat-configuratieconverter",
+    "description": "Converteer gestructureerde softwareconfiguraties tussen YAML, TOML en JSON met client-side syntaxopmaak en foutdetectie."
+  },
+  "thumbnail-previewer": {
+    "name": "YouTube & Reels thumbnail-voorvertoner - Test CTR & mobiele feedmockups",
+    "title": "YouTube & Reels thumbnail-voorvertoner - Test CTR & mobiele feedmockups | MultiTools Hub",
+    "description": "Test de CTR van je YouTube-thumbnail, titelcontrast en leesbaarheid op live Desktop-, Mobiel- en Donkere Modus-feedmockups. 100% gratis client-side tool."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "YouTube hashtag- & trefwoordformatter",
+    "title": "YouTube hashtag- &amp; trefwoordformatter - Schone #Tags",
+    "description": "Schoon YouTube-hashtags op, formatteer en ontdubbel ze met #-voorvoegsels, verwijder leestekens, zet meerwoordtags om naar camelCase en beperk tot de 3 uitgelichte hashtagplekken."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "YouTube titel-, beschrijving- & tagteller",
+    "title": "YouTube titel-, beschrijving- &amp; tagteller - Live tekenlimieten",
+    "description": "Houd officiële YouTube-tekenlimieten realtime bij: Titel (max. 100, ideaal 70), Beschrijving (max. 5000, 150-teken snippetvoorbeeld) en Tags (max. 500)."
+  }
+}

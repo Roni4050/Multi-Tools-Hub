@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Trang chủ",
+    "categories": "Danh mục",
+    "inBrowserToolsCount": "{count} Công cụ Trên Trình duyệt",
+    "filterPlaceholder": "Lọc trong {count} công cụ {name}...",
+    "clearFilter": "Xóa bộ lọc",
+    "showingAll": "Đang hiển thị tất cả {count} công cụ",
+    "showingFiltered": "Đang hiển thị {matched} trên {total} công cụ",
+    "inBrowserBadge": "100% Trên Trình duyệt",
+    "noMatchTitle": "Không có Công cụ Phù hợp trong {name}",
+    "noMatchDesc": "Hãy thử từ khóa tìm kiếm khác hoặc khám phá các danh mục khác bên dưới.",
+    "resetFilter": "Đặt lại Bộ lọc",
+    "exploreTitle": "Khám phá Các Bộ Công cụ Chuyên biệt Khác",
+    "exploreDesc": "363 công cụ phía máy khách miễn phí trải rộng trên 13 bộ tiện ích chuyên dụng.",
+    "allTools": "Tất cả Công cụ",
+    "pageTitleSuffix": "({count} Công cụ Trực tuyến Miễn phí) | MultiTools Hub",
+    "metaDescSuffix": "Khám phá {count} công cụ miễn phí trên trình duyệt. Không tải lên, nhanh chóng và riêng tư 100%.",
+    "collectionSuffix": "Bộ Sưu tập Công cụ {name}"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "Bộ PDF",
+      "name": "Bộ Công cụ PDF",
+      "h1": "Công cụ PDF Trực tuyến Miễn phí & Chuyển đổi Tài liệu",
+      "homeDesc": "Chuyển đổi, nén, trích xuất, gộp và tách tài liệu PDF.",
+      "description": "Chuyển đổi, nén, gộp, tách và trích xuất tài liệu PDF trực tiếp trên trình duyệt. Nhanh chóng, an toàn với khả năng xử lý phía máy khách riêng tư 100%."
+    },
+    "converters": {
+      "shortName": "Chuyển đổi",
+      "name": "Bộ Công cụ Chuyển đổi",
+      "h1": "Công cụ Chuyển đổi Tệp, Đơn vị & Định dạng Trực tuyến Miễn phí",
+      "homeDesc": "Chuyển đổi hình ảnh, đơn vị, tiền tệ, đo lường và tệp tin.",
+      "description": "Tiện ích chuyển đổi đa năng cho hình ảnh, định dạng video, đơn vị, phép đo, tiền tệ và cấu trúc dữ liệu với tốc độ chuyển đổi tức thì trên trình duyệt."
+    },
+    "developer": {
+      "shortName": "Lập trình viên",
+      "name": "Bộ Công cụ Lập trình viên",
+      "h1": "Tiện ích Lập trình & Định dạng Trực tuyến Thiết yếu",
+      "homeDesc": "Định dạng JSON, JWT, SQL, kiểm tra Regex, UUID và công cụ dev.",
+      "description": "Định dạng, xác thực, gỡ lỗi và kiểm tra JSON, JWT, SQL, biểu thức Regex, UUID và dữ liệu mạng mà không gửi dữ liệu đo lường về máy chủ."
+    },
+    "utility": {
+      "shortName": "Tiện ích",
+      "name": "Bộ Tiện ích Chung",
+      "h1": "Máy tính Thực tiễn & Công cụ Trực tuyến Hằng ngày",
+      "homeDesc": "Mã QR, mã vạch, mật khẩu, bộ đếm giờ, máy tính và công cụ hỗ trợ.",
+      "description": "Các công cụ hỗ trợ hữu ích hằng ngày gồm trình tạo mã QR, phân tích mật khẩu, mã vạch, tính ngày tháng và nhiều tiện ích nhanh khác."
+    },
+    "finance": {
+      "shortName": "Tài chính & Thuế",
+      "name": "Bộ Công cụ Tài chính & Thuế",
+      "h1": "Máy tính Tài chính, Khoản vay & Thuế Trực tuyến Miễn phí",
+      "homeDesc": "Thuế bán hàng, VAT, lãi suất kép, khoản vay và công cụ tính hóa đơn.",
+      "description": "Tính toán thuế bán hàng, VAT, lãi suất kép, trả góp thế chấp, vay mua ô tô, biên lợi nhuận và hóa đơn thương mại xuyên biên giới."
+    },
+    "image": {
+      "shortName": "Công cụ Ảnh",
+      "name": "Bộ Công cụ Hình ảnh",
+      "h1": "Công cụ Chỉnh sửa & Thay đổi Kích thước Ảnh Trên Trình duyệt Miễn phí",
+      "homeDesc": "Đổi kích thước, cắt, nén, trích xuất bảng màu và chỉnh sửa ảnh.",
+      "description": "Đổi kích thước, cắt, chuyển đổi, trích xuất bảng màu và tối ưu hóa hình ảnh trực tiếp trên thiết bị của bạn nhờ công nghệ Canvas hiệu suất cao của trình duyệt."
+    },
+    "creator": {
+      "shortName": "Nhà sáng tạo",
+      "name": "Bộ Công cụ Nhà sáng tạo & Mạng xã hội",
+      "h1": "Tiện ích Chuyên biệt cho Nhà sáng tạo Số & Nhà xuất bản",
+      "homeDesc": "Tràn lề Amazon KDP, thẻ YouTube, phí Etsy và trình tạo nhãn.",
+      "description": "Các công cụ được thiết kế riêng cho nhà xuất bản Amazon KDP, người bán trên Etsy, biên tập viên video và nhà sáng tạo số để tính tràn lề, phí, thẻ và vùng an toàn."
+    },
+    "text": {
+      "shortName": "Văn bản & Danh sách",
+      "name": "Bộ Công cụ Văn bản & Danh sách",
+      "h1": "Công cụ Xử lý Văn bản, So sánh Diff & Làm sạch Danh sách",
+      "homeDesc": "So sánh Diff, tìm trùng lặp, đổi kiểu chữ hoa/thường và đếm từ.",
+      "description": "So sánh khác biệt văn bản, loại bỏ dòng trùng lặp, sắp xếp dòng, chuyển đổi kiểu chữ hoa/thường, đếm từ và làm sạch chuỗi định dạng hàng loạt."
+    },
+    "productivity": {
+      "shortName": "Năng suất",
+      "name": "Bộ Công cụ Năng suất",
+      "h1": "Công cụ Tập trung, Quản lý Thời gian & Năng suất Công việc",
+      "homeDesc": "Bộ đếm tập trung Pomodoro, tính ngày làm việc và lập lịch họp.",
+      "description": "Tối đa hóa hiệu suất hằng ngày với bộ đếm Pomodoro, công cụ tính ngày làm việc, lên lịch cuộc họp và các tiện ích theo dõi thời gian tập trung."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "Bộ Công cụ SEO & Quản trị Web",
+      "h1": "Tiện ích SEO Trực tuyến Miễn phí & Công cụ Quản trị Web",
+      "homeDesc": "Xem trước SERP, thẻ meta, sitemap, robots.txt và chuyển hướng.",
+      "description": "Tạo sitemap XML, tệp robots.txt, quy tắc chuyển hướng .htaccess, thẻ canonical và xem trước thứ hạng đoạn trích Google SERP."
+    },
+    "usa-lifestyle": {
+      "shortName": "Tiêu chuẩn Hoa Kỳ",
+      "name": "Bộ Công cụ Tiêu chuẩn Hoa Kỳ",
+      "h1": "Công cụ Tính toán Tiêu chuẩn, Kích thước & Thuế Hoa Kỳ",
+      "homeDesc": "Nhãn Avery, ước tính thuế W-2 và tính toán kích thước hệ Mỹ.",
+      "description": "Các công cụ tính toán và mẫu biểu được hiệu chỉnh riêng cho tiêu chuẩn Hoa Kỳ, bố cục nhãn Avery, ước tính thuế W-2 và đơn vị đo lường hệ Anh/Mỹ."
+    },
+    "health": {
+      "shortName": "Sức khỏe",
+      "name": "Bộ Công cụ Sức khỏe & Thể hình",
+      "h1": "Công cụ Tính toán Sức khỏe, Dinh dưỡng & Chỉ số Cơ thể",
+      "homeDesc": "Công cụ BMI, BMR, TDEE, mỡ cơ thể, lượng calo tiêu thụ và bù nước.",
+      "description": "Tính toán BMI, BMR, TDEE, tỷ lệ mỡ cơ thể, nhịp tim mục tiêu và lượng calo tiêu thụ hằng ngày bằng các công thức sinh lý học đã được kiểm chứng."
+    },
+    "global": {
+      "shortName": "Thương mại Toàn cầu",
+      "name": "Bộ Công cụ Thương mại Toàn cầu",
+      "h1": "Công cụ Tính Thương mại Quốc tế, Thuế Hải quan & Thuế quan",
+      "homeDesc": "Mã HS, thuế nhập khẩu, thuế hải quan và tra cứu Incoterms.",
+      "description": "Tra cứu mã HS, ước tính thuế hải quan nhập khẩu, tìm hiểu quy tắc Incoterms 2020 và thực hiện các phép tính thương mại quốc tế."
+    }
+  }
+}

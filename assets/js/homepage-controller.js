@@ -35,6 +35,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const rawTools = window.TOOLS_CATALOG || [];
   const toolsMap = new Map(rawTools.map(t => [t.slug, t]));
   const PAGE_SIZE = 24;
+  const _t = (k, f, v) => (typeof window.MTH_T === 'function' ? window.MTH_T(k, v, f) : f);
+  const _lurl = (u) => (window.MTH_I18N && typeof window.MTH_I18N.localizeUrl === 'function' ? window.MTH_I18N.localizeUrl(u) : u);
+  const _locTool = (t) => {
+    const loc = window.MTH_I18N && typeof window.MTH_I18N.getCatalogTool === 'function' ? window.MTH_I18N.getCatalogTool(t.slug) : null;
+    if (!loc) return t;
+    return {
+      ...t,
+      name: loc.name || t.name,
+      title: loc.title || t.title,
+      description: loc.description || t.description,
+      enName: t.name,
+      enDescription: t.description
+    };
+  };
 
   let currentQuery = '';
   let currentCategory = 'all';
@@ -133,15 +147,17 @@ document.addEventListener('DOMContentLoaded', () => {
   const ICON_ARROW_RIGHT_14 = '<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3.5 h-3.5" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>';
   const ICON_X_12 = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
 
-  // Pre-compute normalized search targets
-  const indexedTools = rawTools.map((t, idx) => {
+  // Pre-compute normalized search targets (includes both localized & English names/descriptions)
+  const indexedTools = rawTools.map((rawT, idx) => {
+    const t = _locTool(rawT);
     const title = t.title || t.name;
     const desc = t.description || '';
     const keywords = t.keywords || '';
     const category = t.category || '';
     const subcategory = t.subcategory || '';
     const slug = t.slug || '';
-    const target = (t.name + ' ' + title + ' ' + desc + ' ' + keywords + ' ' + category + ' ' + subcategory + ' ' + slug).toLowerCase();
+    const enExtra = (t.enName || '') + ' ' + (t.enDescription || '');
+    const target = (t.name + ' ' + title + ' ' + desc + ' ' + keywords + ' ' + category + ' ' + subcategory + ' ' + slug + ' ' + enExtra).toLowerCase();
     return {
       ...t,
       originalIndex: idx,
@@ -271,11 +287,12 @@ document.addEventListener('DOMContentLoaded', () => {
       recentsSection.classList.remove('hidden');
       const displayRecents = recents.slice(0, 6);
       recentsList.innerHTML = displayRecents.map(r => {
-        const tool = toolsMap.get(r.slug) || r;
+        const rawTool = toolsMap.get(r.slug) || r;
+        const tool = _locTool(rawTool);
         const name = escapeHTML(tool.name || r.name);
         const slug = escapeHTML(r.slug);
         return `
-          <a href="/tools/${slug}" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline">
+          <a href="${_lurl('/tools/' + slug)}" class="flex items-center gap-2 p-2 rounded-lg bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-colors group block text-left no-underline">
             <div class="w-6 h-6 rounded-md bg-white/[0.04] text-zinc-400 border border-white/[0.06] flex items-center justify-center flex-shrink-0 group-hover:text-zinc-200 transition-colors">
               ${ICON_WRENCH_12}
             </div>
@@ -354,8 +371,11 @@ document.addEventListener('DOMContentLoaded', () => {
   function createCardHtml(t) {
     const escapedName = escapeHTML(t.name);
     const cat = escapeHTML(t.category);
+    const catDisplay = escapeHTML(_t('categories.items.' + t.category + '.shortName', t.category));
+    const saveTitle = escapeHTML(_t('common.bookmarks.saveNamed', `Save ${t.name}`, { name: t.name }));
+    const openLabel = escapeHTML(_t('common.ui.open', 'Open'));
     return `
-      <a href="/tools/${t.slug}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.16] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
+      <a href="${_lurl('/tools/' + t.slug)}" class="tool-card group p-4 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.16] hover:bg-[#181a1d] transition-colors duration-150 flex flex-col justify-between block relative text-left cursor-pointer no-underline focus:outline-none focus:ring-1 focus:ring-indigo-500/50" data-slug="${t.slug}" data-category="${cat}">
         <div>
           <div class="mb-3">
             <div class="tool-card-icon w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0">
@@ -367,13 +387,13 @@ document.addEventListener('DOMContentLoaded', () => {
           </h3>
         </div>
         <div class="mt-3 pt-3 border-t border-white/[0.06] flex items-center justify-between gap-2">
-          <span class="tool-card-cat font-mono truncate min-w-0">${cat}</span>
+          <span class="tool-card-cat font-mono truncate min-w-0">${catDisplay}</span>
           <div class="flex items-center gap-1.5 flex-shrink-0">
-            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-400 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="Save ${escapedName}">
+            <button type="button" class="save-tool-card-btn p-1.5 rounded-md text-zinc-400 hover:text-amber-400 hover:bg-white/[0.06] transition-colors z-10" data-slug="${t.slug}" data-name="${escapedName}" data-url="tools/${t.slug}.html" title="${saveTitle}">
               ${ICON_BOOKMARK_14}
             </button>
             <span class="tool-card-open inline-flex items-center gap-1 text-xs font-medium" aria-hidden="true">
-              <span>Open</span>
+              <span>${openLabel}</span>
               ${ICON_ARROW_RIGHT_14}
             </span>
           </div>
@@ -400,26 +420,28 @@ document.addEventListener('DOMContentLoaded', () => {
     // Match counter & reset button
     if (matchCounter) {
       if (total === 0) {
-        matchCounter.textContent = '0 tools found matching your criteria';
+        matchCounter.textContent = _t('home.directory.zeroToolsFound', '0 tools found matching your criteria');
       } else {
         const catLabels = {
-          'pdf': 'PDF Suite',
-          'converters': 'Converters',
-          'developer': 'Developer',
-          'utility': 'Utilities',
-          'finance': 'Finance & Tax',
-          'image': 'Image Tools',
-          'creator': 'Creator',
-          'text': 'Text & Lists',
-          'productivity': 'Productivity',
-          'seo': 'SEO',
-          'usa-lifestyle': 'USA Standards',
-          'health': 'Health',
-          'global': 'Global Trade',
-          'saved': 'Favorites'
+          'pdf': _t('categories.items.pdf.shortName', 'PDF Suite'),
+          'converters': _t('categories.items.converters.shortName', 'Converters'),
+          'developer': _t('categories.items.developer.shortName', 'Developer'),
+          'utility': _t('categories.items.utility.shortName', 'Utilities'),
+          'finance': _t('categories.items.finance.shortName', 'Finance & Tax'),
+          'image': _t('categories.items.image.shortName', 'Image Tools'),
+          'creator': _t('categories.items.creator.shortName', 'Creator'),
+          'text': _t('categories.items.text.shortName', 'Text & Lists'),
+          'productivity': _t('categories.items.productivity.shortName', 'Productivity'),
+          'seo': _t('categories.items.seo.shortName', 'SEO'),
+          'usa-lifestyle': _t('categories.items.usa-lifestyle.shortName', 'USA Standards'),
+          'health': _t('categories.items.health.shortName', 'Health'),
+          'global': _t('categories.items.global.shortName', 'Global Trade'),
+          'saved': _t('home.directory.favorites', 'Favorites')
         };
         const catLabel = currentCategory !== 'all' ? (catLabels[currentCategory] || (currentCategory.charAt(0).toUpperCase() + currentCategory.slice(1))) : '';
-        matchCounter.textContent = 'Showing ' + renderedCount + ' of ' + total + ' tools' + (catLabel ? ' in ' + catLabel : '');
+        matchCounter.textContent = catLabel
+          ? _t('home.directory.showingRangeInCat', `Showing ${renderedCount} of ${total} tools in ${catLabel}`, { shown: renderedCount, total, category: catLabel })
+          : _t('home.directory.showingRange', `Showing ${renderedCount} of ${total} tools`, { shown: renderedCount, total });
       }
     }
 
@@ -460,15 +482,15 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="p-3 bg-[#131417] border-b border-white/[0.06]">
           <div class="flex items-center justify-between text-xs text-zinc-400 mb-2 px-1">
             <span class="font-semibold text-zinc-300 flex items-center gap-1.5">
-              <span>Recent Searches</span>
+              <span>${escapeHTML(_t('home.searchDropdown.recentSearches', 'Recent Searches'))}</span>
             </span>
-            <button type="button" id="clear-search-history-btn" class="text-[11px] text-zinc-500 hover:text-rose-400 transition-colors">Clear All</button>
+            <button type="button" id="clear-search-history-btn" class="text-[11px] text-zinc-500 hover:text-rose-400 transition-colors">${escapeHTML(_t('home.searchDropdown.clearAll', 'Clear All'))}</button>
           </div>
           <div class="flex flex-wrap gap-1.5">
             ${recents.map(q => `
               <div class="inline-flex items-center gap-1 pl-2.5 pr-1.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.08] hover:border-white/[0.18] text-xs text-zinc-300 transition-colors">
                 <span class="cursor-pointer recent-search-term hover:text-indigo-300" data-query="${escapeHTML(q)}">${escapeHTML(q)}</span>
-                <button type="button" class="remove-recent-btn text-zinc-500 hover:text-zinc-200 p-0.5 rounded" data-query="${escapeHTML(q)}" title="Remove ${escapeHTML(q)}">
+                <button type="button" class="remove-recent-btn text-zinc-500 hover:text-zinc-200 p-0.5 rounded" data-query="${escapeHTML(q)}" title="${escapeHTML(_t('home.searchDropdown.removeQuery', `Remove ${q}`, { query: q }))}">
                   ${ICON_X_12}
                 </button>
               </div>
@@ -480,43 +502,43 @@ document.addEventListener('DOMContentLoaded', () => {
     // Quick Category Shortcuts
     html += `
       <div class="p-3.5 bg-[#141518]">
-        <div class="text-xs font-medium text-zinc-400 mb-2.5 px-1">Quick category filters</div>
+        <div class="text-xs font-medium text-zinc-400 mb-2.5 px-1">${escapeHTML(_t('home.searchDropdown.quickCategoryFilters', 'Quick category filters'))}</div>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 text-xs">
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="pdf">
             <i data-lucide="file-text" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>PDF Suite (32)</span>
+            <span>${escapeHTML(_t('categories.items.pdf.shortName', 'PDF Suite'))} (32)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="converters">
             <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>Converters (84)</span>
+            <span>${escapeHTML(_t('categories.items.converters.shortName', 'Converters'))} (84)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="developer">
             <i data-lucide="code" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>Developer (30)</span>
+            <span>${escapeHTML(_t('categories.items.developer.shortName', 'Developer'))} (30)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="finance">
             <i data-lucide="calculator" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>Finance &amp; Tax (33)</span>
+            <span>${escapeHTML(_t('categories.items.finance.shortName', 'Finance & Tax'))} (33)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="image">
             <i data-lucide="image" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>Image Tools (25)</span>
+            <span>${escapeHTML(_t('categories.items.image.shortName', 'Image Tools'))} (25)</span>
           </button>
           <button type="button" class="quick-cat-btn flex items-center gap-2 p-2 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] border border-white/[0.06] text-zinc-300 hover:text-white transition-colors text-left" data-category="utility">
             <i data-lucide="wrench" class="w-3.5 h-3.5 text-zinc-400" stroke-width="1.5"></i>
-            <span>Utilities (84)</span>
+            <span>${escapeHTML(_t('categories.items.utility.shortName', 'Utilities'))} (84)</span>
           </button>
         </div>
         
         <div class="mt-3 pt-2.5 border-t border-white/[0.06] flex items-center justify-between text-[11px] text-zinc-500 font-mono">
-          <span>Tip: Type <code class="text-indigo-400">pdf:</code> or <code class="text-indigo-400">dev:</code> for category filter</span>
-          <span><kbd class="px-1 py-0.5 rounded bg-white/[0.04] border border-white/[0.08]">Esc</kbd> to close</span>
+          <span>${escapeHTML(_t('home.searchDropdown.tipPrefix', 'Tip: Type'))} <code class="text-indigo-400">pdf:</code> ${escapeHTML(_t('home.searchDropdown.tipMiddle', 'or'))} <code class="text-indigo-400">dev:</code> ${escapeHTML(_t('home.searchDropdown.tipSuffix', 'for category filter'))}</span>
+          <span><kbd class="px-1 py-0.5 rounded bg-white/[0.04] border border-white/[0.08]">Esc</kbd> ${escapeHTML(_t('home.searchDropdown.escToClose', 'to close'))}</span>
         </div>
       </div>`;
 
     quickResults.innerHTML = html;
-    if (quickCount) quickCount.textContent = 'Search or select category';
-    if (footerCountEl) footerCountEl.textContent = '363 total tools available';
+    if (quickCount) quickCount.textContent = _t('home.searchDropdown.searchOrSelect', 'Search or select category');
+    if (footerCountEl) footerCountEl.textContent = _t('home.searchDropdown.totalAvailable', '363 total tools available');
 
     // Attach listeners
     const clearHistoryBtn = document.getElementById('clear-search-history-btn');
@@ -599,22 +621,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (quickCount) {
       quickCount.textContent = matches.length === 1 
-        ? '1 tool found' 
-        : matches.length + ' tools found for "' + currentQuery + '"';
+        ? _t('home.searchDropdown.oneToolFound', '1 tool found')
+        : _t('home.searchDropdown.toolsFoundFor', `${matches.length} tools found for "${currentQuery}"`, { count: matches.length, query: currentQuery });
     }
 
     if (footerCountEl) {
-      footerCountEl.textContent = matches.length + ' matching tools ranked by relevance';
+      footerCountEl.textContent = _t('home.searchDropdown.matchingRanked', `${matches.length} matching tools ranked by relevance`, { count: matches.length });
     }
 
     announce(matches.length + ' tools found matching ' + currentQuery);
 
     if (matches.length > 0) {
+      const openWord = escapeHTML(_t('common.ui.open', 'Open'));
       quickResults.innerHTML = matches.slice(0, 24).map((t, idx) => {
         const highlightedTitle = highlightMatches(t.title || t.name, parsed.terms);
-        const cat = escapeHTML(t.category);
+        const cat = escapeHTML(_t('categories.items.' + t.category + '.shortName', t.category));
         return `
-          <a href="/tools/${t.slug}" class="quick-result-item flex items-center justify-between px-3.5 py-2.5 hover:bg-white/[0.04] transition-colors group cursor-pointer border-l-2 border-transparent" data-index="${idx}" data-slug="${t.slug}" data-name="${escapeHTML(t.name)}" role="option">
+          <a href="${_lurl('/tools/' + t.slug)}" class="quick-result-item flex items-center justify-between px-3.5 py-2.5 hover:bg-white/[0.04] transition-colors group cursor-pointer border-l-2 border-transparent" data-index="${idx}" data-slug="${t.slug}" data-name="${escapeHTML(t.name)}" role="option">
             <div class="flex items-center gap-3 min-w-0 pr-3">
               <div class="w-7 h-7 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center flex-shrink-0 group-hover:text-zinc-200 group-hover:border-white/[0.14] transition-colors">
                 ${ICON_WRENCH_14}
@@ -626,7 +649,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="flex items-center gap-3 flex-shrink-0">
               <span class="text-[11px] font-mono text-zinc-400">${cat}</span>
               <span class="hidden group-hover:inline-flex text-[11px] font-mono text-zinc-400 items-center gap-1">
-                <span>Open</span>
+                <span>${openWord}</span>
                 <kbd class="text-[10px] px-1 py-0.5 bg-white/[0.05] rounded border border-white/[0.1]">↵</kbd>
               </span>
               ${ICON_ARROW_RIGHT_14}
@@ -645,11 +668,11 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="w-10 h-10 rounded-lg bg-white/[0.04] text-zinc-400 border border-white/[0.08] flex items-center justify-center mx-auto mb-3">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5"><path d="m13.5 8.5-5 5"/><path d="m8.5 8.5 5 5"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           </div>
-          <div class="text-sm font-semibold text-zinc-200">No tools found matching "${escapeHTML(currentQuery)}"</div>
-          <p class="text-xs text-zinc-400 mt-1 max-w-xs mx-auto">Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.</p>
+          <div class="text-sm font-semibold text-zinc-200">${escapeHTML(_t('home.searchDropdown.noToolsMatching', `No tools found matching "${currentQuery}"`, { query: currentQuery }))}</div>
+          <p class="text-xs text-zinc-400 mt-1 max-w-xs mx-auto">${escapeHTML(_t('home.searchDropdown.noToolsHint', 'Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.'))}</p>
           <div class="mt-4 flex flex-wrap items-center justify-center gap-2">
             <button type="button" id="quick-empty-reset-btn" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium transition-colors">
-              Clear Search
+              ${escapeHTML(_t('home.searchDropdown.clearSearch', 'Clear Search'))}
             </button>
           </div>
         </div>`;

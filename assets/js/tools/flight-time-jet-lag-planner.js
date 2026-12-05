@@ -19,11 +19,11 @@
         resSpd.textContent = isEast ? `Adapting to +${tz} hr advance (Eastward)` : `Adapting to -${tz} hr delay (Westward)`;
 
         if (isEast) {
-          resLight.textContent = 'Morning sunlight, avoid late screens';
-          resMel.textContent = 'Take 1-3mg melatonin at 10 PM local';
+          resLight.textContent = (window.MTH_T?window.MTH_T("Morning sunlight, avoid late screens"):'Morning sunlight, avoid late screens');
+          resMel.textContent = (window.MTH_T?window.MTH_T("Take 1-3mg melatonin at 10 PM local"):'Take 1-3mg melatonin at 10 PM local');
         } else {
-          resLight.textContent = 'Seek late afternoon sunlight';
-          resMel.textContent = 'Only if waking too early at 3 AM';
+          resLight.textContent = (window.MTH_T?window.MTH_T("Seek late afternoon sunlight"):'Seek late afternoon sunlight');
+          resMel.textContent = (window.MTH_T?window.MTH_T("Only if waking too early at 3 AM"):'Only if waking too early at 3 AM');
         }
       }
 

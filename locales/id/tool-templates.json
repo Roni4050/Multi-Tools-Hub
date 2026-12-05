@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Alat Online Gratis | MultiTools Hub",
+  "tool.welcomeTpl": "Selamat datang di {name} online gratis. Dirancang untuk kecepatan dan privasi, seluruh pemrosesan berjalan 100% secara lokal di browser Anda—tidak ada file atau parameter sensitif yang pernah diunggah ke server. Tangani tugas {name} dengan mudah dan hasil yang instan serta andal.",
+  "tool.metaEnjoyTpl": "{name} online gratis. Pemrosesan browser yang cepat dan aman tanpa unggahan server serta unduhan instan.",
+  "tool.uploadDragTitleTpl": "Unggah atau Seret & Lepas File {name}",
+  "tool.supportedInputsTpl": "Masukan yang didukung: {inputs} • Keluaran: {output} • Mendukung banyak file",
+  "tool.processConvertBtnTpl": "Proses & Konversi dengan {name}",
+  "tool.howWorksTpl": "Cara Kerja {name}",
+  "tool.faqKeepPrivateQ": "Bagaimana konversi {name} menjaga privasi file saya?",
+  "tool.faqKeepPrivateA": "Semua proses dekode dan enkode berjalan 100% secara lokal di dalam browser web Anda menggunakan JavaScript dan WebAssembly. File Anda tidak pernah diunggah ke server eksternal atau disimpan di cloud.",
+  "tool.faqBatchQ": "Bisakah saya mengonversi beberapa file {fmt} sekaligus?",
+  "tool.faqBatchA": "Ya. Anda dapat mengantrekan beberapa file {fmt} sekaligus, mengunduh setiap file hasil konversi satu per satu, atau mengklik \"Unduh Semua sebagai ZIP\" untuk ekspor massal.",
+  "tool.faqDetailsQ": "Apa saja detail format dan batasan untuk {name}?",
+  "tool.viewAll300": "Lihat Semua 300 Alat",
+  "tool.relatedUtilities": "Utilitas Terkait"
+}

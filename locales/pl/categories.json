@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Strona główna",
+    "categories": "Kategorie",
+    "inBrowserToolsCount": "Narzędzia w przeglądarce: {count}",
+    "filterPlaceholder": "Filtruj narzędzia ({name}, {count})...",
+    "clearFilter": "Wyczyść filtr",
+    "showingAll": "Wyświetlono wszystkie narzędzia ({count})",
+    "showingFiltered": "Wyświetlono {matched} z {total} narzędzi",
+    "inBrowserBadge": "100% w przeglądarce",
+    "noMatchTitle": "Brak pasujących narzędzi w kategorii {name}",
+    "noMatchDesc": "Spróbuj użyć innego hasła lub przejrzyj inne kategorie poniżej.",
+    "resetFilter": "Resetuj filtr",
+    "exploreTitle": "Poznaj inne wyspecjalizowane pakiety",
+    "exploreDesc": "363 darmowe narzędzia po stronie klienta w 13 tematycznych pakietach.",
+    "allTools": "Wszystkie narzędzia",
+    "pageTitleSuffix": "({count} darmowych narzędzi online) | MultiTools Hub",
+    "metaDescSuffix": "Odkryj darmowe narzędzia w przeglądarce ({count}). Bez przesyłania plików, szybko i w 100% prywatnie.",
+    "collectionSuffix": "Kolekcja narzędzi: {name}"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "Pakiet PDF",
+      "name": "Pakiet PDF",
+      "h1": "Darmowe narzędzia PDF online i konwertery dokumentów",
+      "homeDesc": "Konwertuj, kompresuj, wyodrębniaj, łącz i dziel dokumenty PDF.",
+      "description": "Konwertuj, kompresuj, łącz, dziel i wyodrębniaj dokumenty PDF bezpośrednio w przeglądarce. Szybkie, bezpieczne i w 100% prywatne przetwarzanie po stronie klienta."
+    },
+    "converters": {
+      "shortName": "Konwertery",
+      "name": "Pakiet konwerterów",
+      "h1": "Darmowe konwertery plików, jednostek i formatów online",
+      "homeDesc": "Przekształcaj obrazy, jednostki, waluty, miary i pliki.",
+      "description": "Uniwersalne narzędzia do konwersji obrazów, formatów wideo, jednostek, miar, walut i struktur danych z natychmiastowym działaniem w przeglądarce."
+    },
+    "developer": {
+      "shortName": "Dla programistów",
+      "name": "Pakiet dla programistów",
+      "h1": "Niezbędne narzędzia i formatery online dla programistów",
+      "homeDesc": "Formatery JSON, JWT, SQL, testery Regex, generatory UUID i narzędzia dev.",
+      "description": "Formatuj, waliduj, debuguj i sprawdzaj JSON, JWT, SQL, wyrażenia Regex, UUID oraz dane sieciowe bez żadnej telemetrii serwerowej."
+    },
+    "utility": {
+      "shortName": "Narzędzia ogólne",
+      "name": "Pakiet narzędzi praktycznych",
+      "h1": "Praktyczne kalkulatory i codzienne narzędzia online",
+      "homeDesc": "Kody QR, kody kreskowe, hasła, minutniki, kalkulatory i pomocniki.",
+      "description": "Praktyczne narzędzia do codziennych zadań, w tym generatory kodów QR, analizatory haseł, kody kreskowe, kalkulatory dat i szybkie konwertery."
+    },
+    "finance": {
+      "shortName": "Finanse i podatki",
+      "name": "Pakiet finansowy i podatkowy",
+      "h1": "Darmowe kalkulatory finansowe, kredytowe i podatkowe online",
+      "homeDesc": "Podatek od sprzedaży, VAT, procent składany, kredyty i kalkulatory faktur.",
+      "description": "Obliczaj podatek od sprzedaży, VAT, procent składany, raty kredytu hipotecznego i samochodowego, marże zysku oraz międzynarodowe faktury handlowe."
+    },
+    "image": {
+      "shortName": "Narzędzia graficzne",
+      "name": "Pakiet narzędzi graficznych",
+      "h1": "Darmowe narzędzia do edycji i zmiany rozmiaru obrazów w przeglądarce",
+      "homeDesc": "Zmieniaj rozmiar, przycinaj, kompresuj, wydobywaj palety i edytuj obrazy.",
+      "description": "Zmieniaj rozmiar, przycinaj, konwertuj, wydobywaj palety kolorów i optymalizuj obrazy bezpośrednio na swoim urządzeniu dzięki wydajnemu renderowaniu w przeglądarce."
+    },
+    "creator": {
+      "shortName": "Dla twórców",
+      "name": "Pakiet dla twórców i mediów społecznościowych",
+      "h1": "Specjalistyczne narzędzia dla twórców cyfrowych i wydawców",
+      "homeDesc": "Spady Amazon KDP, tagi YouTube, opłaty Etsy i kreatory etykiet.",
+      "description": "Narzędzia stworzone dla wydawców Amazon KDP, sprzedawców Etsy, montażystów wideo i twórców cyfrowych do obliczania spadów, opłat, tagów i bezpiecznych stref."
+    },
+    "text": {
+      "shortName": "Tekst i listy",
+      "name": "Pakiet do tekstu i list",
+      "h1": "Narzędzia do edycji tekstu, porównywania różnic i czyszczenia list",
+      "homeDesc": "Porównywanie różnic (diff), usuwanie duplikatów, zmiana wielkości liter i liczniki słów.",
+      "description": "Porównuj różnice w tekście, usuwaj duplikaty, sortuj wiersze, zmieniaj wielkość liter, licz słowa i hurtowo porządkuj ciągi tekstowe."
+    },
+    "productivity": {
+      "shortName": "Produktywność",
+      "name": "Pakiet produktywności",
+      "h1": "Narzędzia do koncentracji, zarządzania czasem i organizacji pracy",
+      "homeDesc": "Minutniki Pomodoro, kalkulatory dat i planery spotkań.",
+      "description": "Zwiększ codzienną efektywność dzięki minutnikom Pomodoro, kalkulatorom dni roboczych, planerom spotkań i narzędziom do śledzenia czasu pracy."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "Pakiet SEO i dla webmasterów",
+      "h1": "Darmowe narzędzia SEO i dla webmasterów online",
+      "homeDesc": "Podglądy SERP, metatagi, mapy witryn, robots.txt i przekierowania.",
+      "description": "Generuj mapy witryn XML, pliki robots.txt, reguły przekierowań .htaccess, tagi kanoniczne oraz podglądy wyników Google SERP."
+    },
+    "usa-lifestyle": {
+      "shortName": "Standardy USA",
+      "name": "Pakiet standardów USA",
+      "h1": "Amerykańskie standardy, rozmiary i kalkulatory podatkowe",
+      "homeDesc": "Etykiety Avery, estymatory podatku W-2 i przeliczniki rozmiarów USA.",
+      "description": "Kalkulatory i szablony skalibrowane specjalnie pod standardy USA, układy etykiet Avery, szacunki podatku W-2 oraz wymiary w systemie imperialnym."
+    },
+    "health": {
+      "shortName": "Zdrowie",
+      "name": "Pakiet zdrowia i kondycji",
+      "h1": "Kalkulatory zdrowia, żywienia i parametrów ciała",
+      "homeDesc": "BMI, BMR, TDEE, tkanka tłuszczowa, spalanie kalorii i nawodnienie.",
+      "description": "Obliczaj BMI, BMR, TDEE, procentową zawartość tkanki tłuszczowej, docelowe tętno i dzienne spalanie kalorii za pomocą sprawdzonych wzorów fizjologicznych."
+    },
+    "global": {
+      "shortName": "Handel światowy",
+      "name": "Pakiet handlu międzynarodowego",
+      "h1": "Kalkulatory handlu międzynarodowego, ceł i taryf",
+      "homeDesc": "Kody HS, taryfy importowe, cła oraz wyszukiwarka Incoterms.",
+      "description": "Wyszukuj kody HS, szacuj cła importowe, sprawdzaj zasady Incoterms 2020 i wykonuj obliczenia dla handlu międzynarodowego."
+    }
+  }
+}

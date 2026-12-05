@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Ana Sayfa",
+    "categories": "Kategoriler",
+    "inBrowserToolsCount": "{count} Tarayıcı İçi Araç",
+    "filterPlaceholder": "{count} {name} aracını filtrele...",
+    "clearFilter": "Filtreyi temizle",
+    "showingAll": "{count} aracın tümü gösteriliyor",
+    "showingFiltered": "{total} araçtan {matched} tanesi gösteriliyor",
+    "inBrowserBadge": "%100 Tarayıcı İçi",
+    "noMatchTitle": "{name} İçinde Eşleşen Araç Yok",
+    "noMatchDesc": "Farklı bir arama terimi deneyin veya aşağıdaki diğer kategorilere göz atın.",
+    "resetFilter": "Filtreyi Sıfırla",
+    "exploreTitle": "Diğer Özel Araç Setlerini Keşfedin",
+    "exploreDesc": "13 amaca yönelik araç setinde 363 ücretsiz istemci taraflı araç.",
+    "allTools": "Tüm Araçlar",
+    "pageTitleSuffix": "({count} Ücretsiz Çevrimiçi Araç) | MultiTools Hub",
+    "metaDescSuffix": "{count} ücretsiz tarayıcı içi aracı keşfedin. Yükleme yok, hızlı ve %100 gizli.",
+    "collectionSuffix": "{name} Araç Koleksiyonu"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "PDF Araç Seti",
+      "name": "PDF Araç Seti",
+      "h1": "Ücretsiz Çevrimiçi PDF Araçları ve Belge Dönüştürücüler",
+      "homeDesc": "PDF belgelerini dönüştürün, sıkıştırın, ayıklayın, birleştirin ve bölün.",
+      "description": "PDF belgelerini doğrudan tarayıcınızda dönüştürün, sıkıştırın, birleştirin, bölün ve ayıklayın. Hızlı, güvenli ve %100 gizli istemci taraflı işleme."
+    },
+    "converters": {
+      "shortName": "Dönüştürücüler",
+      "name": "Dönüştürücüler Araç Seti",
+      "h1": "Ücretsiz Çevrimiçi Dosya, Birim ve Biçim Dönüştürücüler",
+      "homeDesc": "Görselleri, birimleri, para birimlerini, ölçüleri ve dosyaları dönüştürün.",
+      "description": "Anında tarayıcı içi dönüştürme ile görseller, video biçimleri, birimler, ölçüler, para birimleri ve veri yapıları için evrensel dönüştürme araçları."
+    },
+    "developer": {
+      "shortName": "Geliştirici",
+      "name": "Geliştirici Araç Seti",
+      "h1": "Temel Çevrimiçi Geliştirici Araçları ve Biçimlendiriciler",
+      "homeDesc": "JSON, JWT, SQL biçimlendiriciler, Regex test araçları, UUID'ler ve geliştirici araçları.",
+      "description": "Sıfır sunucu telemetrisiyle JSON, JWT, SQL, Regex desenleri, UUID'ler ve ağ verilerini biçimlendirin, doğrulayın, hata ayıklayın ve inceleyin."
+    },
+    "utility": {
+      "shortName": "Yardımcı Araçlar",
+      "name": "Yardımcı Araçlar Seti",
+      "h1": "Günlük Pratik Hesaplayıcılar ve Çevrimiçi Araçlar",
+      "homeDesc": "QR kodlar, barkodlar, parolalar, zamanlayıcılar, hesaplayıcılar ve pratik yardımcılar.",
+      "description": "QR kod oluşturucular, parola analizörleri, barkodlar, tarih hesaplayıcıları ve hızlı yardımcılar dahil yüksek kullanışlı günlük araçlar."
+    },
+    "finance": {
+      "shortName": "Finans ve Vergi",
+      "name": "Finans ve Vergi Araç Seti",
+      "h1": "Ücretsiz Çevrimiçi Finans, Kredi ve Vergi Hesaplayıcıları",
+      "homeDesc": "Satış vergisi, KDV, bileşik faiz, krediler ve fatura hesaplayıcıları.",
+      "description": "Satış vergisi, KDV, bileşik faiz, konut kredisi ödemeleri, taşıt kredileri, kâr marjları ve sınır ötesi ticari faturaları hesaplayın."
+    },
+    "image": {
+      "shortName": "Görsel Araçları",
+      "name": "Görsel Araçları Seti",
+      "h1": "Ücretsiz Tarayıcı Tabanlı Görsel Düzenleme ve Yeniden Boyutlandırma Araçları",
+      "homeDesc": "Görselleri yeniden boyutlandırın, kırpın, sıkıştırın, renk paleti çıkarın ve düzenleyin.",
+      "description": "Yüksek performanslı tarayıcı canvas teknolojisiyle görselleri doğrudan cihazınızda yeniden boyutlandırın, kırpın, dönüştürün, renk paletlerini çıkarın ve optimize edin."
+    },
+    "creator": {
+      "shortName": "İçerik Üretici",
+      "name": "İçerik Üretici ve Sosyal Medya Seti",
+      "h1": "Dijital İçerik Üreticileri ve Yayıncılar İçin Özel Araçlar",
+      "homeDesc": "Amazon KDP taşma payı, YouTube etiketleri, Etsy ücretleri ve etiket oluşturucular.",
+      "description": "Amazon KDP yayıncıları, Etsy satıcıları, video editörleri ve dijital içerik üreticileri için taşma payı, komisyon, etiket ve güvenli alan hesaplama araçları."
+    },
+    "text": {
+      "shortName": "Metin ve Listeler",
+      "name": "Metin ve Listeler Araç Seti",
+      "h1": "Metin İşleme, Fark Karşılaştırma ve Liste Temizleme Araçları",
+      "homeDesc": "Fark karşılaştırma, yinelenenleri bulma, büyük/küçük harf dönüştürme ve sözcük sayacı.",
+      "description": "Metin farklarını karşılaştırın, yinelenen satırları kaldırın, satırları sıralayın, harf durumunu dönüştürün, sözcükleri sayın ve biçimlendirilmiş dizeleri toplu olarak temizleyin."
+    },
+    "productivity": {
+      "shortName": "Verimlilik",
+      "name": "Verimlilik Araç Seti",
+      "h1": "Odaklanma, Zaman Yönetimi ve İş Akışı Verimlilik Araçları",
+      "homeDesc": "Pomodoro odaklanma zamanlayıcıları, tarih hesaplayıcıları ve toplantı planlayıcıları.",
+      "description": "Pomodoro zamanlayıcıları, iş günü hesaplayıcıları, toplantı planlayıcıları ve odaklı zaman takibi araçlarıyla günlük veriminizi en üst düzeye çıkarın."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "SEO ve Web Yöneticisi Araç Seti",
+      "h1": "Ücretsiz Çevrimiçi SEO Araçları ve Web Yöneticisi Yardımcıları",
+      "homeDesc": "SERP önizlemeleri, meta etiketler, site haritaları, robots.txt ve yönlendirmeler.",
+      "description": "XML site haritaları, robots.txt, .htaccess yönlendirme kuralları, canonical etiketler oluşturun ve Google SERP snippet sıralamalarını önizleyin."
+    },
+    "usa-lifestyle": {
+      "shortName": "ABD Standartları",
+      "name": "ABD Standartları Araç Seti",
+      "h1": "Amerika Birleşik Devletleri Standartları, Ölçü ve Vergi Hesaplayıcıları",
+      "homeDesc": "Avery etiketleri, W-2 vergi tahmincileri ve ABD ölçü hesaplamaları.",
+      "description": "ABD standartları, Avery etiket düzenleri, W-2 vergi tahminleri ve emperyal ölçüler için özel olarak kalibre edilmiş hesaplayıcılar ve şablonlar."
+    },
+    "health": {
+      "shortName": "Sağlık",
+      "name": "Sağlık ve Fitness Araç Seti",
+      "h1": "Sağlık, Beslenme ve Vücut Ölçüm Hesaplayıcıları",
+      "homeDesc": "BMI, BMR, TDEE, vücut yağı, kalori yakımı ve su tüketimi araçları.",
+      "description": "Doğrulanmış fizyolojik formüllerle BMI, BMR, TDEE, vücut yağ oranı, hedef kalp atış hızı ve günlük kalori yakımını hesaplayın."
+    },
+    "global": {
+      "shortName": "Küresel Ticaret",
+      "name": "Küresel Ticaret Araç Seti",
+      "h1": "Uluslararası Ticaret, Gümrük Vergisi ve Tarife Hesaplayıcıları",
+      "homeDesc": "HS kodları, ithalat tarifeleri, gümrük vergisi ve Incoterms sorgulamaları.",
+      "description": "HS kodlarını sorgulayın, ithalat gümrük vergisini tahmin edin, Incoterms 2020 kurallarını inceleyin ve uluslararası ticaret hesaplamaları yapın."
+    }
+  }
+}

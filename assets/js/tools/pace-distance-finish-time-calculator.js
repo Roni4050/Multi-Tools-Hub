@@ -24,7 +24,7 @@
           paceOut.textContent = pMins + ':' + (pSecs < 10 ? '0' : '') + pSecs + (isMile ? ' min/mile' : ' min/km');
 
           const speed = (dist / (totalMins / 60)).toFixed(2);
-          speedOut.textContent = 'Average Speed: ' + speed + (isMile ? ' mph' : ' km/h');
+          speedOut.textContent = (window.MTH_T?window.MTH_T("Average Speed:")+" ":'Average Speed: ') + speed + (isMile ? ' mph' : ' km/h');
         }
 
         [eventSel, hrsIn, minsIn, unitSel].forEach(el => el.addEventListener('input', calculate));

@@ -8,3 +8,9 @@
 /sitemap /sitemap.xml 301
 /sitemap/ /sitemap.xml 301
 /sitemap_index.xml /sitemap.xml 301
+/en / 301
+/en/* /:splat 301
+/pt-BR /pt-br/ 301
+/pt-BR/* /pt-br/:splat 301
+/zh-CN /zh-cn/ 301
+/zh-CN/* /zh-cn/:splat 301

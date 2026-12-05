@@ -352,3 +352,37 @@
 .quick-result-item.selected-item {
   background-color: #19191b !important;
 }
+
+/* ─────────────────────────────────────────────
+   RTL SUPPORT (Arabic & Urdu)
+   ───────────────────────────────────────────── */
+[dir="rtl"] .gm-drawer {
+  right: auto;
+  left: 0;
+  border-left: none;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 16px 0 48px rgba(0, 0, 0, 0.75);
+}
+
+[dir="rtl"] .gm-drawer.translate-x-full {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .gm-drawer.gm-drawer--open {
+  transform: translateX(0) !important;
+}
+
+[dir="rtl"] .gh-progress-bar {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .gmm-panel.left-0 {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .gmm-panel.right-0 {
+  right: auto;
+  left: 0;
+}

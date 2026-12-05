@@ -29,9 +29,9 @@
 
           const diffSec = Math.round((num - Date.now()) / 1000);
           if (Math.abs(diffSec) < 60) {
-            relEl.textContent = 'Just now';
+            relEl.textContent = (window.MTH_T?window.MTH_T("Just now"):'Just now');
           } else if (diffSec > 0) {
-            relEl.textContent = 'In ' + Math.round(diffSec / 86400) + ' days';
+            relEl.textContent = (window.MTH_T?window.MTH_T("In")+" ":'In ') + Math.round(diffSec / 86400) + ' days';
           } else {
             relEl.textContent = Math.round(Math.abs(diffSec) / 86400) + ' days ago';
           }

@@ -368,7 +368,7 @@ document.addEventListener('DOMContentLoaded', () => {
           zip.file(`${base}-${targetW}x${targetH}.${ext}`, blob);
         }
 
-        progressText.textContent = 'Creating ZIP file...';
+        progressText.textContent = (window.MTH_T?window.MTH_T("Creating ZIP file..."):'Creating ZIP file...');
         progressBar.style.width = '90%';
 
         const zipBlob = await zip.generateAsync({ type: 'blob' });
@@ -382,7 +382,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => URL.revokeObjectURL(url), 5000);
 
         progressBar.style.width = '100%';
-        progressText.textContent = 'All images downloaded!';
+        progressText.textContent = (window.MTH_T?window.MTH_T("All images downloaded!"):'All images downloaded!');
         window.showToast(`Batch completed: ${total} images resized and zipped!`, 'success');
       } catch (err) {
         console.error('Batch error:', err);

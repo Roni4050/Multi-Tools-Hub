@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - 免费在线工具 | MultiTools Hub",
+  "tool.welcomeTpl": "欢迎使用免费在线 {name}。专为速度与隐私打造，所有处理均在您的浏览器中 100% 本地运行——绝不会将任何文件或敏感参数上传至服务器。轻松完成 {name} 任务，即刻获得可靠输出。",
+  "tool.metaEnjoyTpl": "免费在线 {name}。快速、安全的浏览器端处理，零服务器上传，支持即时下载。",
+  "tool.uploadDragTitleTpl": "上传或拖放 {name} 文件",
+  "tool.supportedInputsTpl": "支持输入：{inputs} • 输出：{output} • 支持多文件",
+  "tool.processConvertBtnTpl": "使用 {name} 处理并转换",
+  "tool.howWorksTpl": "{name} 工作原理",
+  "tool.faqKeepPrivateQ": "{name} 转换如何保障我的文件隐私？",
+  "tool.faqKeepPrivateA": "所有解码与编码均使用 JavaScript 和 WebAssembly 在您的网页浏览器中 100% 本地运行。您的文件绝不会上传至外部服务器或存储在云端。",
+  "tool.faqBatchQ": "我可以批量转换多个 {fmt} 文件吗？",
+  "tool.faqBatchA": "可以。您可以一次性将多个 {fmt} 文件加入队列，单独下载每个转换后的文件，或点击“全部下载为 ZIP”进行批量导出。",
+  "tool.faqDetailsQ": "{name} 的格式详情与限制有哪些？",
+  "tool.viewAll300": "查看全部 300 款工具",
+  "tool.relatedUtilities": "相关实用工具"
+}

@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": "Trình tạo quy tắc chuyển hướng .htaccess",
+    "title": "Trình tạo quy tắc chuyển hướng .htaccess 301/302 - Viết lại URL Apache",
+    "description": "Tạo quy tắc chuyển hướng vĩnh viễn 301 và tạm thời 302 cho Apache .htaccess, bắt buộc chuyển HTTP sang HTTPS và chuyển hướng WWW."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "Công cụ cộng hoặc trừ ngày theo mốc thời gian",
+    "title": "Cộng hoặc trừ ngày theo mốc thời gian - Tính ngày trong tương lai &amp; quá khứ",
+    "description": "Cộng hoặc trừ bất kỳ số ngày, tuần, tháng hoặc năm nào từ một ngày bắt đầu để xác định chính xác ngày trong tương lai hoặc quá khứ."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "Thêm tiền tố & hậu tố cho từng dòng",
+    "title": "Thêm tiền tố &amp; hậu tố cho từng dòng - Công cụ xử lý dòng hàng loạt",
+    "description": "Thêm tiền tố vào đầu dòng, thêm hậu tố vào cuối dòng hoặc bọc các dòng văn bản trong dấu ngoặc kép, dấu ngoặc đơn hay thẻ HTML hàng loạt."
+  },
+  "age-calculator": {
+    "name": "Công cụ tính tuổi & Đếm ngược sinh nhật",
+    "title": "Công cụ tính tuổi - Chính xác theo năm, tháng, ngày &amp; Sinh nhật tiếp theo",
+    "description": "Tính chính xác số tuổi của bạn theo năm, tháng, ngày, giờ và phút, kèm theo đồng hồ đếm ngược đến ngày sinh nhật tiếp theo."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Công cụ tính tràn lề in ấn & Amazon KDP - Độ dày gáy & Bố cục bìa",
+    "title": "Công cụ tính tràn lề in ấn & Amazon KDP - Độ dày gáy & Bố cục bìa | MultiTools Hub",
+    "description": "Tính chính xác kích thước bìa sách Amazon KDP, độ dày gáy sách và lề tràn 0,125 inch theo đơn vị inch và pixel 300 DPI. Trình tạo mẫu bố cục trực quan tương tác."
+  },
+  "angle-converter": {
+    "name": "Công cụ chuyển đổi góc",
+    "title": "Công cụ chuyển đổi góc - Độ, Radian &amp; Gradian",
+    "description": "Chuyển đổi các đơn vị góc hình học và lượng giác giữa Độ (°), Radian (rad), Gradian (grad) và Phút cung."
+  },
+  "area-converter": {
+    "name": "Công cụ chuyển đổi diện tích",
+    "title": "Công cụ chuyển đổi diện tích - Feet vuông, Mét vuông, Mẫu Anh &amp; Hecta",
+    "description": "Chuyển đổi diện tích bất động sản, đất đai và mặt bằng phòng giữa feet vuông (sq ft), mét vuông (sq m), mẫu Anh (acre) và hecta."
+  },
+  "aspect-ratio-calculator": {
+    "name": "Công cụ tính tỷ lệ khung hình & Độ phân giải nâng cấp 4MP",
+    "title": "Công cụ tính tỷ lệ khung hình & Độ phân giải nâng cấp 4MP",
+    "description": "Tính chính xác tỷ lệ khung hình (16:9, 9:16, 4:5), tổng số Megapixel, kiểm tra ngưỡng nộp ảnh microstock 4MP (Adobe Stock, Shutterstock) và tính kích thước nâng cấp tức thì."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "Trình xem trước khung khóa tỷ lệ khung hình",
+    "title": "Công cụ tính khung khóa tỷ lệ khung hình &amp; Xem trước khung vẽ đáp ứng",
+    "description": "Tính toán kích thước tương ứng cho các tỷ lệ khung hình chuẩn 16:9, 4:3, 1:1, 21:9 và 9:16 với trình xem trước khung đáp ứng theo thời gian thực và tạo mã CSS."
+  },
+  "auto-loan-calculator": {
+    "name": "Công cụ tính khoản vay & Trả góp mua ô tô",
+    "title": "Công cụ tính khoản vay &amp; Trả góp mua ô tô - Khoản trả hàng tháng &amp; Thuế",
+    "description": "Tính khoản thanh toán khoản vay mua ô tô hàng tháng dựa trên giá xe, tiền trả trước, giá trị xe đổi bù, thuế suất bán hàng, lãi suất APR và thời hạn vay."
+  },
+  "avery-5160-label-maker": {
+    "name": "Công cụ tạo nhãn địa chỉ gửi lại / Avery 5160 hàng loạt",
+    "title": "Công cụ tạo nhãn địa chỉ gửi lại / Avery 5160 hàng loạt - Tờ 30 nhãn",
+    "description": "Định dạng và in 30 nhãn địa chỉ gửi lại Avery 5160 trên mỗi tờ giấy US Letter 8,5x11 inch tiêu chuẩn trực tiếp từ trình duyệt của bạn."
+  },
+  "avif-to-bmp": {
+    "name": "Trình chuyển đổi AVIF sang BMP",
+    "title": "Trình chuyển đổi AVIF sang BMP - Chuyển AVIF sang BMP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh AVIF sang định dạng BMP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "avif-to-gif": {
+    "name": "Trình chuyển đổi AVIF sang GIF",
+    "title": "Trình chuyển đổi AVIF sang GIF - Chuyển AVIF sang GIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh AVIF sang định dạng GIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "avif-to-jpg": {
+    "name": "Trình chuyển đổi AVIF sang JPG",
+    "title": "Trình chuyển đổi AVIF sang JPG - Chuyển AVIF sang JPG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh AVIF sang định dạng JPG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF sang PDF",
+    "title": "AVIF sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi hình ảnh AVIF thế hệ mới thành tài liệu PDF có thể xem trên mọi thiết bị."
+  },
+  "avif-to-png": {
+    "name": "Trình chuyển đổi AVIF sang PNG",
+    "title": "Trình chuyển đổi AVIF sang PNG - Chuyển AVIF sang PNG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh AVIF sang định dạng PNG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "avif-to-webp": {
+    "name": "Trình chuyển đổi AVIF sang WebP",
+    "title": "Trình chuyển đổi AVIF sang WebP - Chuyển AVIF sang WebP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh AVIF sang định dạng WebP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "barcode-generator": {
+    "name": "Trình tạo mã vạch (Code128, EAN-13, UPC-A)",
+    "title": "Trình tạo mã vạch - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "Tạo mã vạch bán lẻ và quản lý kho độ phân giải cao (Code128, EAN-13, UPC-A, Code39) kèm kiểm tra chữ số kiểm soát và tải xuống SVG/PNG."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Trình tạo Base64 Data URL cho tệp & phông chữ",
+    "title": "Trình tạo Base64 Data URL cho tệp &amp; phông chữ - Ảnh, Phông chữ, PDF &amp; Biểu tượng",
+    "description": "Chuyển đổi ảnh cục bộ (PNG, SVG, JPG, WebP), phông chữ web (WOFF2, TTF) và tài liệu thành Data URL Base64 nhúng trực tiếp cùng mã CSS @font-face hoặc thẻ HTML &lt;img&gt; sẵn sàng sử dụng."
+  },
+  "base64-to-image": {
+    "name": "Trình giải mã chuỗi Base64 sang hình ảnh",
+    "title": "Trình giải mã chuỗi Base64 sang hình ảnh - Xem trước &amp; Tải xuống",
+    "description": "Giải mã chuỗi Base64 thô hoặc data URI thành tệp hình ảnh có thể tải xuống với khả năng tự động nhận diện MIME (PNG, JPEG, WebP, SVG, GIF)."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Trình mã hóa & giải mã văn bản Base64",
+    "title": "Trình mã hóa &amp; giải mã văn bản Base64 - Công cụ Base64 UTF-8 trực tuyến",
+    "description": "Mã hóa văn bản thuần sang Base64 hoặc giải mã chuỗi Base64 sang UTF-8 với hỗ trợ đầy đủ ký tự Unicode quốc tế."
+  },
+  "binary-octal-hex-translator": {
+    "name": "Trình chuyển đổi văn bản Nhị phân, Bát phân & Thập lục phân",
+    "title": "Trình chuyển đổi văn bản Nhị phân, Bát phân &amp; Thập lục phân - Mã hóa ASCII &amp; Byte",
+    "description": "Chuyển đổi văn bản thuần sang biểu diễn nhị phân (01001000), thập lục phân (Hex) và bát phân với tính năng giải mã tức thì."
+  },
+  "bmp-to-avif": {
+    "name": "Trình chuyển đổi BMP sang AVIF",
+    "title": "Trình chuyển đổi BMP sang AVIF - Chuyển BMP sang AVIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh BMP sang định dạng AVIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "bmp-to-gif": {
+    "name": "Trình chuyển đổi BMP sang GIF",
+    "title": "Trình chuyển đổi BMP sang GIF - Chuyển BMP sang GIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh BMP sang định dạng GIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "bmp-to-jpg": {
+    "name": "Trình chuyển đổi BMP sang JPG",
+    "title": "Trình chuyển đổi BMP sang JPG - Chuyển BMP sang JPG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh BMP sang định dạng JPG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP sang PDF",
+    "title": "BMP sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi đồ họa Windows Bitmap (BMP) không nén thành tài liệu PDF chuẩn hóa."
+  },
+  "bmp-to-tiff": {
+    "name": "Trình chuyển đổi BMP sang TIFF",
+    "title": "Trình chuyển đổi BMP sang TIFF - Chuyển BMP sang TIFF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh BMP sang định dạng TIFF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "bmr-tdee-calculator": {
+    "name": "Công cụ tính BMR & Calo hàng ngày (TDEE)",
+    "title": "Công cụ tính BMR &amp; TDEE - Tỷ lệ trao đổi chất cơ bản &amp; Calo duy trì",
+    "description": "Tính Tỷ lệ trao đổi chất cơ bản (BMR) và Tổng năng lượng tiêu thụ hàng ngày (TDEE) bằng công thức Mifflin-St Jeor."
+  },
+  "body-fat-calculator": {
+    "name": "Công cụ tính tỷ lệ mỡ cơ thể",
+    "title": "Công cụ tính tỷ lệ mỡ cơ thể - Phương pháp đo dây của Hải quân Hoa Kỳ",
+    "description": "Ước tính tỷ lệ phần trăm mỡ cơ thể và khối lượng cơ nạc bằng công thức đo chu vi chuẩn của Hải quân Hoa Kỳ (US Navy)."
+  },
+  "bmi-calculator": {
+    "name": "Công cụ tính chỉ số khối cơ thể (BMI)",
+    "title": "Công cụ tính BMI &amp; Khoảng cân nặng lý tưởng - Tiêu chuẩn WHO",
+    "description": "Tính chỉ số BMI, phân loại thể trạng (Thiếu cân, Bình thường, Thừa cân, Béo phì) và khoảng cân nặng khỏe mạnh khuyến nghị theo hướng dẫn của WHO."
+  },
+  "break-even-calculator": {
+    "name": "Công cụ tính điểm hòa vốn",
+    "title": "Công cụ tính điểm hòa vốn - Phân tích sản lượng &amp; Doanh thu",
+    "description": "Tính chính xác số lượng đơn vị sản phẩm hoặc số giờ dịch vụ cần thiết để hòa vốn dựa trên chi phí cố định và chi phí biến đổi trên mỗi đơn vị."
+  },
+  "browser-storage-inspector": {
+    "name": "Trình kiểm tra LocalStorage & Cookie trình duyệt",
+    "title": "Trình kiểm tra LocalStorage &amp; Cookie trình duyệt - Mức sử dụng bộ nhớ &amp; Khóa nguồn",
+    "description": "Kiểm tra an toàn các khóa theo nguồn (origin), ước tính dung lượng byte sử dụng của localStorage và sessionStorage, thêm hoặc xóa khóa thử nghiệm và nắm rõ chính sách bảo mật nguồn của trình duyệt."
+  },
+  "bulk-image-resizer": {
+    "name": "Công cụ đổi kích thước & cắt ảnh hàng loạt - Miễn phí",
+    "title": "Công cụ đổi kích thước & cắt ảnh hàng loạt - Miễn phí | MultiTools Hub",
+    "description": "Đổi kích thước và cắt hàng chục bức ảnh cùng lúc ngay trên trình duyệt. Giữ nguyên tỷ lệ khung hình, tùy chỉnh kích thước pixel, cắt chính giữa và tải tất cả dưới dạng tệp ZIP. Riêng tư 100%."
+  },
+  "bulk-webp-converter": {
+    "name": "Trình chuyển đổi WebP hàng loạt - Nén & Chuyển sang WebP, JPG, PNG",
+    "title": "Trình chuyển đổi WebP hàng loạt - Nén & Chuyển sang WebP, JPG, PNG | MultiTools Hub",
+    "description": "Chuyển đổi tối đa 50 ảnh sang WebP, JPEG hoặc PNG hàng loạt. Tính toán mức tiết kiệm dung lượng theo thời gian thực, thanh trượt điều chỉnh chất lượng và tải xuống ZIP chỉ với một cú nhấp. Xử lý 100% phía máy khách."
+  },
+  "business-days-calculator": {
+    "name": "Công cụ tính ngày làm việc & ngày hành chính",
+    "title": "Công cụ tính ngày làm việc &amp; ngày hành chính - Loại trừ cuối tuần &amp; ngày lễ",
+    "description": "Tính số ngày làm việc thực tế giữa hai mốc thời gian, tự động loại trừ thứ Bảy, Chủ Nhật và các ngày nghỉ lễ tùy chọn."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Trình tạo thẻ Canonical & hreflang",
+    "title": "Trình tạo thẻ Canonical &amp; hreflang - Chống trùng lặp nội dung &amp; SEO đa ngôn ngữ",
+    "description": "Ngăn ngừa án phạt trùng lặp nội dung và cấu hình thuộc tính hreflang đa ngôn ngữ quốc tế cho SEO toàn cầu."
+  },
+  "case-converter": {
+    "name": "Công cụ chuyển đổi kiểu chữ hoa/thường",
+    "title": "Công cụ chuyển đổi kiểu chữ - UPPERCASE, lowercase, Title Case, camelCase, snake_case",
+    "description": "Chuyển đổi định dạng viết hoa văn bản giữa UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case và kebab-case."
+  },
+  "char-encoding-byte-checker": {
+    "name": "Trình kiểm tra bảng mã ký tự & độ dài byte",
+    "title": "Trình kiểm tra bảng mã ký tự &amp; độ dài byte - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "Kiểm tra chính xác độ dài byte trên các bảng mã UTF-8, UTF-16 và ASCII, phát hiện emoji đa byte và tra cứu mã điểm Unicode."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "Công cụ tính mạng con CIDR & Dải địa chỉ IPv4",
+    "title": "Công cụ tính mạng con CIDR &amp; Dải IPv4 - Netmask, Host khả dụng &amp; Broadcast",
+    "description": "Tính mặt nạ mạng con (subnet mask) CIDR IPv4, địa chỉ mạng, IP broadcast, dải host khả dụng và wildcard mask cho kỹ thuật mạng và VPC đám mây."
+  },
+  "coin-flip-dice-roller": {
+    "name": "Tung đồng xu & Gieo xúc xắc đa mặt",
+    "title": "Tung đồng xu &amp; Gieo xúc xắc - d6, d20, d100 &amp; Hoạt ảnh CSS 3D",
+    "description": "Tung đồng xu ảo (Ngửa/Sấp) hoặc gieo xúc xắc nhập vai RPG nhiều mặt (d4, d6, d8, d10, d12, d20, d100) kèm theo lịch sử kết quả."
+  },
+  "final-grade-exam-calculator": {
+    "name": "Công cụ tính điểm thi cuối kỳ Đại học & THPT",
+    "title": "Công cụ tính điểm thi cuối kỳ Đại học & THPT | MultiTools Hub",
+    "description": "Tính điểm số bạn cần đạt trong kỳ thi cuối kỳ để qua môn hoặc đạt điểm A, B, C. Bao gồm công cụ tính điểm quá trình theo trọng số và quy đổi GPA thang 4.0 của Hoa Kỳ."
+  },
+  "color-blindness-simulator": {
+    "name": "Trình mô phỏng mù màu",
+    "title": "Trình mô phỏng mù màu - Kiểm tra bảng màu Protanopia, Deuteranopia &amp; Tritanopia",
+    "description": "Mô phỏng cách màu sắc thương hiệu và bảng màu thiết kế hiển thị với người bị mù màu Protanopia (mù màu đỏ), Deuteranopia (mù màu xanh lục) và Tritanopia (mù màu xanh lam)."
+  },
+  "color-contrast-checker": {
+    "name": "Trình kiểm tra độ tương phản màu (WCAG AA/AAA)",
+    "title": "Trình kiểm tra độ tương phản màu (WCAG AA/AAA) - Kiểm tra khả năng tiếp cận",
+    "description": "Tính chính xác tỷ lệ tương phản độ sáng giữa màu chữ và màu nền để xác minh mức độ tuân thủ tiêu chuẩn khả năng tiếp cận WCAG 2.1 AA và AAA."
+  },
+  "color-palette-extractor": {
+    "name": "Trình trích xuất bảng màu & mã HEX - Lấy mẫu màu chủ đạo",
+    "title": "Trình trích xuất bảng màu & mã HEX - Lấy mẫu màu chủ đạo | MultiTools Hub",
+    "description": "Trích xuất 8 màu chủ đạo và hài hòa nhất từ bất kỳ hình ảnh nào. Sao chép giá trị HEX, RGB, HSL chỉ với một cú nhấp, xuất biến CSS và liên kết trực tiếp tới trình chỉnh sửa màu SVG của chúng tôi."
+  },
+  "color-shade-tint-generator": {
+    "name": "Trình tạo sắc nhạt, sắc đậm & tông màu đơn sắc",
+    "title": "Trình tạo sắc nhạt &amp; sắc đậm - Xưởng bảng màu Hex",
+    "description": "Tạo 10 sắc nhạt (pha trắng) và 10 sắc đậm (pha đen) từ bất kỳ mã màu hex gốc nào với tính năng sao chép một chạm."
+  },
+  "compound-interest-calculator": {
+    "name": "Công cụ tính lãi kép & Tăng trưởng đầu tư",
+    "title": "Công cụ tính lãi kép &amp; Tăng trưởng đầu tư - Tích lũy tài sản",
+    "description": "Tính tăng trưởng lãi kép theo thời gian với số tiền gửi ban đầu, khoản đóng góp định kỳ hàng tháng, lãi suất năm và tần suất ghép lãi."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "Công cụ tính thể tích bê tông, sỏi & lớp phủ đất",
+    "title": "Công cụ tính thể tích bê tông, sỏi &amp; lớp phủ đất - Vật liệu cảnh quan",
+    "description": "Tính số yard khối, feet khối và số bao bê tông 60lb/80lb, sỏi và lớp phủ vườn cần thiết cho sân hiên, sàn bê tông và bồn cảnh quan."
+  },
+  "csp-header-builder": {
+    "name": "Trình tạo tiêu đề Content Security Policy (CSP)",
+    "title": "Trình tạo tiêu đề Content Security Policy (CSP) - Bảo vệ chống XSS",
+    "description": "Cấu hình và tạo các tiêu đề HTTP Content-Security-Policy cùng thẻ meta HTML bảo mật với các chỉ thị cho default-src, script-src, img-src và frame-ancestors."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "Công cụ tính tỷ lệ chuyển đổi & Tỷ lệ thoát",
+    "title": "Công cụ tính tỷ lệ chuyển đổi &amp; Tỷ lệ thoát - Phân tích phễu",
+    "description": "Tính tỷ lệ chuyển đổi website (CR %), tỷ lệ thoát (bounce rate) và tỷ lệ thu hút khách hàng tiềm năng qua các nhóm lưu lượng truy cập web."
+  },
+  "cooking-measurement-converter": {
+    "name": "Công cụ chuyển đổi đơn vị đo lường nấu ăn",
+    "title": "Trình hỗ trợ chuyển đổi đơn vị &amp; thể tích nấu ăn - Cốc, Thìa &amp; Gam",
+    "description": "Chuyển đổi đơn vị đo lường nhà bếp giữa cốc (cup), thìa canh, thìa cà phê, mililít và ounce kèm tra cứu khối lượng riêng nguyên liệu."
+  },
+  "cors-header-explainer": {
+    "name": "Công cụ giải thích tiêu đề CORS & Preflight",
+    "title": "Công cụ giải thích tiêu đề CORS &amp; Preflight - Hỗ trợ chia sẻ tài nguyên liên nguồn",
+    "description": "Chẩn đoán và cấu hình các tiêu đề Cross-Origin Resource Sharing (CORS): Access-Control-Allow-Origin, Methods, Headers và mô phỏng yêu cầu OPTIONS preflight."
+  },
+  "countdown-event-widget": {
+    "name": "Trình cấu hình tiện ích đếm ngược sự kiện",
+    "title": "Trình cấu hình tiện ích đếm ngược sự kiện - Đếm ngày, giờ &amp; Mã HTML nhúng",
+    "description": "Tạo đồng hồ đếm ngược trực tiếp tùy biến cho sự kiện ra mắt sản phẩm, khuyến mãi Black Friday, đám cưới hoặc kỳ thi với đoạn mã HTML/CSS đáp ứng để nhúng."
+  },
+  "countdown-timer-alarm": {
+    "name": "Đồng hồ đếm ngược kèm chuông báo âm thanh",
+    "title": "Đồng hồ đếm ngược &amp; Chuông báo - Bộ hẹn giờ toàn màn hình cho bếp &amp; cuộc họp",
+    "description": "Thiết lập bộ hẹn giờ đếm ngược theo phút và giây tùy chỉnh với chế độ toàn màn hình và chuông báo Web Audio lặp lại."
+  },
+  "cron-expression-builder": {
+    "name": "Trình tạo biểu thức Cron & Xem trước lịch chạy",
+    "title": "Trình tạo biểu thức Cron &amp; Xem trước lịch trình - Crontab dễ đọc",
+    "description": "Xây dựng lịch trình cú pháp cron 5 trường bằng các bộ chọn giao diện trực quan và xem trước các thời điểm kích hoạt tiếp theo dưới dạng mô tả dễ hiểu."
+  },
+  "css-beautifier-minifier": {
+    "name": "Trình làm đẹp & Nén gọn mã CSS",
+    "title": "Trình làm đẹp &amp; Nén gọn mã CSS - Định dạng &amp; Tối ưu CSS trực tuyến",
+    "description": "Định dạng lại các tệp định kiểu lộn xộn với dấu ngoặc và thụt lề rõ ràng hoặc nén gọn CSS để tăng tốc độ tải trang web."
+  },
+  "css-border-radius-generator": {
+    "name": "Trình tạo CSS Border-Radius",
+    "title": "Trình tạo CSS Border-Radius - Công cụ bo góc mượt 8 điểm trực quan",
+    "description": "Tạo các hình khối bo cong mềm mại, nút viên thuốc và thiết kế CSS border-radius bất đối xứng 8 điểm với khung vẽ kéo thả trực quan và trình tạo mã."
+  },
+  "css-box-shadow-generator": {
+    "name": "Trình tạo CSS Box-Shadow",
+    "title": "Trình tạo CSS Box-Shadow - Thiết kế đổ bóng đa lớp trực quan",
+    "description": "Thiết kế hiệu ứng đổ bóng CSS hiện đại, đẹp mắt với xem trước tương tác trực tiếp, nhiều lớp bóng, tùy chọn inset, độ mờ, độ lan, màu sắc và xuất mã CSS tức thì."
+  },
+  "css-clip-path-generator": {
+    "name": "Trình tạo hình khối CSS Clip-Path",
+    "title": "Trình tạo hình khối CSS Clip-Path - Đa giác, Hình tròn &amp; Hình tam giác",
+    "description": "Thiết kế các hình khối CSS clip-path tùy chỉnh bao gồm đa giác, hình tròn, ngôi sao, mũi tên, lục giác và khung hội thoại với xem trước trực tiếp và xuất mã CSS."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "Trình thử nghiệm CSS Flexbox & Grid",
+    "title": "Sân chơi tương tác CSS Flexbox &amp; CSS Grid &amp; Trình tạo bố cục",
+    "description": "Thử nghiệm các thuộc tính flex-direction, justify-content, align-items, gap và bố cục CSS grid-template với thao tác kéo thả trực quan và mã CSS tạo theo thời gian thực."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "Trình dọn dẹp & Lọc trùng cột CSV / TSV",
+    "title": "Trình dọn dẹp, lọc trùng &amp; làm sạch dữ liệu cột CSV &amp; TSV",
+    "description": "Làm sạch bảng tính CSV và TSV lộn xộn: cắt khoảng trắng thừa trong ô, xóa dòng trống, loại bỏ bản ghi trùng lặp theo cột khóa chính và xử lý dấu ngoặc kép bị lỗi."
+  },
+  "csv-column-extractor": {
+    "name": "Trình trích xuất & Xem cột CSV",
+    "title": "Trình trích xuất &amp; Xem cột CSV - Lọc, Sắp xếp lại &amp; Xuất cột",
+    "description": "Trích xuất các cột cụ thể từ tập dữ liệu CSV, sắp xếp lại thứ tự cột, lọc dòng, xem trước bảng đã định dạng và xuất tệp CSV hoặc JSON tùy chỉnh hoàn toàn ngoại tuyến."
+  },
+  "csv-to-json": {
+    "name": "Trình chuyển đổi CSV sang JSON",
+    "title": "Trình chuyển đổi CSV sang JSON - Chuyển bảng tính CSV thành mảng JSON",
+    "description": "Chuyển đổi dữ liệu bảng tính CSV hoặc TSV thành mảng đối tượng JSON sạch sẽ, có cấu trúc với khả năng tự động phân tích kiểu dữ liệu."
+  },
+  "qr-code-generator": {
+    "name": "Trình tạo mã QR tùy chỉnh - Vector SVG & PNG độ phân giải cao",
+    "title": "Trình tạo mã QR tùy chỉnh - Vector SVG & PNG độ phân giải cao | MultiTools Hub",
+    "description": "Tạo mã QR độ phân giải cao cho website, mạng Wi-Fi, danh thiếp vCard và email. Tùy chỉnh màu sắc, mức sửa lỗi và xuất tệp SVG & PNG sắc nét. Miễn phí 100%."
+  },
+  "customs-duty-calculator": {
+    "name": "Công cụ ước tính thuế hải quan & Tổng chi phí nhập khẩu",
+    "title": "Công cụ ước tính thuế hải quan &amp; Tổng chi phí nhập khẩu - Thuế nhập khẩu &amp; Phí cảng",
+    "description": "Ước tính tổng chi phí hàng hóa thương mại nhập khẩu đến kho (landed cost), bao gồm giá trị hàng CIF, thuế nhập khẩu, phí môi giới hải quan và phí bảo trì cảng."
+  },
+  "daily-water-intake-calculator": {
+    "name": "Công cụ tính lượng nước uống hàng ngày",
+    "title": "Công cụ tính lượng nước uống hàng ngày - Bù nước theo cân nặng, vận động &amp; khí hậu",
+    "description": "Tính lượng nước uống khuyến nghị hàng ngày theo lít, ounce chất lỏng và số cốc dựa trên cân nặng cơ thể và cường độ tập luyện."
+  },
+  "data-transfer-speed-converter": {
+    "name": "Công cụ chuyển đổi tốc độ truyền dữ liệu",
+    "title": "Công cụ chuyển đổi tốc độ truyền dữ liệu - Mbps, MB/s, Gbps &amp; Thời gian tải",
+    "description": "Chuyển đổi qua lại giữa băng thông mạng (Megabit/giây) và tốc độ tải tệp (Megabyte/giây) kèm tính toán thời gian tải xuống."
+  },
+  "date-difference-calculator": {
+    "name": "Công cụ tính khoảng cách & Số ngày giữa hai mốc thời gian",
+    "title": "Công cụ tính khoảng cách ngày - Số ngày, tuần, tháng giữa hai ngày",
+    "description": "Tính chính xác số ngày, tuần, tháng và năm giữa hai ngày lịch bất kỳ kèm phân tích chi tiết số ngày làm việc."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "Công cụ lập kế hoạch trả nợ Snowball vs. Avalanche",
+    "title": "Công cụ lập kế hoạch trả nợ Snowball vs. Avalanche - Thoát nợ nhanh hơn",
+    "description": "So sánh động lực tâm lý của phương pháp trả nợ Quả cầu tuyết (Debt Snowball) với mức tiết kiệm tiền lãi tối ưu toán học của phương pháp Tuyết lở (Debt Avalanche)."
+  },
+  "digital-storage-converter": {
+    "name": "Công cụ chuyển đổi dung lượng lưu trữ số",
+    "title": "Công cụ chuyển đổi dung lượng lưu trữ số - Byte, KB, MB, GB, TB &amp; PB (Nhị phân vs Thập phân)",
+    "description": "Chuyển đổi dung lượng lưu trữ dữ liệu giữa Byte, Kilobyte, Megabyte, Gigabyte, Terabyte và Petabyte."
+  },
+  "discount-sale-price-calculator": {
+    "name": "Công cụ tính giá khuyến mãi, mã giảm giá & chiết khấu",
+    "title": "Công cụ tính giá khuyến mãi, mã giảm giá &amp; chiết khấu - Cộng dồn ưu đãi",
+    "description": "Tính giá cuối cùng sau khi áp dụng tỷ lệ giảm giá, cộng dồn mã khuyến mãi, giảm giá thanh lý và thuế bán hàng địa phương."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "Công cụ tính DPI & Kích thước in ấn",
+    "title": "Công cụ tính DPI &amp; Kích thước in ấn - Pixel sang Inch &amp; CM",
+    "description": "Tính kích thước bản in theo inch và centimét từ độ phân giải pixel ở mức 300 DPI (in ảnh), 150 DPI (áp phích) và 72 DPI (hiển thị web)."
+  },
+  "duplicate-word-finder": {
+    "name": "Công cụ tìm từ lặp trong đoạn văn",
+    "title": "Công cụ tìm từ lặp - Đánh dấu từ lặp liền kề &amp; từ xuất hiện tần suất cao",
+    "description": "Phát hiện lỗi lặp từ ngẫu nhiên (ví dụ: &quot;là là&quot;, &quot;trong trong&quot;), cụm từ lặp liền kề và phân tích tần suất xuất hiện từ cao trong văn bản với đánh dấu trực quan."
+  },
+  "electricity-cost-calculator": {
+    "name": "Công cụ tính công suất điện & Tiền điện hàng tháng",
+    "title": "Công cụ tính công suất điện &amp; Tiền điện hàng tháng - Điện năng thiết bị",
+    "description": "Tính chi phí tiền điện hàng ngày, hàng tháng và hàng năm cho máy tính, dàn máy đào, điều hòa không khí và các thiết bị gia dụng."
+  },
+  "emergency-fund-calculator": {
+    "name": "Công cụ tính mục tiêu quỹ dự phòng khẩn cấp",
+    "title": "Công cụ tính mục tiêu quỹ dự phòng khẩn cấp - Lưới an toàn 3, 6 &amp; 12 tháng",
+    "description": "Tính chính xác mục tiêu quỹ dự phòng khẩn cấp cho 3, 6 và 12 tháng dựa trên tiền thuê nhà, ăn uống, hóa đơn thiết yếu và nghĩa vụ trả nợ hàng tháng."
+  },
+  "energy-converter": {
+    "name": "Công cụ chuyển đổi năng lượng & nhiệt lượng",
+    "title": "Công cụ chuyển đổi năng lượng &amp; nhiệt lượng - Joule, Calo, Kilowatt-giờ (kWh), BTU",
+    "description": "Chuyển đổi đại lượng năng lượng và nhiệt lượng giữa Joule (J), kilojoule (kJ), Calo (kcal), Kilowatt-giờ (kWh) và Đơn vị nhiệt Anh (BTU)."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Trình kiểm tra ký tự tiêu đề & thẻ sản phẩm Etsy",
+    "title": "Trình kiểm tra ký tự tiêu đề &amp; thẻ Etsy - Tối đa 140 ký tự &amp; 13 thẻ",
+    "description": "Kiểm tra số ký tự tiêu đề sản phẩm Etsy (tối đa 140) và xác thực toàn bộ 13 thẻ tìm kiếm Etsy với giới hạn nghiêm ngặt 20 ký tự mỗi thẻ cùng phát hiện trùng lặp."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Công cụ tính phí & lợi nhuận bán hàng Etsy, eBay & Amazon FBA (Hoa Kỳ)",
+    "title": "Công cụ tính phí & lợi nhuận bán hàng Etsy, eBay & Amazon FBA (Hoa Kỳ) | MultiTools Hub",
+    "description": "Tính chính xác phí bán hàng Etsy, eBay và Amazon FBA năm 2026, biên lợi nhuận ròng, tỷ suất hoàn vốn (ROI) và giá hòa vốn. Miễn phí 100%, thời gian thực, xử lý phía máy khách."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "Trình tạo vé sự kiện & Thiệp mời RSVP",
+    "title": "Trình tạo vé sự kiện &amp; Thiệp mời RSVP - Vé có cuống xé đục lỗ",
+    "description": "Thiết kế vé vào cửa có phần cuống xé đục lỗ, đánh số ghế tuần tự, mã vạch và thông tin ngày giờ, địa điểm sự kiện."
+  },
+  "extract-emails-from-text": {
+    "name": "Trích xuất địa chỉ email từ văn bản",
+    "title": "Trích xuất địa chỉ email từ văn bản - Bộ lọc &amp; Trích xuất email hàng loạt",
+    "description": "Tìm, trích xuất và loại bỏ trùng lặp toàn bộ địa chỉ email hợp lệ từ văn bản chưa định dạng, nhật ký hệ thống, tài liệu và khối mã."
+  },
+  "extract-phone-numbers": {
+    "name": "Trích xuất số điện thoại từ văn bản",
+    "title": "Trích xuất số điện thoại từ văn bản - Bộ lọc &amp; Định dạng số điện thoại",
+    "description": "Tìm, phân tích và trích xuất số điện thoại quốc tế và Hoa Kỳ từ văn bản thô, email và hồ sơ liên hệ."
+  },
+  "extract-urls-from-text": {
+    "name": "Trích xuất URL từ văn bản & HTML",
+    "title": "Trích xuất URL từ văn bản &amp; HTML - Bộ lọc &amp; Xuất liên kết hàng loạt",
+    "description": "Thu thập và trích xuất toàn bộ địa chỉ web HTTP, HTTPS và FTP từ văn bản lộn xộn, nhật ký hoặc mã HTML kèm loại bỏ liên kết trùng lặp."
+  },
+  "favicon-generator": {
+    "name": "Trình tạo Favicon & Biểu tượng ứng dụng PWA - Đóng gói ZIP",
+    "title": "Trình tạo Favicon & Biểu tượng ứng dụng PWA - Đóng gói ZIP | MultiTools Hub",
+    "description": "Trình tạo Favicon và biểu tượng ứng dụng PWA miễn phí. Chuyển đổi mọi hình ảnh hoặc logo thành các kích thước 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192 và 512x512 PWA kèm tệp site.webmanifest và tải gói ZIP chỉ với 1 cú nhấp."
+  },
+  "find-and-replace-text": {
+    "name": "Tìm & Thay thế văn bản",
+    "title": "Tìm &amp; Thay thế văn bản trực tuyến - Hỗ trợ Regex &amp; Phân biệt chữ hoa/thường",
+    "description": "Tìm kiếm và thay thế từ ngữ hoặc mẫu Regex trên toàn bộ tài liệu và văn bản với tùy chọn phân biệt chữ hoa/thường và thay thế toàn cục."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "Công cụ tính giờ bay & Lập kế hoạch phục hồi Jet Lag",
+    "title": "Công cụ tính giờ bay &amp; Lập kế hoạch phục hồi Jet Lag - Điều chỉnh giấc ngủ &amp; Nhịp sinh học",
+    "description": "Tính độ lệch múi giờ, thời gian hạ cánh và xây dựng lịch trình tiếp xúc ánh sáng, dùng melatonin và giấc ngủ cá nhân hóa theo nhịp sinh học cho các chuyến bay đường dài hướng đông và hướng tây."
+  },
+  "flip-rotate-image-batch": {
+    "name": "Công cụ lật & xoay ảnh hàng loạt",
+    "title": "Công cụ lật &amp; xoay ảnh hàng loạt - Lật ngang, Lật dọc &amp; Xoay 90°",
+    "description": "Lật ảnh theo chiều ngang (soi gương), chiều dọc hoặc xoay 90°, 180° và 270° theo thời gian thực trực tiếp trên HTML5 Canvas với tính năng xuất hàng loạt tức thì."
+  },
+  "invoice-receipt-generator": {
+    "name": "Trình tạo hóa đơn & biên lai PDF miễn phí (Chuẩn doanh nghiệp Hoa Kỳ)",
+    "title": "Trình tạo hóa đơn & biên lai PDF miễn phí (Chuẩn doanh nghiệp Hoa Kỳ) | MultiTools Hub",
+    "description": "Tạo hóa đơn và biên lai PDF khổ US Letter (8,5x11 inch) chuyên nghiệp với thương hiệu tùy chỉnh, thuế bán hàng, chiết khấu và bảng kê từng mục. Miễn phí 100%, riêng tư, tạo trực tiếp trên trình duyệt phía máy khách."
+  },
+  "freelance-rate-calculator": {
+    "name": "Công cụ tính mức phí theo giờ & dự án cho Freelancer",
+    "title": "Công cụ tính mức phí theo giờ &amp; dự án cho Freelancer - Thu nhập mục tiêu",
+    "description": "Tính mức phí tính theo giờ cần thiết cho freelancer dựa trên thu nhập mục tiêu hàng năm, chi phí kinh doanh, số giờ tính phí và khoản dự phòng thuế."
+  },
+  "fuel-economy-converter": {
+    "name": "Công cụ chuyển đổi mức tiêu hao nhiên liệu",
+    "title": "Công cụ chuyển đổi mức tiêu hao nhiên liệu - US MPG, UK MPG, L/100km &amp; km/L",
+    "description": "Chuyển đổi chỉ số hiệu suất nhiên liệu của xe giữa dặm/gallon Hoa Kỳ (US MPG), dặm/gallon Anh (UK Imperial MPG), lít/100km (L/100km) và km/L."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "Công cụ tính chi phí xăng xe & Mức tiêu hao chuyến đi",
+    "title": "Công cụ tính chi phí xăng xe &amp; MPG - Chi phí nhiên liệu hành trình đường dài",
+    "description": "Tính chi phí xăng xe cho chuyến đi, lượng nhiên liệu cần dùng và chia chi phí di chuyển theo từng hành khách dựa trên quãng đường, chỉ số MPG và giá xăng."
+  },
+  "gif-to-pdf": {
+    "name": "GIF sang PDF",
+    "title": "GIF sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi ảnh GIF và khung hình tĩnh thành tệp PDF nhiều trang hoặc một trang."
+  },
+  "gif-to-tiff": {
+    "name": "Trình chuyển đổi GIF sang TIFF",
+    "title": "Trình chuyển đổi GIF sang TIFF - Chuyển GIF sang TIFF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh GIF sang định dạng TIFF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "gift-voucher-maker": {
+    "name": "Trình tạo phiếu quà tặng & Chứng nhận",
+    "title": "Trình tạo phiếu quà tặng &amp; Chứng nhận - Mẫu phiếu có thể in",
+    "description": "Thiết kế phiếu quà tặng, phiếu giảm giá và phiếu thưởng trang nhã có thể in với mệnh giá tùy chỉnh, mã khuyến mãi và đường viền đẹp mắt."
+  },
+  "git-command-builder": {
+    "name": "Trình tra cứu nhanh & Tạo lệnh Git",
+    "title": "Trình tạo lệnh Git &amp; Tra cứu nhanh - Bảng tóm tắt CLI tương tác",
+    "description": "Trình tạo lệnh Git tương tác cho các tình huống lập trình phổ biến: hoàn tác commit, tạo nhánh, stash, rebase, làm việc với remote và xử lý sự cố khẩn cấp với sao chép một chạm."
+  },
+  "google-serp-previewer": {
+    "name": "Trình xem trước đoạn trích Google SERP",
+    "title": "Trình xem trước đoạn trích Google SERP &amp; Độ dài Pixel - Mô phỏng Máy tính &amp; Di động",
+    "description": "Mô phỏng trang kết quả tìm kiếm Google (SERP) theo thời gian thực, đo chiều rộng tiêu đề theo pixel (ngưỡng cắt 600px) và kiểm tra vị trí bị cắt mô tả."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "Công cụ tính điểm GPA & CGPA tích lũy",
+    "title": "Công cụ tính điểm GPA &amp; CGPA tích lũy - Thang điểm 4.0 / 4.3",
+    "description": "Tính Điểm trung bình học kỳ (GPA) và Điểm trung bình tích lũy (CGPA) có tính trọng số tín chỉ môn học."
+  },
+  "gradient-css-generator": {
+    "name": "Trình tạo Gradient CSS & Ảnh PNG",
+    "title": "Trình tạo Gradient CSS &amp; PNG - Dải chuyển màu tuyến tính &amp; tỏa tròn",
+    "description": "Thiết kế dải chuyển màu (gradient) tuyến tính và tỏa tròn nhiều điểm dừng, tùy chỉnh góc xoay, sao chép mã CSS thuần hoặc tải xuống hình nền PNG độ phân giải cao."
+  },
+  "graphql-rest-query-builder": {
+    "name": "Trình tạo chuỗi truy vấn GraphQL / REST",
+    "title": "Trình tạo chuỗi tham số URL truy vấn GraphQL &amp; REST",
+    "description": "Xây dựng các truy vấn GraphQL lồng nhau hoặc mã hóa các tham số truy vấn URL REST phức tạp với hỗ trợ đánh chỉ mục mảng và mã hóa dấu ngoặc vuông."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "Bộ lọc ảnh thang độ xám & Đen trắng",
+    "title": "Bộ lọc ảnh thang độ xám &amp; Đen trắng - Đơn sắc độ tương phản cao",
+    "description": "Biến ảnh chụp thành tác phẩm đen trắng nghệ thuật, ảnh đơn sắc độ tương phản cao hoặc tranh phác thảo nét mảnh với thanh điều chỉnh ngưỡng tùy biến."
+  },
+  "group-expense-splitter": {
+    "name": "Công cụ chia hóa đơn & Chi phí nhóm",
+    "title": "Công cụ chia hóa đơn &amp; Chi phí nhóm - Chia tiền chung &amp; Tính tiền boa",
+    "description": "Chia đều hóa đơn nhà hàng, chi phí du lịch nhóm hoặc tiền sinh hoạt chung phòng trọ kèm tùy chỉnh phần trăm thuế và tiền boa."
+  },
+  "hash-generator": {
+    "name": "Trình tạo mã băm (SHA-1, SHA-256, SHA-512)",
+    "title": "Trình tạo mã băm (SHA-1, SHA-256, SHA-384, SHA-512) - Web Crypto Hash",
+    "description": "Tính chuỗi kiểm tra băm mật mã của văn bản qua các thuật toán SHA-1, SHA-256, SHA-384 và SHA-512 theo thời gian thực."
+  },
+  "heic-to-bmp": {
+    "name": "Trình chuyển đổi HEIC sang BMP",
+    "title": "Trình chuyển đổi HEIC sang BMP - Chuyển HEIC sang BMP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh HEIC sang định dạng BMP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "heic-to-ico": {
+    "name": "Trình chuyển đổi HEIC sang ICO",
+    "title": "Trình chuyển đổi HEIC sang ICO - Chuyển HEIC sang ICO trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh HEIC sang định dạng ICO trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC sang PDF",
+    "title": "HEIC sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi ảnh HEIC và HEIF từ Apple iPhone thành tài liệu PDF tiêu chuẩn ngay trên trình duyệt."
+  },
+  "heic-to-tiff": {
+    "name": "Trình chuyển đổi HEIC sang TIFF",
+    "title": "Trình chuyển đổi HEIC sang TIFF - Chuyển HEIC sang TIFF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh HEIC sang định dạng TIFF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "heic-to-webp": {
+    "name": "Trình chuyển đổi HEIC sang WebP",
+    "title": "Trình chuyển đổi HEIC sang WebP - Chuyển HEIC sang WebP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh HEIC sang định dạng WebP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống ZIP tức thì."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "Công cụ tính điểm GPA THPT có trọng số & không trọng số",
+    "title": "Công cụ tính điểm GPA THPT có trọng số &amp; không trọng số - Cộng điểm AP &amp; Honors",
+    "description": "Tính điểm GPA THPT của bạn trên cả hai thang không trọng số (4.0) và có trọng số (5.0) với mức cộng điểm độ khó tự động cho lớp Honors (+0.5) và AP/IB (+1.0)."
+  },
+  "html-beautifier-minifier": {
+    "name": "Trình làm đẹp & Nén gọn mã HTML",
+    "title": "Trình làm đẹp &amp; Nén gọn mã HTML - Định dạng mã HTML trực tuyến",
+    "description": "Định dạng lại mã HTML lộn xộn thiếu thụt lề với khoảng tab gọn gàng hoặc nén gọn HTML bằng cách loại bỏ khoảng trắng và chú thích dư thừa."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "Trình mã hóa / giải mã thực thể HTML (HTML Entities)",
+    "title": "Trình mã hóa &amp; giải mã HTML Entities - Escape &amp; Unescape HTML",
+    "description": "Chuyển đổi các ký tự HTML đặc biệt (&amp;, &lt;, &gt;, &quot;, &#039;) sang tên thực thể (&amp;amp;, &amp;lt;) hoặc mã hex để ngăn chặn tấn công XSS."
+  },
+  "html-meta-tag-generator": {
+    "name": "Trình tạo thẻ Meta HTML",
+    "title": "Trình tạo thẻ Meta HTML - Thẻ Head chuẩn &amp; Đoạn mã SEO",
+    "description": "Tạo các thẻ meta SEO tiêu chuẩn gồm charset, viewport, author, description, keywords và robots cho tài liệu HTML của bạn."
+  },
+  "html-table-generator": {
+    "name": "Trình tạo bảng HTML từ CSV/Văn bản",
+    "title": "Trình tạo bảng HTML - Chuyển CSV, TSV &amp; Văn bản dạng bảng sang bảng HTML ngữ nghĩa",
+    "description": "Biến dữ liệu CSV thô, các dòng Excel hoặc văn bản dạng bảng thuần thành bảng HTML ngữ nghĩa, dễ tiếp cận, định kiểu gọn gàng với dòng xen kẽ màu, hiệu ứng di chuột và mã nguồn sẵn sàng sao chép."
+  },
+  "html-to-pdf": {
+    "name": "HTML sang PDF",
+    "title": "HTML sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi trang web HTML, mã đánh dấu có định kiểu và CSS thành tài liệu PDF chuẩn hóa."
+  },
+  "http-header-status-explorer": {
+    "name": "Trình khám phá tiêu đề & Mã trạng thái HTTP",
+    "title": "Trình khám phá mã trạng thái &amp; tiêu đề chuẩn HTTP - Tài liệu tra cứu 1xx đến 5xx",
+    "description": "Tìm hiểu các mã trạng thái phản hồi HTTP (200, 301, 401, 403, 404, 500), ngữ nghĩa bộ nhớ đệm và các tiêu đề yêu cầu/phản hồi chuẩn kèm ghi chú hành vi trình duyệt."
+  },
+  "http-status-codes": {
+    "name": "Tra cứu mã trạng thái HTTP",
+    "title": "Tài liệu tham khảo &amp; Tra cứu mã trạng thái HTTP - Hướng dẫn trạng thái REST API trực tuyến",
+    "description": "Tra cứu tức thì và bảng tóm tắt tương tác cho toàn bộ mã trạng thái HTTP chuẩn RFC thuộc các nhóm 1xx, 2xx, 3xx, 4xx và 5xx."
+  },
+  "iban-swift-validator": {
+    "name": "Trình xác thực định dạng IBAN & SWIFT/BIC",
+    "title": "Trình xác thực định dạng số tài khoản ngân hàng quốc tế (IBAN) &amp; SWIFT/BIC",
+    "description": "Kiểm tra số tài khoản ngân hàng quốc tế (IBAN) bằng thuật toán kiểm tra tổng MOD-97 (ISO 7064) và xác thực mã ngân hàng SWIFT / BIC."
+  },
+  "ico-to-pdf": {
+    "name": "ICO sang PDF",
+    "title": "ICO sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi tệp biểu tượng Windows (ICO) và favicon ứng dụng sang định dạng PDF có thể in."
+  },
+  "ics-to-pdf": {
+    "name": "ICS sang PDF",
+    "title": "ICS sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi lời mời họp iCalendar (.ics), chương trình sự kiện và lịch trình thành tệp PDF."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "Công cụ tính cân nặng lý tưởng",
+    "title": "Công cụ tính cân nặng lý tưởng - Công thức Devine, Robinson &amp; Miller",
+    "description": "Tính cân nặng cơ thể lý tưởng (IBW) dựa trên chiều cao và giới tính bằng các công thức y khoa kinh điển (Devine, Robinson, Miller, Hamwi)."
+  },
+  "image-blur-pixelate": {
+    "name": "Công cụ làm mờ & che pixel vùng nhạy cảm trên ảnh",
+    "title": "Công cụ làm mờ &amp; che pixel vùng nhạy cảm - Che khuôn mặt &amp; thông tin riêng tư",
+    "description": "Làm mờ hoặc che ô vuông pixel khuôn mặt, biển số xe, số thẻ tín dụng và thông tin đăng nhập để bảo vệ dữ liệu riêng tư nhạy cảm trước khi chia sẻ."
+  },
+  "image-border-frame": {
+    "name": "Studio tạo viền & khung ảnh",
+    "title": "Studio tạo viền &amp; khung ảnh - Khung viền ảnh tùy chỉnh",
+    "description": "Thêm đường viền đơn sắc, khung ảnh Polaroid cổ điển kèm chú thích tùy chỉnh hoặc khung bo viền passe-partout bằng gỗ cho bức ảnh của bạn."
+  },
+  "image-cropper": {
+    "name": "Công cụ cắt ảnh (Tỷ lệ mạng xã hội & Tùy chỉnh)",
+    "title": "Công cụ cắt ảnh - Tỷ lệ khung hình tùy chỉnh &amp; Mạng xã hội",
+    "description": "Cắt ảnh với tay nắm kéo trực tiếp trên khung vẽ tương tác hoặc chọn nhanh các tỷ lệ mạng xã hội chuẩn: Vuông 1:1, Ngang 16:9, Story/Reels 9:16, Chân dung Instagram 4:5."
+  },
+  "image-converter": {
+    "name": "Trình chuyển đổi định dạng ảnh - Chuyển đổi hàng loạt JPG, PNG, WEBP, SVG",
+    "title": "Trình chuyển đổi định dạng ảnh - Chuyển đổi hàng loạt JPG, PNG, WEBP, SVG | MultiTools Hub",
+    "description": "Chuyển đổi ảnh hàng loạt giữa các định dạng JPG, PNG, WEBP. Nhúng ảnh raster thành SVG co giãn linh hoạt, hoặc chuyển vector SVG sang PNG/JPG DPI cao ở mức 1x, 2x hoặc 3x. Xử lý 100% phía máy khách, không tải tệp lên máy chủ."
+  },
+  "image-to-ascii-art": {
+    "name": "Trình tạo nghệ thuật chữ ASCII từ ảnh",
+    "title": "Trình tạo nghệ thuật chữ ASCII từ ảnh - Chuyển ảnh thành nghệ thuật ký tự",
+    "description": "Biến ảnh chụp và logo thành nghệ thuật ký tự ASCII chi tiết với mật độ ký tự, chiều rộng độ phân giải và đảo ngược độ tương phản tùy chỉnh."
+  },
+  "image-to-base64": {
+    "name": "Trình mã hóa ảnh sang Base64",
+    "title": "Trình mã hóa ảnh sang Base64 - Trình tạo Data URI &amp; Mã nhúng HTML",
+    "description": "Chuyển đổi bất kỳ ảnh nào được tải lên (PNG, JPG, SVG, WebP, GIF) thành chuỗi Data URI Base64 chuẩn, quy tắc CSS background-image và thẻ HTML img."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "Công cụ đóng dấu bản quyền & Xóa siêu dữ liệu EXIF ảnh",
+    "title": "Công cụ đóng dấu bản quyền & Xóa siêu dữ liệu EXIF ảnh",
+    "description": "Xóa sạch tọa độ GPS ẩn và siêu dữ liệu camera EXIF ngay trong trình duyệt. Đóng dấu bản quyền tùy chỉnh hoặc dấu chìm lặp lưới để gửi duyệt ảnh microstock. Riêng tư 100%."
+  },
+  "incoterms-cost-helper": {
+    "name": "Công cụ phân tích chi phí theo Incoterms",
+    "title": "Ma trận trách nhiệm &amp; Công cụ phân tích chi phí Incoterms 2020",
+    "description": "Xác định nghĩa vụ vận chuyển giữa người mua và người bán, cước vận tải, thủ tục hải quan xuất khẩu và điểm chuyển giao rủi ro trên toàn bộ 11 quy tắc Incoterms 2020 chính thức."
+  },
+  "inflation-calculator": {
+    "name": "Công Cụ Tính Lạm Phát & Sức Mua",
+    "title": "Công Cụ Tính Lạm Phát &amp; Sức Mua - Giá Trị Lịch Sử Theo CPI",
+    "description": "Tính toán mức suy giảm sức mua và giá trị tiền tệ tương đương theo thời gian dựa trên tỷ lệ lạm phát tích lũy kép."
+  },
+  "instagram-grid-splitter": {
+    "name": "Công Cụ Cắt Lưới Ảnh Instagram 3x3 / 3x4",
+    "title": "Công Cụ Cắt Lưới Ảnh Instagram 3x3 / 3x4 - Tạo Bố Cục Trang Cá Nhân Lớn",
+    "description": "Cắt ảnh toàn cảnh thành banner 3x1, lưới vuông 3x3 (9 ô) hoặc lưới 3x4 (12 ô) để tạo bố cục trang cá nhân Instagram liền mạch ấn tượng."
+  },
+  "instagram-caption-spacer": {
+    "name": "Công Cụ Ngắt Dòng & Tạo Khoảng Trống Caption Instagram",
+    "title": "Công Cụ Ngắt Dòng &amp; Tạo Khoảng Trống Caption Instagram - Căn Chỉnh Sạch Đẹp",
+    "description": "Chèn các ký tự khoảng trắng ẩn vào caption Instagram để ngăn đoạn văn bị gộp lại thành khối chữ khó đọc."
+  },
+  "paper-size-converter": {
+    "name": "Công Cụ Quy Đổi Khổ Giấy Quốc Tế",
+    "title": "Công Cụ Quy Đổi Khổ Giấy Quốc Tế - Chuẩn ISO 216 (A4, A3) &amp; Chuẩn Mỹ",
+    "description": "Quy đổi kích thước giấy tiêu chuẩn giữa hệ ISO 216 (A0 đến A8, phong bì B, C) và khổ giấy Bắc Mỹ (Letter, Legal, Tabloid) theo mm, inch và pixel ở 300 DPI."
+  },
+  "plug-voltage-guide": {
+    "name": "Tra Cứu Phích Cắm & Điện Áp Quốc Tế",
+    "title": "Danh Mục Phích Cắm Điện &amp; Điện Áp Quốc Tế - Loại A Đến N",
+    "description": "Tra cứu loại phích cắm điện (từ A đến N), điện áp lưới (110V so với 220-240V) và tần số (50Hz so với 60Hz) tại hơn 50 điểm đến du lịch phổ biến."
+  },
+  "travel-budget-planner": {
+    "name": "Lập Kế Hoạch Ngân Sách Du Lịch & Chuyển Vùng Quốc Tế",
+    "title": "Lập Kế Hoạch Ngân Sách Du Lịch Quốc Tế &amp; Chi Phí eSIM Roaming",
+    "description": "Tính toán ngân sách cho chuyến đi quốc tế: chi phí khách sạn hàng ngày, ăn uống, tham quan, đi lại nội địa, dữ liệu di động eSIM roaming và quỹ dự phòng khẩn cấp."
+  },
+  "iso-country-code-lookup": {
+    "name": "Tra Cứu Mã Quốc Gia ISO",
+    "title": "Danh Mục Mã Quốc Gia ISO 3166 - Mã Alpha-2, Alpha-3 &amp; Mã Vùng Điện Thoại",
+    "description": "Danh mục tra cứu nhanh mã quốc gia ISO 3166 (Alpha-2, Alpha-3, Số), mã quay số điện thoại quốc tế (+1, +44) và tên miền cấp cao nhất (TLD)."
+  },
+  "js-beautifier-minifier": {
+    "name": "Công Cụ Định Dạng & Nén Mã JavaScript",
+    "title": "Công Cụ Định Dạng &amp; Nén Mã JavaScript - Trình Định Dạng JS Trực Tuyến",
+    "description": "Định dạng và thụt lề mã JavaScript với khoảng cách cú pháp rõ ràng hoặc nén script an toàn bằng cách loại bỏ khoảng trắng và chú thích."
+  },
+  "jpg-to-avif": {
+    "name": "Chuyển Đổi JPG sang AVIF",
+    "title": "Chuyển Đổi JPG sang AVIF - Chuyển JPG sang AVIF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng AVIF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-bmp": {
+    "name": "Chuyển Đổi JPG sang BMP",
+    "title": "Chuyển Đổi JPG sang BMP - Chuyển JPG sang BMP Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng BMP trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-gif": {
+    "name": "Chuyển Đổi JPG sang GIF",
+    "title": "Chuyển Đổi JPG sang GIF - Chuyển JPG sang GIF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng GIF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-ico": {
+    "name": "Chuyển Đổi JPG sang ICO",
+    "title": "Chuyển Đổi JPG sang ICO - Chuyển JPG sang ICO Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng ICO trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG sang PDF",
+    "title": "JPG sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi ảnh chụp và bản quét JPG/JPEG thành tài liệu PDF khổ A4 gọn đẹp trực tiếp trên trình duyệt."
+  },
+  "jpg-to-png": {
+    "name": "Chuyển Đổi JPG sang PNG",
+    "title": "Chuyển Đổi JPG sang PNG - Chuyển JPG sang PNG Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng PNG trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-tiff": {
+    "name": "Chuyển Đổi JPG sang TIFF",
+    "title": "Chuyển Đổi JPG sang TIFF - Chuyển JPG sang TIFF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng TIFF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "jpg-to-webp": {
+    "name": "Chuyển Đổi JPG sang WebP",
+    "title": "Chuyển Đổi JPG sang WebP - Chuyển JPG sang WebP Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh JPG sang định dạng WebP trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "json-yaml-converter": {
+    "name": "Chuyển Đổi JSON / YAML",
+    "title": "Chuyển Đổi JSON sang YAML &amp; YAML sang JSON - Trình Chuyển Cấu Hình Trực Tuyến",
+    "description": "Công cụ chuyển đổi hai chiều giữa định dạng cấu hình JSON và YAML với khả năng thụt lề đối tượng lồng nhau và kiểm tra hợp lệ."
+  },
+  "json-formatter-validator": {
+    "name": "Định Dạng, Kiểm Tra & Xem Cây JSON",
+    "title": "Định Dạng, Kiểm Tra &amp; Xem Cây JSON - Trình Làm Đẹp JSON Trực Tuyến",
+    "description": "Định dạng, kiểm tra tính hợp lệ, làm đẹp và phân tích JSON với tính năng phát hiện lỗi cú pháp, đếm nút và tùy chỉnh thụt lề."
+  },
+  "json-key-flattener": {
+    "name": "Làm Phẳng & Khôi Phục Khóa JSON",
+    "title": "Làm Phẳng &amp; Khôi Phục Khóa JSON - Chuyển Đổi JSON Lồng Nhau Sang Dạng Chấm",
+    "description": "Chuyển đổi các đối tượng JSON lồng nhiều cấp thành cặp khóa-giá trị phẳng theo ký pháp dấu chấm hoặc khôi phục ngược lại thành cấu trúc JSON phân cấp."
+  },
+  "json-minifier": {
+    "name": "Nén & Thu Gọn JSON",
+    "title": "Nén &amp; Thu Gọn JSON - Xóa Khoảng Trắng JSON Trực Tuyến",
+    "description": "Nén và thu gọn dữ liệu JSON bằng cách loại bỏ toàn bộ khoảng trắng và thụt lề, giúp giảm dung lượng truyền tải."
+  },
+  "json-schema-validator": {
+    "name": "Kiểm Tra JSON Schema & Tạo Dữ Liệu Mẫu",
+    "title": "Kiểm Tra JSON Schema &amp; Tạo Dữ Liệu Mẫu - Chuẩn Draft-07 &amp; 2020-12",
+    "description": "Kiểm tra dữ liệu JSON theo đặc tả JSON Schema, xem chi tiết lỗi kèm con trỏ JSON và tự động tạo dữ liệu mẫu tuân thủ schema."
+  },
+  "json-to-csv": {
+    "name": "Chuyển Đổi JSON sang CSV",
+    "title": "Chuyển Đổi JSON sang CSV - Chuyển Mảng JSON Thành Bảng CSV Excel",
+    "description": "Chuyển đổi mảng các đối tượng JSON thành bảng CSV chuẩn RFC 4180 với khả năng tự động nhận diện tiêu đề cột và tải xuống nhanh."
+  },
+  "json-ld-schema-generator": {
+    "name": "Trình Tạo Schema JSON-LD",
+    "title": "Trình Tạo Schema JSON-LD - Dữ Liệu Có Cấu Trúc Cho Article, FAQ, Product",
+    "description": "Tạo dữ liệu có cấu trúc Schema.org JSON-LD chuẩn Google cho WebApplication, Article, FAQ và Product."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "Kiểm Tra Thời Hạn & Claim JWT",
+    "title": "Kiểm Tra Thời Hạn &amp; Claim Token JWT - Giải Mã Payload Phía Máy Khách",
+    "description": "Kiểm tra JSON Web Token (JWT) ngay trên trình duyệt: xem header &amp; các claim payload đã giải mã (iat, exp, nbf), tính thời gian còn lại đến khi hết hạn và kiểm tra tính hợp lệ an toàn."
+  },
+  "jwt-payload-decoder": {
+    "name": "Giải Mã & Kiểm Tra Payload JWT",
+    "title": "Giải Mã &amp; Kiểm Tra Payload JWT - Trình Gỡ Lỗi JSON Web Token Trực Tuyến",
+    "description": "Kiểm tra và giải mã JSON Web Token (JWT) cục bộ để xem thuật toán header, các claim trong payload, thời điểm hết hạn và dấu thời gian phát hành."
+  },
+  "keyboard-event-tester": {
+    "name": "Kiểm Tra Mã Phím & Sự Kiện Bàn Phím",
+    "title": "Kiểm Tra Mã Phím &amp; Sự Kiện Bàn Phím - Trình Kiểm Tra Sự Kiện Phím Trực Tuyến",
+    "description": "Kiểm tra sự kiện bàn phím JavaScript (event.key, event.code, keyCode, which, location, phím bổ trợ) khi nhấn bất kỳ phím nào."
+  },
+  "keyword-density-analyzer": {
+    "name": "Phân Tích Mật Độ Từ Khóa & Tần Suất Từ",
+    "title": "Phân Tích Mật Độ Từ Khóa &amp; Tần Suất Từ - Tối Ưu Nội Dung SEO",
+    "description": "Phân tích tỷ lệ mật độ từ khóa, tổng số từ và tần suất xuất hiện của cụm 1 từ, 2 từ và 3 từ theo thời gian thực."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "Định Dạng Loại Đối Sánh Từ Khóa",
+    "title": "Định Dạng Loại Đối Sánh Từ Khóa - Đối Sánh Rộng, Cụm Từ &amp; Chính Xác Cho Google Ads",
+    "description": "Chuyển đổi danh sách từ khóa tìm kiếm sang định dạng Đối sánh rộng, &quot;Đối sánh cụm từ&quot;, [Đối sánh chính xác] và +Đối sánh rộng có sửa đổi cho Google Ads và Bing Ads."
+  },
+  "keyword-permutation-generator": {
+    "name": "Trình Tạo Hoán Vị Từ Khóa",
+    "title": "Ma Trận Kết Hợp &amp; Hoán Vị Từ Khóa - Nhân Bản Từ Khóa Đuôi Dài",
+    "description": "Kết hợp nhiều danh sách tiền tố, từ khóa chính và địa điểm thành mọi tổ hợp từ khóa có thể cho chiến dịch SEO và PPC."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX sang PDF",
+    "title": "LaTeX sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Biên dịch văn bản LaTeX học thuật và công thức toán khoa học thành tài liệu PDF sắc nét."
+  },
+  "length-converter": {
+    "name": "Chuyển Đổi Độ Dài & Khoảng Cách",
+    "title": "Chuyển Đổi Độ Dài &amp; Khoảng Cách - Tính Toán Hệ Mét &amp; Hệ Anh",
+    "description": "Quy đổi chính xác cao giữa mét, kilômét, feet, inch, dặm, yard và hải lý."
+  },
+  "line-break-remover-joiner": {
+    "name": "Xóa Ngắt Dòng & Nối Đoạn Văn",
+    "title": "Xóa Ngắt Dòng &amp; Nối Đoạn Văn - Sửa Lỗi Xuống Dòng Khi Sao Chép PDF",
+    "description": "Gộp các dòng bị ngắt thành câu văn hoàn chỉnh, loại bỏ ngắt dòng cứng khó chịu từ PDF hoặc nối các dòng bằng ký tự phân tách tùy chọn."
+  },
+  "linux-chmod-calculator": {
+    "name": "Công Cụ Tính Quyền chmod Linux",
+    "title": "Công Cụ Tính Quyền chmod Linux - Chuyển Đổi Hệ Bát Phân &amp; Ký Hiệu",
+    "description": "Tính toán quyền truy cập tệp trên Linux và Unix bằng hộp kiểm trực quan, ký pháp bát phân (ví dụ 755, 644) và câu lệnh dạng ký hiệu."
+  },
+  "live-currency-converter": {
+    "name": "Chuyển Đổi Tiền Tệ Trực Tiếp / Tùy Chỉnh",
+    "title": "Chuyển Đổi Tiền Tệ Trực Tiếp &amp; Tùy Chỉnh - Tính Toán Tỷ Giá Đa Tiền Tệ",
+    "description": "Quy đổi giữa USD, EUR, GBP, JPY, CAD, AUD, CHF và INR với tỷ giá tùy chỉnh thủ công, xác minh dấu thời gian và tính toán đảo ngược."
+  },
+  "storage-benchmark-viewer": {
+    "name": "Kiểm Tra Hiệu Năng & Xem LocalStorage / SessionStorage",
+    "title": "Công Cụ Đo Hiệu Năng LocalStorage &amp; SessionStorage Trên Trình Duyệt",
+    "description": "Kiểm tra an toàn tốc độ ghi, thông lượng (MB/giây) của localStorage và sessionStorage trên trình duyệt cũng như giới hạn dung lượng theo nguồn cục bộ."
+  },
+  "log-to-pdf": {
+    "name": "LOG sang PDF",
+    "title": "LOG sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi nhật ký hệ thống máy chủ, dấu vết gỡ lỗi và nhật ký kiểm tra thành báo cáo PDF dùng phông chữ đơn cách."
+  },
+  "dummy-user-json-generator": {
+    "name": "Trình Tạo Dữ Liệu Người Dùng Giả Lập JSON",
+    "title": "Trình Tạo Người Dùng Giả &amp; Dữ Liệu Mẫu JSON - Bản Ghi Mock API Thực Tế",
+    "description": "Tạo mảng bản ghi người dùng giả lập tùy chỉnh (ID, UUID, tên, email, ảnh đại diện, vai trò, công ty, số điện thoại) với sao chép nhanh và tải file JSON."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Trình Tạo Văn Bản Mẫu Lorem Ipsum",
+    "title": "Trình Tạo Văn Bản Mẫu Lorem Ipsum &amp; Chữ Giữ Chỗ - Công Cụ Tạo Nội Dung Mẫu",
+    "description": "Tạo các đoạn văn, câu, từ và danh sách Lorem Ipsum tiếng Latin tiêu chuẩn để dùng trong bản phác thảo và giao diện UI mẫu."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "Định Dạng Địa Chỉ MAC & Tra Cứu Nhà Sản Xuất OUI",
+    "title": "Công Cụ Định Dạng Địa Chỉ MAC &amp; Tra Cứu Nhà Sản Xuất Phần Cứng OUI",
+    "description": "Định dạng địa chỉ MAC sang chuẩn dấu hai chấm, dấu gạch ngang hoặc dấu chấm Cisco, kiểm tra trạng thái multicast/unicast và tra cứu mã định danh IEEE OUI."
+  },
+  "macro-split-calculator": {
+    "name": "Công Cụ Tính Tỷ Lệ Dinh Dưỡng Đa Lượng (Macro)",
+    "title": "Công Cụ Tính Tỷ Lệ Dinh Dưỡng Đa Lượng - Gram Carb, Đạm &amp; Chất Béo Theo Mục Tiêu",
+    "description": "Tính lượng gram Protein, Carbohydrate và Chất béo mục tiêu hàng ngày dựa trên tổng lượng calo và chế độ ăn (Cân bằng, Low Carb, Keto, Giàu Đạm)."
+  },
+  "markdown-table-generator": {
+    "name": "Trình Tạo Bảng Markdown",
+    "title": "Trình Tạo Bảng Markdown - Trình Soạn Thảo Tương Tác &amp; Chuyển Đổi CSV",
+    "description": "Tạo, chỉnh sửa, căn lề cột và chuyển đổi dữ liệu CSV thành bảng GitHub-flavored Markdown chuẩn xác kèm bản xem trước HTML và sao chép nhanh."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Chuyển Đổi & Xem Trước Markdown sang HTML Trực Tiếp",
+    "title": "Chuyển Đổi &amp; Xem Trước Markdown sang HTML - Trình Phân Tích Markdown Thời Gian Thực",
+    "description": "Soạn thảo Markdown với khả năng chuyển đổi sang thẻ HTML tức thì, xem trước trực quan định dạng và sao chép mã HTML chỉ với một cú nhấp chuột."
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown sang PDF",
+    "title": "Markdown sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Kết xuất GitHub Flavored Markdown (tiêu đề, danh sách, mã nguồn, trích dẫn) thành tài liệu PDF định dạng đẹp."
+  },
+  "meme-caption-generator": {
+    "name": "Trình Tạo Chữ Meme Trên / Dưới",
+    "title": "Trình Tạo Chú Thích Meme &amp; Chữ Trên/Dưới - Công Cụ Tạo Meme Cổ Điển",
+    "description": "Tạo meme lan truyền kinh điển với phông chữ Impact đậm, viền đen sắc nét, chữ in hoa ở trên/dưới và tùy chỉnh cỡ chữ linh hoạt."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "Bảng Tra Cứu Quy Đổi Hệ Mét & Hệ Anh",
+    "title": "Bảng Tra Cứu Nhanh Quy Đổi Hệ Mét &amp; Hệ Anh",
+    "description": "Bảng tra cứu quy đổi nhanh nhiều đơn vị đo lường cho chiều dài (km/dặm), khối lượng (kg/lbs), thể tích (lít/gallon), nhiệt độ và áp suất."
+  },
+  "morse-code-translator": {
+    "name": "Trình Dịch Mã Morse & Phát Âm Thanh",
+    "title": "Trình Dịch Mã Morse &amp; Phát Âm Thanh - Mã Hóa, Giải Mã &amp; Phát Tiếng Bíp",
+    "description": "Chuyển văn bản thường sang mã Morse và giải mã dấu chấm/gạch ngang thành chữ đọc được kèm tính năng phát âm thanh qua Web Audio API."
+  },
+  "accented-character-helper": {
+    "name": "Trợ Lý Ký Tự Đa Ngôn Ngữ & Chữ Có Dấu",
+    "title": "Trợ Lý Ký Tự Đa Ngôn Ngữ &amp; Chữ Có Dấu - Sao Chép Dấu Nhanh",
+    "description": "Tiện ích bàn phím nhấp-để-sao-chép nhanh cho nguyên âm có dấu, dấu umlaut, dấu mũ, dấu móc dưới, dấu ngã và dấu câu tiếng Tây Ban Nha, Pháp, Đức."
+  },
+  "net-worth-calculator": {
+    "name": "Công Cụ Tính Giá Trị Tài Sản Ròng",
+    "title": "Công Cụ Tính Giá Trị Tài Sản Ròng - Bảng Cân Đối Tài Sản so với Nợ Phải Trả",
+    "description": "Tính giá trị tài sản ròng thực tế của bạn bằng cách tổng hợp tài sản tài chính (tiền mặt, đầu tư, bất động sản) trừ đi các khoản nợ (vay thế chấp, dư nợ thẻ tín dụng)."
+  },
+  "number-base-converter": {
+    "name": "Chuyển Đổi Hệ Cơ Số (Nhị Phân, Thập Lục Phân, Thập Phân)",
+    "title": "Chuyển Đổi Hệ Cơ Số - Nhị Phân (Cơ Số 2), Bát Phân, Thập Phân &amp; Thập Lục Phân",
+    "description": "Chuyển đổi số nguyên giữa hệ Thập phân (Cơ số 10), Nhị phân (Cơ số 2), Thập lục phân (Cơ số 16) và Bát phân (Cơ số 8)."
+  },
+  "number-to-words-converter": {
+    "name": "Chuyển Đổi Số Thành Chữ & Tiền Tệ",
+    "title": "Chuyển Đổi Số Thành Chữ &amp; Tiền Tệ - Viết Séc &amp; Văn Bản Pháp Lý",
+    "description": "Chuyển đổi giá trị số (ví dụ 1,452.50) thành chữ tiếng Anh trang trọng và văn bản tiền tệ dùng cho séc, hợp đồng và hóa đơn."
+  },
+  "open-graph-generator": {
+    "name": "Trình Tạo Thẻ Meta Open Graph",
+    "title": "Trình Tạo Thẻ Meta Open Graph - Xem Trước Facebook, LinkedIn &amp; Discord",
+    "description": "Tạo thẻ meta Open Graph (og:title, og:image, og:url, og:description) giúp hiển thị thẻ chia sẻ mạng xã hội phong phú."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "Công Cụ Tính Ngày Rụng Trứng & Thời Kỳ Dễ Thụ Thai",
+    "title": "Công Cụ Tính Ngày Rụng Trứng &amp; Thời Kỳ Dễ Thụ Thai - Lịch Kế Hoạch Thụ Thai",
+    "description": "Tính ngày rụng trứng dự kiến và khoảng thời gian 6 ngày dễ thụ thai dựa trên độ dài chu kỳ kinh nguyệt trung bình."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "Tính Lượng Sơn & Cuộn Giấy Dán Tường",
+    "title": "Tính Lượng Sơn &amp; Cuộn Giấy Dán Tường - Ước Tính Diện Tích Tường",
+    "description": "Tính diện tích bề mặt tường, trừ đi phần diện tích cửa sổ và cửa ra vào để xác định chính xác số gallon sơn hoặc cuộn giấy dán tường cần dùng."
+  },
+  "palindrome-anagram-checker": {
+    "name": "Kiểm Tra Từ Đối Xứng (Palindrome) & Đảo Chữ (Anagram)",
+    "title": "Kiểm Tra Từ Đối Xứng &amp; Đảo Chữ - Công Cụ Chơi Chữ &amp; Tần Suất Chữ Cái",
+    "description": "Kiểm tra xem từ hoặc cụm từ có phải là palindrome (đọc xuôi ngược giống nhau) hay là anagram (đảo chữ) của một cụm từ khác hay không."
+  },
+  "password-strength-analyzer": {
+    "name": "Phân Tích Độ Mạnh & Tạo Mật Khẩu",
+    "title": "Phân Tích Độ Mạnh &amp; Tạo Mật Khẩu - Kiểm Tra Entropy Bảo Mật",
+    "description": "Kiểm tra độ an toàn mật khẩu, ước tính thời gian dò phá và số bit entropy, hoặc tạo mật khẩu ngẫu nhiên mạnh với ký tự tùy chọn."
+  },
+  "pdf-to-avif": {
+    "name": "PDF sang AVIF",
+    "title": "PDF sang AVIF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi các trang tài liệu PDF thành hình ảnh AVIF thế hệ mới với hiệu suất nén cao."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF sang BMP",
+    "title": "PDF sang BMP - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Kết xuất các trang tài liệu PDF thành ảnh Windows Bitmap (BMP) 24-bit không nén."
+  },
+  "pdf-to-gif": {
+    "name": "PDF sang GIF",
+    "title": "PDF sang GIF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Kết xuất các trang của tệp PDF thành tệp ảnh GIF tiêu chuẩn với tối ưu hóa bảng màu."
+  },
+  "pdf-to-ico": {
+    "name": "PDF sang ICO",
+    "title": "PDF sang ICO - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Trích xuất đồ họa từ trang PDF thành tệp biểu tượng Favicon ICO đa độ phân giải cho Windows."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF sang JPG",
+    "title": "PDF sang JPG - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Trích xuất và kết xuất các trang PDF thành ảnh JPG độ phân giải cao với tính năng xuất tệp ZIP hàng loạt."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF sang Markdown",
+    "title": "PDF sang Markdown - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi cấu trúc và nội dung văn bản từ tài liệu PDF sang GitHub Flavored Markdown gọn gàng."
+  },
+  "pdf-to-png": {
+    "name": "PDF sang PNG",
+    "title": "PDF sang PNG - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Kết xuất hình ảnh PNG sắc nét, rõ ràng từ bất kỳ tài liệu PDF nhiều trang nào."
+  },
+  "pdf-to-srt": {
+    "name": "PDF sang SRT",
+    "title": "PDF sang SRT - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Trích xuất các dòng phụ đề có mốc thời gian và lời thoại từ tài liệu kịch bản PDF sang tệp SRT."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF sang TIFF",
+    "title": "PDF sang TIFF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi các trang PDF sang định dạng ảnh TIFF không nén chuẩn mực cho in ấn và lưu trữ."
+  },
+  "pdf-to-txt": {
+    "name": "PDF sang TXT",
+    "title": "PDF sang TXT - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Trích xuất nội dung văn bản thuần túy từ bất kỳ tài liệu PDF nào với bảo toàn đầy đủ ký tự Unicode."
+  },
+  "pdf-to-webp": {
+    "name": "PDF sang WebP",
+    "title": "PDF sang WebP - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi các trang PDF thành hình ảnh WebP dung lượng nhẹ, hiệu năng cao cho web."
+  },
+  "photo-brightness-contrast": {
+    "name": "Chỉnh Độ Sáng, Tương Phản & Độ Bão Hòa Ảnh",
+    "title": "Chỉnh Độ Sáng, Tương Phản &amp; Độ Bão Hòa Ảnh - Trình Chỉnh Ảnh Trực Tuyến",
+    "description": "Tinh chỉnh độ phơi sáng, độ sáng, độ tương phản, độ bão hòa màu và xoay sắc độ theo thời gian thực bằng xử lý điểm ảnh HTML5 Canvas."
+  },
+  "photo-collage-maker": {
+    "name": "Công Cụ Ghép Ảnh & Tạo Lưới Ảnh",
+    "title": "Công Cụ Ghép Ảnh &amp; Tạo Lưới Ảnh - Bố Cục Canvas Nhiều Ảnh",
+    "description": "Kết hợp nhiều ảnh thành lưới 2x2, ảnh so sánh song song, bố cục 3 ảnh và bảng 6 ảnh với khoảng cách tùy chỉnh."
+  },
+  "placeholder-image-url-builder": {
+    "name": "Trình Tạo URL Ảnh Giữ Chỗ (Placeholder)",
+    "title": "Trình Tạo URL Ảnh Giữ Chỗ - Lorem Picsum, Placehold.co &amp; Ảnh Mẫu",
+    "description": "Tạo URL ảnh mẫu và ảnh giữ chỗ tùy chỉnh với kích thước chính xác, chữ hiển thị, màu nền, hiệu ứng làm mờ và thang độ xám chỉ với một lần nhấp sao chép."
+  },
+  "png-to-avif": {
+    "name": "Chuyển Đổi PNG sang AVIF",
+    "title": "Chuyển Đổi PNG sang AVIF - Chuyển PNG sang AVIF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng AVIF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-bmp": {
+    "name": "Chuyển Đổi PNG sang BMP",
+    "title": "Chuyển Đổi PNG sang BMP - Chuyển PNG sang BMP Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng BMP trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-gif": {
+    "name": "Chuyển Đổi PNG sang GIF",
+    "title": "Chuyển Đổi PNG sang GIF - Chuyển PNG sang GIF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng GIF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-ico": {
+    "name": "Chuyển Đổi PNG sang ICO",
+    "title": "Chuyển Đổi PNG sang ICO - Chuyển PNG sang ICO Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng ICO trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-jpg": {
+    "name": "Chuyển Đổi PNG sang JPG",
+    "title": "Chuyển Đổi PNG sang JPG - Chuyển PNG sang JPG Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng JPG trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-pdf": {
+    "name": "PNG sang PDF",
+    "title": "PNG sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi đồ họa PNG giữ nguyên nền trong suốt hoặc nền tùy chỉnh thành các trang PDF."
+  },
+  "png-to-tiff": {
+    "name": "Chuyển Đổi PNG sang TIFF",
+    "title": "Chuyển Đổi PNG sang TIFF - Chuyển PNG sang TIFF Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng TIFF trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "png-to-webp": {
+    "name": "Chuyển Đổi PNG sang WebP",
+    "title": "Chuyển Đổi PNG sang WebP - Chuyển PNG sang WebP Trực Tuyến Miễn Phí",
+    "description": "Chuyển đổi ảnh PNG sang định dạng WebP trực tuyến miễn phí. Xử lý hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh mức nén, kiểm soát độ trong suốt và tải file ZIP tức thì."
+  },
+  "pomodoro-focus-timer": {
+    "name": "Đồng Hồ Tập Trung Pomodoro",
+    "title": "Đồng Hồ Tập Trung Pomodoro - Chu Kỳ Hiệu Suất 25/5 Kèm Chuông Báo",
+    "description": "Nâng cao sự tập trung và năng suất với các phiên làm việc Pomodoro 25 phút kinh điển và 5 phút nghỉ ngơi phục hồi kèm âm thanh thông báo."
+  },
+  "power-converter": {
+    "name": "Chuyển Đổi Công Suất",
+    "title": "Chuyển Đổi Công Suất - Watt, Kilowatt (kW), Mã Lực (hp) &amp; Mã Lực Hệ Mét",
+    "description": "Quy đổi chỉ số công suất cơ học và điện giữa Watt (W), Kilowatt (kW), Mã lực cơ học (hp) và Mã lực hệ mét (PS)."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "Công Cụ Tính Ngày Dự Sinh Thai Kỳ",
+    "title": "Công Cụ Tính Ngày Dự Sinh Thai Kỳ - Ngày Sinh Dự Kiến (EDD)",
+    "description": "Tính ngày sinh dự kiến (EDD) và tuổi thai hiện tại theo tuần và ngày dựa trên quy tắc Naegele&#039;s Rule."
+  },
+  "pressure-converter": {
+    "name": "Chuyển Đổi Áp Suất",
+    "title": "Chuyển Đổi Áp Suất - psi, bar, kPa, atm, mmHg &amp; Pascal",
+    "description": "Quy đổi các đơn vị áp suất giữa pound trên inch vuông (psi), bar, kilopascal (kPa), atmosphere (atm) và milimét thủy ngân (mmHg)."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "Trình Tạo Huy Hiệu & Chữ Mẫu In Theo Yêu Cầu (POD)",
+    "title": "Trình Tạo Huy Hiệu &amp; Chữ Mẫu In Theo Yêu Cầu - Thiết Kế Đồ Họa Áo Thun",
+    "description": "Thiết kế huy hiệu tròn cổ điển, chữ uốn cong in áo thun và nhãn dán sticker với khẩu hiệu, ngôi sao tùy chỉnh và tải về ảnh PNG nền trong suốt."
+  },
+  "privacy-policy-generator": {
+    "name": "Trình Tạo Chính Sách Bảo Mật",
+    "title": "Trình Tạo Chính Sách Bảo Mật - Mẫu Web Tuân Thủ GDPR &amp; CCPA",
+    "description": "Tạo văn bản Chính sách Bảo mật tiêu chuẩn, dễ tùy chỉnh cho website, ứng dụng web và nền tảng SaaS chỉ trong vài giây."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "Tính Biên Lợi Nhuận, Lợi Nhuận Gộp & Tỷ Lệ Cộng Giá",
+    "title": "Tính Biên Lợi Nhuận, Lợi Nhuận Gộp &amp; Tỷ Lệ Cộng Giá - Định Giá Bán Lẻ",
+    "description": "Tính tỷ lệ phần trăm biên lợi nhuận gộp, phần trăm cộng giá (markup), tổng số tiền lợi nhuận và giá bán lẻ tối ưu từ giá vốn đơn vị."
+  },
+  "px-to-rem-converter": {
+    "name": "Chuyển Đổi PX sang REM / EM / VW",
+    "title": "Chuyển Đổi CSS PX sang REM / EM / VW - Tính Đơn Vị Kiểu Chữ Web",
+    "description": "Chuyển đổi đơn vị pixel CSS (px) sang các đơn vị đáp ứng REM, EM và chiều rộng khung nhìn (VW) với cỡ chữ gốc tùy chỉnh."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "Quét / Giải Mã Mã QR (Ảnh & Camera)",
+    "title": "Quét / Giải Mã Mã QR (Ảnh &amp; Camera) - Quét Mã QR Trực Tuyến",
+    "description": "Quét và giải mã mã QR trực tiếp từ ảnh tải lên, ảnh chụp màn hình hoặc luồng camera trực tiếp mà không cần cài đặt ứng dụng di động bên thứ ba."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "Danh Sách Kiểm Tra & Ghi Chú Công Việc Nhanh (Cục Bộ)",
+    "title": "Danh Sách Kiểm Tra &amp; Ghi Chú Công Việc Nhanh - Quản Lý Việc Cần Làm LocalStorage Riêng Tư",
+    "description": "Trình quản lý công việc cục bộ gọn nhẹ, tốc độ cao với phân loại, ô đánh dấu hoàn thành, gạch ngang, thanh tiến độ và xuất Markdown tức thì được lưu 100% trên trình duyệt."
+  },
+  "local-scratchpad-notes": {
+    "name": "Sổ Nháp Nhanh & Ghi Chú Cục Bộ",
+    "title": "Sổ Nháp Nhanh &amp; Ghi Chú Cục Bộ - Sổ Nháp Ngoại Tuyến Trên Trình Duyệt",
+    "description": "Sổ nháp tức thì, riêng tư giúp tự động lưu văn bản cục bộ vào localStorage của trình duyệt kèm tính năng xuất tệp và thống kê ký tự."
+  },
+  "random-wheel-spinner": {
+    "name": "Vòng Quay Chọn Ngẫu Nhiên",
+    "title": "Vòng Quay Chọn Ngẫu Nhiên - Vòng Quay Canvas 360°",
+    "description": "Quay vòng tròn quyết định đầy màu sắc tùy chỉnh để chọn người thắng cuộc ngẫu nhiên, lượt tham gia minigame hoặc các lựa chọn hàng ngày."
+  },
+  "random-number-lottery-generator": {
+    "name": "Trình Tạo Số Ngẫu Nhiên & Xổ Số",
+    "title": "Trình Tạo Số Ngẫu Nhiên &amp; Xổ Số - Số Ngẫu Nhiên Chuẩn Mật Mã Học",
+    "description": "Tạo các số ngẫu nhiên thực sự trong bất kỳ khoảng tùy chỉnh nào (min/max) hoặc tạo bộ số xổ số (Powerball, Mega Millions) bằng Web Crypto."
+  },
+  "readability-score-checker": {
+    "name": "Kiểm Tra Chỉ Số Dễ Đọc (Flesch Reading Ease)",
+    "title": "Kiểm Tra Chỉ Số Dễ Đọc - Flesch Reading Ease &amp; Cấp Độ Đọc",
+    "description": "Tính điểm Flesch Reading Ease, cấp độ Flesch-Kincaid Grade Level, độ dài câu trung bình và số lượng âm tiết cho nội dung của bạn."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "Trình Tạo Biên Lai & Phiếu Đóng Gói (PDF)",
+    "title": "Trình Tạo Biên Lai &amp; Phiếu Đóng Gói (PDF) - Phiếu Giao Hàng",
+    "description": "Tạo phiếu đóng gói kho hàng chi tiết, biên lai mua hàng và phiếu giao hàng kèm mã vận đơn, SKU và số lượng dưới định dạng PDF tải về được."
+  },
+  "recipe-serving-scaler": {
+    "name": "Công Cụ Nhân & Điều Chỉnh Khẩu Phần Công Thức Nấu Ăn",
+    "title": "Công Cụ Nhân &amp; Điều Chỉnh Khẩu Phần Công Thức - Quy Đổi Lượng Nguyên Liệu",
+    "description": "Tăng hoặc giảm tỷ lệ công thức nấu ăn dựa trên số lượng khách hoặc khẩu phần hiện có với phép tính phân số tự động."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Bảng Tra Cứu & Kiểm Tra Mẫu Regex Phổ Biến",
+    "title": "Bảng Tra Cứu Biểu Thức Chính Quy (Regex) &amp; Trình Kiểm Tra Mẫu Tương Tác",
+    "description": "Kiểm tra biểu thức chính quy với các mẫu thực tế: Email, URL, IPv4, Số điện thoại, UUID, Mã màu Hex và Slug kèm đánh dấu khớp thời gian thực."
+  },
+  "regex-tester": {
+    "name": "Công Cụ Kiểm Tra & Đối Khớp Regex",
+    "title": "Trình Kiểm Tra Biểu Thức Chính Quy (Regex) - Đối Khớp &amp; Giải Thích Trực Tuyến",
+    "description": "Kiểm tra, gỡ lỗi và đánh giá biểu thức chính quy theo thời gian thực với đánh dấu phần khớp, nhóm bắt giữ (capture groups) và cấu hình cờ (g, i, m, s)."
+  },
+  "remove-duplicate-lines": {
+    "name": "Công Cụ Xóa Dòng Trùng Lặp",
+    "title": "Công Cụ Xóa Dòng Trùng Lặp - Lọc Trùng &amp; Sắp Xếp Văn Bản Trực Tuyến",
+    "description": "Loại bỏ ngay lập tức các dòng trùng lặp khỏi danh sách, tệp nhật ký, danh sách email hoặc dữ liệu xuất từ cơ sở dữ liệu với tùy chọn phân biệt chữ hoa/thường."
+  },
+  "remove-empty-lines": {
+    "name": "Xóa Dòng Trống & Dòng Chỉ Có Khoảng Trắng",
+    "title": "Công Cụ Xóa Dòng Trống - Loại Bỏ Hàng Trống Trực Tuyến",
+    "description": "Làm sạch tệp văn bản và khối mã bằng cách loại bỏ các dòng trống, dòng chỉ chứa khoảng trắng và thụt lề đầu/cuối thừa."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "So Sánh Thuê Nhà Hay Mua Nhà",
+    "title": "So Sánh Thuê Nhà Hay Mua Nhà - Đối Chiếu Tài Sản 5, 10 &amp; 30 Năm",
+    "description": "So sánh kết quả tài chính giữa việc mua nhà so với thuê nhà và đầu tư phần chênh lệch, có tính đến mức tăng giá trị tài sản, chi phí bảo trì và thuế bất động sản."
+  },
+  "reverse-text-flip": {
+    "name": "Công Cụ Đảo Ngược Văn Bản & Từ Ngữ",
+    "title": "Công Cụ Đảo Ngược Văn Bản &amp; Từ Ngữ - Soi Gương, Đảo Ngược &amp; Lật Chữ Trực Tuyến",
+    "description": "Đảo ngược toàn bộ chuỗi văn bản, đảo thứ tự từ, lật ngược chữ cái lộn đầu hoặc tạo văn bản phản chiếu ngược."
+  },
+  "roas-cpa-calculator": {
+    "name": "Tính ROAS & CPA Chiến Dịch Quảng Cáo",
+    "title": "Tính ROAS &amp; CPA Chiến Dịch Quảng Cáo - Marketing ROI &amp; CPC",
+    "description": "Tính tỷ suất lợi nhuận trên chi phí quảng cáo (ROAS), chi phí trên mỗi chuyển đổi (CPA), chi phí mỗi lượt nhấp (CPC) và tỷ lệ nhấp (CTR) cho các chiến dịch quảng cáo số."
+  },
+  "robots-txt-generator": {
+    "name": "Trình Tạo Tệp robots.txt",
+    "title": "Trình Tạo Tệp robots.txt - Chỉ Thị Trình Thu Thập Dữ Liệu &amp; Liên Kết Sitemap",
+    "description": "Tạo các chỉ thị robots.txt hợp lệ cho Googlebot, Bingbot và trình thu thập AI với độ trễ thu thập tùy chỉnh và liên kết sitemap."
+  },
+  "roman-numeral-converter": {
+    "name": "Chuyển Đổi Số La Mã",
+    "title": "Chuyển Đổi Số La Mã - Số Ả Rập (1-3999) Sang Số La Mã (I, V, X, L, C, D, M)",
+    "description": "Chuyển đổi số Ả Rập sang chữ số La Mã và phân tích ngược chữ số La Mã về số nguyên theo quy tắc ký pháp trừ."
+  },
+  "rot13-caesar-cipher": {
+    "name": "Công Cụ Mã Hóa ROT13 & Caesar Cipher",
+    "title": "Trình Mã Hóa / Giải Mã ROT13 &amp; Caesar Cipher - Mật Mã Thay Thế",
+    "description": "Mã hóa và giải mã ROT13, phép dịch chuyển mật mã Caesar (1-25) và các phép mã hóa thay thế cơ bản để ẩn nội dung tiết lộ cốt truyện hoặc giải đố."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "So Sánh Roth IRA và Traditional IRA",
+    "title": "So Sánh Roth IRA và Traditional IRA - Đóng Thuế Trước Hay Đóng Thuế Sau",
+    "description": "So sánh xem Roth IRA hay Traditional IRA mang lại số tiền chi tiêu hưu trí sau thuế cao hơn dựa trên khung thuế hiện tại và khung thuế dự kiến khi nghỉ hưu."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "Tạo Bo Góc & Đổ Bóng Cho Ảnh",
+    "title": "Tạo Bo Góc &amp; Đổ Bóng - Ảnh Chụp Màn Hình UI Tinh Tế",
+    "description": "Thêm bo góc hiện đại (border-radius), bóng đổ mềm nổi khối và khoảng đệm nền trong suốt cho ảnh chụp và ảnh màn hình ứng dụng."
+  },
+  "rss-to-pdf": {
+    "name": "RSS sang PDF",
+    "title": "RSS sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi nguồn cấp tin tức và blog RSS / Atom thành bản tổng hợp PDF gọn gàng."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "Tính Tốc Độ Chạy, Quãng Đường & Thời Gian Về Đích",
+    "title": "Tính Tốc Độ Chạy, Quãng Đường &amp; Thời Gian Về Đích - 5K, 10K, Half &amp; Full Marathon",
+    "description": "Tính tốc độ chạy (phút/dặm hoặc phút/km), quãng đường và thời gian hoàn thành cho các cự ly 5K, 10K, Half Marathon và Full Marathon."
+  },
+  "sat-act-score-converter": {
+    "name": "Quy Đổi Điểm SAT / ACT & Xác Định Phân Vị Mục Tiêu",
+    "title": "Quy Đổi Điểm SAT sang ACT &amp; Bảng Đối Chiếu Phân Vị Quốc Gia",
+    "description": "Quy đổi qua lại giữa điểm SAT (400-1600) và điểm ACT (1-36) theo hướng dẫn đối chiếu chính thức của College Board và ACT kèm mốc phân vị quốc gia."
+  },
+  "schengen-calculator": {
+    "name": "Công Cụ Tính Thời Hạn Lưu Trú Schengen 90/180 Ngày",
+    "title": "Công Cụ Tính Thị Thực Schengen 90/180 Ngày - Tuân Thủ Cửa Sổ Trượt",
+    "description": "Theo dõi ngày nhập cảnh và xuất cảnh tại Khu vực Schengen châu Âu để xác minh tuân thủ đúng giới hạn 90 ngày trong bất kỳ khoảng thời gian trượt 180 ngày nào."
+  },
+  "screen-viewport-checker": {
+    "name": "Kiểm Tra Kích Thước Màn Hình & Khung Nhìn (Viewport)",
+    "title": "Kiểm Tra Kích Thước Màn Hình, Cửa Sổ &amp; Khung Nhìn - Thông Số Hiển Thị Thời Gian Thực",
+    "description": "Theo dõi độ phân giải màn hình, chiều rộng/cao bên trong khung nhìn, tỷ lệ điểm ảnh thiết bị (Retina), hướng màn hình và các điểm ngắt CSS media query theo thời gian thực."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "Trợ Lý Tỷ Lệ Khung Hình & Độ Phân Giải Màn Hình",
+    "title": "Trợ Lý Tỷ Lệ Khung Hình &amp; Độ Phân Giải - 16:9, 4:3, 21:9 &amp; Tùy Chỉnh",
+    "description": "Tìm tỷ lệ khung hình tương ứng (16:9, 4:3, 21:9, 1:1, 9:16) và tính toán kích thước chiều rộng hoặc chiều cao còn thiếu."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "Tạo Khung Cửa Sổ & Nền Gradient Cho Ảnh Chụp Màn Hình",
+    "title": "Tạo Khung Cửa Sổ &amp; Nền Gradient Cho Ảnh Chụp - Mockup Tiếp Thị",
+    "description": "Đóng khung ảnh chụp màn hình ứng dụng trong thanh tiêu đề cửa sổ macOS tinh tế (nút đỏ, vàng, xanh), thanh địa chỉ trình duyệt và nền gradient rực rỡ."
+  },
+  "semver-comparer-bump": {
+    "name": "So Sánh & Tăng Phiên Bản SemVer",
+    "title": "So Sánh &amp; Tăng Phiên Bản SemVer - Trợ Lý Semantic Versioning",
+    "description": "Kiểm tra tính hợp lệ của chuỗi phiên bản ngữ nghĩa (SemVer 2.0.0), so sánh thứ tự ưu tiên giữa hai phiên bản và tính toán tăng cấp major, minor, patch và prerelease."
+  },
+  "sentence-shuffler": {
+    "name": "Xáo Trộn Câu & Định Dạng Đoạn Văn",
+    "title": "Xáo Trộn Câu &amp; Định Dạng Đoạn Văn - Trộn Ngẫu Nhiên &amp; Sắp Xếp Lại Văn Bản",
+    "description": "Xáo trộn ngẫu nhiên thứ tự câu, trộn danh sách gạch đầu dòng, đảo ngược trình tự, xóa dòng trống và định dạng đoạn văn với khoảng cách, dấu đầu dòng gọn đẹp."
+  },
+  "simple-interest-calculator": {
+    "name": "Công Cụ Tính Lãi Đơn",
+    "title": "Công Cụ Tính Lãi Đơn - Công Thức I = P × r × t",
+    "description": "Tính tiền lãi đơn, tổng số tiền phải trả và lãi phát sinh trên các khoản vay, kỳ phiếu và khoản nợ ngắn hạn."
+  },
+  "sleep-cycle-calculator": {
+    "name": "Tính Chu Kỳ Giấc Ngủ & Giờ Đi Ngủ / Thức Dậy",
+    "title": "Tính Chu Kỳ Giấc Ngủ - Lập Lịch Chu Kỳ Nhịp Sinh Học 90 Phút",
+    "description": "Tính thời điểm tối ưu để chìm vào giấc ngủ hoặc thức dậy tỉnh táo, sảng khoái dựa trên chu kỳ giấc ngủ REM tự nhiên kéo dài 90 phút."
+  },
+  "social-media-fancy-fonts": {
+    "name": "Trình Tạo Phông Chữ Đẹp Cho Tiểu Sử Mạng Xã Hội",
+    "title": "Trình Tạo Phông Chữ Đẹp Cho Tiểu Sử Mạng Xã Hội - Hơn 20 Kiểu Unicode",
+    "description": "Biến đổi văn bản thông thường thành hơn 20 kiểu chữ Unicode độc đáo: 𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ cho tiểu sử Instagram và bài đăng Twitter."
+  },
+  "safe-zone-checker": {
+    "name": "Kiểm Tra Vùng An Toàn Mạng Xã Hội - YouTube Shorts, Reels, TikTok",
+    "title": "Kiểm Tra Vùng An Toàn Mạng Xã Hội - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "Kiểm tra vùng an toàn cho video và hình ảnh dọc 9:16 trên YouTube Shorts, Instagram Reels và TikTok. Thử nghiệm vị trí bị che bởi nút giao diện, vùng chú thích và tải hướng dẫn tổng hợp ngay trên trình duyệt."
+  },
+  "sort-lines": {
+    "name": "Sắp Xếp Dòng Văn Bản (A-Z, Z-A, Độ Dài)",
+    "title": "Sắp Xếp Dòng Văn Bản - Theo Bảng Chữ Cái, Đảo Ngược &amp; Độ Dài",
+    "description": "Sắp xếp danh sách và các dòng văn bản theo thứ tự bảng chữ cái (A-Z hoặc Z-A), thứ tự chữ-số tự nhiên hoặc theo số lượng ký tự của dòng."
+  },
+  "speed-converter": {
+    "name": "Chuyển Đổi Tốc Độ & Vận Tốc",
+    "title": "Chuyển Đổi Tốc Độ &amp; Vận Tốc - mph, km/h, hải lý/giờ (knots), m/s",
+    "description": "Quy đổi tốc độ và vận tốc giữa dặm/giờ (mph), kilômét/giờ (km/h), hải lý/giờ (knots) và mét/giây (m/s)."
+  },
+  "sql-in-clause-formatter": {
+    "name": "Định Dạng Mệnh Đề SQL IN & Danh Sách Giá Trị Hàng Loạt",
+    "title": "Định Dạng Mệnh Đề SQL IN - Chuyển Danh Sách Thành Truy Vấn SQL Có Dấu Nháy",
+    "description": "Chuyển đổi danh sách ID, SKU hoặc chuỗi từ bảng tính thành mệnh đề SQL chuẩn `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` có hỗ trợ chia lô theo kích thước."
+  },
+  "sql-query-formatter": {
+    "name": "Trình Định Dạng Truy Vấn SQL",
+    "title": "Trình Định Dạng Truy Vấn SQL - Làm Đẹp SQL &amp; Viết Hoa Từ Khóa Trực Tuyến",
+    "description": "Định dạng các câu truy vấn SQL phức tạp với thụt lề tiêu chuẩn, tự động viết hoa từ khóa và căn chỉnh mệnh đề rõ ràng."
+  },
+  "srt-to-pdf": {
+    "name": "SRT sang PDF",
+    "title": "SRT sang PDF - Công Cụ Trình Duyệt Trực Tuyến Miễn Phí | MultiTools Hub",
+    "description": "Chuyển đổi tệp phụ đề phim và video SRT thành bản ghi kịch bản PDF có định dạng và mốc thời gian."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "Đồng Hồ Bấm Giờ & Ghi Vòng Chạy (Lap)",
+    "title": "Đồng Hồ Bấm Giờ &amp; Ghi Vòng Chạy - Độ Chính Xác Tới Mili-giây",
+    "description": "Theo dõi thời gian chia vòng với độ chính xác đến từng mili-giây, ghi lại chênh lệch giữa các quãng và xuất nhật ký vòng chạy."
+  },
+  "html-tag-stripper": {
+    "name": "Loại Bỏ Thẻ HTML Thành Văn Bản Thuần",
+    "title": "Loại Bỏ Thẻ HTML Thành Văn Bản Thuần - Trình Làm Sạch &amp; Xóa Thẻ HTML Trực Tuyến",
+    "description": "Xóa toàn bộ thẻ đánh dấu HTML, mã script và định dạng CSS khỏi trang web để trích xuất văn bản thuần túy không định dạng."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Công cụ tính phí Stripe, PayPal & Cổng thanh toán",
+    "title": "Công cụ tính phí Stripe, PayPal &amp; Cổng thanh toán - Thực nhận",
+    "description": "Tính phí xử lý giao dịch và số tiền thực nhận trên Stripe (2,9% + $0,30), PayPal và Shopify Payments cho doanh số bán hàng trong nước và quốc tế."
+  },
+  "svg-minifier-beautifier": {
+    "name": "Công cụ nén & làm đẹp mã SVG",
+    "title": "Công cụ nén &amp; làm đẹp mã SVG - Làm sạch mã Vector",
+    "description": "Nén mã SVG để loại bỏ siêu dữ liệu, chú thích và thẻ trống giúp giảm dung lượng tệp, hoặc làm đẹp mã SVG với thụt lề chuẩn xác."
+  },
+  "svg-color-changer": {
+    "name": "Công cụ đổi màu SVG & xuất PNG - Đổi màu Vector trực tuyến",
+    "title": "Công cụ đổi màu SVG & xuất PNG - Đổi màu Vector trực tuyến | MultiTools Hub",
+    "description": "Đổi màu tệp vector SVG và xuất ảnh PNG độ phân giải cao (1x, 2x, 4x) trực tiếp trên trình duyệt. Tự động nhận diện màu fill & stroke, xem trước trực tiếp, bảo mật 100%."
+  },
+  "svg-to-avif": {
+    "name": "Trình chuyển đổi SVG sang AVIF",
+    "title": "Trình chuyển đổi SVG sang AVIF - Chuyển SVG sang AVIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng AVIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-bmp": {
+    "name": "Trình chuyển đổi SVG sang BMP",
+    "title": "Trình chuyển đổi SVG sang BMP - Chuyển SVG sang BMP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng BMP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-data-uri": {
+    "name": "Trình chuyển đổi SVG sang Data URI / Nền CSS",
+    "title": "Trình chuyển đổi SVG sang Data URI / Nền CSS - Mã Vector nội tuyến",
+    "description": "Chuyển đổi mã SVG thành Data URI mã hóa URL, chuỗi Base64, quy tắc CSS background-image và thẻ HTML img cho lập trình web nội tuyến."
+  },
+  "svg-to-gif": {
+    "name": "Trình chuyển đổi SVG sang GIF",
+    "title": "Trình chuyển đổi SVG sang GIF - Chuyển SVG sang GIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng GIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-ico": {
+    "name": "Trình chuyển đổi SVG sang ICO",
+    "title": "Trình chuyển đổi SVG sang ICO - Chuyển SVG sang ICO trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng ICO trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-jpg": {
+    "name": "Trình chuyển đổi SVG sang JPG",
+    "title": "Trình chuyển đổi SVG sang JPG - Chuyển SVG sang JPG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng JPG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "pdf-to-svg": {
+    "name": "PDF sang SVG",
+    "title": "PDF sang SVG - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi các trang PDF thành đồ họa vector SVG có thể thu phóng độ chính xác cao trực tiếp trên trình duyệt của bạn."
+  },
+  "svg-to-pdf": {
+    "name": "SVG sang PDF",
+    "title": "SVG sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Raster hóa và biên dịch hình minh họa vector SVG thành các trang PDF sắc nét, độ rõ cao."
+  },
+  "svg-to-png": {
+    "name": "Trình chuyển đổi SVG sang PNG",
+    "title": "Trình chuyển đổi SVG sang PNG - Chuyển SVG sang PNG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng PNG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-tiff": {
+    "name": "Trình chuyển đổi SVG sang TIFF",
+    "title": "Trình chuyển đổi SVG sang TIFF - Chuyển SVG sang TIFF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng TIFF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "svg-to-webp": {
+    "name": "Trình chuyển đổi SVG sang WebP",
+    "title": "Trình chuyển đổi SVG sang WebP - Chuyển SVG sang WebP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh SVG sang định dạng WebP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "temperature-converter": {
+    "name": "Công cụ chuyển đổi nhiệt độ",
+    "title": "Công cụ chuyển đổi nhiệt độ - Độ C (°C), Độ F (°F), Kelvin (K)",
+    "description": "Chuyển đổi nhiệt độ giữa độ C (Celsius), độ F (Fahrenheit) và Kelvin bằng các công thức nhiệt động lực học khoa học tiêu chuẩn."
+  },
+  "terms-disclaimer-generator": {
+    "name": "Trình tạo Điều khoản dịch vụ & Tuyên bố miễn trừ trách nhiệm",
+    "title": "Trình tạo Điều khoản dịch vụ &amp; Tuyên bố miễn trừ pháp lý - Mẫu thỏa thuận trang web",
+    "description": "Tạo Điều khoản dịch vụ tiêu chuẩn, tuyên bố giới hạn trách nhiệm pháp lý và thỏa thuận người dùng cho trang web và các tiện ích trực tuyến."
+  },
+  "text-diff-checker": {
+    "name": "Công cụ so sánh & tìm khác biệt văn bản",
+    "title": "Công cụ so sánh văn bản (Text Diff) - Kiểm tra khác biệt song song trực tuyến",
+    "description": "So sánh song song hai đoạn văn bản hoặc khối mã, làm nổi bật các dòng được thêm, xóa và chỉnh sửa theo thời gian thực."
+  },
+  "text-slug-generator": {
+    "name": "Trình tạo Slug văn bản & URL Permalink",
+    "title": "Trình tạo Slug văn bản &amp; URL Permalink - Chuỗi URL chuẩn SEO",
+    "description": "Chuyển đổi tiêu đề bài viết thành đường dẫn URL slug viết thường, ngăn cách bằng dấu gạch nối chuẩn SEO với hỗ trợ chuyển tự Unicode."
+  },
+  "text-to-speech-reader": {
+    "name": "Trình đọc văn bản thành giọng nói (TTS)",
+    "title": "Trình đọc văn bản thành giọng nói (TTS) - Tổng hợp giọng nói trên trình duyệt",
+    "description": "Nghe bài viết, kiểm tra lỗi văn bản và chuyển đổi nội dung viết thành giọng nói bằng SpeechSynthesis API tích hợp sẵn của trình duyệt."
+  },
+  "tiff-to-bmp": {
+    "name": "Trình chuyển đổi TIFF sang BMP",
+    "title": "Trình chuyển đổi TIFF sang BMP - Chuyển TIFF sang BMP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh TIFF sang định dạng BMP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "tiff-to-gif": {
+    "name": "Trình chuyển đổi TIFF sang GIF",
+    "title": "Trình chuyển đổi TIFF sang GIF - Chuyển TIFF sang GIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh TIFF sang định dạng GIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "tiff-to-jpg": {
+    "name": "Trình chuyển đổi TIFF sang JPG",
+    "title": "Trình chuyển đổi TIFF sang JPG - Chuyển TIFF sang JPG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh TIFF sang định dạng JPG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF sang PDF",
+    "title": "TIFF sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi ảnh TIFF chế bản in ấn và các bản quét nhiều dải thành tệp PDF thống nhất."
+  },
+  "tiff-to-png": {
+    "name": "Trình chuyển đổi TIFF sang PNG",
+    "title": "Trình chuyển đổi TIFF sang PNG - Chuyển TIFF sang PNG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh TIFF sang định dạng PNG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "tiff-to-webp": {
+    "name": "Trình chuyển đổi TIFF sang WebP",
+    "title": "Trình chuyển đổi TIFF sang WebP - Chuyển TIFF sang WebP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh TIFF sang định dạng WebP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "Trình tạo ý tưởng Hook & CTA cho TikTok / Reels",
+    "title": "Trình tạo ý tưởng Hook &amp; CTA cho TikTok / Reels - Mở đầu video thu hút",
+    "description": "Khám phá hơn 50 công thức mở đầu 3 giây dễ viral và mẫu lời kêu gọi hành động (CTA) theo từng lĩnh vực: Công nghệ, Kinh doanh, Tài chính, Đời sống và Giáo dục."
+  },
+  "time-unit-converter": {
+    "name": "Công cụ chuyển đổi đơn vị thời gian",
+    "title": "Công cụ chuyển đổi đơn vị thời gian - Mili giây, Giây, Phút, Giờ, Ngày, Tuần",
+    "description": "Chuyển đổi giữa mili giây (ms), giây (s), phút (min), giờ (hr), ngày, tuần và năm với độ chính xác cao."
+  },
+  "timezone-meeting-overlap": {
+    "name": "Công cụ tìm giờ họp trùng giữa các múi giờ",
+    "title": "Công cụ tìm giờ họp trùng giữa các múi giờ - Giờ làm việc toàn cầu đa thành phố",
+    "description": "Tìm khung giờ làm việc trùng nhau giữa nhiều múi giờ trên thế giới (New York, London, Tokyo, Sydney) để lên lịch họp nhóm quốc tế."
+  },
+  "tip-split-bill-calculator": {
+    "name": "Công cụ tính tiền tip & chia hóa đơn (Ăn uống nhanh)",
+    "title": "Công cụ tính tiền tip &amp; chia hóa đơn (Ăn uống nhanh) - Tiền boa nhà hàng",
+    "description": "Tính tiền boa (tip) nhà hàng (15%, 18%, 20%, 25%), chia đều hóa đơn cho mọi người trong bàn tiệc và làm tròn tổng tiền."
+  },
+  "tsv-to-csv-converter": {
+    "name": "Trình chuyển đổi TSV sang CSV",
+    "title": "Trình chuyển đổi TSV sang CSV &amp; CSV sang TSV - Chuyển đổi dấu phân cách Tab nhanh",
+    "description": "Chuyển đổi nhanh chóng dữ liệu phân tách bằng Tab (TSV) sang phân tách bằng dấu phẩy (CSV) hoặc ngược lại với tùy chỉnh dấu phân cách và thoát dấu ngoặc kép."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Hướng dẫn vùng an toàn cho Twitch / Stream Overlay",
+    "title": "Hướng dẫn vùng an toàn cho Twitch / Stream Overlay - Bố cục Stream 1080p",
+    "description": "Kiểm tra vùng an toàn cho khung webcam, hộp chat, thông báo người theo dõi và giao diện HUD game trên khung 1920x1080 cho Twitch, Kick và YouTube Live."
+  },
+  "twitter-card-generator": {
+    "name": "Trình tạo thẻ Meta Twitter / X Card",
+    "title": "Trình tạo thẻ Meta Twitter Card - Thẻ chia sẻ mạng xã hội cho X",
+    "description": "Tạo thẻ meta Twitter/X card (summary, summary_large_image, player) kèm tên tài khoản tác giả và bản xem trước hình ảnh."
+  },
+  "txt-to-pdf": {
+    "name": "TXT sang PDF",
+    "title": "TXT sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi tệp văn bản thuần túy với định dạng rõ ràng và phân trang gọn gàng thành tệp PDF chuẩn đẹp."
+  },
+  "unix-timestamp-converter": {
+    "name": "Công cụ chuyển đổi Unix Timestamp & Epoch",
+    "title": "Công cụ chuyển đổi Unix Timestamp &amp; Định dạng ngày Epoch - Giây &amp; Mili giây",
+    "description": "Chuyển đổi dấu thời gian Unix epoch sang ngày giờ dễ đọc (UTC và giờ địa phương) hoặc chuyển ngày thành số giây 10 chữ số và mili giây 13 chữ số."
+  },
+  "url-encoder-decoder": {
+    "name": "Công cụ mã hóa & giải mã URL",
+    "title": "Công cụ mã hóa &amp; giải mã URL - Mã hóa phần trăm trực tuyến",
+    "description": "Mã hóa chuỗi ký tự thành thành phần URI mã hóa phần trăm (%20, %2F) hoặc giải mã URL đã mã hóa về dạng văn bản dễ đọc."
+  },
+  "passport-photo-maker": {
+    "name": "Công cụ tạo ảnh hộ chiếu & visa Mỹ 2x2 - Tạo trang in",
+    "title": "Công cụ tạo ảnh hộ chiếu & visa Mỹ 2x2 - Tạo trang in | MultiTools Hub",
+    "description": "Công cụ tạo ảnh hộ chiếu và visa Mỹ 2x2 inch miễn phí. Cắt ảnh, căn chỉnh đường gióng sinh trắc học mắt và đầu, tải xuống ảnh đơn 600x600 px (300 DPI) hoặc trang in 4x6 chứa 6 ảnh cho CVS, Walgreens hoặc Walmart. Bảo mật 100%."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "Công cụ tính tăng trưởng hưu trí 401(k) & đóng góp đối ứng (Mỹ)",
+    "title": "Công cụ tính tăng trưởng hưu trí 401(k) &amp; đóng góp đối ứng của nhà tuyển dụng (Mỹ)",
+    "description": "Dự báo quỹ hưu trí của bạn với khoản trích lương 401(k) của nhân viên, phần đóng góp đối ứng từ nhà tuyển dụng, lãi kép thị trường hàng năm và kế hoạch nghỉ hưu."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "Tra cứu & xác thực mã vùng điện thoại & mã bưu chính ZIP (Mỹ)",
+    "title": "Tra cứu & xác thực mã vùng điện thoại & mã bưu chính ZIP (Mỹ) | MultiTools Hub",
+    "description": "Tra cứu ngoại tuyến tức thì toàn bộ mã vùng điện thoại Mỹ (ví dụ: 212 NYC, 310 LA) và kiểm tra định dạng mã bưu chính ZIP 5 chữ số kèm thông tin bang, thủ phủ và múi giờ."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "Công cụ so sánh thuê xe dài hạn vs mua trả góp ô tô (Mỹ)",
+    "title": "Công cụ tính so sánh thuê xe vs vay mua ô tô (Mỹ) - Khoản trả hàng tháng &amp; Tổng chi phí",
+    "description": "So sánh thuê xe dài hạn (lease) và mua ô tô mới với số tiền trả hàng tháng, quy đổi hệ số tiền (money factor), giá trị còn lại, khấu hao và chi phí ròng trong 3 năm."
+  },
+  "baby-name-initials-checker": {
+    "name": "Công cụ kiểm tra âm tiết & chữ cái đầu tên em bé (Mỹ)",
+    "title": "Công cụ kiểm tra chữ cái đầu Monogram &amp; nhịp điệu âm tiết tên em bé",
+    "description": "Kiểm tra cách kết hợp tên em bé để tránh các chữ viết tắt nhạy cảm, xem thứ tự chữ cái monogram và phân tích nhịp điệu ngữ âm theo âm tiết."
+  },
+  "baking-pan-size-converter": {
+    "name": "Công cụ quy đổi kích thước khuôn nướng bánh tương đương (Mỹ)",
+    "title": "Công cụ quy đổi kích thước &amp; thể tích khuôn bánh tương đương (Mỹ) - Thay thế khuôn bánh",
+    "description": "Quy đổi công thức làm bánh giữa khuôn chữ nhật 9x13 inch, khuôn vuông 8x8 và khuôn tròn 9 inch bằng cách tính chính xác diện tích bề mặt và hệ số nhân nguyên liệu."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "Công cụ ước tính thuế thặng dư vốn (Mỹ)",
+    "title": "Công cụ ước tính thuế thặng dư vốn (Mỹ) - Lợi nhuận ngắn hạn vs dài hạn",
+    "description": "Tính thuế liên bang phải nộp khi bán cổ phiếu, tiền mã hóa và bất động sản theo khung thuế dài hạn 0%, 15% và 20% của IRS hoặc thuế suất thông thường ngắn hạn."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "Công cụ ước tính tín dụng thuế trẻ em & chăm sóc người phụ thuộc (Mỹ)",
+    "title": "Công cụ ước tính Tín dụng thuế trẻ em (CTC) &amp; Tín dụng chăm sóc người phụ thuộc (Mỹ)",
+    "description": "Ước tính khoản Tín dụng thuế trẻ em ($2.000 cho mỗi trẻ đủ điều kiện dưới 17 tuổi), Tín dụng thuế trẻ em bổ sung có thể hoàn lại (ACTC) và ngưỡng giảm trừ theo AGI."
+  },
+  "us-closing-costs-calculator": {
+    "name": "Công cụ ước tính chi phí hoàn tất giao dịch nhà đất cho người mua & người bán (Mỹ)",
+    "title": "Công cụ ước tính chi phí hoàn tất giao dịch (Mỹ) - Phí vay, Bảo hiểm quyền sở hữu &amp; Ký quỹ",
+    "description": "Ước tính chi phí hoàn tất giao dịch điển hình của người mua và người bán (2% đến 5% giá nhà) gồm phí khởi tạo khoản vay, thẩm định giá, tra cứu quyền sở hữu, thuế chuyển nhượng và tiền trả trước ký quỹ."
+  },
+  "us-college-gpa-converter": {
+    "name": "Công cụ quy đổi GPA đại học sang thang điểm 4.0 (Mỹ)",
+    "title": "Công cụ quy đổi GPA đại học sang thang điểm 4.0 (Mỹ) - Điểm chữ, Phần trăm &amp; Thang 10.0",
+    "description": "Quy đổi điểm phần trăm, điểm chữ và hệ thống thang điểm 10.0 hoặc 20.0 quốc tế sang thang điểm tích lũy GPA 4.0 tiêu chuẩn của đại học Mỹ."
+  },
+  "us-cover-letter-builder": {
+    "name": "Công cụ tạo bố cục thư xin việc chuẩn Mỹ",
+    "title": "Công cụ tạo bố cục thư xin việc chuẩn Mỹ - Trình định dạng thư công việc chuyên nghiệp",
+    "description": "Xây dựng thư xin việc chuyên nghiệp chuẩn doanh nghiệp Mỹ với khối thông tin liên hệ đầu thư, lời chào nhà tuyển dụng, đoạn mở đầu ấn tượng, gạch đầu dòng thành tích và lời kết kêu gọi hành động."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "Công cụ tính trả nợ & tiền lãi thẻ tín dụng (Mỹ)",
+    "title": "Công cụ tính trả nợ &amp; tiền lãi thẻ tín dụng (Mỹ) - Chiến lược trả tối thiểu vs cố định",
+    "description": "Tính toán thời gian cần thiết để trả hết nợ thẻ tín dụng khi thanh toán mức tối thiểu so với khoản cố định hàng tháng, cùng tổng số tiền lãi tiết kiệm được."
+  },
+  "dst-shift-calculator": {
+    "name": "Công cụ tính chuyển giờ mùa hè (DST) tại Mỹ",
+    "title": "Công cụ tính chuyển giờ mùa hè (DST) tại Mỹ - Ngày chỉnh tăng &amp; lùi giờ",
+    "description": "Tra cứu chính xác ngày và giờ thay đổi đồng hồ theo Giờ mùa hè (DST) của Mỹ cho năm hiện tại và các năm tới, kèm ngoại lệ cho Arizona và Hawaii."
+  },
+  "signature-generator": {
+    "name": "Công cụ tạo chữ ký số & chữ ký tắt chuẩn Mỹ - PNG trong suốt & SVG",
+    "title": "Công cụ tạo chữ ký số & chữ ký tắt chuẩn Mỹ - PNG trong suốt & SVG | MultiTools Hub",
+    "description": "Tạo chữ ký số và chữ ký tắt chân thực trực tuyến. Vẽ bằng chuột hoặc bút cảm ứng, hoặc gõ với các phông chữ thư pháp viết tay thanh lịch. Tải xuống PNG nền trong suốt độ phân giải cao và SVG vector. Bảo mật 100%."
+  },
+  "oven-temperature-converter": {
+    "name": "Công cụ quy đổi nhiệt độ lò nướng Fahrenheit sang Celsius (Mỹ)",
+    "title": "Công cụ quy đổi nhiệt độ lò nướng (Mỹ) - Fahrenheit, Celsius, Gas Mark &amp; Lò đối lưu quạt",
+    "description": "Quy đổi nhiệt độ nướng bánh giữa độ F (Mỹ, °F), độ C (châu Âu, °C), mức Gas Mark (Anh) và tự động áp dụng mức giảm -25°F cho lò đối lưu có quạt."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "Lịch ngày lễ liên bang Mỹ & hỗ trợ lập kế hoạch nghỉ dài ngày",
+    "title": "Lịch ngày lễ liên bang Mỹ &amp; Kỳ nghỉ cuối tuần dài - Công cụ lập kế hoạch ngày lễ chính thức",
+    "description": "Xem tất cả 11 ngày lễ công cộng liên bang chính thức của Mỹ cho bất kỳ năm nào, kiểm tra ngày nghỉ bù và lên kế hoạch xin nghỉ phép hợp lý để có kỳ nghỉ dài 4–5 ngày."
+  },
+  "us-home-affordability-calculator": {
+    "name": "Công cụ tính khả năng mua nhà (Quy tắc 28/36) tại Mỹ",
+    "title": "Công cụ tính khả năng mua nhà (Mỹ) - Quy tắc tỷ lệ nợ trên thu nhập (DTI) 28/36",
+    "description": "Xác định giá mua nhà tối đa và hạn mức vay theo chuẩn thẩm định thế chấp tiêu chuẩn (tỷ lệ DTI 28% chi phí nhà ở và 36% tổng nợ)."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "Công cụ theo dõi đóng góp HSA (Mỹ)",
+    "title": "Công cụ theo dõi đóng góp HSA (Mỹ) - Tính toán tài khoản tiết kiệm y tế miễn thuế 3 tầng",
+    "description": "Theo dõi mức đóng góp hàng năm vào Tài khoản tiết kiệm y tế (HSA) so với hạn mức quy định của IRS ($4.300 cá nhân / $8.550 gia đình năm 2025) và tính khoản tiết kiệm thuế 3 tầng."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "Công cụ kiểm tra ngày giới hạn tuổi vào mẫu giáo & tiểu học (Mỹ)",
+    "title": "Công cụ kiểm tra điều kiện ngày giới hạn tuổi vào mẫu giáo &amp; tiểu học (Mỹ)",
+    "description": "Xác định năm học mà trẻ đủ điều kiện nhập học mẫu giáo dựa trên ngày sinh và mốc tuổi quy định theo luật của từng bang tại Mỹ."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "Công cụ ước tính vật liệu làm sân cỏ, sơn, bê tông & lớp phủ vườn (Mỹ)",
+    "title": "Công cụ ước tính vật liệu làm sân cỏ, sơn, bê tông & lớp phủ vườn (Mỹ) | MultiTools Hub",
+    "description": "Tính chính xác khối lượng vật liệu cải tạo nhà cửa theo đơn vị đo lường Mỹ: gallon sơn, yard khối lớp phủ vườn (bao 2 & 3 cu ft), tấm bê tông (bao 60 & 80 lb) và hạt giống cỏ."
+  },
+  "business-card-letterhead-maker": {
+    "name": "Công cụ tạo mẫu in tiêu đề thư & danh thiếp chuẩn Mỹ (PDF)",
+    "title": "Công cụ tạo mẫu in tiêu đề thư & danh thiếp chuẩn Mỹ (PDF) | MultiTools Hub",
+    "description": "Tạo bố cục 10 danh thiếp tiêu chuẩn 3,5x2 inch trên giấy US Letter 8,5x11 inch (tương thích Avery 5371) và tệp PDF tiêu đề thư doanh nghiệp chính thức ngay trên trình duyệt."
+  },
+  "us-vin-decoder-validator": {
+    "name": "Trình giải mã & xác thực định dạng biển số xe & số khung VIN (Mỹ)",
+    "title": "Trình giải mã & xác thực định dạng biển số xe & số khung VIN (Mỹ) | MultiTools Hub",
+    "description": "Xác thực ngoại tuyến mọi Số nhận dạng phương tiện (VIN) 17 ký tự của Mỹ bằng thuật toán kiểm tra chữ số NHTSA Modulo-11, tra cứu quốc gia xuất xứ, hãng xe, đời xe và hướng dẫn định dạng biển số 50 bang."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "Công cụ tính khấu trừ thuế theo số dặm lái xe (Mỹ)",
+    "title": "Công cụ tính khấu trừ thuế theo số dặm (Mỹ) - Mức chuẩn IRS (2025/2026)",
+    "description": "Tính chi phí lái xe được khấu trừ cho mục đích công việc, y tế, chuyển nhà và từ thiện theo mức chuẩn của IRS nhằm giảm thu nhập chịu thuế."
+  },
+  "military-time-date-calculator": {
+    "name": "Công cụ chuyển đổi giờ quân đội (24 giờ) & tính khoảng thời gian ngày (Mỹ)",
+    "title": "Công cụ chuyển đổi giờ quân đội (24 giờ) & tính khoảng thời gian ngày (Mỹ) | MultiTools Hub",
+    "description": "Chuyển đổi giờ 12 giờ AM/PM sang giờ quân đội 24 giờ chuẩn Mỹ kèm cách đọc phiên âm, tính khoảng cách ngày chính xác, số ngày làm việc trừ cuối tuần và cộng/trừ ngày lịch."
+  },
+  "mortgage-loan-calculator": {
+    "name": "Công cụ tính khoản vay & thế chấp mua nhà (Mỹ) - Trả góp & Khấu hao",
+    "title": "Công cụ tính khoản vay & thế chấp mua nhà (Mỹ) - Trả góp & Khấu hao | MultiTools Hub",
+    "description": "Công cụ tính khoản vay & thế chấp Mỹ miễn phí. Phân tích khoản trả hàng tháng theo thời gian thực gồm Gốc & Lãi, Thuế tài sản, Bảo hiểm nhà ở và PMI. Lịch trả nợ kèm xuất CSV. Bảo mật 100%."
+  },
+  "moving-box-truck-estimator": {
+    "name": "Công cụ ước tính thùng chuyển nhà & kích thước xe tải (Mỹ)",
+    "title": "Công cụ ước tính thùng chuyển nhà &amp; xe tải thuê (Mỹ) - Chọn cỡ xe U-Haul / Penske",
+    "description": "Ước tính số lượng thùng carton chuyển nhà cần thiết (cỡ nhỏ, vừa, treo quần áo) và xác định kích thước xe tải chuyển nhà lý tưởng (10ft, 15ft, 20ft, 26ft) theo số phòng ngủ."
+  },
+  "overtime-pay-calculator": {
+    "name": "Công cụ tính lương làm thêm giờ & phụ cấp ca làm (Mỹ)",
+    "title": "Công cụ tính lương làm thêm giờ (Mỹ) - Hệ số 1,5x &amp; 2,0x theo luật FLSA",
+    "description": "Tính lương làm thêm giờ theo Đạo luật Tiêu chuẩn Lao động Công bằng liên bang (FLSA) (1,5x sau 40 giờ/tuần), phụ cấp ca cuối tuần và thu nhập ngày lễ hệ số gấp đôi."
+  },
+  "us-paycheck-calculator": {
+    "name": "Công cụ ước tính lương thực lĩnh (Mỹ)",
+    "title": "Công cụ ước tính lương thực lĩnh (Mỹ) - Tính thuế Liên bang &amp; FICA",
+    "description": "Ước tính tiền lương thực nhận sau thuế thu nhập Liên bang, An sinh xã hội (6,2%), Medicare (1,45%) và thuế tiểu bang với bảng phân tích kỳ lương hai tuần, nửa tháng và hàng tháng."
+  },
+  "pet-age-in-human-years": {
+    "name": "Công cụ quy đổi tuổi thú cưng sang tuổi người (Mỹ)",
+    "title": "Công cụ quy đổi tuổi thú cưng sang tuổi người - Tiêu chuẩn giai đoạn sống chó &amp; mèo AAHA",
+    "description": "Tính tuổi chó hoặc mèo của bạn theo năm tương đương tuổi người bằng công thức thú y hiện đại (tính đến tuổi thọ của giống chó nhỏ, trung bình và khổng lồ)."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "Công cụ ước tính thuế bất động sản & tài khoản ký quỹ (Mỹ)",
+    "title": "Công cụ ước tính thuế bất động sản &amp; ký quỹ (Mỹ) - Chi tiết khoản trích thế chấp hàng tháng",
+    "description": "Tính khoản trích ký quỹ thuế bất động sản và bảo hiểm nhà hàng tháng dựa trên thuế suất quận địa phương, tỷ lệ millage và giá trị thị trường của ngôi nhà."
+  },
+  "real-estate-commission-calculator": {
+    "name": "Công cụ tính hoa hồng môi giới bất động sản & tỷ lệ chia (Mỹ)",
+    "title": "Công cụ tính hoa hồng môi giới bất động sản & tỷ lệ chia (Mỹ) | MultiTools Hub",
+    "description": "Tính tỷ lệ chia hoa hồng môi giới bất động sản, phần giữa sàn niêm yết và sàn người mua, phí nhượng quyền thương hiệu, phí bàn làm việc và thu nhập ròng sau thuế tự doanh."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "Công cụ tính điểm hòa vốn tái cấp vốn thế chấp (Mỹ)",
+    "title": "Công cụ tính điểm hòa vốn tái cấp vốn thế chấp (Mỹ) - Chi phí hoàn tất vs Tiết kiệm hàng tháng",
+    "description": "Tính chính xác số tháng cần thiết để thu hồi chi phí tái cấp vốn và phân tích tổng số tiền lãi tiết kiệm được giữa khoản thế chấp hiện tại và lãi suất vay mới."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "Công cụ tính tỷ suất cho thuê & Cap Rate (Mỹ)",
+    "title": "Công cụ tính tỷ suất sinh lời cho thuê &amp; Tỷ suất vốn hóa (Cap Rate) (Mỹ)",
+    "description": "Phân tích bất động sản đầu tư: Thu nhập hoạt động ròng (NOI), Tỷ suất vốn hóa (Cap Rate %), Tỷ suất cho thuê gộp và Tỷ suất lợi nhuận trên vốn mặt (Cash-on-Cash)."
+  },
+  "resume-action-verb-checker": {
+    "name": "Công cụ kiểm tra động từ hành động & từ khóa CV chuẩn Mỹ",
+    "title": "Công cụ kiểm tra động từ hành động &amp; từ khóa mạnh cho CV - Tối ưu ATS",
+    "description": "Quét các gạch đầu dòng trong CV để tìm cách diễn đạt yếu hoặc bị động và thay thế bằng các động từ hành động mạnh mẽ trong Lãnh đạo, Kỹ thuật và Tăng trưởng."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "Công cụ ước tính tiền xăng & thời gian dừng nghỉ chuyến đi đường dài (Mỹ)",
+    "title": "Công cụ ước tính tiền xăng &amp; thời gian di chuyển đường dài (Mỹ) - Chi phí nhiên liệu &amp; Trạm nghỉ",
+    "description": "Tính chi phí nhiên liệu, số gallon cần thiết, thời gian lái xe và các điểm dừng nghỉ đề xuất cho hành trình đường cao tốc xuyên bang dựa trên mức tiêu thụ MPG và giá xăng."
+  },
+  "salary-to-hourly-converter": {
+    "name": "Công cụ quy đổi lương năm sang lương theo giờ (Mỹ)",
+    "title": "Công cụ quy đổi lương năm sang lương theo giờ (Mỹ) - Chi tiết Năm, Tháng, Tuần &amp; Giờ",
+    "description": "Quy đổi mức lương năm sang mức trả chính xác theo giờ, thu nhập hàng ngày, thù lao hàng tuần và hệ số làm thêm giờ dựa trên chuẩn 2.080 giờ làm việc mỗi năm."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "Công cụ tính thuế bán hàng & chia tiền tip (Mỹ)",
+    "title": "Công cụ tính thuế bán hàng & chia tiền tip (Mỹ) | MultiTools Hub",
+    "description": "Tính chính xác thuế bán hàng theo bang tại Mỹ, tỷ lệ tiền tip nhà hàng (15%, 18%, 20%, 25%) và chia đều hóa đơn với bạn bè. Bảo mật 100%, chạy hoàn toàn trên trình duyệt."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "Công cụ tính ngược thuế bán hàng (Mỹ)",
+    "title": "Công cụ tính ngược thuế bán hàng (Mỹ) - Tách giá trước thuế từ tổng hóa đơn",
+    "description": "Tính ngược số tiền trước thuế, giá ròng và số tiền thuế bán hàng chính xác đã trả từ tổng hóa đơn cuối cùng với mức thuế suất tùy chỉnh theo bang và thành phố."
+  },
+  "grade-percentage-to-letter": {
+    "name": "Công cụ quy đổi điểm phần trăm sang điểm chữ (Hệ thống trường học Mỹ)",
+    "title": "Công cụ quy đổi điểm phần trăm sang điểm chữ (Mỹ) - Thang điểm tiêu chuẩn &amp; Trung học",
+    "description": "Quy đổi điểm kiểm tra theo phần trăm sang điểm chữ (A+, A, A-, B+, B, C, D, F) kèm điểm chất lượng GPA, ngưỡng đạt/trượt và danh hiệu học thuật."
+  },
+  "us-lease-proration-calculator": {
+    "name": "Công cụ tính tiền đặt cọc & tiền thuê nhà theo tỷ lệ ngày (Mỹ)",
+    "title": "Công cụ tính tiền đặt cọc &amp; tiền thuê nhà theo tỷ lệ ngày (Mỹ) - Tiền thuê chuyển vào giữa tháng",
+    "description": "Tính chính xác tiền thuê nhà theo tỷ lệ cho ngày dọn vào giữa tháng (theo phương pháp ngân hàng 30 ngày so với số ngày thực tế trong tháng) và tổng chi phí dọn vào gồm tiền cọc."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "Công cụ ước tính thuế tự doanh (1099) & khoản nộp hàng quý (Mỹ)",
+    "title": "Công cụ ước tính thuế tự doanh (1099) &amp; Khoản thuế tạm nộp hàng quý (Mỹ)",
+    "description": "Tính thuế tự doanh theo Schedule SE (15,3%), điều chỉnh lợi nhuận ròng (92,35%) và số tiền chứng từ thuế ước tính hàng quý của IRS (1040-ES)."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "Công cụ quy đổi cỡ giày, áo & nhẫn chuẩn Mỹ",
+    "title": "Công cụ quy đổi cỡ giày, quần áo &amp; nhẫn quốc tế (Mỹ)",
+    "description": "Quy đổi cỡ giày Mỹ (US) sang UK, EU và CM Nhật Bản, đồng thời quy đổi đường kính/chu vi ngón tay theo milimet sang cỡ nhẫn tiêu chuẩn Mỹ."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "Công cụ ước tính chi phí khởi nghiệp doanh nghiệp nhỏ (Mỹ)",
+    "title": "Công cụ ước tính chi phí khởi nghiệp doanh nghiệp nhỏ (Mỹ) - Lập kế hoạch vốn &amp; Dòng tiền vận hành",
+    "description": "Tính chi phí đầu tư ban đầu một lần, phí đăng ký LLC, hàng tồn kho khởi điểm và vốn lưu động vận hành trong 6 tháng cho doanh nghiệp mới."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "Trình in phong bì & nhãn vận chuyển chuẩn Mỹ (4x6 & Avery 5160)",
+    "title": "Trình in phong bì & nhãn vận chuyển chuẩn Mỹ (4x6 & Avery 5160) | MultiTools Hub",
+    "description": "Tạo nhãn vận chuyển in nhiệt trực tiếp 4x6 inch, trang nhãn dán địa chỉ Avery 5160 (30 nhãn trên mỗi trang US Letter) và tệp PDF phong bì doanh nghiệp #10 để in ngay tại chỗ."
+  },
+  "us-student-loan-calculator": {
+    "name": "Công cụ tính trả nợ & khấu hao khoản vay sinh viên (Mỹ)",
+    "title": "Công cụ tính trả nợ &amp; khấu hao khoản vay sinh viên (Mỹ) - Gói tiêu chuẩn vs Gói IDR",
+    "description": "Tính số tiền trả nợ vay sinh viên hàng tháng, tổng tiền lãi theo lịch trả nợ từ 10 đến 25 năm và so sánh gói trả tiêu chuẩn với các gói trả theo thu nhập (IDR)."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "Công cụ lên lịch họp theo múi giờ Mỹ (EST, CST, MST, PST)",
+    "title": "Công cụ lên lịch họp theo múi giờ Mỹ (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "Điều phối các cuộc họp nhóm từ xa và cuộc gọi khách hàng trên cả 6 múi giờ Mỹ (Eastern, Central, Mountain, Pacific, Alaska, Hawaii). Hiển thị trực quan giờ làm việc trùng nhau và sao chép lời mời chỉ với 1 nhấp chuột."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "Hướng dẫn văn hóa tiền tip & tính phí phục vụ tại Mỹ",
+    "title": "Hướng dẫn văn hóa tiền tip &amp; Tính tiền boa (Mỹ) - Ăn uống, Giao hàng &amp; Xe công nghệ",
+    "description": "Tính mức tiền tip hợp lý tại Mỹ cho nhà hàng (18%, 20%, 22%), giao đồ ăn, xe công nghệ, nhân viên pha chế và tiệm làm tóc kèm tính năng chia hóa đơn."
+  },
+  "wedding-budget-allocator": {
+    "name": "Công cụ phân bổ ngân sách đám cưới / sự kiện (Mỹ)",
+    "title": "Công cụ phân bổ ngân sách đám cưới &amp; sự kiện (Mỹ) - Tỷ lệ chi tiêu chuẩn ngành",
+    "description": "Phân bổ tổng ngân sách đám cưới hoặc tiệc chiêu đãi của bạn cho địa điểm tổ chức, tiệc ăn uống, chụp ảnh, trang trí hoa, trang phục và quỹ dự phòng khẩn cấp."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "Công cụ quy đổi Yard vuông, Feet vuông & Mẫu Anh (Mỹ)",
+    "title": "Công cụ quy đổi diện tích đất (Mỹ) - Feet vuông, Yard vuông, Mẫu Anh &amp; Hecta",
+    "description": "Quy đổi kích thước đất và bất động sản giữa Feet vuông (sq ft), Yard vuông, Mẫu Anh (43.560 sq ft) và Hecta theo hệ mét."
+  },
+  "user-agent-inspector": {
+    "name": "Trình kiểm tra User-Agent & Trình duyệt",
+    "title": "Trình kiểm tra User-Agent &amp; Khả năng trình duyệt - Kiểm tra môi trường máy khách",
+    "description": "Kiểm tra chuỗi user-agent của trình duyệt, nền tảng, nhân trình duyệt, ngôn ngữ, cookie và các tính năng HTML5 Web API hiện đại."
+  },
+  "utm-campaign-url-builder": {
+    "name": "Trình tạo URL chiến dịch UTM",
+    "title": "Trình tạo URL chiến dịch UTM - Theo dõi chiến dịch Google Analytics",
+    "description": "Thêm các tham số theo dõi UTM chuẩn của Google Analytics (utm_source, utm_medium, utm_campaign, utm_term, utm_content) vào đường dẫn URL."
+  },
+  "uuid-nanoid-generator": {
+    "name": "Trình tạo UUID & NanoID",
+    "title": "Trình tạo UUID &amp; NanoID - Mã định danh duy nhất bảo mật mật mã",
+    "description": "Tạo hàng loạt UUID v4 bảo mật mật mã và NanoID an toàn cho URL bằng Web Crypto tích hợp sẵn của trình duyệt."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "Công cụ tính thuế VAT đảo ngược & thuế suất xuyên biên giới",
+    "title": "Công cụ tính thuế VAT đảo ngược EU &amp; Thuế suất B2B xuyên biên giới",
+    "description": "Tính thuế Giá trị gia tăng (VAT) xuyên biên giới Liên minh Châu Âu, áp dụng miễn trừ cơ chế đảo ngược nghĩa vụ thuế B2B (Điều 196) và tách tổng hóa đơn trước thuế với sau thuế."
+  },
+  "vcard-qr-generator": {
+    "name": "Trình tạo mã QR danh bạ vCard",
+    "title": "Trình tạo mã QR danh bạ vCard - Mã QR danh thiếp điện tử",
+    "description": "Tạo mã QR vCard 3.0 tiêu chuẩn chứa tên, số điện thoại, email, trang web và công ty của bạn để lưu nhanh vào danh bạ điện thoại."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF sang PDF",
+    "title": "VCF sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi danh bạ vCard (.vcf) và bản ghi số điện thoại thành danh bạ PDF dễ đọc."
+  },
+  "vintage-sepia-filter": {
+    "name": "Bộ lọc ảnh Cổ điển, Sepia & Màu phim",
+    "title": "Bộ lọc ảnh Cổ điển, Sepia &amp; Màu phim - Hiệu ứng ảnh hoài cổ",
+    "description": "Áp dụng tông màu sepia ấm áp, màu phim thập niên 70 hoài cổ, sắc ấm Polaroid và hiệu ứng tối góc nhẹ nhàng cho ảnh của bạn."
+  },
+  "volume-converter": {
+    "name": "Công cụ chuyển đổi thể tích & dung tích chất lỏng",
+    "title": "Công cụ chuyển đổi thể tích &amp; chất lỏng - Lít, Gallon, Cốc, Mililít &amp; Fl Oz",
+    "description": "Chuyển đổi thể tích chất lỏng giữa lít, gallon Mỹ, ounce chất lỏng (fl oz), cốc (cup), thìa canh, mililít và mét khối."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT sang PDF",
+    "title": "VTT sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi tệp phụ đề video web WebVTT thành kịch bản đọc được định dạng gọn gàng dưới dạng PDF."
+  },
+  "webp-to-avif": {
+    "name": "Trình chuyển đổi WebP sang AVIF",
+    "title": "Trình chuyển đổi WebP sang AVIF - Chuyển WebP sang AVIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng AVIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-bmp": {
+    "name": "Trình chuyển đổi WebP sang BMP",
+    "title": "Trình chuyển đổi WebP sang BMP - Chuyển WebP sang BMP trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng BMP trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-gif": {
+    "name": "Trình chuyển đổi WebP sang GIF",
+    "title": "Trình chuyển đổi WebP sang GIF - Chuyển WebP sang GIF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng GIF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-ico": {
+    "name": "Trình chuyển đổi WebP sang ICO",
+    "title": "Trình chuyển đổi WebP sang ICO - Chuyển WebP sang ICO trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng ICO trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-jpg": {
+    "name": "Trình chuyển đổi WebP sang JPG",
+    "title": "Trình chuyển đổi WebP sang JPG - Chuyển WebP sang JPG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng JPG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-pdf": {
+    "name": "WebP sang PDF",
+    "title": "WebP sang PDF - Công cụ trình duyệt trực tuyến miễn phí | MultiTools Hub",
+    "description": "Chuyển đổi đồ họa web WebP hiện đại thành tài liệu PDF độ phân giải cao sẵn sàng để in."
+  },
+  "webp-to-png": {
+    "name": "Trình chuyển đổi WebP sang PNG",
+    "title": "Trình chuyển đổi WebP sang PNG - Chuyển WebP sang PNG trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng PNG trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "webp-to-tiff": {
+    "name": "Trình chuyển đổi WebP sang TIFF",
+    "title": "Trình chuyển đổi WebP sang TIFF - Chuyển WebP sang TIFF trực tuyến miễn phí",
+    "description": "Chuyển đổi ảnh WebP sang định dạng TIFF trực tuyến miễn phí. Chuyển đổi hàng loạt nhanh chóng, chất lượng cao với tùy chỉnh chất lượng, kiểm soát độ trong suốt và tải xuống tệp ZIP ngay lập tức."
+  },
+  "weight-mass-converter": {
+    "name": "Công cụ chuyển đổi trọng lượng & khối lượng",
+    "title": "Công cụ chuyển đổi trọng lượng &amp; khối lượng - kg, lbs, oz, stone, g, tấn",
+    "description": "Chuyển đổi giữa kilôgam, pound, ounce, gam, miligam, stone và tấn với phép tính hai chiều tức thì."
+  },
+  "weighted-grade-calculator": {
+    "name": "Công cụ tính điểm thi cuối kỳ mục tiêu theo trọng số",
+    "title": "Công cụ tính điểm thi cuối kỳ mục tiêu theo trọng số - Cần bao nhiêu điểm để đạt?",
+    "description": "Tính điểm thi cuối kỳ tối thiểu cần đạt để qua môn học hoặc đạt được mức điểm chữ mục tiêu của bạn (A, B, C)."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Trình tạo thẻ mã QR Wi-Fi",
+    "title": "Trình tạo thẻ mã QR Wi-Fi - Thẻ Wi-Fi cho khách có thể in",
+    "description": "Tạo thẻ đặt bàn truy cập Wi-Fi kèm mã QR sẵn sàng in để khách và khách hàng kết nối ngay lập tức chỉ bằng cách hướng camera điện thoại."
+  },
+  "word-character-counter": {
+    "name": "Công cụ đếm từ, ký tự & câu",
+    "title": "Công cụ đếm từ, ký tự, câu &amp; đoạn văn - Thống kê văn bản trực tiếp",
+    "description": "Tính tổng số từ, số ký tự (bao gồm và không bao gồm khoảng trắng), số câu, đoạn văn, thời gian đọc và thời gian nói theo thời gian thực."
+  },
+  "world-clock-timezone-converter": {
+    "name": "Đồng hồ thế giới & Chuyển đổi múi giờ",
+    "title": "Đồng hồ thế giới &amp; Chuyển đổi múi giờ - Điều phối giờ họp toàn cầu",
+    "description": "Điều phối các cuộc họp qua nhiều múi giờ toàn cầu (New York, London, Tokyo, Sydney, San Francisco, Dubai) với đồng hồ hiển thị trực tiếp."
+  },
+  "world-currency-symbols": {
+    "name": "Bảng tra cứu ký hiệu & mã tiền tệ thế giới",
+    "title": "Tra cứu nhanh ký hiệu tiền tệ thế giới &amp; mã ISO 4217",
+    "description": "Danh mục toàn diện các ký hiệu tiền tệ thế giới, mã ba chữ cái ISO 4217 (USD, EUR, GBP, JPY), thực thể ký tự HTML và quy ước định dạng."
+  },
+  "xml-formatter-validator": {
+    "name": "Trình định dạng & xác thực XML",
+    "title": "Trình định dạng &amp; xác thực XML - Làm đẹp &amp; Kiểm tra cú pháp XML trực tuyến",
+    "description": "Định dạng, thụt lề, làm đẹp và xác thực tài liệu XML với tính năng phát hiện lỗi DOMParser và căn chỉnh thẻ tự động."
+  },
+  "xml-sitemap-generator": {
+    "name": "Trình tạo Sitemap XML",
+    "title": "Trình tạo Sitemap XML từ danh sách URL - Trình tạo XML cho Google Search Console",
+    "description": "Tạo tệp sitemap.xml hợp lệ, chuẩn quy tắc từ danh sách URL với thẻ changefreq và priority tùy chỉnh."
+  },
+  "yaml-toml-json-converter": {
+    "name": "Trình chuyển đổi cấu hình YAML / TOML / JSON",
+    "title": "Trình chuyển đổi cấu hình đa định dạng YAML, TOML &amp; JSON",
+    "description": "Chuyển đổi cấu hình phần mềm có cấu trúc giữa YAML, TOML và JSON với định dạng cú pháp và phát hiện lỗi trực tiếp trên trình duyệt."
+  },
+  "thumbnail-previewer": {
+    "name": "Trình xem trước ảnh thu nhỏ YouTube & Reels - Thử CTR & giao diện di động",
+    "title": "Trình xem trước ảnh thu nhỏ YouTube & Reels - Thử CTR & giao diện di động | MultiTools Hub",
+    "description": "Kiểm tra tỷ lệ nhấp CTR ảnh thu nhỏ YouTube, độ tương phản tiêu đề và khả năng dễ đọc trên bản mô phỏng bảng tin Máy tính, Di động và Chế độ tối trực tiếp. Công cụ trình duyệt miễn phí 100%."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "Trình định dạng Hashtag & Từ khóa YouTube",
+    "title": "Trình định dạng Hashtag &amp; Từ khóa YouTube - Làm sạch thẻ #Tag",
+    "description": "Làm sạch, định dạng và loại bỏ trùng lặp các hashtag YouTube có tiền tố #, xóa dấu câu, chuyển thẻ nhiều từ sang dạng camelCase và giới hạn trong 3 vị trí hashtag nổi bật."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "Bộ đếm ký tự Tiêu đề, Mô tả & Thẻ YouTube",
+    "title": "Bộ đếm ký tự Tiêu đề, Mô tả &amp; Thẻ YouTube - Giới hạn ký tự trực tiếp",
+    "description": "Theo dõi giới hạn ký tự chính thức của YouTube theo thời gian thực: Tiêu đề (tối đa 100, lý tưởng 70), Mô tả (tối đa 5000, đoạn xem trước 150) và Thẻ (tối đa 500)."
+  }
+}

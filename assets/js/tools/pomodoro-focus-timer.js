@@ -35,7 +35,7 @@
           } else {
             clearInterval(timer);
             isRunning = false;
-            btnToggle.textContent = 'Start';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
             playChime();
             if (window.showToast) window.showToast('Pomodoro session completed!', 'success');
           }
@@ -45,11 +45,11 @@
           if (isRunning) {
             clearInterval(timer);
             isRunning = false;
-            btnToggle.textContent = 'Resume';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Resume"):'Resume');
           } else {
             timer = setInterval(tick, 1000);
             isRunning = true;
-            btnToggle.textContent = 'Pause';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Pause"):'Pause');
           }
         });
 
@@ -57,7 +57,7 @@
           clearInterval(timer);
           isRunning = false;
           remaining = totalSecs;
-          btnToggle.textContent = 'Start';
+          btnToggle.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
           updateDisplay();
         });
 
@@ -65,7 +65,7 @@
           btn.addEventListener('click', () => {
             clearInterval(timer);
             isRunning = false;
-            btnToggle.textContent = 'Start';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
             totalSecs = parseInt(btn.getAttribute('data-time'));
             remaining = totalSecs;
             statusEl.textContent = btn.getAttribute('data-label');

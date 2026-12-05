@@ -207,7 +207,7 @@ const homepageHtml = `<!DOCTYPE html>
   <script>try{if(sessionStorage.getItem('gh-announce-dismissed')==='1')document.documentElement.classList.add('gh-announce-dismissed');}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>363 Free Online Tools for Everyday Tasks</title>
-  <meta name="description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
+  <meta name="description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free.">
   <link rel="canonical" href="https://multitoolshub.de5.net/">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="yandex-verification" content="e34013a9e96149a8">
@@ -225,7 +225,7 @@ const homepageHtml = `<!DOCTYPE html>
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://multitoolshub.de5.net/">
   <meta property="og:title" content="MultiTools Hub – 363 Free Online Tools for Everyday Tasks">
-  <meta property="og:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
+  <meta property="og:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free.">
   <meta property="og:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -234,7 +234,7 @@ const homepageHtml = `<!DOCTYPE html>
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MultiTools Hub – 363 Free Online Tools for Everyday Tasks">
-  <meta name="twitter:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.">
+  <meta name="twitter:description" content="Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free.">
   <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
 
   <!-- Tailwind CSS Precompiled -->
@@ -392,7 +392,7 @@ const homepageHtml = `<!DOCTYPE html>
 
         <!-- Supporting Text -->
         <p class="mt-4 text-xs sm:text-sm text-zinc-400 max-w-2xl mx-auto leading-relaxed font-normal">
-          Explore 363 free online tools for PDF conversion, image editing, calculators, text utilities, and more. No downloads or registration required. Fast, simple, and free to use.
+          Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free.
         </p>
 
         <!-- Accessible Screen Reader Live Announcer -->

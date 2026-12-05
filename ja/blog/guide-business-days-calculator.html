@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr" class="dark scroll-smooth">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XWW83V3RKS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-XWW83V3RKS');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>営業日・稼働日数計算機の使い方：完全ガイド＆チュートリアル | MultiTools Hub</title>
+  <meta name="description" content="この包括的な技術チュートリアルで無料のオンライン「営業日・稼働日数計算機」を使いこなしましょう。ステップごとの手順、ベストプラクティス、活用のコツを解説します。">
+  <link rel="canonical" href="https://multitoolshub.de5.net/ja/blog/guide-business-days-calculator">
+  <!-- i18n-hreflang-start -->
+  <link rel="alternate" hreflang="en" href="https://multitoolshub.de5.net/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="es" href="https://multitoolshub.de5.net/es/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="pt-BR" href="https://multitoolshub.de5.net/pt-br/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="hi" href="https://multitoolshub.de5.net/hi/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="zh-CN" href="https://multitoolshub.de5.net/zh-cn/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="ar" href="https://multitoolshub.de5.net/ar/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="fr" href="https://multitoolshub.de5.net/fr/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="de" href="https://multitoolshub.de5.net/de/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="ja" href="https://multitoolshub.de5.net/ja/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="bn" href="https://multitoolshub.de5.net/bn/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="id" href="https://multitoolshub.de5.net/id/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="ru" href="https://multitoolshub.de5.net/ru/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="ko" href="https://multitoolshub.de5.net/ko/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="tr" href="https://multitoolshub.de5.net/tr/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="it" href="https://multitoolshub.de5.net/it/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="vi" href="https://multitoolshub.de5.net/vi/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="nl" href="https://multitoolshub.de5.net/nl/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="pl" href="https://multitoolshub.de5.net/pl/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="th" href="https://multitoolshub.de5.net/th/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="ur" href="https://multitoolshub.de5.net/ur/blog/guide-business-days-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://multitoolshub.de5.net/blog/guide-business-days-calculator">
+  <!-- i18n-hreflang-end -->
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/images/icon-192.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MultiTools Hub">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://multitoolshub.de5.net/ja/blog/guide-business-days-calculator">
+  <meta property="og:title" content="営業日・稼働日数計算機の使い方：完全ガイド＆チュートリアル | MultiTools Hub">
+  <meta property="og:description" content="この包括的な技術チュートリアルで無料のオンライン「営業日・稼働日数計算機」を使いこなしましょう。ステップごとの手順、ベストプラクティス、活用のコツを解説します。">
+  <meta property="og:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="How to Use Business Days Calculator | MultiTools Hub">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="営業日・稼働日数計算機の使い方：完全ガイド＆チュートリアル | MultiTools Hub">
+  <meta name="twitter:description" content="この包括的な技術チュートリアルで無料のオンライン「営業日・稼働日数計算機」を使いこなしましょう。ステップごとの手順、ベストプラクティス、活用のコツを解説します。">
+  <meta name="twitter:image" content="https://multitoolshub.de5.net/assets/images/og-image.png">
+
+  <link rel="stylesheet" href="/assets/css/tailwind.min.css?v=1.0">
+  <script src="/assets/js/vendor/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "営業日・稼働日数計算機の使い方：完全ガイド＆チュートリアル",
+      "description": "この包括的な技術チュートリアルで無料のオンライン「営業日・稼働日数計算機」を使いこなしましょう。ステップごとの手順、ベストプラクティス、活用のコツを解説します。",
+      "image": "https://multitoolshub.de5.net/assets/images/og-image.png",
+      "author": {
+        "@type": "Organization",
+        "name": "MultiTools Hub Editorial Team",
+        "url": "https://multitoolshub.de5.net/ja/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MultiTools Hub",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://multitoolshub.de5.net/assets/images/favicon.svg"
+        }
+      },
+      "datePublished": "2026-11-19",
+      "dateModified": "2026-11-20",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://multitoolshub.de5.net/ja/blog/guide-business-days-calculator"
+      },
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "営業日・稼働日数計算機 を機密データと一緒に使用しても安全ですか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, 100%. All processing occurs strictly within your browser's local sandbox memory. No files, text, or parameters are ever sent across the network or stored on any server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to create an account or pay a subscription fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。営業日・稼働日数計算機 は完全に無料で使用でき、アカウントは必要ありません。サブスクリプション プランや、隠れた使用量の上限もありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "モバイルデバイスで 営業日・稼働日数計算機 を使用できますか?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. MultiTools Hub is fully responsive and touch-optimized, offering full desktop functionality on iPhones, iPads, Android smartphones, and tablets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the tool work when offline or on unstable networks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Once the web page is loaded in your browser, all processing scripts run locally without requiring an active internet connection."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://multitoolshub.de5.net/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ガイド・ブログ",
+          "item": "https://multitoolshub.de5.net/ja/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "営業日・稼働日数計算機",
+          "item": "https://multitoolshub.de5.net/ja/blog/guide-business-days-calculator"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col font-sans">
+
+  <!-- Sticky Glassmorphic Header -->
+  <!-- Header -->
+    <!-- Header -->
+  <header class="sticky top-0 z-50 bg-[#0b0f19] border-b border-slate-800 transition-colors">
+    <div class="w-full max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10 h-14 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo Lockup -->
+      <a href="/ja/" class="flex items-center gap-3 group flex-shrink-0">
+        <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white shadow-sm group-hover:bg-indigo-500 transition-all flex-shrink-0">
+          <i data-lucide="layers" class="w-5 h-5"></i>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <span class="text-base font-bold tracking-tight text-white group-hover:text-indigo-400 transition-colors">MultiTools Hub</span>
+          <span class="hidden sm:inline-block px-2 py-0.5 text-xs font-mono font-semibold rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">363種類のツール</span>
+        </div>
+      </a>
+
+      <!-- Desktop Primary Navigation -->
+      <nav class="hidden lg:flex items-center gap-1.5 xl:gap-2 text-sm font-semibold text-slate-200">
+        <a href="/ja/" class="px-2.5 py-1.5 rounded-lg text-xs sm:text-[13px] hover:text-white hover:bg-slate-800/80 transition-all">
+          ホーム
+        </a>
+
+        <!-- 13 Categories Suite Dropdown -->
+        <div class="relative group">
+          <button type="button" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs sm:text-[13px] hover:text-white hover:bg-slate-800/80 transition-all" aria-expanded="false">
+            <i data-lucide="grid" class="w-4 h-4 text-indigo-400"></i>
+            <span>すべてのカテゴリ</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 group-hover:text-white opacity-70 group-hover:rotate-180 transition-transform duration-200"></i>
+          </button>
+          
+          <div class="absolute left-0 top-full pt-2 hidden group-hover:block z-[100]">
+            <div class="w-[520px] max-w-[calc(100vw-2rem)] p-4 rounded-2xl bg-[#0b0f19] border border-slate-800 shadow-2xl">
+              <div class="px-1 pb-2.5 mb-2.5 flex items-center justify-between border-b border-slate-800">
+                <span class="text-xs font-bold text-white uppercase tracking-wider">13の専門ツールスイート</span>
+                <span class="text-xs font-mono text-indigo-400">363種類のブラウザ完結ユーティリティ</span>
+              </div>
+              <div class="grid grid-cols-2 gap-1 text-xs">
+                <a href="/ja/categories/pdf" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">PDFスイート</span><span class="text-[11px] font-mono text-slate-500">32</span>
+                </a>
+                <a href="/ja/categories/converters" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">変換ツール</span><span class="text-[11px] font-mono text-slate-500">84</span>
+                </a>
+                <a href="/ja/categories/developer" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">開発者向け</span><span class="text-[11px] font-mono text-slate-500">30</span>
+                </a>
+                <a href="/ja/categories/utility" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">ユーティリティ</span><span class="text-[11px] font-mono text-slate-500">84</span>
+                </a>
+                <a href="/ja/categories/finance" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">金融・税務</span><span class="text-[11px] font-mono text-slate-500">33</span>
+                </a>
+                <a href="/ja/categories/image" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">画像ツール</span><span class="text-[11px] font-mono text-slate-500">25</span>
+                </a>
+                <a href="/ja/categories/creator" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">クリエイター</span><span class="text-[11px] font-mono text-slate-500">18</span>
+                </a>
+                <a href="/ja/categories/text" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">テキスト・リスト</span><span class="text-[11px] font-mono text-slate-500">12</span>
+                </a>
+                <a href="/ja/categories/productivity" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">生産性向上</span><span class="text-[11px] font-mono text-slate-500">11</span>
+                </a>
+                <a href="/ja/categories/seo" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">SEO</span><span class="text-[11px] font-mono text-slate-500">9</span>
+                </a>
+                <a href="/ja/categories/usa-lifestyle" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">米国規格</span><span class="text-[11px] font-mono text-slate-500">9</span>
+                </a>
+                <a href="/ja/categories/health" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">健康管理</span><span class="text-[11px] font-mono text-slate-500">8</span>
+                </a>
+                <a href="/ja/categories/global" class="flex items-center justify-between p-2 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white transition-colors">
+                  <span class="font-medium">国際貿易</span><span class="text-[11px] font-mono text-slate-500">8</span>
+                </a>
+                <a href="/ja/#catalog-section" class="flex items-center justify-between p-2 rounded-lg bg-indigo-600/10 text-indigo-400 font-semibold hover:bg-indigo-600/20 transition-colors">
+                  <span>全363種を見る</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="/ja/blog" class="px-2.5 py-1.5 rounded-lg text-xs sm:text-[13px] hover:text-white hover:bg-slate-800/80 transition-all">
+          ガイド・ブログ
+        </a>
+        <a href="/ja/about" class="px-2.5 py-1.5 rounded-lg text-xs sm:text-[13px] hover:text-white hover:bg-slate-800/80 transition-all">
+          概要
+        </a>
+        <a href="/ja/contact" class="px-2.5 py-1.5 rounded-lg text-xs sm:text-[13px] hover:text-white hover:bg-slate-800/80 transition-all">
+          お問い合わせ
+        </a>
+      </nav>
+
+      <!-- Right Header Controls -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div id="lang-selector-mount" class="flex-shrink-0"></div>
+
+        <button type="button" id="saved-tools-trigger-btn" class="saved-tools-trigger flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-800 bg-slate-900/90 hover:bg-slate-800 text-slate-200 hover:text-amber-400 text-xs sm:text-sm font-semibold transition-all shadow-sm" title="保存済みツール">
+          <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
+          <span class="hidden md:inline">保存済み</span>
+          <span class="saved-tools-count-badge px-2 py-0.5 text-xs font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
+        </button>
+
+        <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border border-slate-800 bg-slate-900/90 hover:bg-slate-800 text-slate-200 hover:text-white text-xs sm:text-sm font-semibold transition-all shadow-sm" title="GitHub">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-xl border border-slate-800 bg-slate-900/90 text-slate-200 hover:text-white hover:bg-slate-800 transition-all" title="ナビゲーションメニューを開く">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm hidden transition-opacity"></div>
+  <div id="mobile-menu-drawer" class="fixed top-0 right-0 z-50 h-full w-80 max-w-[85vw] bg-[#0b0f19] border-l border-slate-800 p-6 flex flex-col justify-between transform translate-x-full transition-transform duration-300 overflow-y-auto">
+    <div>
+      <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+        <a href="/ja/" class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+            <i data-lucide="layers" class="w-4 h-4"></i>
+          </div>
+          <span class="font-bold text-white text-base">MultiTools Hub</span>
+        </a>
+        <button type="button" id="mobile-menu-close" class="inline-flex items-center justify-center p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors" title="ナビゲーションメニューを閉じる">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="mt-4 space-y-2">
+        <a href="/ja/" class="flex items-center gap-2.5 py-2 px-3 rounded-lg bg-indigo-500/10 text-indigo-400 font-semibold text-xs">
+          <i data-lucide="home" class="w-4 h-4"></i>
+          <span>ホーム</span>
+        </a>
+        <button type="button" id="saved-tools-mobile-trigger" class="saved-tools-trigger w-full flex items-center justify-between py-2 px-3 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 font-semibold text-xs transition-colors">
+          <div class="flex items-center gap-2">
+            <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
+            <span>保存済みツール</span>
+          </div>
+          <span class="saved-tools-count-badge px-1.5 py-0.5 text-[10px] font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
+        </button>
+        <a href="/ja/blog" class="flex items-center gap-2.5 py-2 px-3 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-white font-medium text-xs transition-colors">
+          <i data-lucide="book-open" class="w-4 h-4 text-indigo-400"></i>
+          <span>ガイド・ブログ</span>
+        </a>
+
+        <div class="pt-2 border-t border-slate-800/80">
+          <p class="text-[11px] font-semibold text-slate-400 mb-2 flex items-center justify-between">
+            <span>ツールスイート（13カテゴリ）</span>
+            <span class="text-[10px] font-mono text-indigo-400">363種類のツール</span>
+          </p>
+          <div class="grid grid-cols-2 gap-1 text-xs">
+            <a href="/ja/categories/pdf" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">PDFスイート</span><span class="font-mono text-slate-500 text-[10px]">32</span></a>
+            <a href="/ja/categories/converters" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">変換ツール</span><span class="font-mono text-slate-500 text-[10px]">84</span></a>
+            <a href="/ja/categories/developer" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">開発者向け</span><span class="font-mono text-slate-500 text-[10px]">30</span></a>
+            <a href="/ja/categories/utility" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">ユーティリティ</span><span class="font-mono text-slate-500 text-[10px]">84</span></a>
+            <a href="/ja/categories/finance" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">金融・税務</span><span class="font-mono text-slate-500 text-[10px]">33</span></a>
+            <a href="/ja/categories/image" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">画像ツール</span><span class="font-mono text-slate-500 text-[10px]">25</span></a>
+            <a href="/ja/categories/creator" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">クリエイター</span><span class="font-mono text-slate-500 text-[10px]">18</span></a>
+            <a href="/ja/categories/text" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">テキスト・リスト</span><span class="font-mono text-slate-500 text-[10px]">12</span></a>
+            <a href="/ja/categories/productivity" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">生産性向上</span><span class="font-mono text-slate-500 text-[10px]">11</span></a>
+            <a href="/ja/categories/seo" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">SEO</span><span class="font-mono text-slate-500 text-[10px]">9</span></a>
+            <a href="/ja/categories/usa-lifestyle" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">米国規格</span><span class="font-mono text-slate-500 text-[10px]">9</span></a>
+            <a href="/ja/categories/health" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">健康管理</span><span class="font-mono text-slate-500 text-[10px]">8</span></a>
+            <a href="/ja/categories/global" class="py-1 px-2 rounded hover:bg-slate-800 text-slate-300 hover:text-white flex justify-between"><span class="truncate">国際貿易</span><span class="font-mono text-slate-500 text-[10px]">8</span></a>
+          </div>
+        </div>
+
+        <div class="pt-3 border-t border-slate-800 space-y-1 text-xs">
+          <a href="/ja/about" class="block py-1 text-slate-400 hover:text-white">MultiTools Hubについて</a>
+          <a href="/ja/contact" class="block py-1 text-slate-400 hover:text-white">サポートに連絡</a>
+          <a href="/ja/privacy-policy" class="block py-1 text-slate-400 hover:text-white">プライバシーポリシー</a>
+          <a href="/ja/terms" class="block py-1 text-slate-400 hover:text-white">利用規約</a>
+        </div>
+        <div id="mobile-lang-selector-mount"></div>
+      </div>
+    </div>
+  </div>
+
+  <main class="flex-1 py-10 max-w-4xl mx-auto px-4 sm:px-6 w-full">
+    <article class="space-y-10">
+
+      
+      <!-- Article Header / Hero -->
+      <div class="space-y-4 mb-8">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200/60 dark:border-indigo-800/60 text-xs font-semibold text-indigo-600 dark:text-indigo-400">
+          <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+          <span>包括的技術ガイド＆チュートリアル</span>
+        </div>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+          How to Use Business Days Calculator: Complete Guide & Tutorial
+        </h1>
+        <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
+          Learn how to get the most out of our free online business days calculator. This in-depth tutorial covers practical workflows, step-by-step instructions, and key considerations for working days calculator without installing software or uploading sensitive data.
+        </p>
+      </div>
+
+      <!-- Top Primary Call-To-Action (CTA) Box -->
+      <div class="p-6 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="space-y-1 text-center sm:text-left">
+          <span class="text-xs uppercase font-extrabold tracking-wider text-indigo-200">インタラクティブソリューション</span>
+          <h3 class="text-lg font-bold">今すぐ無料オンラインツールを試す</h3>
+          <p class="text-xs text-indigo-100 max-w-md">100%クライアントサイド処理。ファイルアップロード不要、完全プライベートかつ即座に実行。</p>
+        </div>
+        <a href="/ja/tools/business-days-calculator" class="px-5 py-3 rounded-xl bg-white text-indigo-700 hover:bg-indigo-50 text-xs sm:text-sm font-bold flex items-center gap-2 transition-transform flex-shrink-0 shadow-md">
+          <span>無料で営業日・稼働日数計算機を起動</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- Table of Contents -->
+      <div class="p-4 sm:p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 shadow-sm">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white flex items-center gap-2 mb-3">
+          <i data-lucide="list" class="w-4 h-4 text-indigo-600"></i>
+          <span>目次</span>
+        </h3>
+        <ol class="space-y-2 text-sm">
+          
+    <li>
+      <a href="#section-1" class="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-2">
+        <span class="text-xs text-slate-400 font-mono">1.</span>
+        <span>1. 営業日・稼働日数計算機の理解：課題と解決策</span>
+      </a>
+    </li>
+  
+    <li>
+      <a href="#section-2" class="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-2">
+        <span class="text-xs text-slate-400 font-mono">2.</span>
+        <span>2. ステップ別操作手順：営業日・稼働日数計算機の使い方</span>
+      </a>
+    </li>
+  
+    <li>
+      <a href="#section-3" class="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-2">
+        <span class="text-xs text-slate-400 font-mono">3.</span>
+        <span>3. 技術原則・計算式・ベストプラクティス</span>
+      </a>
+    </li>
+  
+    <li>
+      <a href="#section-4" class="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-2">
+        <span class="text-xs text-slate-400 font-mono">4.</span>
+        <span>4. 実践的な活用シーン・応用例</span>
+      </a>
+    </li>
+  
+          <li>
+            <a href="#section-faq" class="text-indigo-600 dark:text-indigo-400 hover:underline flex items-center gap-2">
+              <span class="text-xs text-slate-400 font-mono">5.</span>
+              <span>よくある質問（FAQ）</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Article Detailed Content Sections -->
+      <div class="space-y-10 text-slate-700 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+        
+    <section id="section-1" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">1. 営業日・稼働日数計算機の理解：課題と解決策</h2>
+      
+        <p class="leading-relaxed">
+          現代のデジタル業務では、スピードと正確さ、そして何より機密保持が求められます。顧客の機密文書、独自のソースコード、個人の財務計算、業務データのいずれを扱う場合でも、サードパーティのクラウドサーバーへ情報を送信することは、不要なセキュリティリスクや遅延、課金の壁をもたらします。
+        </p>
+        <p class="leading-relaxed">
+          <strong>営業日・稼働日数計算機</strong> was engineered to solve this exact problem. By executing 100% locally inside your web browser via standard Web APIs, Web Crypto, and Canvas rendering engines, it processes inputs instantaneously with zero bytes ever leaving your machine.
+        </p>
+        <div class="p-4 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-900/50 space-y-1">
+          <p class="text-xs font-bold text-indigo-900 dark:text-indigo-300 uppercase tracking-wider">なぜクライアントサイド処理が重要なのか</p>
+          <p class="text-xs text-indigo-800 dark:text-indigo-400 leading-relaxed">
+            従来のオンラインツールは、ファイルやデータを外部クラウドサーバーにアップロードするため、保存・キャッシュ・解析されるリスクがあります。MultiTools Hubはすべての処理をブラウザのサンドボックス内に隔離し、完全な機密性とオフライン動作能力を保証します。
+          </p>
+        </div>
+      
+    </section>
+  
+    <section id="section-2" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">2. ステップ別操作手順：営業日・稼働日数計算機の使い方</h2>
+      
+        <p class="leading-relaxed">
+          営業日・稼働日数計算機の操作は直感的で、デスクトップとモバイルのどちらでも高い効率を発揮するよう設計されています。毎回正確でプロ品質の結果を得るには、以下の手順に従ってください：
+        </p>
+        <ol class="list-decimal pl-5 space-y-3 leading-relaxed text-sm">
+          <li>
+            <strong>Provide Input:</strong> Enter your source data, upload your local file, or adjust the input sliders. The utility accepts standard formats with automatic input validation and clear inline error hints.
+          </li>
+          <li>
+            <strong>Configure Parameters:</strong> Adjust precision options, calculation modes, or layout preferences according to your project requirements. Changes are recalculated in real time.
+          </li>
+          <li>
+            <strong>Inspect Live Preview:</strong> Verify the processed output directly in the interactive preview area. Ensure that rounding, syntax, or formatting matches your exact expectations.
+          </li>
+          <li>
+            <strong>Copy, Export or Download:</strong> Use the one-click action buttons to copy the formatted output to your clipboard or download the finalized file directly to your device with zero watermarks.
+          </li>
+        </ol>
+      
+    </section>
+  
+    <section id="section-3" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">3. 技術原則・計算式・ベストプラクティス</h2>
+      
+        <p class="leading-relaxed">
+          Accuracy is paramount when working with digital utilities. Here are the core technical principles, mathematical formulas, and best practices governing <strong>営業日・稼働日数計算機</strong>:
+        </p>
+        <ul class="list-disc pl-5 space-y-2 leading-relaxed text-sm">
+          <li>
+            <strong>Standardized Precision:</strong> All mathematical and algorithmic operations adhere to strict international standards (such as IEEE 754 floating-point accuracy, RFC specifications, or relevant regulatory guidelines).
+          </li>
+          <li>
+            <strong>Defensive Input Sanitization:</strong> The utility gracefully handles edge cases such as empty values, unusual character encodings, boundary extremes, and division by zero without crashing.
+          </li>
+          <li>
+            <strong>Cross-Device Consistency:</strong> Calculations and transformations yield byte-for-byte identical outcomes regardless of whether you run them on Windows, macOS, Linux, iOS, or Android.
+          </li>
+          <li>
+            <strong>Zero-Install Portability:</strong> No plugins, browser extensions, or command-line runtimes are required. The application runs immediately in any evergreen browser.
+          </li>
+        </ul>
+      
+    </section>
+  
+    <section id="section-4" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">4. 実践的な活用シーン・応用例</h2>
+      
+        <p class="leading-relaxed">
+          Professionals and everyday users rely on <strong>営業日・稼働日数計算機</strong> across a wide variety of scenarios:
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-3">
+          <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+            <h4 class="font-bold text-xs uppercase tracking-wider text-slate-800 dark:text-slate-200 mb-1">フリーランス＆中小企業</h4>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              高額な月額ソフトウェア契約なしで、信頼性の高い見積もり作成、素材の整形、事務成果物の効率化を素早く実現します。
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+            <h4 class="font-bold text-xs uppercase tracking-wider text-slate-800 dark:text-slate-200 mb-1">エンジニア＆コンテンツクリエイター</h4>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              厳しい制作納期の中でも、構文検証やその場での形式変換、コードやメディア素材の整形を迅速に行えます。
+            </p>
+          </div>
+        </div>
+      
+    </section>
+  
+      </div>
+
+      <!-- Bottom Secondary Call-To-Action (CTA) Box -->
+      <div class="p-8 rounded-2xl bg-slate-900 dark:bg-slate-900 text-white border border-slate-800 shadow-xl space-y-4 text-center">
+        <div class="w-12 h-12 mx-auto rounded-2xl bg-indigo-600/30 text-indigo-400 flex items-center justify-center">
+          <i data-lucide="sparkles" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-xl font-bold">このガイドを実践してみませんか？</h3>
+        <p class="text-sm text-slate-400 max-w-lg mx-auto">
+          Skip manual work or expensive software subscriptions. Use our free, fast browser-based utility with no signup and complete privacy.
+        </p>
+        <div class="pt-2">
+          <a href="/ja/tools/business-days-calculator" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm transition-all shadow-md shadow-indigo-600/20">
+            <span>無料で営業日・稼働日数計算機を起動</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <section id="section-faq" class="scroll-mt-24 space-y-4 pt-6 border-t border-slate-200 dark:border-slate-800">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
+          <i data-lucide="help-circle" class="w-5 h-5 text-indigo-600"></i>
+          <span>よくある質問（FAQ）</span>
+        </h2>
+        <div class="space-y-3">
+          
+    <details class="group border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-white dark:bg-slate-900">
+      <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-850 font-semibold text-sm text-slate-900 dark:text-white select-none">
+        <span>営業日・稼働日数計算機 を機密データと一緒に使用しても安全ですか?</span>
+        <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-slate-400 flex-shrink-0 transition-transform"></i>
+      </summary>
+      <div class="px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
+        Yes, 100%. All processing occurs strictly within your browser's local sandbox memory. No files, text, or parameters are ever sent across the network or stored on any server.
+      </div>
+    </details>
+  
+    <details class="group border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-white dark:bg-slate-900">
+      <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-850 font-semibold text-sm text-slate-900 dark:text-white select-none">
+        <span>Do I need to create an account or pay a subscription fee?</span>
+        <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-slate-400 flex-shrink-0 transition-transform"></i>
+      </summary>
+      <div class="px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
+        いいえ。営業日・稼働日数計算機 は完全に無料で使用でき、アカウントは必要ありません。サブスクリプション プランや、隠れた使用量の上限もありません。
+      </div>
+    </details>
+  
+    <details class="group border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-white dark:bg-slate-900">
+      <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-850 font-semibold text-sm text-slate-900 dark:text-white select-none">
+        <span>モバイルデバイスで 営業日・稼働日数計算機 を使用できますか?</span>
+        <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-slate-400 flex-shrink-0 transition-transform"></i>
+      </summary>
+      <div class="px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
+        Absolutely. MultiTools Hub is fully responsive and touch-optimized, offering full desktop functionality on iPhones, iPads, Android smartphones, and tablets.
+      </div>
+    </details>
+  
+    <details class="group border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden bg-white dark:bg-slate-900">
+      <summary class="flex items-center justify-between gap-4 p-5 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-850 font-semibold text-sm text-slate-900 dark:text-white select-none">
+        <span>Does the tool work when offline or on unstable networks?</span>
+        <i data-lucide="chevron-down" class="w-4 h-4 chevron-icon text-slate-400 flex-shrink-0 transition-transform"></i>
+      </summary>
+      <div class="px-5 pb-5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
+        Yes. Once the web page is loaded in your browser, all processing scripts run locally without requiring an active internet connection.
+      </div>
+    </details>
+  
+        </div>
+      </section>
+
+      
+      <!-- Related Technical Guides (Unified Blog Cards) -->
+      <section class="pt-10 border-t border-slate-200 dark:border-slate-800">
+        <div class="flex items-center justify-between mb-5">
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="book-open" class="w-4 h-4 text-indigo-500"></i>
+            <span>関連技術ガイド</span>
+          </h3>
+          <a href="/ja/blog" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+            View All 363 Guides &rarr;
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<!-- Unified Technical Guide Blog Card -->
+        <article class="blog-card group p-5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-all duration-150 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">
+                ユーティリティ
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
+                <i data-lucide="clock" class="w-3 h-3 text-zinc-500"></i>
+                <span>読了時間 約5分</span>
+              </span>
+            </div>
+            <h4 class="text-sm sm:text-base font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
+              <a href="/ja/blog/guide-add-subtract-dates-calculator" class="hover:underline">
+                日付の加算・減算計算機完全ガイド
+              </a>
+            </h4>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+              基準日から任意の日数、週数、月数、年数を加算・減算し、正確な未来や過去の日付を算出します。
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs">
+            <a href="/ja/tools/add-subtract-dates-calculator" class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500 hover:text-indigo-400 transition-colors" title="Launch add-subtract-dates-calculator">
+              <span>ツールを開く</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+            </a>
+            <a href="/ja/blog/guide-add-subtract-dates-calculator" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 group-hover:text-indigo-300 transition-colors">
+              <span>ガイドを読む</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </a>
+          </div>
+        </article>
+<!-- Unified Technical Guide Blog Card -->
+        <article class="blog-card group p-5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-all duration-150 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">
+                ユーティリティ
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
+                <i data-lucide="clock" class="w-3 h-3 text-zinc-500"></i>
+                <span>読了時間 約5分</span>
+              </span>
+            </div>
+            <h4 class="text-sm sm:text-base font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
+              <a href="/ja/blog/guide-add-prefix-suffix-lines" class="hover:underline">
+                行への接頭辞・接尾辞一括追加ツール完全ガイド
+              </a>
+            </h4>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+              テキストの各行の先頭に接頭辞、末尾に接尾辞を一括追加したり、引用符・括弧・HTML タグで行全体を囲んだりできます。
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs">
+            <a href="/ja/tools/add-prefix-suffix-lines" class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500 hover:text-indigo-400 transition-colors" title="Launch add-prefix-suffix-lines">
+              <span>ツールを開く</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+            </a>
+            <a href="/ja/blog/guide-add-prefix-suffix-lines" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 group-hover:text-indigo-300 transition-colors">
+              <span>ガイドを読む</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </a>
+          </div>
+        </article>
+<!-- Unified Technical Guide Blog Card -->
+        <article class="blog-card group p-5 rounded-xl bg-[#141518] border border-white/[0.08] hover:border-white/[0.18] hover:bg-[#181a1d] transition-all duration-150 flex flex-col justify-between text-left">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-white/[0.04] text-zinc-400 border border-white/[0.06] uppercase tracking-wider">
+                ユーティリティ
+              </span>
+              <span class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
+                <i data-lucide="clock" class="w-3 h-3 text-zinc-500"></i>
+                <span>読了時間 約5分</span>
+              </span>
+            </div>
+            <h4 class="text-sm sm:text-base font-semibold text-zinc-100 group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
+              <a href="/ja/blog/guide-age-calculator" class="hover:underline">
+                年齢計算機＆誕生日カウントダウン完全ガイド
+              </a>
+            </h4>
+            <p class="mt-2 text-xs text-zinc-400 leading-relaxed line-clamp-2">
+              現在の正確な年齢を年・月・日・時間・分単位で算出し、次の誕生日までのカウントダウンも表示します。
+            </p>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/[0.06] flex items-center justify-between text-xs">
+            <a href="/ja/tools/age-calculator" class="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500 hover:text-indigo-400 transition-colors" title="Launch age-calculator">
+              <span>ツールを開く</span>
+              <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+            </a>
+            <a href="/ja/blog/guide-age-calculator" class="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-300 group-hover:text-indigo-300 transition-colors">
+              <span>ガイドを読む</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform duration-150"></i>
+            </a>
+          </div>
+        </article>
+        </div>
+      </section>
+
+      <!-- Back to Blog & All Tools -->
+      <div class="pt-8 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs sm:text-sm font-semibold">
+        <a href="/ja/blog" class="inline-flex items-center gap-1.5 text-slate-500 hover:text-indigo-600 transition-colors">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i>
+          <span>Back to All Guides</span>
+        </a>
+        <a href="/ja/tools/business-days-calculator" class="inline-flex items-center gap-1.5 text-indigo-600 dark:text-indigo-400 hover:underline">
+          <span>Launch Business Days & Working Days Calculator</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <!-- Footer -->
+  <!-- Footer -->
+  <!-- Footer -->
+  <!-- Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+    <!-- Global Footer -->
+  <footer class="bg-slate-950 border-t border-slate-800/80 pt-10 pb-8 text-sm text-slate-400">
+    <div class="max-w-[1760px] mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
+      
+      <!-- Top Branding, Value Prop & Live Status Row -->
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+        <div class="max-w-xl space-y-2">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-sm shadow-indigo-600/30">
+              <i data-lucide="layers" class="w-4 h-4"></i>
+            </div>
+            <span class="text-lg font-bold tracking-tight text-white">MultiTools Hub</span>
+            <span class="px-2 py-0.5 text-xs font-mono font-semibold rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">363種類のツール</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            高速でプライバシー重視、100%クライアントサイドのWebユーティリティプラットフォーム。すべての変換や計算はWebAssemblyとWeb Workersによりブラウザ上で直接実行され、サーバーへのアップロードは一切行われません。
+          </p>
+        </div>
+
+        <!-- Trust Badges & Status -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>全363ツール正常稼働中</span>
+          </div>
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-300">
+            <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i>
+            <span>クラウド保存なし</span>
+          </span>
+          <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-300">
+            <i data-lucide="lock" class="w-3.5 h-3.5 text-indigo-400"></i>
+            <span>GDPR準拠設計</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 6 Directory Columns -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 py-8 border-b border-slate-800/80 text-xs">
+        
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">PDFスイート (32)</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/tools/jpg-to-pdf" class="hover:text-indigo-400 transition-colors">JPGからPDFへの変換ツール</a></li>
+            <li><a href="/ja/tools/pdf-to-jpg" class="hover:text-indigo-400 transition-colors">PDFからJPGへの変換ツール</a></li>
+            <li><a href="/ja/tools/png-to-pdf" class="hover:text-indigo-400 transition-colors">PNGからPDFへの変換ツール</a></li>
+            <li><a href="/ja/tools/pdf-to-png" class="hover:text-indigo-400 transition-colors">PDFからPNGへの変換ツール</a></li>
+            <li><a href="/ja/tools/svg-to-pdf" class="hover:text-indigo-400 transition-colors">SVGからPDFへの変換</a></li>
+            <li><a href="/ja/tools/html-to-pdf" class="hover:text-indigo-400 transition-colors">HTML から PDF への変換</a></li>
+            <li class="pt-1"><a href="/ja/categories/pdf" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1"><span>全32種類のPDFツールを表示</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">変換ツール (84)</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/tools/csv-to-json" class="hover:text-indigo-400 transition-colors">CSV から JSON への変換ツール</a></li>
+            <li><a href="/ja/tools/json-yaml-converter" class="hover:text-indigo-400 transition-colors">JSON / YAML 相互変換ツール</a></li>
+            <li><a href="/ja/tools/markdown-to-html-previewer" class="hover:text-indigo-400 transition-colors">MarkdownからHTMLへのリアルタイムプレビューア</a></li>
+            <li><a href="/ja/tools/base64-text-encoder-decoder" class="hover:text-indigo-400 transition-colors">Base64 テキスト エンコーダー＆デコーダー</a></li>
+            <li><a href="/ja/tools/url-encoder-decoder" class="hover:text-indigo-400 transition-colors">URLエンコーダー・デコーダー</a></li>
+            <li><a href="/ja/tools/time-unit-converter" class="hover:text-indigo-400 transition-colors">時間単位変換ツール</a></li>
+            <li class="pt-1"><a href="/ja/categories/converters" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1"><span>全84種類の変換ツールを表示</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">開発者向け (30)</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/tools/json-formatter-validator" class="hover:text-indigo-400 transition-colors">JSON 整形・検証 &amp; ツリービューア</a></li>
+            <li><a href="/ja/tools/jwt-payload-decoder" class="hover:text-indigo-400 transition-colors">JWT ペイロードデコーダー &amp; インスペクター</a></li>
+            <li><a href="/ja/tools/regex-tester" class="hover:text-indigo-400 transition-colors">正規表現（Regex）テスター &amp; マッチャー</a></li>
+            <li><a href="/ja/tools/sql-query-formatter" class="hover:text-indigo-400 transition-colors">SQL クエリフォーマッター</a></li>
+            <li><a href="/ja/tools/uuid-nanoid-generator" class="hover:text-indigo-400 transition-colors">UUID・NanoID生成ツール</a></li>
+            <li><a href="/ja/tools/cron-expression-builder" class="hover:text-indigo-400 transition-colors">Cron 式ビルダー＆実行予定プレビュー</a></li>
+            <li class="pt-1"><a href="/ja/categories/developer" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1"><span>全30種類の開発者ツールを表示</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">金融・税務 (33)</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/tools/vat-reverse-charge-calculator" class="hover:text-indigo-400 transition-colors">VATリバースチャージ・越境税率ヘルパー</a></li>
+            <li><a href="/ja/tools/sales-tax-tip-calculator" class="hover:text-indigo-400 transition-colors">米国売上税・チップ割り勘計算ツール</a></li>
+            <li><a href="/ja/tools/compound-interest-calculator" class="hover:text-indigo-400 transition-colors">複利運用＆資産成長シミュレーター</a></li>
+            <li><a href="/ja/tools/mortgage-loan-calculator" class="hover:text-indigo-400 transition-colors">米国住宅ローン計算ツール - 月額支払額と償還表</a></li>
+            <li><a href="/ja/tools/stripe-paypal-fee-calculator" class="hover:text-indigo-400 transition-colors">Stripe・PayPal・決済ゲートウェイ手数料計算ツール</a></li>
+            <li><a href="/ja/tools/invoice-receipt-generator" class="hover:text-indigo-400 transition-colors">無料 PDF 請求書＆領収書作成ツール（米国ビジネス標準）</a></li>
+            <li class="pt-1"><a href="/ja/categories/finance" class="text-indigo-400 hover:text-indigo-300 font-semibold inline-flex items-center gap-1"><span>全33種類の金融ツールを表示</span> <i data-lucide="arrow-right" class="w-3 h-3"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">その他のスイート (184)</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/categories/utility" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>ユーティリティ</span> <span class="text-[10px] font-mono text-slate-500">84</span></a></li>
+            <li><a href="/ja/categories/image" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>画像ツール</span> <span class="text-[10px] font-mono text-slate-500">25</span></a></li>
+            <li><a href="/ja/categories/creator" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>クリエイター</span> <span class="text-[10px] font-mono text-slate-500">18</span></a></li>
+            <li><a href="/ja/categories/text" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>テキスト・リスト</span> <span class="text-[10px] font-mono text-slate-500">12</span></a></li>
+            <li><a href="/ja/categories/productivity" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>生産性向上</span> <span class="text-[10px] font-mono text-slate-500">11</span></a></li>
+            <li><a href="/ja/categories/usa-lifestyle" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>米国規格</span> <span class="text-[10px] font-mono text-slate-500">9</span></a></li>
+            <li><a href="/ja/categories/seo" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>SEO</span> <span class="text-[10px] font-mono text-slate-500">9</span></a></li>
+            <li><a href="/ja/categories/health" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>健康管理</span> <span class="text-[10px] font-mono text-slate-500">8</span></a></li>
+            <li><a href="/ja/categories/global" class="hover:text-indigo-400 transition-colors flex items-center justify-between"><span>国際貿易</span> <span class="text-[10px] font-mono text-slate-500">8</span></a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2">
+          <p class="font-semibold text-slate-200">法的情報・信頼性</p>
+          <ul class="space-y-1.5 text-slate-400">
+            <li><a href="/ja/about" class="hover:text-indigo-400 transition-colors">MultiTools Hubについて</a></li>
+            <li><a href="/ja/privacy-policy" class="hover:text-indigo-400 transition-colors">プライバシー保証</a></li>
+            <li><a href="/ja/privacy-policy" class="hover:text-indigo-400 transition-colors">プライバシーポリシー</a></li>
+            <li><a href="/ja/terms" class="hover:text-indigo-400 transition-colors">利用規約</a></li>
+            <li><a href="/ja/disclaimer" class="hover:text-indigo-400 transition-colors">免責事項</a></li>
+            <li><a href="/ja/contact" class="hover:text-indigo-400 transition-colors">サポートに連絡</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Meta Copyright Strip -->
+      <div class="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 MultiTools Hub · クライアントサイド処理 · ローカルデバイス実行</p>
+        <div class="flex items-center gap-6">
+          <a href="/ja/privacy-policy" class="hover:text-slate-300 transition-colors">プライバシー</a>
+          <a href="/ja/terms" class="hover:text-slate-300 transition-colors">利用規約</a>
+          <a href="/ja/disclaimer" class="hover:text-slate-300 transition-colors">免責事項</a>
+          <a href="/sitemap.xml" target="_blank" class="hover:text-slate-300 transition-colors">サイトマップ</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <script src="/assets/js/i18n/ja.js?v=1.0"></script>
+  <script src="/assets/js/i18n-runtime.js?v=1.0"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

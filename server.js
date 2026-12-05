@@ -61,6 +61,10 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // Strip trailing slash for non-root clean URLs if directory doesn't exist
+  const trimmedPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  const trimmedFilePath = path.join(ROOT, trimmedPath);
+
   // Check if file exists directly
   fs.stat(filePath, (err, stats) => {
     if (!err && stats.isFile()) {
@@ -78,7 +82,7 @@ const server = http.createServer((req, res) => {
     }
 
     // Clean URLs support: check if appending .html matches a file
-    const htmlPath = filePath + '.html';
+    const htmlPath = trimmedFilePath + '.html';
     if (fs.existsSync(htmlPath)) {
       serveFile(htmlPath, res);
       return;

@@ -48,15 +48,15 @@
       function update() {
         const r = validateIban(ibIn.value);
         if (r.valid) {
-          resStat.textContent = '✓ Valid IBAN';
+          resStat.textContent = (window.MTH_T?window.MTH_T("✓ Valid IBAN"):'✓ Valid IBAN');
           resStat.className = 'text-2xl font-black text-emerald-600 font-mono mt-1';
           resCty.textContent = `Country: ${r.country} (${r.len} characters)`;
-          resChk.textContent = 'Passed (MOD-97 Remainder = 1)';
+          resChk.textContent = (window.MTH_T?window.MTH_T("Passed (MOD-97 Remainder = 1)"):'Passed (MOD-97 Remainder = 1)');
         } else {
-          resStat.textContent = '✕ Invalid IBAN';
+          resStat.textContent = (window.MTH_T?window.MTH_T("✕ Invalid IBAN"):'✕ Invalid IBAN');
           resStat.className = 'text-2xl font-black text-rose-600 font-mono mt-1';
           resCty.textContent = r.err || 'Checksum calculation failed';
-          resChk.textContent = 'Failed';
+          resChk.textContent = (window.MTH_T?window.MTH_T("Failed"):'Failed');
         }
 
         // BIC validation: 8 or 11 characters

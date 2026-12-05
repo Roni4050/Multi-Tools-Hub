@@ -22,7 +22,7 @@
         resDesc.textContent = item.desc;
         resVolts.textContent = item.volts;
         resHz.textContent = item.hz;
-        resConv.textContent = 'Laptops and phones are dual 100-240V; simple pin adapter needed.';
+        resConv.textContent = (window.MTH_T?window.MTH_T("Laptops and phones are dual 100-240V; simple pin adapter needed."):'Laptops and phones are dual 100-240V; simple pin adapter needed.');
       }
 
       cIn.addEventListener('change', update);

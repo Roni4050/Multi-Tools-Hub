@@ -20,7 +20,7 @@
           const result = sqM / toSqMeters[uTo];
 
           toVal.value = parseFloat(result.toFixed(4));
-          formulaEl.textContent = 'Result: ' + v.toLocaleString() + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Result:")+" ":'Result: ') + v.toLocaleString() + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

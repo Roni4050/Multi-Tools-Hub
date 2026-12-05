@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": ".htaccess Yönlendirme Kuralı Oluşturucu",
+    "title": ".htaccess 301/302 Yönlendirme Kuralı Oluşturucu - Apache URL Yeniden Yazma",
+    "description": "Apache .htaccess 301 Kalıcı ve 302 Geçici yönlendirmeleri, HTTP'den HTTPS'e zorunlu geçiş ve WWW yönlendirme kuralları oluşturun."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "Tarihe Gün Ekleme veya Çıkarma Hesaplayıcısı",
+    "title": "Tarihe Gün Ekleme veya Çıkarma - İleri &amp; Geçmiş Tarih Hesaplayıcı",
+    "description": "Tam gelecek veya geçmiş tarihleri belirlemek için bir başlangıç tarihine istediğiniz sayıda gün, hafta, ay veya yıl ekleyin ya da çıkarın."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "Satırlara Ön Ek & Son Ek Ekleme",
+    "title": "Satırlara Ön Ek &amp; Son Ek Ekleme - Toplu Satır Başı / Sonu Ekleme Aracı",
+    "description": "Metin satırlarının başına ön ek, sonuna son ek ekleyin veya satırları toplu olarak tırnak, parantez ya da HTML etiketleri içine alın."
+  },
+  "age-calculator": {
+    "name": "Yaş Hesaplayıcı & Doğum Günü Geri Sayımı",
+    "title": "Yaş Hesaplayıcı - Tam Yıl, Ay, Gün &amp; Sonraki Doğum Günü",
+    "description": "Tam yaşınızı yıl, ay, gün, saat ve dakika cinsinden hesaplayın ve bir sonraki doğum gününüze kalan süreyi görün."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Amazon KDP & Baskı Taşma Payı Hesaplayıcısı - Sırt Genişliği & Kapak Taslağı",
+    "title": "Amazon KDP & Baskı Taşma Payı Hesaplayıcısı - Sırt Genişliği & Kapak Taslağı | MultiTools Hub",
+    "description": "Tam Amazon KDP kapak boyutlarını, sırt genişliğini ve 0,125 inç baskı taşma paylarını inç ve 300 DPI piksel cinsinden hesaplayın. Etkileşimli görsel taslak şablonu oluşturucu."
+  },
+  "angle-converter": {
+    "name": "Açı Dönüştürücü",
+    "title": "Açı Dönüştürücü - Derece, Radyan &amp; Gradyan",
+    "description": "Geometrik ve trigonometrik açıları Derece (°), Radyan (rad), Gradyan (grad) ve Açı Dakikası birimleri arasında dönüştürün."
+  },
+  "area-converter": {
+    "name": "Alan Dönüştürücü",
+    "title": "Alan Dönüştürücü - Fitkare, Metrekare, Dönüm &amp; Hektar",
+    "description": "Emlak, arazi ve oda yüzey alanlarını fitkare (sq ft), metrekare (sq m), dönüm (acre) ve hektar birimleri arasında dönüştürün."
+  },
+  "aspect-ratio-calculator": {
+    "name": "En Boy Oranı & 4MP Çözünürlük Yükseltme Hesaplayıcısı",
+    "title": "En Boy Oranı & 4MP Çözünürlük Yükseltme Hesaplayıcısı",
+    "description": "Tam en boy oranlarını (16:9, 9:16, 4:5) ve toplam Megapiksel değerini hesaplayın, 4MP mikrostok gönderim sınırlarını (Adobe Stock, Shutterstock) doğrulayın ve büyütme boyutlarını anında hesaplayın."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "En Boy Oranı Kilitli Kutu Önizleyici",
+    "title": "En Boy Oranı Kilitli Kutu Hesaplayıcısı &amp; Duyarlı Tuval Önizleyici",
+    "description": "Gerçek zamanlı duyarlı kutu önizlemesi ve CSS kodu oluşturma ile standart 16:9, 4:3, 1:1, 21:9 ve 9:16 en boy oranları için eşleşen boyutları hesaplayın."
+  },
+  "auto-loan-calculator": {
+    "name": "Taşıt Kredisi & Araç Taksit Hesaplayıcısı",
+    "title": "Taşıt Kredisi &amp; Araç Taksit Hesaplayıcısı - Aylık Ödeme &amp; Vergi",
+    "description": "Araç fiyatı, peşinat, takas indirimi, satış vergisi oranı, yıllık faiz oranı (APR) ve kredi vadesini dikkate alarak aylık taşıt kredisi taksitlerini hesaplayın."
+  },
+  "avery-5160-label-maker": {
+    "name": "Avery 5160 / İade Adres Etiketi Toplu Aracı",
+    "title": "Avery 5160 / İade Adres Etiketi Toplu Aracı - 30'lu Sayfalar",
+    "description": "Standart 8,5x11 inç US Letter sayfalarında 30'lu Avery 5160 iade adres etiketlerini doğrudan tarayıcınızdan biçimlendirin ve yazdırın."
+  },
+  "avif-to-bmp": {
+    "name": "AVIF'ten BMP'ye Dönüştürücü",
+    "title": "AVIF'ten BMP'ye Dönüştürücü - Çevrimiçi Ücretsiz AVIF BMP Dönüştürme",
+    "description": "AVIF görsellerini çevrimiçi olarak ücretsiz BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "avif-to-gif": {
+    "name": "AVIF'ten GIF'e Dönüştürücü",
+    "title": "AVIF'ten GIF'e Dönüştürücü - Çevrimiçi Ücretsiz AVIF GIF Dönüştürme",
+    "description": "AVIF görsellerini çevrimiçi olarak ücretsiz GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "avif-to-jpg": {
+    "name": "AVIF'ten JPG'ye Dönüştürücü",
+    "title": "AVIF'ten JPG'ye Dönüştürücü - Çevrimiçi Ücretsiz AVIF JPG Dönüştürme",
+    "description": "AVIF görsellerini çevrimiçi olarak ücretsiz JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF'ten PDF'e",
+    "title": "AVIF'ten PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Yeni nesil AVIF görsellerini her cihazda görüntülenebilir PDF belgelerine dönüştürün."
+  },
+  "avif-to-png": {
+    "name": "AVIF'ten PNG'ye Dönüştürücü",
+    "title": "AVIF'ten PNG'ye Dönüştürücü - Çevrimiçi Ücretsiz AVIF PNG Dönüştürme",
+    "description": "AVIF görsellerini çevrimiçi olarak ücretsiz PNG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "avif-to-webp": {
+    "name": "AVIF'ten WebP'ye Dönüştürücü",
+    "title": "AVIF'ten WebP'ye Dönüştürücü - Çevrimiçi Ücretsiz AVIF WebP Dönüştürme",
+    "description": "AVIF görsellerini çevrimiçi olarak ücretsiz WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "barcode-generator": {
+    "name": "Barkod Oluşturucu (Code128, EAN-13, UPC-A)",
+    "title": "Barkod Oluşturucu - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "Kontrol basamağı doğrulaması ve SVG/PNG indirme seçeneğiyle yüksek çözünürlüklü perakende ve envanter barkodları (Code128, EAN-13, UPC-A, Code39) oluşturun."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Base64 Dosya & Yazı Tipi Data URL Oluşturucu",
+    "title": "Base64 Dosya &amp; Yazı Tipi Data URL Oluşturucu - Görseller, Yazı Tipleri, PDF'ler &amp; İkonlar",
+    "description": "Yerel görselleri (PNG, SVG, JPG, WebP), web yazı tiplerini (WOFF2, TTF) ve belgeleri satır içi Base64 Data URL'lerine ve kullanıma hazır CSS @font-face veya HTML &lt;img&gt; etiketlerine dönüştürün."
+  },
+  "base64-to-image": {
+    "name": "Base64 Metninden Görsele Çözücü",
+    "title": "Base64 Metninden Görsele Çözücü - Önizleme &amp; İndirme",
+    "description": "Ham Base64 dizelerini veya veri URI'lerini otomatik MIME algılama (PNG, JPEG, WebP, SVG, GIF) ile indirilebilir görsel dosyalarına dönüştürün."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Base64 Metin Kodlayıcı & Çözücü",
+    "title": "Base64 Metin Kodlayıcı &amp; Çözücü - Çevrimiçi Base64 UTF-8 Aracı",
+    "description": "Tam uluslararası Unicode karakter desteğiyle düz metni Base64'e kodlayın veya Base64 dizelerini UTF-8 metnine çözün."
+  },
+  "binary-octal-hex-translator": {
+    "name": "İkili (Binary), Sekizli (Octal) & Onaltılı (Hex) Metin Çevirici",
+    "title": "İkili, Sekizli &amp; Onaltılı Metin Çevirici - ASCII &amp; Bayt Kodlamaları",
+    "description": "Düz metni anında çözümleme özelliğiyle ikili (01001000), onaltılı (hexadecimal) ve sekizli (octal) gösterimlere dönüştürün."
+  },
+  "bmp-to-avif": {
+    "name": "BMP'den AVIF'e Dönüştürücü",
+    "title": "BMP'den AVIF'e Dönüştürücü - Çevrimiçi Ücretsiz BMP AVIF Dönüştürme",
+    "description": "BMP görsellerini çevrimiçi olarak ücretsiz AVIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "bmp-to-gif": {
+    "name": "BMP'den GIF'e Dönüştürücü",
+    "title": "BMP'den GIF'e Dönüştürücü - Çevrimiçi Ücretsiz BMP GIF Dönüştürme",
+    "description": "BMP görsellerini çevrimiçi olarak ücretsiz GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "bmp-to-jpg": {
+    "name": "BMP'den JPG'ye Dönüştürücü",
+    "title": "BMP'den JPG'ye Dönüştürücü - Çevrimiçi Ücretsiz BMP JPG Dönüştürme",
+    "description": "BMP görsellerini çevrimiçi olarak ücretsiz JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP'den PDF'e",
+    "title": "BMP'den PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Sıkıştırılmamış Windows Bitmap (BMP) grafiklerini standartlaştırılmış PDF belgelerine dönüştürün."
+  },
+  "bmp-to-tiff": {
+    "name": "BMP'den TIFF'e Dönüştürücü",
+    "title": "BMP'den TIFF'e Dönüştürücü - Çevrimiçi Ücretsiz BMP TIFF Dönüştürme",
+    "description": "BMP görsellerini çevrimiçi olarak ücretsiz TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "bmr-tdee-calculator": {
+    "name": "BMR & Günlük Kalori (TDEE) Hesaplayıcısı",
+    "title": "BMR &amp; TDEE Hesaplayıcısı - Bazal Metabolizma Hızı &amp; Günlük Kalori İhtiyacı",
+    "description": "Mifflin-St Jeor formülünü kullanarak Bazal Metabolizma Hızınızı (BMR) ve Toplam Günlük Enerji Harcamanızı (TDEE) hesaplayın."
+  },
+  "body-fat-calculator": {
+    "name": "Vücut Yağ Oranı Hesaplayıcısı",
+    "title": "Vücut Yağ Oranı Hesaplayıcısı - ABD Donanması Mezura Ölçüm Yöntemi",
+    "description": "Resmi ABD Donanması çevre mezura ölçüm formüllerini kullanarak vücut yağ yüzdesini ve yağsız kas kütlesini tahmin edin."
+  },
+  "bmi-calculator": {
+    "name": "Vücut Kitle İndeksi (BMI) Hesaplayıcısı",
+    "title": "Vücut Kitle İndeksi (BMI) &amp; İdeal Kilo Aralığı Hesaplayıcısı - WHO Standartları",
+    "description": "WHO yönergelerine göre BMI değerinizi, kategorinizi (Zayıf, Normal, Fazla Kilolu, Obez) ve önerilen sağlıklı kilo aralığınızı hesaplayın."
+  },
+  "break-even-calculator": {
+    "name": "Başabaş Noktası Hesaplayıcısı",
+    "title": "Başabaş Noktası Hesaplayıcısı - Birim &amp; Gelir Analizi",
+    "description": "Sabit genel giderlere ve değişken birim maliyetlere göre başabaş noktasına ulaşmak için gereken tam ürün birimi veya hizmet saati sayısını hesaplayın."
+  },
+  "browser-storage-inspector": {
+    "name": "Tarayıcı LocalStorage & Çerez Denetleyicisi",
+    "title": "Tarayıcı LocalStorage &amp; Çerez Denetleyicisi - Depolama Kullanımı &amp; Kaynak Anahtar Görüntüleyici",
+    "description": "Kaynak (origin) anahtarlarını güvenli bir şekilde inceleyin, localStorage ve sessionStorage bayt boyutunu tahmin edin, test anahtarları ekleyin veya silin ve tarayıcı kaynak güvenlik politikalarını anlayın."
+  },
+  "bulk-image-resizer": {
+    "name": "Toplu Görsel Boyutlandırıcı & Kırpıcı - Ücretsiz Toplu İşlem Aracı",
+    "title": "Toplu Görsel Boyutlandırıcı & Kırpıcı - Ücretsiz Toplu İşlem Aracı | MultiTools Hub",
+    "description": "Tarayıcınızda aynı anda onlarca görseli yeniden boyutlandırın ve kırpın. En boy oranını koruyun, özel piksel boyutları belirleyin, ortadan kırpın ve tümünü ZIP olarak indirin. %100 gizli."
+  },
+  "bulk-webp-converter": {
+    "name": "Toplu WebP Dönüştürücü - WebP, JPG, PNG'ye Sıkıştırın & Dönüştürün",
+    "title": "Toplu WebP Dönüştürücü - WebP, JPG, PNG'ye Sıkıştırın & Dönüştürün | MultiTools Hub",
+    "description": "En fazla 50 görseli toplu olarak WebP, JPEG veya PNG formatına dönüştürün. Gerçek zamanlı dosya boyutu tasarruf hesaplayıcısı, ayarlanabilir kalite kaydırıcısı ve tek tıkla ZIP indirme. %100 istemci taraflı."
+  },
+  "business-days-calculator": {
+    "name": "İş Günleri & Çalışma Günleri Hesaplayıcısı",
+    "title": "İş Günleri &amp; Çalışma Günleri Hesaplayıcısı - Hafta Sonları &amp; Tatiller Hariç",
+    "description": "Cumartesi, Pazar ve isteğe bağlı resmi tatilleri otomatik olarak hariç tutarak iki tarih arasındaki iş günlerini hesaplayın."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Canonical & hreflang Etiketi Oluşturucu",
+    "title": "Canonical &amp; hreflang Etiketi Oluşturucu - Yinelenen İçerik &amp; Çok Dilli SEO",
+    "description": "Yinelenen içerik cezalarını önleyin ve küresel SEO için uluslararası çok dilli hreflang özniteliklerini yapılandırın."
+  },
+  "case-converter": {
+    "name": "Büyük/Küçük Harf Dönüştürücü",
+    "title": "Büyük/Küçük Harf Dönüştürücü - BÜYÜK HARF, küçük harf, Başlık Düzeni, camelCase, snake_case",
+    "description": "Metin harf düzenini BÜYÜK HARF, küçük harf, Başlık Düzeni, Cümle düzeni, camelCase, PascalCase, snake_case ve kebab-case biçimleri arasında dönüştürün."
+  },
+  "char-encoding-byte-checker": {
+    "name": "Karakter Kodlaması & Bayt Uzunluğu Denetleyicisi",
+    "title": "Karakter Kodlaması &amp; Bayt Uzunluğu Denetleyicisi - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "UTF-8, UTF-16 ve ASCII karakter kodlamalarında kesin bayt uzunluğunu inceleyin, çok baytlı emojileri tespit edin ve Unicode kod noktalarını görüntüleyin."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "CIDR Alt Ağ & IPv4 Aralığı Hesaplayıcısı",
+    "title": "CIDR Alt Ağ &amp; IPv4 Aralığı Hesaplayıcısı - Ağ Maskesi, Kullanılabilir Ana Bilgisayarlar &amp; Yayın",
+    "description": "Ağ mühendisliği ve bulut VPC'leri için IPv4 CIDR alt ağ maskelerini, ağ adreslerini, yayın IP'lerini, kullanılabilir ana bilgisayar aralıklarını ve joker maskeleri hesaplayın."
+  },
+  "coin-flip-dice-roller": {
+    "name": "Yazı Tura Atıcı & Çok Yüzlü Zar Atma Aracı",
+    "title": "Yazı Tura Atıcı &amp; Zar Atıcı - d6, d20, d100 &amp; 3D CSS Animasyonu",
+    "description": "Geçmiş takibiyle sanal yazı tura (Yazı/Tura) atın veya çok yüzlü masaüstü RPG zarları (d4, d6, d8, d10, d12, d20, d100) atın."
+  },
+  "final-grade-exam-calculator": {
+    "name": "Üniversite & Lise Final Sınavı Not Hesaplayıcısı",
+    "title": "Üniversite & Lise Final Sınavı Not Hesaplayıcısı | MultiTools Hub",
+    "description": "Dersi geçmek veya A, B ya da C notu almak için final sınavından kaç puan almanız gerektiğini hesaplayın. Ağırlıklı dönem içi ders notu hesaplayıcısı ve ABD 4.0 GPA dönüşümü içerir."
+  },
+  "color-blindness-simulator": {
+    "name": "Renk Körlüğü Simülatörü",
+    "title": "Renk Körlüğü Simülatörü - Protanopi, Döteranopi &amp; Tritanopi Palet Kontrolü",
+    "description": "Marka renklerinizin ve tasarım paletlerinizin Protanopi (kırmızı körlüğü), Döteranopi (yeşil körlüğü) ve Tritanopi (mavi körlüğü) olan kullanıcılara nasıl göründüğünü simüle edin."
+  },
+  "color-contrast-checker": {
+    "name": "Renk Kontrast Denetleyicisi (WCAG AA/AAA)",
+    "title": "Renk Kontrast Denetleyicisi (WCAG AA/AAA) - Erişilebilirlik Test Aracı",
+    "description": "WCAG 2.1 AA ve AAA erişilebilirlik standartlarına uyumu doğrulamak için metin ön plan ve arka plan renkleri arasındaki tam parlaklık kontrast oranlarını hesaplayın."
+  },
+  "color-palette-extractor": {
+    "name": "Renk Paleti & HEX Çıkarıcı - Baskın Renkleri Örnekle",
+    "title": "Renk Paleti & HEX Çıkarıcı - Baskın Renkleri Örnekle | MultiTools Hub",
+    "description": "Herhangi bir görselden en baskın ve uyumlu 8 rengi çıkarın. HEX, RGB, HSL değerlerini tek tıkla kopyalayın, CSS değişkenlerini dışa aktarın ve doğrudan SVG renk düzenleyicimize bağlanın."
+  },
+  "color-shade-tint-generator": {
+    "name": "Renk Açık Ton, Koyu Ton & Monokromatik Ton Oluşturucu",
+    "title": "Renk Açık Ton &amp; Koyu Ton Oluşturucu - Hex Palet Stüdyosu",
+    "description": "Herhangi bir temel hex renginden tek tıkla kopyalama özelliğiyle 10 açık ton (beyazla karıştırılmış) ve 10 koyu ton (siyahla karıştırılmış) oluşturun."
+  },
+  "compound-interest-calculator": {
+    "name": "Bileşik Faiz & Yatırım Büyümesi Hesaplayıcısı",
+    "title": "Bileşik Faiz &amp; Yatırım Büyümesi Hesaplayıcısı - Servet Artışı",
+    "description": "Başlangıç yatırımı, düzenli aylık katkılar, yıllık faiz oranı ve bileşik faiz dönemi sıklığıyla zaman içindeki bileşik faiz büyümesini hesaplayın."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "Beton, Çakıl & Malç Hacim Hesaplayıcısı",
+    "title": "Beton, Çakıl &amp; Malç Hacim Hesaplayıcısı - Peyzaj Malzemeleri",
+    "description": "Verandalar, zemin betonları ve peyzaj yatakları için gereken beton, çakıl ve bahçe malçı miktarını kübik yarda, kübik fit ve 60lb/80lb torba cinsinden hesaplayın."
+  },
+  "csp-header-builder": {
+    "name": "Content Security Policy (CSP) Başlık Oluşturucu",
+    "title": "Content Security Policy (CSP) Başlık Oluşturucu - XSS Savunma Oluşturucusu",
+    "description": "default-src, script-src, img-src ve frame-ancestors yönergeleriyle güçlü HTTP Content-Security-Policy başlıkları ve HTML meta etiketleri yapılandırın ve oluşturun."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "Dönüşüm Oranı & Hemen Çıkma Oranı Hesaplayıcısı",
+    "title": "Dönüşüm Oranı &amp; Hemen Çıkma Oranı Hesaplayıcısı - Huni Analitiği",
+    "description": "Web trafiği gruplarında web sitesi dönüşüm oranlarını (CR %), hemen çıkma oranlarını ve potansiyel müşteri kazanım yüzdelerini hesaplayın."
+  },
+  "cooking-measurement-converter": {
+    "name": "Mutfak Ölçüleri Dönüştürücü",
+    "title": "Mutfak Ölçüleri &amp; Hacim Dönüşüm Yardımcısı - Su Bardağı, Kaşık &amp; Gram",
+    "description": "Malzeme yoğunluğu aramalarıyla mutfak ölçülerini su bardağı (cup), yemek kaşığı, çay kaşığı, mililitre ve ons arasında dönüştürün."
+  },
+  "cors-header-explainer": {
+    "name": "CORS Başlık & Ön Kontrol (Preflight) Açıklayıcı Aracı",
+    "title": "CORS Başlık &amp; Preflight Açıklayıcı - Cross-Origin Resource Sharing Yardımcısı",
+    "description": "Cross-Origin Resource Sharing (CORS) başlıklarını (Access-Control-Allow-Origin, Methods, Headers) teşhis edip yapılandırın ve OPTIONS preflight isteklerini simüle edin."
+  },
+  "countdown-event-widget": {
+    "name": "Etkinlik Geri Sayım Bileşeni Yapılandırıcısı",
+    "title": "Etkinlik Geri Sayım Bileşeni Yapılandırıcısı - Canlı Gün, Saat &amp; Gömülebilir HTML Parçacığı",
+    "description": "Ürün lansmanları, Kara Cuma indirimleri, düğünler veya sınavlar için gömülebilir duyarlı HTML/CSS kod parçacıklarıyla özelleştirilebilir canlı geri sayım sayaçları oluşturun."
+  },
+  "countdown-timer-alarm": {
+    "name": "Sesli Alarmlı Geri Sayım Sayacı",
+    "title": "Geri Sayım Sayacı &amp; Alarm - Tam Ekran Mutfak &amp; Toplantı Zamanlayıcısı",
+    "description": "Tam ekran modu ve tekrarlanan Web Audio alarmlarıyla özel dakika ve saniye geri sayım zamanlayıcıları ayarlayın."
+  },
+  "cron-expression-builder": {
+    "name": "Cron İfadesi Oluşturucu & Önizleme",
+    "title": "Cron İfadesi Oluşturucu &amp; Zamanlama Önizleme - İnsan Tarafından Okunabilir Crontab",
+    "description": "Sezgisel arayüz seçicileriyle 5 alanlı cron sözdizimi zamanlamaları oluşturun ve gelecekteki tetiklenme tarihlerini sade bir dille önizleyin."
+  },
+  "css-beautifier-minifier": {
+    "name": "CSS Güzelleştirici & Küçültücü",
+    "title": "CSS Güzelleştirici &amp; Küçültücü - Çevrimiçi CSS Biçimlendirici &amp; Optimize Edici",
+    "description": "Karmaşık stil sayfalarını düzenli süslü parantezler ve girintilerle biçimlendirin veya daha hızlı web sayfası yükleme hızları için CSS'i küçültün."
+  },
+  "css-border-radius-generator": {
+    "name": "CSS Border-Radius Oluşturucu",
+    "title": "CSS Border-Radius Oluşturucu - Görsel 8 Noktalı Yumuşak Köşe Oluşturucu",
+    "description": "Etkileşimli görsel sürükleme tuvali ve kod oluşturucu ile organik kavisli şekiller, kapsüller ve özel 8 noktalı asimetrik CSS border-radius tasarımları oluşturun."
+  },
+  "css-box-shadow-generator": {
+    "name": "CSS Box-Shadow Oluşturucu",
+    "title": "CSS Box-Shadow Oluşturucu - Görsel Çok Katmanlı Gölge Tasarımcısı",
+    "description": "Canlı etkileşimli önizleme, çoklu gölge katmanları, iç gölge (inset) seçenekleri, bulanıklık, yayılma, renk ve anında CSS kodu çıktısıyla modern CSS kutu gölgeleri tasarlayın."
+  },
+  "css-clip-path-generator": {
+    "name": "CSS Clip-Path Şekil Oluşturucu",
+    "title": "CSS Clip-Path Şekil Oluşturucu - Çokgen, Daire &amp; Üçgen Oluşturucu",
+    "description": "Görsel canlı önizleme ve CSS kodu dışa aktarımıyla çokgenler, daireler, yıldızlar, şeritler, altıgenler ve konuşma balonları dahil özel CSS clip-path şekilleri tasarlayın."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "CSS Flexbox & Grid Deneme Yardımcısı",
+    "title": "CSS Flexbox &amp; CSS Grid Etkileşimli Deneme Alanı &amp; Düzen Oluşturucu",
+    "description": "Görsel etkileşimli sürükleme ve gerçek zamanlı oluşturulan CSS ile flex-direction, justify-content, align-items, gap ve CSS grid-template düzenlerini deneyin."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "CSV / TSV Sütun Temizleyici & Tekrar Kaldırıcı",
+    "title": "CSV &amp; TSV Sütun Temizleyici, Tekrar Kaldırıcı &amp; Düzeltici",
+    "description": "Kirli CSV ve TSV elektronik tablolarını temizleyin: hücre boşluklarını kırpın, boş satırları kaldırın, birincil anahtar sütunlarına göre yinelenenleri silin ve bozuk tırnakları düzeltin."
+  },
+  "csv-column-extractor": {
+    "name": "CSV Sütun Çıkarıcı & Görüntüleyici",
+    "title": "CSV Sütun Çıkarıcı &amp; Görüntüleyici - Sütunları Filtrele, Yeniden Sırala &amp; Dışa Aktar",
+    "description": "CSV veri kümelerinden belirli sütunları çıkarın, sütunları yeniden sıralayın, satırları filtreleyin, biçimlendirilmiş tabloları önizleyin ve özelleştirilmiş CSV veya JSON dosyalarını tamamen çevrimdışı olarak dışa aktarın."
+  },
+  "csv-to-json": {
+    "name": "CSV'den JSON'a Dönüştürücü",
+    "title": "CSV'den JSON'a Dönüştürücü - Elektronik Tablo CSV'sini JSON Dizisine Dönüştürün",
+    "description": "Elektronik tablo CSV veya TSV verilerini otomatik tür ayrıştırma ile temiz, yapılandırılmış JSON nesne dizilerine dönüştürün."
+  },
+  "qr-code-generator": {
+    "name": "Özel QR Kodu Oluşturucu - Vektör SVG & Yüksek Çözünürlüklü PNG",
+    "title": "Özel QR Kodu Oluşturucu - Vektör SVG & Yüksek Çözünürlüklü PNG | MultiTools Hub",
+    "description": "Web siteleri, Wi-Fi ağları, vCard'lar ve e-postalar için yüksek çözünürlüklü QR kodları oluşturun. Özel renkler, hata düzeltme seviyeleri ve net SVG & PNG dışa aktarımları. %100 ücretsiz."
+  },
+  "customs-duty-calculator": {
+    "name": "Gümrük Vergisi & İthalat Maliyeti Tahmincisi",
+    "title": "Gümrük Vergisi &amp; İthalat Maliyeti Tahmincisi - İthalat Tarifeleri &amp; Liman Ücretleri",
+    "description": "CIF mal değeri, ithalat tarifeleri, gümrük müşavirliği ve liman bakım ücretleri dahil ithal ticari malların toplam teslim maliyetini tahmin edin."
+  },
+  "daily-water-intake-calculator": {
+    "name": "Günlük Su Tüketimi Hesaplayıcısı",
+    "title": "Günlük Su Tüketimi Hesaplayıcısı - Kilo, Aktivite &amp; İklime Göre Hidrasyon",
+    "description": "Vücut ağırlığınıza ve egzersiz yoğunluğunuza göre önerilen günlük su tüketiminizi litre, sıvı ons ve bardak cinsinden hesaplayın."
+  },
+  "data-transfer-speed-converter": {
+    "name": "Veri Aktarım Hızı Dönüştürücü",
+    "title": "Veri Aktarım Hızı Dönüştürücü - Mbps, MB/s, Gbps &amp; İndirme Süresi",
+    "description": "İndirme süresi hesaplamasıyla ağ bant genişliği (Megabit/sn) ve dosya indirme hızları (Megabayt/sn) arasında dönüştürme yapın."
+  },
+  "date-difference-calculator": {
+    "name": "Tarih Farkı & İki Tarih Arasındaki Gün Hesaplayıcısı",
+    "title": "Tarih Farkı Hesaplayıcısı - İki Tarih Arasındaki Gün, Hafta, Ay Sayısı",
+    "description": "İş günü dökümüyle birlikte herhangi iki takvim tarihi arasındaki tam gün, hafta, ay ve yıl sayısını hesaplayın."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "Borç Ödeme / Kartopu vs. Çığ Yöntemi Planlayıcısı",
+    "title": "Borç Ödeme / Kartopu vs. Çığ Yöntemi Planlayıcısı - Hızlı Borçtan Kurtulma",
+    "description": "Borç Kartopu (Snowball) yönteminin psikolojik ivmesini Borç Çığ (Avalanche) yönteminin matematiksel faiz tasarrufuyla karşılaştırın."
+  },
+  "digital-storage-converter": {
+    "name": "Dijital Depolama Dönüştürücü",
+    "title": "Dijital Depolama Dönüştürücü - Bayt, KB, MB, GB, TB &amp; PB (İkili vs Ondalık)",
+    "description": "Veri depolama kapasitelerini Bayt, Kilobayt, Megabayt, Gigabayt, Terabayt ve Petabayt birimleri arasında dönüştürün."
+  },
+  "discount-sale-price-calculator": {
+    "name": "İndirim, Kupon & Kampanya Fiyatı Hesaplayıcısı",
+    "title": "İndirim, Kupon &amp; Kampanya Fiyatı Hesaplayıcısı - Birleşik Tasarruflar",
+    "description": "İndirim yüzdeleri, birleşik promosyon kuponları, sezon sonu indirimleri ve yerel satış vergisi sonrasında nihai fiyatları hesaplayın."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "DPI & Baskı Boyutu Hesaplayıcısı",
+    "title": "DPI &amp; Baskı Boyutu Hesaplayıcısı - Pikselden İnç &amp; CM'ye",
+    "description": "300 DPI (fotoğraf baskısı), 150 DPI (posterler) ve 72 DPI (web görünümü) değerlerinde piksel çözünürlüğünden inç ve santimetre cinsinden baskı boyutlarını hesaplayın."
+  },
+  "duplicate-word-finder": {
+    "name": "Paragrafta Yinelenen Kelime Bulucu",
+    "title": "Yinelenen Kelime Bulucu - Ardışık Tekrarlanan &amp; Yüksek Frekanslı Kelimeleri Vurgulayın",
+    "description": "Kazara çift yazılan kelimeleri (ör. &quot;ve ve&quot;, &quot;bir bir&quot;) ve tekrarlanan ardışık ifadeleri bulun, canlı görsel vurgularla metindeki yüksek frekanslı kelime tekrarlarını analiz edin."
+  },
+  "electricity-cost-calculator": {
+    "name": "Elektrik Watt & Aylık Maliyet Hesaplayıcısı",
+    "title": "Elektrik Watt &amp; Aylık Maliyet Hesaplayıcısı - Cihaz Enerji Tüketimi",
+    "description": "Bilgisayarlar, madencilik sistemleri, klimalar ve ev aletleri için günlük, aylık ve yıllık elektrik maliyetlerini hesaplayın."
+  },
+  "emergency-fund-calculator": {
+    "name": "Acil Durum Fonu Hedef Hesaplayıcısı",
+    "title": "Acil Durum Fonu Hedef Hesaplayıcısı - 3, 6 &amp; 12 Aylık Güvenlik Ağı",
+    "description": "Temel aylık kira, gıda, faturalar ve borç ödemelerinize göre tam 3, 6 ve 12 aylık acil durum güvenlik ağı fonu hedeflerinizi hesaplayın."
+  },
+  "energy-converter": {
+    "name": "Enerji & Isı Dönüştürücü",
+    "title": "Enerji &amp; Isı Dönüştürücü - Joule, Kalori, Kilovat-saat (kWh), BTU",
+    "description": "Enerji ve ısı miktarlarını Joule (J), kilojoule (kJ), Kalori (kcal), Kilovat-saat (kWh) ve İngiliz Isı Birimi (BTU) arasında dönüştürün."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Etsy Ürün Başlığı & Etiket Karakter Denetleyicisi",
+    "title": "Etsy Ürün Başlığı &amp; Etiket Karakter Denetleyicisi - 140 Karakter &amp; 13 Etiket",
+    "description": "Etsy ürün başlığı karakter sayılarını (maksimum 140) kontrol edin ve her etiket için katı 20 karakter sınırı ile yinelenen etiket algılama kullanarak 13 Etsy arama etiketinin tümünü doğrulayın."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Etsy, eBay & Amazon FBA Komisyon & Kâr Hesaplayıcısı (ABD)",
+    "title": "Etsy, eBay & Amazon FBA Komisyon & Kâr Hesaplayıcısı (ABD) | MultiTools Hub",
+    "description": "Doğru 2026 Etsy, eBay ve Amazon FBA satış komisyonlarını, net kâr marjını, yatırım getirisini (ROI) ve başabaş fiyatını hesaplayın. %100 ücretsiz, gerçek zamanlı, istemci taraflı."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "Etkinlik Bileti & LCV (RSVP) Kartı Oluşturucu",
+    "title": "Etkinlik Bileti &amp; LCV Kartı Oluşturucu - Perfore Koçanlı Biletler",
+    "description": "Perfore koparılabilir koçanlar, sıralı koltuk numaralandırma, barkodlar ve etkinlik tarih/mekan bilgileriyle giriş biletleri tasarlayın."
+  },
+  "extract-emails-from-text": {
+    "name": "Metinden E-posta Adresi Çıkarıcı",
+    "title": "Metinden E-posta Adresi Çıkarıcı - Toplu E-posta Ayıklayıcı &amp; Filtre",
+    "description": "Biçimlendirilmemiş metinlerden, günlüklerden, belgelerden ve kod bloklarından tüm geçerli e-posta adreslerini bulun, çıkarın ve yinelenenleri temizleyin."
+  },
+  "extract-phone-numbers": {
+    "name": "Metinden Telefon Numarası Çıkarıcı",
+    "title": "Metinden Telefon Numarası Çıkarıcı - Telefon Numarası Ayıklayıcı &amp; Biçimlendirici",
+    "description": "Biçimlendirilmemiş metinlerden, e-postalardan ve kişi kayıtlarından uluslararası ve ABD telefon numaralarını bulun, ayrıştırın ve çıkarın."
+  },
+  "extract-urls-from-text": {
+    "name": "Metin & HTML'den URL Çıkarıcı",
+    "title": "Metin &amp; HTML'den URL Çıkarıcı - Toplu Bağlantı Ayıklayıcı &amp; Dışa Aktarıcı",
+    "description": "Karmaşık metinlerden, günlüklerden veya HTML işaretlemelerinden tüm HTTP, HTTPS ve FTP web adreslerini yinelenenleri kaldırarak ayıklayın ve çıkarın."
+  },
+  "favicon-generator": {
+    "name": "Favicon & PWA Uygulama İkonu Oluşturucu - ZIP Paketi Oluşturucu",
+    "title": "Favicon & PWA Uygulama İkonu Oluşturucu - ZIP Paketi Oluşturucu | MultiTools Hub",
+    "description": "Ücretsiz Favicon ve PWA Uygulama İkonu Oluşturucu. Herhangi bir görseli veya logoyu site.webmanifest ve tek tıkla ZIP indirme ile 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192 ve 512x512 PWA ikonlarına dönüştürün."
+  },
+  "find-and-replace-text": {
+    "name": "Metin Bul & Değiştir",
+    "title": "Çevrimiçi Metin Bul &amp; Değiştir - Regex &amp; Büyük/Küçük Harf Duyarlı Eşleştirici",
+    "description": "Büyük/küçük harf eşleştirme ve genel değiştirme ile belgelerde ve metinlerde kelimeleri veya Regex desenlerini arayın ve değiştirin."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "Uçuş Süresi & Jet Lag Toparlanma Planlayıcısı",
+    "title": "Uçuş Süresi &amp; Jet Lag Toparlanma Planlayıcısı - Uyku &amp; Sirkadiyen Düzenleme",
+    "description": "Saat dilimi farklarını ve uçuş varış saatlerini hesaplayın; doğu ve batı yönlü uzun mesafe uçuşları için kişiselleştirilmiş sirkadiyen ışık maruziyeti, melatonin ve uyku programları oluşturun."
+  },
+  "flip-rotate-image-batch": {
+    "name": "Toplu Görsel Çevirme & Döndürme Aracı",
+    "title": "Toplu Görsel Çevirme &amp; Döndürme Aracı - Yatay, Dikey &amp; 90°",
+    "description": "Anında toplu dışa aktarma ile doğrudan HTML5 Canvas üzerinde fotoğrafları gerçek zamanlı olarak yatay (ayna), dikey çevirin veya 90°, 180° ve 270° döndürün."
+  },
+  "invoice-receipt-generator": {
+    "name": "Ücretsiz PDF Fatura & Makbuz Oluşturucu (ABD İş Standardı)",
+    "title": "Ücretsiz PDF Fatura & Makbuz Oluşturucu (ABD İş Standardı) | MultiTools Hub",
+    "description": "Özel marka logosu, satış vergisi, indirimler ve kalem bazlı satırlarla profesyonel US Letter (8,5x11 inç) PDF faturalar ve makbuzlar oluşturun. %100 ücretsiz, gizli, istemci taraflı tarayıcı üretimi."
+  },
+  "freelance-rate-calculator": {
+    "name": "Serbest Çalışan Saatlik & Proje Ücreti Hesaplayıcısı",
+    "title": "Serbest Çalışan Saatlik &amp; Proje Ücreti Hesaplayıcısı - Hedef Gelir",
+    "description": "Yıllık hedef gelire, iş giderlerine, faturalandırılabilir saatlere ve vergi paylarına göre gerekli serbest çalışan saatlik fatura ücretinizi hesaplayın."
+  },
+  "fuel-economy-converter": {
+    "name": "Yakıt Ekonomisi & Tüketim Dönüştürücü",
+    "title": "Yakıt Ekonomisi Dönüştürücü - ABD MPG, Birleşik Krallık MPG, L/100km &amp; km/L",
+    "description": "Araç yakıt verimliliği değerlerini ABD Galon Başına Mil (MPG), Birleşik Krallık Imperial MPG, 100 km Başına Litre (L/100km) ve km/L birimleri arasında dönüştürün."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "Yolculuk Yakıt Maliyeti & MPG Hesaplayıcısı",
+    "title": "Yolculuk Yakıt Maliyeti &amp; MPG Hesaplayıcısı - Uzun Yol Yakıt Tüketimi",
+    "description": "Mesafe, MPG ve yakıt fiyatına göre benzinli yolculuk giderlerini, gereken yakıt galon miktarını ve yolcu başına bölünen seyahat maliyetlerini hesaplayın."
+  },
+  "gif-to-pdf": {
+    "name": "GIF'ten PDF'e",
+    "title": "GIF'ten PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "GIF görsellerini ve kare görüntülerini çok sayfalı veya tek sayfalı PDF dosyalarına dönüştürün."
+  },
+  "gif-to-tiff": {
+    "name": "GIF'ten TIFF'e Dönüştürücü",
+    "title": "GIF'ten TIFF'e Dönüştürücü - Çevrimiçi Ücretsiz GIF TIFF Dönüştürme",
+    "description": "GIF görsellerini çevrimiçi olarak ücretsiz TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "gift-voucher-maker": {
+    "name": "Hediye Çeki & Sertifika Tasarım Aracı",
+    "title": "Hediye Çeki &amp; Sertifika Tasarım Aracı - Yazdırılabilir Kuponlar",
+    "description": "Özel tutarlar, promosyon kodları ve kenarlıklarla şık, yazdırılabilir hediye sertifikaları, indirim çekleri ve ödül kuponları tasarlayın."
+  },
+  "git-command-builder": {
+    "name": "Git Komutu Hızlı Başvuru & Oluşturucu",
+    "title": "Git Komutu Oluşturucu &amp; Hızlı Başvuru - Etkileşimli CLI Kopya Kağıdı",
+    "description": "Yaygın geliştirici senaryoları için etkileşimli Git komutu oluşturucu: commit geri alma, dal (branch) oluşturma, stash, rebase, uzak depolar ve tek tıkla kopyalamalı acil durum düzeltmeleri."
+  },
+  "google-serp-previewer": {
+    "name": "Google SERP Önizleme Aracı",
+    "title": "Google SERP Parçacığı &amp; Piksel Uzunluğu Önizleyici - Masaüstü &amp; Mobil Simülasyonu",
+    "description": "Başlık piksel genişliğini (600px sınırı) ve açıklama kesilmesini ölçerek Google arama motoru sonuç sayfalarını (SERP) gerçek zamanlı simüle edin."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "GPA & Genel Not Ortalaması (CGPA) Hesaplayıcısı",
+    "title": "GPA &amp; Genel Not Ortalaması (CGPA) Hesaplayıcısı - 4.0 / 4.3 Ölçekli Not Hesaplayıcı",
+    "description": "Ağırlıklı ders kredileriyle dönem Not Ortalamanızı (GPA) ve Genel Not Ortalamanızı (CGPA) hesaplayın."
+  },
+  "gradient-css-generator": {
+    "name": "Gradyan CSS & PNG Oluşturucu",
+    "title": "Gradyan CSS &amp; PNG Oluşturucu - Doğrusal &amp; Radyal Gradyanlar",
+    "description": "Çok duraklı doğrusal ve radyal gradyanlar tasarlayın, açı derece dönüşlerini özelleştirin, saf CSS kodunu kopyalayın veya yüksek çözünürlüklü duvar kağıdı PNG indirin."
+  },
+  "graphql-rest-query-builder": {
+    "name": "GraphQL / REST Sorgu Dizesi Oluşturucu",
+    "title": "GraphQL &amp; REST Sorgu Parametresi URL Dizesi Oluşturucu",
+    "description": "Dizi indeksleme ve köşeli parantez kodlama desteğiyle iç içe GraphQL sorguları oluşturun veya karmaşık REST URL sorgu parametrelerini kodlayın."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "Gri Tonlama & Siyah-Beyaz Görsel Filtresi",
+    "title": "Gri Tonlama &amp; S&amp;B Görsel Filtresi - Yüksek Kontrastlı Monokrom",
+    "description": "Özelleştirilebilir eşik kontrolleriyle fotoğrafları sanatsal siyah-beyaza, yüksek kontrastlı monokroma veya ince çizgili eskiz sanatına dönüştürün."
+  },
+  "group-expense-splitter": {
+    "name": "Grup Harcama & Hesap Paylaştırıcı",
+    "title": "Grup Harcama &amp; Hesap Paylaştırıcı - Ortak Masraflar &amp; Bahşiş Hesaplayıcı",
+    "description": "Restoran hesaplarını, grup seyahat masraflarını veya ortak ev giderlerini özel vergi ve bahşiş yüzdeleriyle eşit olarak bölüştürün."
+  },
+  "hash-generator": {
+    "name": "Hash Oluşturucu (SHA-1, SHA-256, SHA-512)",
+    "title": "Hash Oluşturucu (SHA-1, SHA-256, SHA-384, SHA-512) - Web Crypto Karma Değerleri",
+    "description": "SHA-1, SHA-256, SHA-384 ve SHA-512 algoritmalarında metin dizelerinin kriptografik hash sağlama toplamlarını gerçek zamanlı olarak hesaplayın."
+  },
+  "heic-to-bmp": {
+    "name": "HEIC'den BMP'ye Dönüştürücü",
+    "title": "HEIC'den BMP'ye Dönüştürücü - Çevrimiçi Ücretsiz HEIC BMP Dönüştürme",
+    "description": "HEIC görsellerini çevrimiçi olarak ücretsiz BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "heic-to-ico": {
+    "name": "HEIC'den ICO'ya Dönüştürücü",
+    "title": "HEIC'den ICO'ya Dönüştürücü - Çevrimiçi Ücretsiz HEIC ICO Dönüştürme",
+    "description": "HEIC görsellerini çevrimiçi olarak ücretsiz ICO formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC'den PDF'e",
+    "title": "HEIC'den PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Apple iPhone HEIC ve HEIF fotoğraflarını tarayıcınızda standart PDF belgelerine dönüştürün."
+  },
+  "heic-to-tiff": {
+    "name": "HEIC'den TIFF'e Dönüştürücü",
+    "title": "HEIC'den TIFF'e Dönüştürücü - Çevrimiçi Ücretsiz HEIC TIFF Dönüştürme",
+    "description": "HEIC görsellerini çevrimiçi olarak ücretsiz TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "heic-to-webp": {
+    "name": "HEIC'den WebP'ye Dönüştürücü",
+    "title": "HEIC'den WebP'ye Dönüştürücü - Çevrimiçi Ücretsiz HEIC WebP Dönüştürme",
+    "description": "HEIC görsellerini çevrimiçi olarak ücretsiz WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "Lise Ağırlıklı vs. Ağırlıksız GPA Hesaplayıcısı",
+    "title": "Lise Ağırlıklı vs. Ağırlıksız GPA Hesaplayıcısı - AP &amp; Honors Ek Puanları",
+    "description": "Honors (+0.5) ve AP/IB dersleri (+1.0) için otomatik ders zorluk ek puanlarıyla lise GPA değerinizi hem ağırlıksız (4.0) hem de ağırlıklı (5.0) ölçeklerde hesaplayın."
+  },
+  "html-beautifier-minifier": {
+    "name": "HTML Güzelleştirici & Küçültücü",
+    "title": "HTML Güzelleştirici &amp; Küçültücü - Çevrimiçi HTML Kod Biçimlendirici",
+    "description": "Girintisiz karmaşık HTML kodlarını temiz sekme duraklarıyla biçimlendirin veya gereksiz boşlukları ve yorumları kaldırarak HTML'i küçültün."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "HTML Varlıkları (Entities) Kodlayıcı / Çözücü",
+    "title": "HTML Varlıkları Kodlayıcı &amp; Çözücü - HTML Kaçış &amp; Geri Alma",
+    "description": "XSS saldırılarını önlemek için özel HTML karakterlerini (&amp;, &lt;, &gt;, &quot;, &#039;) varlık adlarına (&amp;amp;, &amp;lt;) veya hex kodlarına dönüştürün."
+  },
+  "html-meta-tag-generator": {
+    "name": "HTML Meta Etiketi Oluşturucu",
+    "title": "HTML Meta Etiketi Oluşturucu - Standart Head Etiketleri &amp; SEO Parçacıkları",
+    "description": "HTML belgeleriniz için standart SEO meta etiketleri, charset, viewport, author, description, keywords ve robots etiketleri oluşturun."
+  },
+  "html-table-generator": {
+    "name": "CSV/Metinden HTML Tablosu Oluşturucu",
+    "title": "HTML Tablosu Oluşturucu - CSV, TSV &amp; Sekmeli Metni Semantik HTML Tablolarına Dönüştürün",
+    "description": "Ham CSV, Excel satırları veya düz sekmeli metni şeritli satırlar, üzerine gelme (hover) durumları ve kopyalanabilir kod içeren erişilebilir, semantik, temiz stilli HTML tablolarına dönüştürün."
+  },
+  "html-to-pdf": {
+    "name": "HTML'den PDF'e",
+    "title": "HTML'den PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "HTML web sayfalarını, stilli işaretlemeleri ve CSS kodlarını standartlaştırılmış PDF belgelerine dönüştürün."
+  },
+  "http-header-status-explorer": {
+    "name": "HTTP Başlık & Durum Kodu Gezgini",
+    "title": "HTTP Durum Kodu &amp; Standart Başlık Gezgini - 1xx'ten 5xx'e Başvuru",
+    "description": "Tarayıcı davranış notlarıyla HTTP yanıt durum kodlarını (200, 301, 401, 403, 404, 500), önbellekleme semantiğini ve standart istek/yanıt başlıklarını keşfedin."
+  },
+  "http-status-codes": {
+    "name": "HTTP Durum Kodu Arama",
+    "title": "HTTP Durum Kodu Referansı &amp; Arama - Çevrimiçi REST API Durum Rehberi",
+    "description": "1xx, 2xx, 3xx, 4xx ve 5xx sınıflarındaki tüm standart RFC HTTP durum kodları için anında arama ve etkileşimli kopya kağıdı."
+  },
+  "iban-swift-validator": {
+    "name": "IBAN & SWIFT/BIC Format Doğrulayıcı",
+    "title": "Uluslararası Banka Hesap Numarası (IBAN) &amp; SWIFT/BIC Format Doğrulayıcı",
+    "description": "MOD-97 sağlama toplamı algoritmasını (ISO 7064) kullanarak uluslararası banka hesap numaralarını (IBAN) doğrulayın ve SWIFT / BIC bankacılık kodlarını onaylayın."
+  },
+  "ico-to-pdf": {
+    "name": "ICO'dan PDF'e",
+    "title": "ICO'dan PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Windows ikon (ICO) dosyalarını ve uygulama favicon'larını yazdırılabilir PDF formatına dönüştürün."
+  },
+  "ics-to-pdf": {
+    "name": "ICS'den PDF'e",
+    "title": "ICS'den PDF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "iCalendar (.ics) toplantı davetlerini, etkinlik ajandalarını ve programları PDF'e dönüştürün."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "İdeal Vücut Ağırlığı Hesaplayıcısı",
+    "title": "İdeal Vücut Ağırlığı Hesaplayıcısı - Devine, Robinson &amp; Miller Formülleri",
+    "description": "Klasik tıbbi formülleri (Devine, Robinson, Miller, Hamwi) kullanarak boy ve cinsiyete göre ideal vücut ağırlığını (IBW) hesaplayın."
+  },
+  "image-blur-pixelate": {
+    "name": "Görsel Bulanıklaştırma & Hassas Alan Pikselleştirici",
+    "title": "Görsel Bulanıklaştırma &amp; Hassas Alan Pikselleştirici - Yüzleri &amp; Ayrıntıları Gizleyin",
+    "description": "Paylaşmadan önce hassas özel bilgileri korumak için yüzleri, plakaları, kredi kartı numaralarını ve kimlik bilgilerini bulanıklaştırın veya pikselleştirin."
+  },
+  "image-border-frame": {
+    "name": "Görsel Kenarlık & Çerçeve Stüdyosu",
+    "title": "Görsel Kenarlık &amp; Çerçeve Stüdyosu - Özel Resim Çerçeveleri",
+    "description": "Fotoğraflarınıza düz kenarlıklar, özelleştirilebilir başlıklı nostaljik Polaroid resim çerçeveleri veya ahşap paspartu çerçeveler ekleyin."
+  },
+  "image-cropper": {
+    "name": "Görsel Kırpıcı (Sosyal Medya & Özel Oranlar)",
+    "title": "Görsel Kırpıcı - Özel &amp; Sosyal Medya En Boy Oranları",
+    "description": "Canlı etkileşimli tuval sürükleme tutamaçları veya standart sosyal medya ön ayarlarıyla görselleri kırpın: 1:1 Kare, 16:9 Yatay, 9:16 Hikaye/Reels, 4:5 Instagram Dikey."
+  },
+  "image-converter": {
+    "name": "Görsel Format Dönüştürücü - JPG, PNG, WEBP, SVG Toplu Dönüştürücü",
+    "title": "Görsel Format Dönüştürücü - JPG, PNG, WEBP, SVG Toplu Dönüştürücü | MultiTools Hub",
+    "description": "Görselleri toplu olarak JPG, PNG, WEBP formatları arasında dönüştürün. Raster görselleri ölçeklenebilir SVG olarak gömün veya SVG vektörlerini 1x, 2x veya 3x'te yüksek DPI PNG/JPG'ye rasterleştirin. %100 istemci taraflı, yükleme yok."
+  },
+  "image-to-ascii-art": {
+    "name": "Görselden ASCII Sanatı Oluşturucu",
+    "title": "Görselden ASCII Sanatı Oluşturucu - Fotoğrafları Metin Sanatına Dönüştürün",
+    "description": "Özelleştirilebilir karakter yoğunluğu, çözünürlük genişliği ve ters çevrilmiş kontrastla fotoğrafları ve logoları ayrıntılı ASCII karakter sanatına dönüştürün."
+  },
+  "image-to-base64": {
+    "name": "Görselden Base64 Kodlayıcı",
+    "title": "Görselden Base64 Kodlayıcı - Data URI &amp; HTML Gömme Oluşturucu",
+    "description": "Yüklenen herhangi bir görseli (PNG, JPG, SVG, WebP, GIF) standart Base64 Data URI dizelerine, CSS background-image kurallarına ve HTML img etiketlerine dönüştürün."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "Görsel Filigran & EXIF Meta Veri Temizleyici",
+    "title": "Görsel Filigran & EXIF Meta Veri Temizleyici",
+    "description": "Gizli GPS koordinatlarını ve EXIF kamera meta verilerini tarayıcınızda temiz bir şekilde silin. Mikrostok önizlemeleri için özel telif hakkı veya döşemeli filigranlar uygulayın. %100 gizli."
+  },
+  "incoterms-cost-helper": {
+    "name": "Incoterms Maliyet Dökümü Yardımcısı",
+    "title": "Incoterms 2020 Sorumluluk Matrisi &amp; Maliyet Dökümü Yardımcısı",
+    "description": "11 resmi Incoterms 2020 standardının tümünde alıcı ve satıcı nakliye yükümlülüklerini, navlun maliyetlerini, ihracat gümrüklerini ve risk devir noktalarını belirleyin."
+  },
+  "inflation-calculator": {
+    "name": "Enflasyon ve Alım Gücü Hesaplayıcı",
+    "title": "Enflasyon ve Alım Gücü Hesaplayıcı - TÜFE Geçmiş Değer",
+    "description": "Kümülatif enflasyon oranı bileşimini kullanarak zaman içindeki alım gücü kaybını ve eşdeğer para değerlerini hesaplayın."
+  },
+  "instagram-grid-splitter": {
+    "name": "Instagram 3x3 / 3x4 Izgara Bölücü",
+    "title": "Instagram 3x3 / 3x4 Izgara Bölücü - Dev Profil Akışı Izgarası",
+    "description": "Kusursuz dev Instagram profil akışı düzenleri için panoramik fotoğrafları 3x1 afişlere, 3x3 karelere (9 parça) veya 3x4 ızgaralara (12 parça) bölün."
+  },
+  "instagram-caption-spacer": {
+    "name": "Instagram Açıklama Satır Sonu ve Boşluk Aracı",
+    "title": "Instagram Açıklama Satır Sonu ve Boşluk Aracı - Temiz Boşluklar",
+    "description": "Paragrafların okunması zor bir metin yığınına dönüşmesini önlemek için Instagram açıklamalarına temiz ve görünmez boşluk karakterleri ekleyin."
+  },
+  "paper-size-converter": {
+    "name": "Uluslararası Kağıt Boyutu Dönüştürücü",
+    "title": "Uluslararası Kağıt Boyutu Dönüştürücü - ISO 216 (A4, A3) ve ABD Standartları",
+    "description": "Standart kağıt boyutlarını ISO 216 serisi (A0–A8, B, C zarflar) ile Kuzey Amerika boyutları (Letter, Legal, Tabloid) arasında mm, inç ve 300 DPI piksel cinsinden dönüştürün."
+  },
+  "plug-voltage-guide": {
+    "name": "Uluslararası Priz ve Voltaj Rehberi",
+    "title": "Uluslararası Elektrik Prizi ve Voltaj Rehberi - A'dan N'ye Tipler",
+    "description": "50'den fazla popüler seyahat noktası için elektrik priz tiplerini (A'dan N'ye), şebeke voltajlarını (110V ve 220-240V) ve frekansları (50Hz ve 60Hz) inceleyin."
+  },
+  "travel-budget-planner": {
+    "name": "Uluslararası Dolaşım ve Seyahat Bütçesi Planlayıcı",
+    "title": "Uluslararası Seyahat Bütçesi ve eSIM Dolaşım Planlayıcı",
+    "description": "Uluslararası seyahat bütçelerini hesaplayın: günlük otel konaklaması, yemek, gezi, yerel ulaşım, eSIM dolaşım mobil veri maliyetleri ve acil durum payı."
+  },
+  "iso-country-code-lookup": {
+    "name": "ISO Ülke Kodu Sorgulama",
+    "title": "ISO 3166 Ülke Kodu Rehberi - Alpha-2, Alpha-3 ve Arama Kodları",
+    "description": "ISO 3166 ülke kodları (Alpha-2, Alpha-3, Sayısal), uluslararası telefon arama kodları (+1, +44) ve internet alan adı uzantıları (TLD) için aranabilir rehber."
+  },
+  "js-beautifier-minifier": {
+    "name": "JavaScript Güzelleştirici ve Küçültücü",
+    "title": "JavaScript Güzelleştirici ve Küçültücü - Çevrimiçi JS Kod Biçimlendirici",
+    "description": "JavaScript kodunu sözdizimi boşluklarıyla biçimlendirip girintileyin veya boşlukları ve yorumları kaldırarak betikleri güvenle sıkıştırın."
+  },
+  "jpg-to-avif": {
+    "name": "JPG - AVIF Dönüştürücü",
+    "title": "JPG - AVIF Dönüştürücü - Ücretsiz Çevrimiçi JPG'den AVIF'e Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi AVIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-bmp": {
+    "name": "JPG - BMP Dönüştürücü",
+    "title": "JPG - BMP Dönüştürücü - Ücretsiz Çevrimiçi JPG'den BMP'ye Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-gif": {
+    "name": "JPG - GIF Dönüştürücü",
+    "title": "JPG - GIF Dönüştürücü - Ücretsiz Çevrimiçi JPG'den GIF'e Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-ico": {
+    "name": "JPG - ICO Dönüştürücü",
+    "title": "JPG - ICO Dönüştürücü - Ücretsiz Çevrimiçi JPG'den ICO'ya Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi ICO formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG'den PDF'ye",
+    "title": "JPG'den PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "JPG/JPEG fotoğraflarını ve taramaları doğrudan tarayıcınızda A4 boyutuna uygun temiz PDF belgelerine dönüştürün."
+  },
+  "jpg-to-png": {
+    "name": "JPG - PNG Dönüştürücü",
+    "title": "JPG - PNG Dönüştürücü - Ücretsiz Çevrimiçi JPG'den PNG'ye Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi PNG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-tiff": {
+    "name": "JPG - TIFF Dönüştürücü",
+    "title": "JPG - TIFF Dönüştürücü - Ücretsiz Çevrimiçi JPG'den TIFF'e Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "jpg-to-webp": {
+    "name": "JPG - WebP Dönüştürücü",
+    "title": "JPG - WebP Dönüştürücü - Ücretsiz Çevrimiçi JPG'den WebP'ye Dönüştürme",
+    "description": "JPG görsellerini ücretsiz olarak çevrimiçi WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "json-yaml-converter": {
+    "name": "JSON / YAML Dönüştürücü",
+    "title": "JSON'dan YAML'a ve YAML'dan JSON'a Dönüştürücü - Çevrimiçi Yapılandırma Dönüştürücü",
+    "description": "İç içe nesne girintileme ve doğrulama ile JSON ve YAML yapılandırma formatları arasında çift yönlü dönüştürücü."
+  },
+  "json-formatter-validator": {
+    "name": "JSON Biçimlendirici, Doğrulayıcı ve Ağaç Görüntüleyici",
+    "title": "JSON Biçimlendirici, Doğrulayıcı ve Ağaç Görüntüleyici - Çevrimiçi JSON Güzelleştirici",
+    "description": "Sözdizimi hatası algılama, düğüm sayısı ve özel girintileme ile JSON verilerini biçimlendirin, doğrulayın, güzelleştirin ve inceleyin."
+  },
+  "json-key-flattener": {
+    "name": "JSON Anahtar Düzleştirici ve Geri Açıcı",
+    "title": "JSON Anahtar Düzleştirici ve Geri Açıcı - İç İçe JSON'u Nokta Notasyonuna Dönüştürün",
+    "description": "Derinlemesine iç içe JSON nesnelerini düz nokta notasyonlu anahtar-değer çiftlerine dönüştürün veya düz anahtar-değer çiftlerini tekrar iç içe hiyerarşik JSON yapılarına çevirin."
+  },
+  "json-minifier": {
+    "name": "JSON Küçültücü ve Sıkıştırıcı",
+    "title": "JSON Küçültücü ve Sıkıştırıcı - Çevrimiçi JSON Boşluk Temizleyici",
+    "description": "Tüm boşlukları ve girintileri temizleyerek JSON verilerini sıkıştırıp küçültün ve veri aktarım boyutunu azaltın."
+  },
+  "json-schema-validator": {
+    "name": "JSON Schema Doğrulayıcı ve Örnek Oluşturucu",
+    "title": "JSON Schema Doğrulayıcı ve Örnek Veri Oluşturucu - Draft-07 ve 2020-12",
+    "description": "JSON yüklerini JSON Schema spesifikasyonlarına göre doğrulayın, JSON işaretçileriyle ayrıntılı doğrulama hatalarını inceleyin ve şemalara uygun sahte örnekler otomatik oluşturun."
+  },
+  "json-to-csv": {
+    "name": "JSON - CSV Dönüştürücü",
+    "title": "JSON - CSV Dönüştürücü - JSON Dizisini Excel CSV Tablosuna Dönüştürün",
+    "description": "Nesne içeren JSON dizilerini otomatik başlık algılama ve indirme özelliğiyle RFC 4180 uyumlu CSV tablolarına dönüştürün."
+  },
+  "json-ld-schema-generator": {
+    "name": "JSON-LD Şema Oluşturucu",
+    "title": "JSON-LD Şema Oluşturucu - Article, FAQ, Product için Yapılandırılmış Veri",
+    "description": "WebApplications, Articles, FAQs ve Products için Google uyumlu Schema.org JSON-LD yapılandırılmış verileri oluşturun."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "JWT Süre Sonu ve Talep (Claim) Denetleyici",
+    "title": "JWT Token Süre Sonu ve Talep Denetleyici - İstemci Tarafı Yük Çözücü",
+    "description": "JSON Web Token (JWT) verilerini istemci tarafında inceleyin: çözümlenmiş başlık ve yük taleplerini (iat, exp, nbf) görüntüleyin, son kullanma süresine kalan zamanı hesaplayın ve belirteç geçerliliğini güvenle denetleyin."
+  },
+  "jwt-payload-decoder": {
+    "name": "JWT Yük Çözücü ve Denetleyici",
+    "title": "JWT Yük Çözücü ve Denetleyici - Çevrimiçi JSON Web Token Hata Ayıklayıcı",
+    "description": "Başlık algoritmalarını, yük taleplerini, son kullanma tarihlerini ve oluşturulma zaman damgalarını görüntülemek için JSON Web Token (JWT) belirteçlerini yerel olarak inceleyin ve çözümleyin."
+  },
+  "keyboard-event-tester": {
+    "name": "Klavye Tuş Kodu ve Olay Test Aracı",
+    "title": "Klavye Tuş Kodu ve Olay Test Aracı - Çevrimiçi Tuş Olayı Denetleyici",
+    "description": "Herhangi bir tuşa basarak JavaScript klavye olaylarını (event.key, event.code, keyCode, which, location, değiştirici tuşlar) inceleyin."
+  },
+  "keyword-density-analyzer": {
+    "name": "Anahtar Kelime Yoğunluğu ve Kelime Sıklığı Analizörü",
+    "title": "Anahtar Kelime Yoğunluğu ve Sıklık Analizörü - İçerik SEO İyileştirici",
+    "description": "Anahtar kelime yoğunluğu yüzdelerini, toplam kelime sayısını ve 1, 2 ve 3 kelimelik ifade sıklıklarını gerçek zamanlı olarak analiz edin."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "Anahtar Kelime Eşleme Türü Sarmalayıcı",
+    "title": "Anahtar Kelime Eşleme Türü Sarmalayıcı - Google Ads için Geniş, Sıralı ve Tam Eşleme",
+    "description": "Arama anahtar kelimesi listelerini Google ve Bing Ads için Geniş Eşleme, &quot;Sıralı Eşleme&quot;, [Tam Eşleme] ve +Değiştirilmiş eşleme biçimlerine dönüştürün."
+  },
+  "keyword-permutation-generator": {
+    "name": "Anahtar Kelime Permütasyon Oluşturucu",
+    "title": "Anahtar Kelime Kombinasyon ve Permütasyon Matrisi - Uzun Kuyruk Anahtar Kelime Çoğaltıcı",
+    "description": "SEO ve PPC kampanyaları için birden fazla ön ek, temel terim ve konum listesini olası tüm anahtar kelime kombinasyonlarında birleştirin."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX'ten PDF'ye",
+    "title": "LaTeX'ten PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Akademik LaTeX ve bilimsel matematik işaretleme metinlerini temiz PDF belgelerine derleyin."
+  },
+  "length-converter": {
+    "name": "Uzunluk ve Mesafe Dönüştürücü",
+    "title": "Uzunluk ve Mesafe Dönüştürücü - Metrik ve Emperyal Birim Hesaplayıcı",
+    "description": "Metre, kilometre, fit, inç, mil, yarda ve deniz mili arasında yüksek hassasiyetli hesaplama ile dönüştürme yapın."
+  },
+  "line-break-remover-joiner": {
+    "name": "Satır Sonu Kaldırıcı ve Paragraf Birleştirici",
+    "title": "Satır Sonu Kaldırıcı ve Paragraf Birleştirici - PDF Kopyalama Boşluklarını Düzeltin",
+    "description": "Bölünmüş satırları akıcı cümlelerde birleştirin, istenmeyen PDF zorunlu satır sonlarını kaldırın veya satırları özel ayırıcılarla birleştirin."
+  },
+  "linux-chmod-calculator": {
+    "name": "Linux chmod İzin Hesaplayıcı",
+    "title": "Linux chmod İzin Hesaplayıcı - Sekizli (Octal) ve Sembolik Dönüştürücü",
+    "description": "Etkileşimli görsel onay kutuları, sekizli gösterim (örn. 755, 644) ve sembolik komutlarla Linux ve Unix dosya izinlerini hesaplayın."
+  },
+  "live-currency-converter": {
+    "name": "Canlı / Yapılandırılabilir Döviz Dönüştürücü",
+    "title": "Canlı ve Yapılandırılabilir Döviz Dönüştürücü - Çoklu Para Birimi Kur Hesaplayıcı",
+    "description": "Manuel özel döviz kurları, zaman damgası doğrulaması ve ters hesaplamalarla USD, EUR, GBP, JPY, CAD, AUD, CHF ve INR arasında dönüştürme yapın."
+  },
+  "storage-benchmark-viewer": {
+    "name": "LocalStorage / SessionStorage Kıyaslama ve Görüntüleyici",
+    "title": "Tarayıcı LocalStorage ve SessionStorage Performans Kıyaslama Aracı",
+    "description": "Tarayıcınızın localStorage ve sessionStorage yazma hızını ve veri aktarım hızını (MB/sn) güvenle test edip kıyaslayın ve yerel kaynak kapasite sınırlarını inceleyin."
+  },
+  "log-to-pdf": {
+    "name": "LOG'dan PDF'ye",
+    "title": "LOG'dan PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Sunucu sistem günlüklerini, hata ayıklama izlerini ve denetim günlüklerini sabit genişlikli PDF raporlarına dönüştürün."
+  },
+  "dummy-user-json-generator": {
+    "name": "Lorem Ipsum / Sahte Kullanıcı JSON Oluşturucu",
+    "title": "Sahte Kullanıcı ve Mock Veri JSON Oluşturucu - Gerçekçi Mock API Kayıtları",
+    "description": "Anında kopyalama ve JSON indirme seçenekleriyle özelleştirilebilir sahte kullanıcı kayıt dizileri (ID, UUID, ad, e-posta, avatar, rol, şirket, telefon) oluşturun."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Lorem Ipsum Sahte Metin Oluşturucu",
+    "title": "Lorem Ipsum ve Sahte Metin Oluşturucu - Yer Tutucu Metin Aracı",
+    "description": "Taslaklar ve kullanıcı arayüzü prototipleri için standart Latince Lorem Ipsum yer tutucu paragraflar, cümleler, kelimeler ve liste öğeleri oluşturun."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "MAC Adresi Biçimlendirici ve Üretici OUI Sorgulama",
+    "title": "MAC Adresi Biçimlendirici ve Donanım Üreticisi OUI Sorgulama Aracı",
+    "description": "MAC adreslerini standart iki nokta üst üste, tire veya Cisco noktalı biçimlere dönüştürün, çoklu yayın/tekli yayın durumunu inceleyin ve IEEE Kurumsal Benzersiz Tanımlayıcıları (OUI) sorgulayın."
+  },
+  "macro-split-calculator": {
+    "name": "Makro Besin Dağılımı Hesaplayıcı",
+    "title": "Makro Besin Dağılımı Hesaplayıcı - Hedefe Göre Karbonhidrat, Protein ve Yağ Gramajı",
+    "description": "Toplam kalori hedeflerine ve beslenme tercihlerine (Dengeli, Düşük Karbonhidrat, Keto, Yüksek Protein) göre günlük hedef Protein, Karbonhidrat ve Yağ gramlarını hesaplayın."
+  },
+  "markdown-table-generator": {
+    "name": "Markdown Tablo Oluşturucu",
+    "title": "Markdown Tablo Oluşturucu - Etkileşimli Düzenleyici ve CSV Dönüştürücü",
+    "description": "Kopyalanabilir Markdown ve HTML önizlemesiyle CSV verilerini oluşturun, düzenleyin, sütunları hizalayın ve mükemmel biçimlendirilmiş GitHub uyumlu Markdown tablolarına dönüştürün."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Markdown - HTML Canlı Önizleyici",
+    "title": "Markdown - HTML Canlı Önizleyici - Gerçek Zamanlı Markdown Ayrıştırıcı ve İşleyici",
+    "description": "Anında HTML işaretleme çevirisi, biçimlendirilmiş görsel önizleme ve tek tıkla HTML kopyalama ile Markdown yazın."
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown'dan PDF'ye",
+    "title": "Markdown'dan PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "GitHub Flavored Markdown (başlıklar, listeler, kod, alıntılar) içeriğini biçimlendirilmiş PDF'ye dönüştürün."
+  },
+  "meme-caption-generator": {
+    "name": "Meme Başlığı ve Üst/Alt Metin Oluşturucu",
+    "title": "Meme Başlığı ve Üst/Alt Metin Oluşturucu - Klasik Meme Yapıcı",
+    "description": "Kalın Impact yazı tipi, siyah dış çizgi, büyük harfli üst/alt metin ve özel yazı tipi boyutuyla klasik viral meme'ler oluşturun."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "Metrik ve Emperyal Birim Dönüştürme Hızlı Referans Aracı",
+    "title": "Metrik ve Emperyal Hızlı Dönüştürme Referansı ve Sorgulama Aracı",
+    "description": "Uzunluk (km/mil), kütle (kg/lb), hacim (litre/galon), sıcaklık ve basınç için anında çoklu metrik dönüştürme hızlı referans tablosu."
+  },
+  "morse-code-translator": {
+    "name": "Mors Alfabesi Çevirici ve Ses Oynatıcı",
+    "title": "Mors Alfabesi Çevirici ve Ses Oynatıcı - Kodla, Çöz ve Bip Sesi Çal",
+    "description": "Entegre Web Audio API ses oynatma özelliğiyle düz metni Mors alfabesine çevirin ve nokta ile çizgileri okunabilir metne dönüştürün."
+  },
+  "accented-character-helper": {
+    "name": "Çok Dilli Karakter ve Aksanlı Harf Yardımcısı",
+    "title": "Çok Dilli Karakter ve Aksanlı Harf Yardımcısı - Hızlı Aksan Kopyalama",
+    "description": "İspanyolca, Fransızca ve Almanca için aksanlı ünlüler, umlaut'lar, şapkalı harfler, çengelli harfler, tildeler ve yabancı noktalama işaretleri için hızlı tıkla-kopyala klavye aracı."
+  },
+  "net-worth-calculator": {
+    "name": "Net Değer (Varlık) Hesaplayıcı",
+    "title": "Net Değer Hesaplayıcı - Varlıklar ve Borçlar Bilançosu",
+    "description": "Finansal varlıklarınızı (nakit, yatırımlar, gayrimenkul) toplayıp borçlarınızı (konut kredisi, kredi kartı borcu) çıkararak gerçek net değer bilançonuzu hesaplayın."
+  },
+  "number-base-converter": {
+    "name": "Sayı Tabanı Dönüştürücü (Binary, Hex, Dec)",
+    "title": "Sayı Tabanı Dönüştürücü - İkili (Taban 2), Sekizli, Onlu ve Onaltılı",
+    "description": "Tam sayıları Onlu (Taban 10), İkili (Taban 2), Onaltılı (Taban 16) ve Sekizli (Taban 8) tabanlar arasında dönüştürün."
+  },
+  "number-to-words-converter": {
+    "name": "Sayıdan Yazıya ve Para Birimine Dönüştürücü",
+    "title": "Sayıdan Yazıya ve Para Birimine Dönüştürücü - Çek Yazımı ve Yasal Sayılar",
+    "description": "Çekler, sözleşmeler ve faturalar için sayısal değerleri (örn. 1,452.50) resmi İngilizce kelimelere ve para birimi metnine dönüştürün."
+  },
+  "open-graph-generator": {
+    "name": "Open Graph Meta Oluşturucu",
+    "title": "Open Graph Meta Etiketi Oluşturucu - Facebook, LinkedIn ve Discord Önizleme",
+    "description": "Zengin sosyal medya kartları için Open Graph (og:title, og:image, og:url, og:description) meta etiketleri oluşturun."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "Yumurtlama ve Doğurganlık Dönemi Hesaplayıcı",
+    "title": "Yumurtlama ve Doğurganlık Dönemi Hesaplayıcı - Gebelik Takvimi Planlayıcı",
+    "description": "Ortalama adet döngüsü uzunluğuna göre olası yumurtlama gününüzü ve 6 günlük doğurganlık döneminizi hesaplayın."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "Boya ve Duvar Kağıdı Rulo Alanı Hesaplayıcı",
+    "title": "Boya ve Duvar Kağıdı Rulo Alanı Hesaplayıcı - Duvar Alanı Tahmin Aracı",
+    "description": "Duvarların toplam alanını hesaplayın, pencere ve kapı boşluklarını çıkarın ve gereken tam boya galonu veya duvar kağıdı rulo sayısını belirleyin."
+  },
+  "palindrome-anagram-checker": {
+    "name": "Palindrom ve Anagram Denetleyici",
+    "title": "Palindrom ve Anagram Denetleyici - Kelime Oyunu ve Harf Sıklığı Aracı",
+    "description": "Kelimelerin veya ifadelerin palindrom (tersten okunuşu aynı) olup olmadığını ya da başka bir ifadenin anagramı olup olmadığını kontrol edin."
+  },
+  "password-strength-analyzer": {
+    "name": "Parola Gücü Analizörü ve Oluşturucu",
+    "title": "Parola Gücü Analizörü ve Oluşturucu - Güvenli Entropi Denetleyici",
+    "description": "Parola güvenliğini, kırılma süresi tahminlerini ve entropi bitlerini test edin veya özel sembollerle güçlü rastgele parolalar oluşturun."
+  },
+  "pdf-to-avif": {
+    "name": "PDF'den AVIF'e",
+    "title": "PDF'den AVIF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF belge sayfalarını yeni nesil yüksek verimli AVIF görsellerine dönüştürün."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF'den BMP'ye",
+    "title": "PDF'den BMP'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF belge sayfalarını sıkıştırılmamış 24 bit Windows Bitmap (BMP) görsellerine dönüştürün."
+  },
+  "pdf-to-gif": {
+    "name": "PDF'den GIF'e",
+    "title": "PDF'den GIF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF dosyalarının sayfalarını renk niceleme ile standart GIF görsel dosyalarına dönüştürün."
+  },
+  "pdf-to-ico": {
+    "name": "PDF'den ICO'ya",
+    "title": "PDF'den ICO'ya - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF sayfa grafiklerini çoklu çözünürlüklü Windows Favicon ICO dosyalarına dönüştürün."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF'den JPG'ye",
+    "title": "PDF'den JPG'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF sayfalarını toplu ZIP dışa aktarma ile yüksek çözünürlüklü JPG görsellerine dönüştürün."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF'den Markdown'a",
+    "title": "PDF'den Markdown'a - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF belge yapısını ve metnini temiz GitHub Flavored Markdown formatına dönüştürün."
+  },
+  "pdf-to-png": {
+    "name": "PDF'den PNG'ye",
+    "title": "PDF'den PNG'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Herhangi bir çok sayfalı PDF belgesinden yüksek netlikte keskin PNG görsel grafikleri oluşturun."
+  },
+  "pdf-to-srt": {
+    "name": "PDF'den SRT'ye",
+    "title": "PDF'den SRT'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF senaryo belgelerinden zaman damgalı altyazı satırlarını ve diyalogları SRT formatına aktarın."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF'den TIFF'e",
+    "title": "PDF'den TIFF'e - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Baskı ve arşivleme için PDF sayfalarını temel sıkıştırılmamış TIFF görsel formatına dönüştürün."
+  },
+  "pdf-to-txt": {
+    "name": "PDF'den TXT'ye",
+    "title": "PDF'den TXT'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Tam Unicode korumasıyla herhangi bir PDF belgesinden saf düz metin içeriği çıkarın."
+  },
+  "pdf-to-webp": {
+    "name": "PDF'den WebP'ye",
+    "title": "PDF'den WebP'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF sayfalarını web için hafif, yüksek performanslı WebP görsellerine dönüştürün."
+  },
+  "photo-brightness-contrast": {
+    "name": "Fotoğraf Parlaklık, Kontrast ve Doygunluk Ayarlayıcı",
+    "title": "Fotoğraf Parlaklık, Kontrast ve Doygunluk Ayarlayıcı - Çevrimiçi Fotoğraf Düzenleyici",
+    "description": "HTML5 Canvas piksel işleme kullanarak görsel pozlamasını, parlaklığını, kontrastını, renk doygunluğunu ve ton döndürmesini gerçek zamanlı olarak ince ayar yapın."
+  },
+  "photo-collage-maker": {
+    "name": "Fotoğraf Kolajı ve Izgara Oluşturucu",
+    "title": "Fotoğraf Kolajı ve Izgara Oluşturucu - Çoklu Fotoğraf Tuval Düzenleri",
+    "description": "Özelleştirilebilir boşluklarla birden fazla fotoğrafı 2x2 ızgaralarda, yan yana karşılaştırmalarda, 3 fotoğraflı düzenlerde ve 6 fotoğraflı hikaye panolarında birleştirin."
+  },
+  "placeholder-image-url-builder": {
+    "name": "Yer Tutucu Görsel URL Oluşturucu",
+    "title": "Yer Tutucu Görsel URL Oluşturucu - Lorem Picsum, Placehold.co ve Sahte Görseller",
+    "description": "Tek tıkla kopyalama ile tam boyutlar, özel metin, arka plan rengi, bulanıklık ve gri tonlama filtreleri içeren özelleştirilmiş sahte ve yer tutucu görsel URL'leri oluşturun."
+  },
+  "png-to-avif": {
+    "name": "PNG - AVIF Dönüştürücü",
+    "title": "PNG - AVIF Dönüştürücü - Ücretsiz Çevrimiçi PNG'den AVIF'e Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi AVIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-bmp": {
+    "name": "PNG - BMP Dönüştürücü",
+    "title": "PNG - BMP Dönüştürücü - Ücretsiz Çevrimiçi PNG'den BMP'ye Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-gif": {
+    "name": "PNG - GIF Dönüştürücü",
+    "title": "PNG - GIF Dönüştürücü - Ücretsiz Çevrimiçi PNG'den GIF'e Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-ico": {
+    "name": "PNG - ICO Dönüştürücü",
+    "title": "PNG - ICO Dönüştürücü - Ücretsiz Çevrimiçi PNG'den ICO'ya Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi ICO formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-jpg": {
+    "name": "PNG - JPG Dönüştürücü",
+    "title": "PNG - JPG Dönüştürücü - Ücretsiz Çevrimiçi PNG'den JPG'ye Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-pdf": {
+    "name": "PNG'den PDF'ye",
+    "title": "PNG'den PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PNG grafiklerini şeffaflık korumalı veya özel arka planlı PDF sayfalarına dönüştürün."
+  },
+  "png-to-tiff": {
+    "name": "PNG - TIFF Dönüştürücü",
+    "title": "PNG - TIFF Dönüştürücü - Ücretsiz Çevrimiçi PNG'den TIFF'e Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "png-to-webp": {
+    "name": "PNG - WebP Dönüştürücü",
+    "title": "PNG - WebP Dönüştürücü - Ücretsiz Çevrimiçi PNG'den WebP'ye Dönüştürme",
+    "description": "PNG görsellerini ücretsiz olarak çevrimiçi WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "pomodoro-focus-timer": {
+    "name": "Pomodoro Odaklanma Zamanlayıcısı",
+    "title": "Pomodoro Odaklanma Zamanlayıcısı - Sesli Uyarılı 25/5 Verimlilik Aralığı Aracı",
+    "description": "Zil sesi eşliğinde klasik 25 dakikalık Pomodoro çalışma seansları ve 5 dakikalık dinlenme molalarıyla odaklanmayı ve verimliliği artırın."
+  },
+  "power-converter": {
+    "name": "Güç Birimi Dönüştürücü",
+    "title": "Güç Birimi Dönüştürücü - Watt, Kilowatt (kW), Beygir Gücü (hp) ve Metrik hp",
+    "description": "Mekanik ve elektrik güç değerlerini Watt (W), Kilowatt (kW), Mekanik Beygir Gücü (hp) ve Metrik Beygir Gücü (PS) arasında dönüştürün."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "Tahmini Doğum Tarihi Hesaplayıcı",
+    "title": "Tahmini Doğum Tarihi Hesaplayıcı - Tahmini Doğum Tarihi (EDD)",
+    "description": "Naegele Kuralı'nı kullanarak tahmini doğum tarihinizi (EDD) ve hafta ile gün cinsinden mevcut gebelik haftanızı hesaplayın."
+  },
+  "pressure-converter": {
+    "name": "Basınç Dönüştürücü",
+    "title": "Basınç Dönüştürücü - psi, bar, kPa, atm, mmHg ve Pascal",
+    "description": "Basınç birimlerini inç kare başına libre (psi), bar, kilopaskal (kPa), atmosfer (atm) ve milimetre cıva (mmHg) arasında dönüştürün."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "Talep Üzerine Baskı Taslak Metin ve Rozet Oluşturucu",
+    "title": "Talep Üzerine Baskı Taslak Metin ve Rozet Oluşturucu - Tişört Grafik Yapıcı",
+    "description": "Özelleştirilebilir sloganlar, yıldızlar ve şeffaf PNG indirme seçeneğiyle nostaljik dairesel rozetler, kavisli tişört metinleri ve çıkartma etiketleri tasarlayın."
+  },
+  "privacy-policy-generator": {
+    "name": "Gizlilik Politikası Oluşturucu",
+    "title": "Gizlilik Politikası Oluşturucu - GDPR ve CCPA Uyumlu Web Şablonu",
+    "description": "Web siteleri, web uygulamaları ve SaaS platformları için saniyeler içinde standart, özelleştirilebilir Gizlilik Politikası sözleşmeleri oluşturun."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "Kâr Marjı, Brüt Marj ve Kâr Oranı Hesaplayıcı",
+    "title": "Kâr Marjı, Brüt Marj ve Kâr Oranı Hesaplayıcı - Perakende Fiyatlandırma",
+    "description": "Birim maliyetlerden brüt kâr marjı yüzdesini, kâr oranını (markup %), toplam kâr tutarını ve en uygun perakende satış fiyatını hesaplayın."
+  },
+  "px-to-rem-converter": {
+    "name": "PX - REM / EM / VW Dönüştürücü",
+    "title": "PX - REM / EM / VW CSS Dönüştürücü - Web Tipografi Birim Ölçekleyici",
+    "description": "CSS piksel birimlerini (px) özel kök temel yazı tipi boyutuyla duyarlı REM, EM ve görüntü alanı genişliği (VW) birimlerine dönüştürün."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "QR Kod Tarayıcı / Çözücü (Görsel ve Kamera)",
+    "title": "QR Kod Tarayıcı / Çözücü (Görsel ve Kamera) - Çevrimiçi QR Kod Okuyucu",
+    "description": "Üçüncü taraf mobil uygulamalar yüklemeden doğrudan yüklenen fotoğraflardan, ekran görüntülerinden veya canlı kamera akışlarından QR kodları tarayın ve çözümleyin."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "Hızlı Kontrol Listesi ve Görev Not Defteri (Yerel)",
+    "title": "Hızlı Kontrol Listesi ve Görev Not Defteri - Gizli LocalStorage Yapılacaklar Yöneticisi",
+    "description": "Kategoriler, tamamlama onay kutuları, üstü çizili işaretleme, ilerleme göstergeleri ve %100 tarayıcınızda saklanan anında Markdown dışa aktarma özellikli hızlı, hafif yerel görev yöneticisi."
+  },
+  "local-scratchpad-notes": {
+    "name": "Hızlı Not Defteri ve Yerel Notlar",
+    "title": "Hızlı Not Defteri ve Yerel Notlar - Tarayıcı Çevrimdışı Not Alanı",
+    "description": "Dışa aktarma ve karakter istatistikleriyle metni yerel olarak tarayıcı localStorage alanına otomatik kaydeden anında, gizli not defteri."
+  },
+  "random-wheel-spinner": {
+    "name": "Rastgele Seçim Karar Çarkı",
+    "title": "Rastgele Seçim Karar Çarkı - 360° Tuval Seçim Çarkı",
+    "description": "Rastgele kazananları, çekiliş katılımlarını veya günlük seçimleri belirlemek için renkli, özelleştirilebilir bir karar çarkını döndürün."
+  },
+  "random-number-lottery-generator": {
+    "name": "Rastgele Sayı ve Piyango Oluşturucu",
+    "title": "Rastgele Sayı ve Piyango Oluşturucu - Kriptografik Olarak Gerçek Rastgele Sayılar",
+    "description": "Web Crypto kullanarak herhangi bir özel aralıkta (min/maks) gerçek rastgele sayılar üretin veya piyango tahminleri (Powerball, Mega Millions) oluşturun."
+  },
+  "readability-score-checker": {
+    "name": "Okunabilirlik Puanı Denetleyici (Flesch Reading Ease)",
+    "title": "Okunabilirlik Puanı Denetleyici - Flesch Reading Ease ve Sınıf Düzeyi",
+    "description": "İçeriğiniz için Flesch Reading Ease puanını, Flesch-Kincaid sınıf düzeyini, ortalama cümle uzunluğunu ve hece sayılarını hesaplayın."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "Fiş ve Sevk İrsaliyesi Oluşturucu (PDF)",
+    "title": "Fiş ve Sevk İrsaliyesi Oluşturucu (PDF) - Gönderi Belgeleri",
+    "description": "İndirilebilir PDF formatında takip numaraları, SKU kodları ve miktarlarla kalem kalem depo sevk irsaliyeleri, satın alma fişleri ve teslimat notları oluşturun."
+  },
+  "recipe-serving-scaler": {
+    "name": "Tarif Porsiyon Çarpanı ve Ölçekleyici",
+    "title": "Tarif Porsiyon Çarpanı ve Ölçekleyici - Malzeme Miktarlarını Ölçekleyin",
+    "description": "Misafir sayısına veya mevcut porsiyonlara göre yemek tariflerini otomatik kesirli miktarlarla büyütün veya küçültün."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Regex Hızlı Referans ve Yaygın Desen Test Aracı",
+    "title": "Düzenli İfade (Regex) Hızlı Referansı ve Etkileşimli Desen Test Aracı",
+    "description": "Gerçek zamanlı eşleşme vurgulamasıyla E-posta, URL, IPv4, Telefon, UUID, Hex Renkler ve Slug gibi üretim desenlerine karşı düzenli ifadeleri test edin."
+  },
+  "regex-tester": {
+    "name": "Regex Test Aracı ve Eşleştirici",
+    "title": "Düzenli İfade (Regex) Test Aracı - Çevrimiçi Regex Eşleştirici ve Açıklayıcı",
+    "description": "Eşleşme vurgulama, yakalama grupları ve bayrak yapılandırması (g, i, m, s) ile düzenli ifadeleri gerçek zamanlı olarak test edin, hata ayıklayın ve değerlendirin."
+  },
+  "remove-duplicate-lines": {
+    "name": "Yinelenen Satırları Kaldırma Aracı",
+    "title": "Yinelenen Satırları Kaldırma Aracı - Çevrimiçi Metin Tekilleştirici ve Sıralayıcı",
+    "description": "Büyük/küçük harf duyarlılığı seçenekleriyle listelerden, günlük dosyalarından, e-posta listelerinden veya veritabanı dökümlerinden yinelenen satırları anında kaldırın."
+  },
+  "remove-empty-lines": {
+    "name": "Boş ve Boşluklu Satırları Kaldırma",
+    "title": "Boş Satır Kaldırma Aracı - Çevrimiçi Boş Satır Temizleyici",
+    "description": "Boş satırları, yalnızca boşluk içeren satırları ve baştaki/sondaki girintileri temizleyerek metin dosyalarını ve kod bloklarını düzenleyin."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "Kiralama mı Satın Alma mı Ev Hesaplayıcı",
+    "title": "Kiralama mı Satın Alma mı Ev Hesaplayıcı - 5, 10 ve 30 Yıllık Varlık Karşılaştırması",
+    "description": "Değer artışını, bakım giderlerini ve emlak vergisini dikkate alarak ev satın alma ile kiralayıp aradaki farkı yatırıma yönlendirmenin finansal sonuçlarını karşılaştırın."
+  },
+  "reverse-text-flip": {
+    "name": "Metni ve Kelimeleri Ters Çevirme Aracı",
+    "title": "Metni ve Kelimeleri Ters Çevirme Aracı - Çevrimiçi Metin Aynalama ve Çevirme",
+    "description": "Tüm metin dizelerini tersine çevirin, kelime sırasını ters çevirin, harfleri baş aşağı çevirin veya metni geriye doğru aynalayın."
+  },
+  "roas-cpa-calculator": {
+    "name": "ROAS ve CPA Reklam Kampanyası Hesaplayıcı",
+    "title": "ROAS ve CPA Reklam Kampanyası Hesaplayıcı - Pazarlama Yatırım Getirisi (ROI) ve CPC",
+    "description": "Dijital reklam kampanyaları için Reklam Harcaması Getirisi (ROAS), Edinme Başına Maliyet (CPA), Tıklama Başına Maliyet (CPC) ve Tıklama Oranı (CTR) değerlerini hesaplayın."
+  },
+  "robots-txt-generator": {
+    "name": "robots.txt Oluşturucu",
+    "title": "robots.txt Oluşturucu - Arama Tarayıcısı Yönergeleri ve Site Haritası Bağlayıcı",
+    "description": "Googlebot, Bingbot ve yapay zeka tarayıcıları için özel tarama gecikmeleri ve site haritası bağlantılarıyla geçerli robots.txt yönergeleri oluşturun."
+  },
+  "roman-numeral-converter": {
+    "name": "Romen Rakamları Dönüştürücü",
+    "title": "Romen Rakamları Dönüştürücü - Arap Rakamlarından (1-3999) Romen Rakamlarına (I, V, X, L, C, D, M)",
+    "description": "Arap rakamlarını Romen rakamlarına dönüştürün ve Romen rakamlarını çıkarma notasyonuyla tekrar tam sayılara çözümleyin."
+  },
+  "rot13-caesar-cipher": {
+    "name": "ROT13 ve Sezar Şifreleme Aracı",
+    "title": "ROT13 ve Sezar Şifresi Kodlayıcı / Çözücü - Yerine Koyma Şifreleme Aracı",
+    "description": "Spoiler'lar ve bulmacalar için ROT13, Sezar şifresi kaydırmalarını (1-25) ve temel yerine koyma şifrelerini kodlayın ve çözün."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Roth IRA ve Traditional IRA Karşılaştırma Aracı",
+    "title": "Roth IRA ve Traditional IRA Karşılaştırma Aracı - Şimdi Vergi mi Sonra Vergi mi",
+    "description": "Mevcut vergi diliminiz ile beklenen emeklilik vergi diliminize göre Roth IRA veya Traditional IRA hesaplarından hangisinin vergi sonrası daha fazla emeklilik geliri sağladığını karşılaştırın."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "Yuvarlatılmış Köşeler ve Alt Gölge Oluşturucu",
+    "title": "Yuvarlatılmış Köşeler ve Alt Gölge Oluşturucu - Şık Kullanıcı Arayüzü Ekran Görüntüleri",
+    "description": "Fotoğraflara ve uygulama ekran görüntülerine modern yuvarlatılmış köşeler (border-radius), yumuşak derinlik alt gölgeleri ve şeffaf dolgu ekleyin."
+  },
+  "rss-to-pdf": {
+    "name": "RSS'den PDF'ye",
+    "title": "RSS'den PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "RSS / Atom haber akışlarını ve blog beslemelerini derlenmiş PDF özetlerine dönüştürün."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "Koşu Temposu, Mesafe ve Bitiş Süresi Hesaplayıcı",
+    "title": "Koşu Temposu, Mesafe ve Bitiş Süresi Hesaplayıcı - 5K, 10K, Yarı Maraton ve Maraton",
+    "description": "5K, 10K, Yarı Maraton ve Tam Maraton yarışları için koşu temposunu (dk/mil veya dk/km), mesafeyi ve bitiş süresini hesaplayın."
+  },
+  "sat-act-score-converter": {
+    "name": "SAT / ACT Puan Yüzdelik Dilimi ve Hedef Planlayıcı",
+    "title": "SAT'den ACT'ye Puan Dönüştürücü ve Ulusal Yüzdelik Denklik Aracı",
+    "description": "Resmi College Board ve ACT denklik yönergelerini kullanarak ulusal yüzdelik dilim karşılaştırmalarıyla SAT (400-1600) ve ACT (1-36) puanları arasında dönüştürme yapın."
+  },
+  "schengen-calculator": {
+    "name": "Schengen 90/180 Gün Kalış Süresi Hesaplayıcı",
+    "title": "Schengen 90/180 Gün Vize Kalış Hesaplayıcı - Kayan Pencere Uyumluluğu",
+    "description": "Herhangi bir 180 günlük kayan pencerede katı 90 günlük sınırla yasal uyumluluğu doğrulamak için Avrupa Schengen Bölgesi giriş ve çıkış tarihlerini takip edin."
+  },
+  "screen-viewport-checker": {
+    "name": "Ekran ve Görüntü Alanı Boyutu Denetleyici",
+    "title": "Ekran, Pencere ve Görüntü Alanı Boyutu Denetleyici - Gerçek Zamanlı Ekran Ölçüleri",
+    "description": "Ekran çözünürlüğünü, görüntü alanı iç genişlik/yüksekliğini, cihaz piksel oranını (Retina), yönelimi ve CSS medya sorgusu kesme noktalarını gerçek zamanlı izleyin."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "Ekran En Boy Oranı ve Çözünürlük Yardımcısı",
+    "title": "Ekran En Boy Oranı ve Çözünürlük Yardımcısı - 16:9, 4:3, 21:9 ve Özel",
+    "description": "Eşleşen en boy oranlarını (16:9, 4:3, 21:9, 1:1, 9:16) bulun ve eksik genişlik veya yükseklik boyutlarını hesaplayın."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "Ekran Görüntüsü Çerçevesi ve Gradyan Arka Plan Oluşturucu",
+    "title": "Ekran Görüntüsü Çerçevesi ve Gradyan Arka Plan Oluşturucu - Pazarlama Taslakları",
+    "description": "Uygulama ekran görüntülerini şık macOS pencere başlıkları (kırmızı, sarı, yeşil düğmeler), tarayıcı adres çubukları ve canlı gradyan arka planlarla çerçeveleyin."
+  },
+  "semver-comparer-bump": {
+    "name": "SemVer Karşılaştırıcı ve Sürüm Artırıcı",
+    "title": "SemVer Karşılaştırıcı ve Sürüm Artırma Aracı - Anlamsal Sürümleme Yardımcısı",
+    "description": "Anlamsal sürüm dizelerini (SemVer 2.0.0) doğrulayın, iki sürüm arasındaki önceliği karşılaştırın ve major, minor, patch ile ön sürüm artışlarını hesaplayın."
+  },
+  "sentence-shuffler": {
+    "name": "Cümle Karıştırıcı ve Paragraf Biçimlendirici",
+    "title": "Cümle Karıştırıcı ve Paragraf Biçimlendirici - Metni Rastgeleleştir ve Yeniden Yapılandır",
+    "description": "Cümle sıralarını rastgeleleştirin, madde işaretli listeleri karıştırın, sırayı tersine çevirin, boş satırları kaldırın ve paragrafları temiz boşluklar ve madde işaretleriyle biçimlendirin."
+  },
+  "simple-interest-calculator": {
+    "name": "Basit Faiz Hesaplayıcı",
+    "title": "Basit Faiz Hesaplayıcı - I = P × r × t Formülü",
+    "description": "Krediler, senetler ve kısa vadeli borçlar için basit faizi, toplam geri ödeme tutarlarını ve birikmiş faizi hesaplayın."
+  },
+  "sleep-cycle-calculator": {
+    "name": "Uyku Döngüsü ve Uyuma/Uyanma Saati Hesaplayıcı",
+    "title": "Uyku Döngüsü Hesaplayıcı - 90 Dakikalık Sirkadiyen Uyku Dalgası Planlayıcı",
+    "description": "Doğal 90 dakikalık REM uyku döngülerine dayanarak uykuya dalmak veya dinlenmiş uyanmak için en uygun zamanı hesaplayın."
+  },
+  "social-media-fancy-fonts": {
+    "name": "Sosyal Medya Biyografisi Süslü Yazı Tipi Oluşturucu",
+    "title": "Sosyal Medya Biyografisi Süslü Yazı Tipi Oluşturucu - 20+ Unicode Stili",
+    "description": "Instagram biyografisi ve Twitter gönderileri için normal metni 20'den fazla süslü Unicode yazı tipine dönüştürün: 𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ."
+  },
+  "safe-zone-checker": {
+    "name": "Sosyal Medya Güvenli Alan Denetleyici - YouTube Shorts, Reels, TikTok",
+    "title": "Sosyal Medya Güvenli Alan Denetleyici - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "YouTube Shorts, Instagram Reels ve TikTok için 9:16 dikey video ve görsel güvenli alanlarını kontrol edin. Arayüz düğmesi kesilmelerini ve açıklama bölgelerini test edin ve birleşik kılavuzları istemci tarafında indirin."
+  },
+  "sort-lines": {
+    "name": "Metin Satırlarını Sırala (A-Z, Z-A, Uzunluk)",
+    "title": "Metin Satırlarını Sırala - Alfabetik, Ters ve Uzunluk Sıralama Aracı",
+    "description": "Listeleri ve metin satırlarını alfabetik olarak (A-Z veya Z-A), doğal alfasayısal sırayla veya satır karakter uzunluğuna göre sıralayın."
+  },
+  "speed-converter": {
+    "name": "Hız ve Sürat Dönüştürücü",
+    "title": "Hız ve Sürat Dönüştürücü - mph, km/sa, knot, m/sn",
+    "description": "Hız ve sürat değerlerini saatte mil (mph), saatte kilometre (km/h), knot ve saniyede metre (m/s) arasında dönüştürün."
+  },
+  "sql-in-clause-formatter": {
+    "name": "SQL IN Yan Tümcesi ve Toplu Değer Listesi Biçimlendirici",
+    "title": "SQL IN Yan Tümcesi Biçimlendirici - Listeleri Tırnaklı SQL Sorgularına Dönüştürün",
+    "description": "E-tablolardaki kimlik, SKU veya metin listelerini toplu parçalama ile düzgün biçimlendirilmiş SQL `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` yan tümcelerine dönüştürün."
+  },
+  "sql-query-formatter": {
+    "name": "SQL Sorgu Biçimlendirici",
+    "title": "SQL Sorgu Biçimlendirici - Çevrimiçi SQL Güzelleştirici ve Anahtar Kelime Büyük Harf Çevirici",
+    "description": "Karmaşık SQL sorgularını standart girintileme, büyük harfli anahtar kelimeler ve temiz yan tümce hizalamasıyla biçimlendirin."
+  },
+  "srt-to-pdf": {
+    "name": "SRT'den PDF'ye",
+    "title": "SRT'den PDF'ye - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Film ve video SRT altyazılarını biçimlendirilmiş, zaman damgalı PDF senaryo metinlerine dönüştürün."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "Kronometre ve Tur Zamanı Kaydedici",
+    "title": "Kronometre ve Tur Zamanı Kaydedici - Milisaniye Hassasiyetinde Zamanlama",
+    "description": "Milisaniye hassasiyetinde ara tur sürelerini takip edin, aralık farklarını kaydedin ve tur günlüklerini dışa aktarın."
+  },
+  "html-tag-stripper": {
+    "name": "HTML Etiketlerini Düz Metne Temizle",
+    "title": "HTML Etiketlerini Düz Metne Temizle - Çevrimiçi HTML Temizleyici ve Etiket Kaldırıcı",
+    "description": "Biçimlendirilmiş web sayfalarından tüm HTML işaretleme etiketlerini, betikleri ve CSS stillerini kaldırarak saf biçimsiz metin çıkarın."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Stripe, PayPal ve Ödeme Geçidi Komisyon Hesaplayıcı",
+    "title": "Stripe, PayPal &amp; Ödeme Geçidi Komisyon Hesaplayıcı - Net Ödeme",
+    "description": "Yurt içi ve uluslararası satışlar için Stripe (%2,9 + $0,30), PayPal ve Shopify Payments işlem komisyonlarını ve net ödemelerinizi hesaplayın."
+  },
+  "svg-minifier-beautifier": {
+    "name": "SVG Kodu Küçültücü ve Düzenleyici",
+    "title": "SVG Kodu Küçültücü &amp; Düzenleyici - Temiz Vektör Kodu",
+    "description": "Dosya boyutunu azaltmak için meta verileri, yorumları ve boş etiketleri temizleyerek SVG kodunu küçültün veya uygun girintilerle SVG'yi okunaklı hale getirin."
+  },
+  "svg-color-changer": {
+    "name": "SVG Renk Değiştirici ve PNG Aktarıcı - Çevrimiçi Vektör Renklendirme",
+    "title": "SVG Renk Değiştirici ve PNG Aktarıcı - Çevrimiçi Vektör Renklendirme | MultiTools Hub",
+    "description": "SVG vektör dosyalarını yeniden renklendirin ve doğrudan tarayıcınızda yüksek çözünürlüklü PNG (1x, 2x, 4x) olarak dışa aktarın. Otomatik dolgu ve kontur rengi algılama, canlı önizleme, %100 gizli."
+  },
+  "svg-to-avif": {
+    "name": "SVG - AVIF Dönüştürücü",
+    "title": "SVG - AVIF Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz AVIF'e Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz AVIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-bmp": {
+    "name": "SVG - BMP Dönüştürücü",
+    "title": "SVG - BMP Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz BMP'ye Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-data-uri": {
+    "name": "SVG - Data URI / CSS Arka Plan Oluşturucu",
+    "title": "SVG - Data URI / CSS Arka Plan Oluşturucu - Satır İçi Vektör Kodu",
+    "description": "Satır içi web geliştirme için SVG kodunu URL kodlu Data URI'lere, Base64 dizelerine, CSS background-image kurallarına ve HTML img etiketlerine dönüştürün."
+  },
+  "svg-to-gif": {
+    "name": "SVG - GIF Dönüştürücü",
+    "title": "SVG - GIF Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz GIF'e Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-ico": {
+    "name": "SVG - ICO Dönüştürücü",
+    "title": "SVG - ICO Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz ICO'ya Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz ICO formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-jpg": {
+    "name": "SVG - JPG Dönüştürücü",
+    "title": "SVG - JPG Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz JPG'ye Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "pdf-to-svg": {
+    "name": "PDF - SVG",
+    "title": "PDF - SVG - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "PDF sayfalarını doğrudan tarayıcınızda yüksek hassasiyetli ölçeklenebilir vektör SVG grafiklerine dönüştürün."
+  },
+  "svg-to-pdf": {
+    "name": "SVG - PDF",
+    "title": "SVG - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Vektör SVG çizimlerini rasterleştirip yüksek netlikte PDF sayfalarına derleyin."
+  },
+  "svg-to-png": {
+    "name": "SVG - PNG Dönüştürücü",
+    "title": "SVG - PNG Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz PNG'ye Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz PNG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-tiff": {
+    "name": "SVG - TIFF Dönüştürücü",
+    "title": "SVG - TIFF Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz TIFF'e Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "svg-to-webp": {
+    "name": "SVG - WebP Dönüştürücü",
+    "title": "SVG - WebP Dönüştürücü - SVG'yi Çevrimiçi Ücretsiz WebP'ye Dönüştür",
+    "description": "SVG görsellerini çevrimiçi olarak ücretsiz WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "temperature-converter": {
+    "name": "Sıcaklık Dönüştürücü",
+    "title": "Sıcaklık Dönüştürücü - Celsius (°C), Fahrenheit (°F), Kelvin (K)",
+    "description": "Standart bilimsel termodinamik formüllerle Celsius, Fahrenheit ve Kelvin arasında sıcaklık dönüşümü yapın."
+  },
+  "terms-disclaimer-generator": {
+    "name": "Hizmet Şartları ve Yasal Uyarı Oluşturucu",
+    "title": "Hizmet Şartları &amp; Yasal Uyarı Oluşturucu - Web Sitesi Sözleşme Şablonu",
+    "description": "Web siteleri ve çevrimiçi araçlar için standart Hizmet Şartları, sorumluluk sınırlama beyanları ve kullanıcı sözleşmeleri oluşturun."
+  },
+  "text-diff-checker": {
+    "name": "Metin Farkı ve Karşılaştırma Aracı",
+    "title": "Metin Farkı / Karşılaştırma Aracı - Çevrimiçi Yan Yana Fark Denetleyicisi",
+    "description": "İki metin parçasını veya kod bloğunu yan yana karşılaştırın; eklenen, silinen ve değiştirilen satırları gerçek zamanlı olarak vurgulayın."
+  },
+  "text-slug-generator": {
+    "name": "Metin Slug ve URL Kalıcı Bağlantı Oluşturucu",
+    "title": "Metin Slug &amp; URL Kalıcı Bağlantı Oluşturucu - Temiz SEO URL Dizeleri",
+    "description": "Makale başlıklarını Unicode harf çevirisiyle temiz, küçük harfli ve tire ile ayrılmış URL slug'larına dönüştürün."
+  },
+  "text-to-speech-reader": {
+    "name": "Metin Okuma (TTS) Aracı",
+    "title": "Metin Okuma (TTS) Aracı - Tarayıcı Ses Sentezleyici",
+    "description": "Tarayıcınızın yerleşik SpeechSynthesis API'sini kullanarak makaleleri dinleyin, metinleri kontrol edin ve yazılı içerikleri sese dönüştürün."
+  },
+  "tiff-to-bmp": {
+    "name": "TIFF - BMP Dönüştürücü",
+    "title": "TIFF - BMP Dönüştürücü - TIFF'i Çevrimiçi Ücretsiz BMP'ye Dönüştür",
+    "description": "TIFF görsellerini çevrimiçi olarak ücretsiz BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "tiff-to-gif": {
+    "name": "TIFF - GIF Dönüştürücü",
+    "title": "TIFF - GIF Dönüştürücü - TIFF'i Çevrimiçi Ücretsiz GIF'e Dönüştür",
+    "description": "TIFF görsellerini çevrimiçi olarak ücretsiz GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "tiff-to-jpg": {
+    "name": "TIFF - JPG Dönüştürücü",
+    "title": "TIFF - JPG Dönüştürücü - TIFF'i Çevrimiçi Ücretsiz JPG'ye Dönüştür",
+    "description": "TIFF görsellerini çevrimiçi olarak ücretsiz JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF - PDF",
+    "title": "TIFF - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Masaüstü yayıncılık TIFF görsellerini ve çok şeritli taramaları birleşik PDF dosyalarına dönüştürün."
+  },
+  "tiff-to-png": {
+    "name": "TIFF - PNG Dönüştürücü",
+    "title": "TIFF - PNG Dönüştürücü - TIFF'i Çevrimiçi Ücretsiz PNG'ye Dönüştür",
+    "description": "TIFF görsellerini çevrimiçi olarak ücretsiz PNG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "tiff-to-webp": {
+    "name": "TIFF - WebP Dönüştürücü",
+    "title": "TIFF - WebP Dönüştürücü - TIFF'i Çevrimiçi Ücretsiz WebP'ye Dönüştür",
+    "description": "TIFF görsellerini çevrimiçi olarak ücretsiz WebP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "TikTok / Reels Kanca ve CTA Fikir Düzenleyici",
+    "title": "TikTok / Reels Kanca &amp; CTA Fikir Düzenleyici - Viral Video Kancaları",
+    "description": "Teknoloji, İş Dünyası, Finans, Yaşam Tarzı ve Eğitim alanlarına göre kategorize edilmiş 50'den fazla viral 3 saniyelik kanca formülünü ve harekete geçirici mesaj istemini keşfedin."
+  },
+  "time-unit-converter": {
+    "name": "Zaman Birimi Dönüştürücü",
+    "title": "Zaman Birimi Dönüştürücü - Milisaniye, Saniye, Dakika, Saat, Gün, Hafta",
+    "description": "Milisaniye (ms), saniye (s), dakika (dk), saat (sa), gün, hafta ve yıl birimleri arasında yüksek hassasiyetle dönüşüm yapın."
+  },
+  "timezone-meeting-overlap": {
+    "name": "Saat Dilimi Toplantı Çakışma Bulucu",
+    "title": "Saat Dilimi Toplantı Çakışma Bulucu - Çoklu Şehir Küresel Çalışma Saatleri",
+    "description": "Uluslararası ekip toplantıları planlamak için birden fazla küresel saat dilimindeki (New York, Londra, Tokyo, Sidney) kesişen iş saatlerini bulun."
+  },
+  "tip-split-bill-calculator": {
+    "name": "Bahşiş ve Hesap Bölme Hesaplayıcı (Hızlı Yemek)",
+    "title": "Bahşiş &amp; Hesap Bölme Hesaplayıcı (Hızlı Yemek) - Restoran Bahşişi",
+    "description": "Restoran bahşişlerini (%15, %18, %20, %25) hesaplayın, hesabı misafirler arasında eşit bölün ve toplam tutarları yukarı yuvarlayın."
+  },
+  "tsv-to-csv-converter": {
+    "name": "TSV - CSV Dönüştürücü",
+    "title": "TSV - CSV &amp; CSV - TSV Dönüştürücü - Hızlı Sekme Ayırıcı Dönüştürücü",
+    "description": "Özelleştirilebilir ayırıcılar ve tırnak kaçış karakterleriyle Sekmeyle Ayrılmış Değerleri (TSV) Virgülle Ayrılmış Değerlere (CSV) veya tam tersine hızlıca dönüştürün."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Twitch / Yayın Katmanı Güvenli Alan Kılavuzu",
+    "title": "Twitch / Yayın Katmanı Güvenli Alan Kılavuzu - 1080p Yayın Düzenleri",
+    "description": "Twitch, Kick ve YouTube Live için 1920x1080 tuval üzerinde web kamerası katmanlarını, sohbet kutularını, takipçi bildirimlerini ve oyun HUD arayüzü güvenli alanlarını doğrulayın."
+  },
+  "twitter-card-generator": {
+    "name": "Twitter / X Card Etiket Oluşturucu",
+    "title": "Twitter Card Meta Etiket Oluşturucu - X İçin Zengin Sosyal Kartlar",
+    "description": "İçerik üretici kullanıcı adları ve görsel önizlemeleriyle Twitter/X card meta etiketleri (summary, summary_large_image, player) oluşturun."
+  },
+  "txt-to-pdf": {
+    "name": "TXT - PDF",
+    "title": "TXT - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Düz metin dosyalarını temiz biçimlendirme ve sayfalama ile düzenli bir PDF'e dönüştürün."
+  },
+  "unix-timestamp-converter": {
+    "name": "Unix Zaman Damgası ve Epoch Dönüştürücü",
+    "title": "Unix Zaman Damgası Dönüştürücü &amp; Epoch Tarih Biçimlendirici - Saniye &amp; Milisaniye",
+    "description": "Unix epoch zaman damgalarını insan tarafından okunabilir tarihlere (UTC ve yerel) dönüştürün veya tarihleri 10 haneli saniye ve 13 haneli milisaniye değerlerine çevirin."
+  },
+  "url-encoder-decoder": {
+    "name": "URL Kodlayıcı ve Kod Çözücü",
+    "title": "URL Kodlayıcı &amp; Kod Çözücü - Çevrimiçi Yüzde Kodlama Aracı",
+    "description": "Metinleri yüzde kodlu URI bileşenlerine (%20, %2F) dönüştürün veya kodlanmış URL'leri okunabilir metinlere geri çözün."
+  },
+  "passport-photo-maker": {
+    "name": "ABD 2x2 Pasaport ve Vize Fotoğrafı Oluşturucu - Baskı Sayfası Üretici",
+    "title": "ABD 2x2 Pasaport ve Vize Fotoğrafı Oluşturucu - Baskı Sayfası Üretici | MultiTools Hub",
+    "description": "Ücretsiz ABD 2x2 inç Pasaport ve Vize Fotoğrafı Oluşturucu. Fotoğrafınızı kırpın, biyometrik göz ve baş kılavuz çizgilerine göre hizalayın ve tekli 600x600 px (300 DPI) fotoğraflar veya CVS, Walgreens ya da Walmart için 6 fotoğraflık 4x6 baskı sayfaları indirin. %100 gizli."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "ABD 401(k) Emeklilik Büyümesi ve İşveren Katkısı Hesaplayıcı",
+    "title": "ABD 401(k) Emeklilik Büyümesi &amp; İşveren Katkısı Hesaplayıcı",
+    "description": "401(k) çalışan maaş kesintileri, işveren eşleştirme katkıları, yıllık piyasa bileşik getirisi ve emeklilik projeksiyonlarıyla emeklilik birikiminizi öngörün."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "ABD Alan Kodu ve ZIP Kodu Sorgulama ve Doğrulayıcı",
+    "title": "ABD Alan Kodu ve ZIP Kodu Sorgulama ve Doğrulayıcı | MultiTools Hub",
+    "description": "Tüm ABD telefon alan kodları (örn. 212 NYC, 310 LA) için anında çevrimdışı arama yapın ve eyalet, başkent ve saat dilimi verileriyle 5 haneli posta ZIP kodu formatını doğrulayın."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "ABD Araç Kiralama (Lease) ve Finansman Karşılaştırma Aracı",
+    "title": "ABD Araç Kiralama (Lease) ve Kredi Karşılaştırma Hesaplayıcı - Aylık Ödeme &amp; Toplam Maliyet",
+    "description": "Yeni bir araç kiralamayı veya satın almayı aylık ödemeler, faiz çarpanı dönüşümleri, kalıntı değerler, değer kaybı ve 3 yıllık net maliyet karşılaştırmasıyla analiz edin."
+  },
+  "baby-name-initials-checker": {
+    "name": "ABD Bebek İsmi Hece ve Baş Harf Kontrol Aracı",
+    "title": "Bebek İsmi Monogram Baş Harfleri &amp; Hece Ritmi Kontrol Aracı",
+    "description": "Utandırıcı kısaltmalardan kaçınmak için bebek ismi kombinasyonlarını doğrulayın, monogram harf sıralamasını inceleyin ve fonetik hece ritimlerini analiz edin."
+  },
+  "baking-pan-size-converter": {
+    "name": "ABD Fırın Kalıbı Eşdeğer Boyut Dönüştürücü",
+    "title": "ABD Fırın Kalıbı Eşdeğer Boyut &amp; Hacim Dönüştürücü - Kek Kalıbı Değişimleri",
+    "description": "Tam yüzey alanını ve malzeme çarpan oranlarını hesaplayarak tarifleri 9x13 inç dikdörtgen, 8x8 kare ve 9 inç yuvarlak kek kalıpları arasında uyarlayın."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "ABD Sermaye Kazancı Vergisi Hesaplayıcı",
+    "title": "ABD Sermaye Kazancı Vergisi Hesaplayıcı - Kısa Vadeli vs Uzun Vadeli Kazançlar",
+    "description": "IRS %0, %15 ve %20 uzun vadeli dilimlerini veya olağan kısa vadeli oranları kullanarak hisse senedi, kripto ve gayrimenkul satışlarından doğan federal vergiyi hesaplayın."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "ABD Çocuk Vergi İndirimi ve Bakım Kredisi Hesaplayıcı",
+    "title": "ABD Çocuk Vergi İndirimi (CTC) &amp; Bağımlı Bakım Kredisi Hesaplayıcı",
+    "description": "Çocuk Vergi İndiriminizi (17 yaş altı her uygun çocuk için $2.000), iade edilebilir Ek Çocuk Vergi İndirimini (ACTC) ve AGI kademeli azalma eşiklerini tahmin edin."
+  },
+  "us-closing-costs-calculator": {
+    "name": "Alıcı ve Satıcılar İçin ABD Tapu Kapanış Masrafları Hesaplayıcı",
+    "title": "ABD Tapu Kapanış Masrafları Hesaplayıcı - Kredi Ücretleri, Tapu Sigortası &amp; Emanet Ön Ödemeleri",
+    "description": "Kredi tahsis ücretleri, ekspertiz, tapu araştırması, devir vergileri ve emanet ön ödemeleri dahil tipik alıcı ve satıcı kapanış masraflarını (ev fiyatının %2 ila %5'i) tahmin edin."
+  },
+  "us-college-gpa-converter": {
+    "name": "ABD Üniversite Not Ortalaması (GPA) 4.0 Ölçeği Dönüştürücü",
+    "title": "ABD Üniversite Not Ortalaması 4.0 Ölçeği Dönüştürücü - Harf, Yüzde &amp; 10.0 Ölçeği",
+    "description": "Yüzdelik notları, harf notlarını ve uluslararası 10.0 veya 20.0 not sistemlerini standart ABD üniversitesi 4.0 genel not ortalaması (GPA) ölçeğine dönüştürün."
+  },
+  "us-cover-letter-builder": {
+    "name": "ABD Ön Yazı (Cover Letter) Bölüm Oluşturucu",
+    "title": "ABD Ön Yazı Bölüm Oluşturucu - Profesyonel İş Mektubu Biçimlendirici",
+    "description": "Başlık iletişim blokları, işe alım yöneticisine hitaplar, giriş paragrafları, başarı madde işaretleri ve kapanış çağrılarıyla özel, profesyonel bir ABD kurumsal ön yazısı hazırlayın."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "ABD Kredi Kartı Borç Ödeme ve Faiz Hesaplayıcı",
+    "title": "ABD Kredi Kartı Borç Ödeme &amp; Faiz Hesaplayıcı - Asgari vs Sabit Ödeme Stratejisi",
+    "description": "Asgari ödeme ile sabit aylık ödeme yapıldığında kredi kartı borcunun ne kadar sürede biteceğini öğrenin ve toplam faiz tasarrufunu hesaplayın."
+  },
+  "dst-shift-calculator": {
+    "name": "ABD Yaz Saati Uygulaması (DST) Değişim Hesaplayıcı",
+    "title": "ABD Yaz Saati Uygulaması Değişim Hesaplayıcı - İleri Alma &amp; Geri Alma Tarihleri",
+    "description": "Arizona ve Hawaii istisnalarıyla birlikte mevcut ve gelecek yıllar için ABD Yaz Saati Uygulaması (DST) saat değişikliklerinin kesin tarih ve saatlerini bulun."
+  },
+  "signature-generator": {
+    "name": "ABD Dijital İmza ve Paraf Oluşturucu - Şeffaf PNG ve SVG",
+    "title": "ABD Dijital İmza ve Paraf Oluşturucu - Şeffaf PNG ve SVG | MultiTools Hub",
+    "description": "Çevrimiçi olarak gerçekçi dijital imzalar ve paraflar oluşturun. Fare veya kalemle çizin ya da zarif el yazısı kaligrafi yazı tipleriyle yazın. Yüksek çözünürlüklü şeffaf PNG ve vektör SVG indirin. %100 gizli."
+  },
+  "oven-temperature-converter": {
+    "name": "ABD Fahrenheit - Celsius Mutfak Fırın Sıcaklığı Dönüştürücü",
+    "title": "ABD Fırın Sıcaklığı Dönüştürücü - Fahrenheit, Celsius, Gas Mark &amp; Fanlı Pişirme",
+    "description": "Pişirme sıcaklıklarını ABD Fahrenheit (°F), Avrupa Celsius (°C) ve Birleşik Krallık Gas Mark birimleri arasında dönüştürün ve -25°F turbo fan ayarını otomatik uygulayın."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "ABD Federal Tatilleri ve Uzun Hafta Sonu Takvim Yardımcısı",
+    "title": "ABD Federal Tatilleri &amp; Uzun Hafta Sonu Takvimi - Resmi Tatil Planlayıcı",
+    "description": "Herhangi bir yıl için 11 resmi ABD Federal Tatilini inceleyin, resmi kutlama tarihlerini kontrol edin ve 4 veya 5 günlük uzun hafta sonları oluşturmak için stratejik izin günleri planlayın."
+  },
+  "us-home-affordability-calculator": {
+    "name": "ABD Ev Satın Alma Gücü (28/36 Kuralı) Hesaplayıcı",
+    "title": "ABD Ev Satın Alma Gücü Hesaplayıcı - 28/36 Borç-Gelir Oranı (DTI) Kuralı",
+    "description": "Standart mortgage değerlendirme yönergelerini (%28 ön uç ve %36 arka uç DTI oranları) kullanarak maksimum ev satın alma fiyatını ve kredi limitlerini belirleyin."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "ABD HSA Katkı Payı Takipçisi",
+    "title": "ABD HSA Katkı Payı Takipçisi - Üçlü Vergi Avantajlı Sağlık Tasarrufu Hesaplayıcı",
+    "description": "Yıllık Sağlık Tasarruf Hesabı (HSA) katkı paylarını IRS yasal limitlerine (2025 için bireysel $4.300 / aile $8.550) göre takip edin ve üçlü vergi tasarrufunu hesaplayın."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "ABD Anaokulu ve Okul Başlama Yaşı Sınır Tarihi Kontrolü",
+    "title": "ABD Anaokulu &amp; İlkokul Başlama Yaşı Uygunluk Kontrol Aracı",
+    "description": "Çocuğunuzun doğum tarihine ve eyaletin yasal yaş sınır tarihlerine göre anaokuluna hangi akademik yılda başlamaya hak kazandığını belirleyin."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "ABD Çim, Boya, Beton ve Malç Kendin Yap (DIY) Hesaplayıcı",
+    "title": "ABD Çim, Boya, Beton ve Malç Kendin Yap (DIY) Hesaplayıcı | MultiTools Hub",
+    "description": "Ev geliştirme malzeme miktarlarını standart ABD geleneksel birimleriyle doğru şekilde hesaplayın: boya galonları, bahçe malçı kübik yarda (2 ve 3 cu ft torba), beton plaklar (60 ve 80 lb torba) ve çim tohumu."
+  },
+  "business-card-letterhead-maker": {
+    "name": "ABD Antetli Kağıt ve Kartvizit Baskı Düzeni Oluşturucu (PDF)",
+    "title": "ABD Antetli Kağıt ve Kartvizit Baskı Düzeni Oluşturucu (PDF) | MultiTools Hub",
+    "description": "Doğrudan tarayıcınızda 8.5x11 inç ABD Letter kağıtları üzerine 10'lu standart 3.5x2 inç ABD kartvizitleri (Avery 5371 uyumlu) ve resmi kurumsal antetli kağıt PDF'leri oluşturun."
+  },
+  "us-vin-decoder-validator": {
+    "name": "ABD Plaka ve VIN Formatı Çözücü / Doğrulayıcı",
+    "title": "ABD Plaka ve VIN Formatı Çözücü / Doğrulayıcı | MultiTools Hub",
+    "description": "Resmi NHTSA Modulo-11 kontrol basamağı doğrulamasıyla 17 karakterli herhangi bir ABD Araç Tanımlama Numarasını (VIN) çevrimdışı doğrulayın; menşe ülke, marka, model yılı ve 50 eyalet plaka formatı kılavuzunu görün."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "ABD Kilometre Vergi İndirimi Hesaplayıcı",
+    "title": "ABD Kilometre Vergi İndirimi Hesaplayıcı - IRS Standart Mil Oranları (2025/2026)",
+    "description": "Vergilendirilebilir geliri azaltmak için resmi IRS standart mil oranlarını kullanarak düşülebilir iş, sağlık, taşınma ve hayır kurumu sürüş giderlerini hesaplayın."
+  },
+  "military-time-date-calculator": {
+    "name": "ABD Askeri Saat (24 Saat) ve Tarih Süresi Hesaplayıcı",
+    "title": "ABD Askeri Saat (24 Saat) ve Tarih Süresi Hesaplayıcı | MultiTools Hub",
+    "description": "12 saatlik AM/PM saatini fonetik telaffuzuyla 24 saatlik ABD askeri saatine çevirin, kesin tarih aralıklarını ve hafta sonları hariç iş günlerini hesaplayın, takvim tarihlerine ekleme veya çıkarma yapın."
+  },
+  "mortgage-loan-calculator": {
+    "name": "ABD Mortgage ve Kredi Hesaplayıcı - Aylık Ödeme ve Amortisman",
+    "title": "ABD Mortgage ve Kredi Hesaplayıcı - Aylık Ödeme ve Amortisman | MultiTools Hub",
+    "description": "Ücretsiz ABD Mortgage ve Kredi Hesaplayıcı. Anapara ve Faiz, Emlak Vergileri, Ev Sahibi Sigortası ve PMI için gerçek zamanlı aylık ödeme dökümü. CSV dışa aktarımlı amortisman tablosu. %100 gizli."
+  },
+  "moving-box-truck-estimator": {
+    "name": "ABD Taşınma Kolisi ve Kamyon Boyutu Hesaplayıcı",
+    "title": "ABD Taşınma Kolisi &amp; Kiralık Kamyon Hesaplayıcı - U-Haul / Penske Kamyon Boyutlandırma",
+    "description": "Yatak odası sayısına göre gereken taşınma kolilerini (küçük, orta, gardırop) tahmin edin ve ideal taşınma kamyonu boyutunu (10ft, 15ft, 20ft, 26ft) belirleyin."
+  },
+  "overtime-pay-calculator": {
+    "name": "ABD Fazla Mesai Ücreti ve Vardiya Farkı Hesaplayıcı",
+    "title": "ABD Fazla Mesai Ücreti Hesaplayıcı - FLSA 1,5 Kat &amp; Çift Kat Mesai",
+    "description": "Federal Adil Çalışma Standartları Yasası (FLSA) fazla mesai ücretini (haftalık 40 saatten sonra 1,5 kat), hafta sonu vardiya farklarını ve resmi tatil çift kat kazançlarını hesaplayın."
+  },
+  "us-paycheck-calculator": {
+    "name": "ABD Maaş Net Ele Geçen Tutar Hesaplayıcı",
+    "title": "ABD Maaş Net Ele Geçen Tutar Hesaplayıcı - Federal &amp; FICA Vergi Hesaplayıcı",
+    "description": "İki haftalık, yarı aylık ve aylık bordro dökümleriyle Federal gelir vergisi, Sosyal Güvenlik (%6,2), Medicare (%1,45) ve eyalet vergileri sonrası net maaşınızı hesaplayın."
+  },
+  "pet-age-in-human-years": {
+    "name": "ABD Evcil Hayvan İnsan Yaşı Hesaplayıcı",
+    "title": "Evcil Hayvan İnsan Yaşı Hesaplayıcı - AAHA Köpek &amp; Kedi Yaşam Evresi Standartları",
+    "description": "Modern veterinerlik formüllerini kullanarak (küçük, orta ve dev köpek ırkı yaşam sürelerini hesaba katarak) köpeğinizin veya kedinizin insan yılı cinsinden yaşını hesaplayın."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "ABD Emlak Vergisi ve Emanet (Escrow) Hesaplayıcı",
+    "title": "ABD Emlak Vergisi &amp; Emanet Hesaplayıcı - Aylık Mortgage Emanet Dökümü",
+    "description": "Yerel ilçe vergi oranlarını, millage oranlarını ve evin piyasa değerini kullanarak aylık emlak vergisi emanetini ve ev sahibi sigortası kesinti ödemelerini hesaplayın."
+  },
+  "real-estate-commission-calculator": {
+    "name": "ABD Emlak Komisyonu ve Danışman Paylaşım Hesaplayıcı",
+    "title": "ABD Emlak Komisyonu ve Danışman Paylaşım Hesaplayıcı | MultiTools Hub",
+    "description": "Emlak danışmanı komisyon paylaşımlarını, satıcı ve alıcı ofis paylarını, franchise telif ücretlerini, masa ücretlerini ve serbest meslek vergileri sonrası net kazancı hesaplayın."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "ABD Yeniden Finansman (Refinance) Başabaş Noktası Hesaplayıcı",
+    "title": "ABD Mortgage Yeniden Finansman Başabaş Hesaplayıcı - Kapanış Masrafları vs Aylık Tasarruf",
+    "description": "Yeniden finansman kapanış masraflarını telafi etmek için gereken kesin ay sayısını hesaplayın ve mevcut mortgage krediniz ile yeni kredi faiz oranı arasındaki toplam faiz tasarrufunu analiz edin."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "ABD Kira Getirisi ve Kapitalizasyon Oranı (Cap Rate) Hesaplayıcı",
+    "title": "ABD Kiralık Mülk Getirisi &amp; Kapitalizasyon Oranı (Cap Rate) Hesaplayıcı",
+    "description": "Gayrimenkul yatırım mülklerini analiz edin: Net İşletme Geliri (NOI), Kapitalizasyon Oranı (Cap Rate %), Brüt Kira Getirisi ve Nakit Üzerinden Nakit getirileri."
+  },
+  "resume-action-verb-checker": {
+    "name": "ABD Özgeçmiş Eylem Fiili ve Anahtar Kelime Denetleyicisi",
+    "title": "Özgeçmiş Eylem Fiili &amp; Güçlü Kelime Denetleyicisi - ATS Etki İyileştirici",
+    "description": "Özgeçmiş maddelerini zayıf veya edilgen ifadeler açısından tarayın ve Liderlik, Mühendislik ve Büyüme alanlarında yüksek etkili eylem fiilleriyle değiştirin."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "ABD Uzun Yol Yakıt ve Mola Süresi Hesaplayıcı",
+    "title": "ABD Uzun Yol Yakıt &amp; Seyahat Süresi Hesaplayıcı - Yakıt Maliyeti &amp; Dinlenme Molaları",
+    "description": "Aracın MPG değerine ve yakıt fiyatına göre şehirler arası otoyol yolculukları için yakıt giderlerini, gereken galon miktarını, sürüş süresini ve önerilen dinlenme molalarını hesaplayın."
+  },
+  "salary-to-hourly-converter": {
+    "name": "ABD Maaş - Saatlik Ücret Dönüştürücü",
+    "title": "ABD Maaş - Saatlik Ücret Dönüştürücü - Yıllık, Aylık, Haftalık &amp; Saatlik Döküm",
+    "description": "Yıllık maaşları yılda standart 2.080 çalışma saatine göre kesin saatlik ücretlere, günlük kazanca, haftalık ücrete ve fazla mesai çarpanlarına dönüştürün."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "ABD Satış Vergisi ve Bahşiş Bölme Hesaplayıcı",
+    "title": "ABD Satış Vergisi ve Bahşiş Bölme Hesaplayıcı | MultiTools Hub",
+    "description": "Doğru ABD eyalet satış vergisini, restoran bahşiş yüzdelerini (%15, %18, %20, %25) hesaplayın ve hesabı arkadaşlarınızla eşit paylaşın. %100 gizli, istemci taraflı."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "ABD Satış Vergisi Tersine Hesaplayıcı",
+    "title": "ABD Satış Vergisi Tersine Hesaplayıcı - Fiş Toplamından Vergi Öncesi Tutarı Çıkarma",
+    "description": "Özel eyalet ve şehir vergi yüzdeleriyle nihai fiş toplamından vergi öncesi tutarları, net fiyatı ve ödenen kesin satış vergisini tersine hesaplayın."
+  },
+  "grade-percentage-to-letter": {
+    "name": "ABD Okul Not Yüzdesi - Harf Notu Dönüştürücü",
+    "title": "ABD Not Yüzdesi - Harf Notu Dönüştürücü - Standart &amp; Lise Ölçekleri",
+    "description": "Yüzdelik sınav puanlarını GPA kalite puanları, geçme/kalma eşikleri ve akademik onur dereceleriyle harf notlarına (A+, A, A-, B+, B, C, D, F) dönüştürün."
+  },
+  "us-lease-proration-calculator": {
+    "name": "ABD Depozito ve Kıstelyevm Kira Hesaplayıcı",
+    "title": "ABD Depozito &amp; Kıstelyevm Kira Hesaplayıcı - Ay Ortası Taşınma Kirası",
+    "description": "Ay ortası taşınma günleri için kesin kıstelyevm kirayı (bankacı 30 gün yöntemi vs gerçek takvim günleri) ve depozito dahil toplam taşınma maliyetini hesaplayın."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "ABD Serbest Meslek (1099) Vergisi ve Üç Aylık Ödeme Hesaplayıcı",
+    "title": "ABD Serbest Meslek (1099) Vergisi &amp; Üç Aylık Tahmini Ödeme Hesaplayıcı",
+    "description": "Schedule SE serbest meslek vergisini (%15,3), net kâr düzeltmelerini (%92,35) ve IRS üç aylık tahmini vergi ödeme makbuzu tutarlarını (1040-ES) hesaplayın."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "ABD Ayakkabı, Gömlek ve Yüzük Ölçüsü Dönüştürücü",
+    "title": "ABD Ayakkabı, Giyim &amp; Yüzük Ölçüsü Uluslararası Dönüştürücü",
+    "description": "ABD ayakkabı numaralarını UK, EU ve Japon CM ölçülerine dönüştürün; parmak çapı veya çevresi milimetre değerlerini standart ABD yüzük ölçülerine çevirin."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "ABD Küçük İşletme Kuruluş Maliyeti Hesaplayıcı",
+    "title": "ABD Küçük İşletme Kuruluş Maliyeti Hesaplayıcı - Sermaye &amp; İşletme Nakit Süresi Planlayıcı",
+    "description": "Yeni işletmeler için tek seferlik sermaye harcamalarını, LLC kuruluşunu, başlangıç stokunu ve 6 aylık operasyonel işletme sermayesi nakit ihtiyacını hesaplayın."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "ABD Standart Zarf ve Kargo Etiketi Yazdırıcı (4x6 ve Avery 5160)",
+    "title": "ABD Standart Zarf ve Kargo Etiketi Yazdırıcı (4x6 ve Avery 5160) | MultiTools Hub",
+    "description": "Anında yerel yazdırma için 4x6 inç doğrudan termal kargo etiketleri, Avery 5160 yapışkanlı adres sayfaları (ABD Letter sayfası başına 30 adet) ve #10 iş zarfı PDF'leri oluşturun."
+  },
+  "us-student-loan-calculator": {
+    "name": "ABD Öğrenci Kredisi Geri Ödeme ve Amortisman Hesaplayıcı",
+    "title": "ABD Öğrenci Kredisi Geri Ödeme &amp; Amortisman Hesaplayıcı - Standart vs IDR Planları",
+    "description": "Aylık öğrenci kredisi ödemelerini, 10 ila 25 yıllık amortisman planlarındaki toplam faizi hesaplayın ve standart geri ödemeyi gelire dayalı planlarla karşılaştırın."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "ABD Saat Dilimi Toplantı Planlayıcı (EST, CST, MST, PST)",
+    "title": "ABD Saat Dilimi Toplantı Planlayıcı (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "6 ABD saat diliminin tamamında (Doğu, Merkez, Dağ, Pasifik, Alaska, Hawaii) uzaktan ekip toplantılarını ve müşteri görüşmelerini koordine edin. Görsel iş saati çakışması ve tek tıkla davet kopyalama."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "ABD Bahşiş Görgü Kuralları ve Servis Ücreti Rehberi",
+    "title": "ABD Bahşiş Görgü Kuralları &amp; Bahşiş Hesaplayıcı - Yemek, Teslimat &amp; Araç Paylaşımı",
+    "description": "Hesap bölüşümü özelliğiyle ABD restoranları (%18, %20, %22), yemek teslimatı, araç paylaşımı, barmenler ve kuaförler için adil bahşiş tutarlarını hesaplayın."
+  },
+  "wedding-budget-allocator": {
+    "name": "ABD Düğün / Etkinlik Bütçesi Dağıtıcı",
+    "title": "ABD Düğün &amp; Etkinlik Bütçesi Dağıtıcı - Sektör Standardı Gider Paylaşımları",
+    "description": "Toplam düğün veya davet bütçenizi mekan, ikram, fotoğrafçılık, çiçek dekorasyonu, kıyafet ve acil durum yedek fonları arasında paylaştırın."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "ABD Yarda, Fit Kare ve Akre (Acre) Dönüştürücü",
+    "title": "ABD Arazi Alanı Dönüştürücü - Fit Kare, Yarda Kare, Akre &amp; Hektar",
+    "description": "Mülk ve gayrimenkul arazi boyutlarını Fit Kare (sq ft), Yarda Kare, Akre (43.560 sq ft) ve metrik Hektar birimleri arasında dönüştürün."
+  },
+  "user-agent-inspector": {
+    "name": "User-Agent ve Tarayıcı İnceleyici",
+    "title": "User-Agent &amp; Tarayıcı Yetenek İnceleyici - İstemci Ortamı Denetleyicisi",
+    "description": "Tarayıcınızın navigator user-agent dizesini, platformunu, motorunu, dilini, çerezlerini ve modern HTML5 Web API yeteneklerini inceleyin."
+  },
+  "utm-campaign-url-builder": {
+    "name": "UTM Kampanya URL Oluşturucu",
+    "title": "UTM Kampanya URL Oluşturucu - Google Analytics Kampanya Takibi",
+    "description": "URL'lere standart Google Analytics UTM takip parametrelerini (utm_source, utm_medium, utm_campaign, utm_term, utm_content) ekleyin."
+  },
+  "uuid-nanoid-generator": {
+    "name": "UUID ve NanoID Oluşturucu",
+    "title": "UUID &amp; NanoID Oluşturucu - Kriptografik Olarak Güvenli Benzersiz Kimlikler",
+    "description": "Yerel tarayıcı Web Crypto kullanarak toplu halde kriptografik olarak güvenli v4 UUID'ler ve URL dostu NanoID'ler oluşturun."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "KDV Ters Yükümlülük ve Sınır Ötesi Oran Yardımcısı",
+    "title": "AB KDV Ters Yükümlülük &amp; Sınır Ötesi B2B Vergi Oranı Hesaplayıcı",
+    "description": "Avrupa Birliği sınır ötesi Katma Değer Vergisini (KDV) hesaplayın, B2B Ters Yükümlülük muafiyetlerini (Madde 196) uygulayın ve net/brüt fatura toplamlarını çıkarın."
+  },
+  "vcard-qr-generator": {
+    "name": "vCard Kişi QR Oluşturucu",
+    "title": "vCard Kişi QR Oluşturucu - Dijital Kartvizit QR",
+    "description": "Telefon rehberine anında kaydetmek için adınızı, telefon numaranızı, e-postanızı, web sitenizi ve şirketinizi içeren standart vCard 3.0 QR kodları oluşturun."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF - PDF",
+    "title": "VCF - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "vCard (.vcf) adres defteri kişilerini ve telefon kayıtlarını okunabilir bir PDF rehberine dönüştürün."
+  },
+  "vintage-sepia-filter": {
+    "name": "Vintage, Sepya ve Film Tonu Filtresi",
+    "title": "Vintage, Sepya &amp; Film Tonu Filtresi - Retro Fotoğraf Estetiği",
+    "description": "Fotoğraflarınıza sıcak sepya, 70'ler retro film tonu, nostaljik Polaroid sıcaklığı ve hafif vinyet gölgeleri uygulayın."
+  },
+  "volume-converter": {
+    "name": "Hacim ve Sıvı Kapasitesi Dönüştürücü",
+    "title": "Hacim &amp; Sıvı Dönüştürücü - Litre, Galon, Su Bardağı, Mililitre &amp; Fl Oz",
+    "description": "Litre, ABD galonu, sıvı ons (fl oz), su bardağı (cup), yemek kaşığı, mililitre ve metreküp arasında sıvı hacmi dönüşümü yapın."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT - PDF",
+    "title": "VTT - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "WebVTT web video altyazı dosyalarını PDF formatında düzenli okuma metinlerine dönüştürün."
+  },
+  "webp-to-avif": {
+    "name": "WebP - AVIF Dönüştürücü",
+    "title": "WebP - AVIF Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz AVIF'e Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz AVIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-bmp": {
+    "name": "WebP - BMP Dönüştürücü",
+    "title": "WebP - BMP Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz BMP'ye Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz BMP formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-gif": {
+    "name": "WebP - GIF Dönüştürücü",
+    "title": "WebP - GIF Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz GIF'e Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz GIF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-ico": {
+    "name": "WebP - ICO Dönüştürücü",
+    "title": "WebP - ICO Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz ICO'ya Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz ICO formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-jpg": {
+    "name": "WebP - JPG Dönüştürücü",
+    "title": "WebP - JPG Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz JPG'ye Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz JPG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-pdf": {
+    "name": "WebP - PDF",
+    "title": "WebP - PDF - Ücretsiz Çevrimiçi Tarayıcı Aracı | MultiTools Hub",
+    "description": "Modern WebP web grafiklerini yüksek çözünürlüklü yazdırılabilir PDF belgelerine dönüştürün."
+  },
+  "webp-to-png": {
+    "name": "WebP - PNG Dönüştürücü",
+    "title": "WebP - PNG Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz PNG'ye Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz PNG formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "webp-to-tiff": {
+    "name": "WebP - TIFF Dönüştürücü",
+    "title": "WebP - TIFF Dönüştürücü - WebP'yi Çevrimiçi Ücretsiz TIFF'e Dönüştür",
+    "description": "WebP görsellerini çevrimiçi olarak ücretsiz TIFF formatına dönüştürün. Ayarlanabilir kalite, şeffaflık kontrolü ve anında ZIP indirme ile hızlı, yüksek kaliteli toplu dönüştürme."
+  },
+  "weight-mass-converter": {
+    "name": "Ağırlık ve Kütle Dönüştürücü",
+    "title": "Ağırlık &amp; Kütle Dönüştürücü - kg, lbs, oz, stone, g, metrik ton",
+    "description": "Anında çift yönlü hesaplamayla kilogram, pound, ons, gram, miligram, stone ve metrik ton arasında dönüşüm yapın."
+  },
+  "weighted-grade-calculator": {
+    "name": "Ağırlıklı Final Notu Hedef Hesaplayıcı",
+    "title": "Ağırlıklı Final Notu Hedef Hesaplayıcı - Finalden Kaç Almam Gerekiyor?",
+    "description": "Bir dersi geçmek veya hedeflediğiniz harf notunu (A, B, C) almak için final sınavından almanız gereken minimum puanı hesaplayın."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Wi-Fi QR Kod Kartı Oluşturucu",
+    "title": "Wi-Fi QR Kod Kartı Oluşturucu - Yazdırılabilir Misafir Wi-Fi Kartları",
+    "description": "Misafirlerin ve müşterilerin telefon kameralarını doğrultarak anında bağlanabilmeleri için QR kodlu yazdırılabilir Wi-Fi erişim masa kartları oluşturun."
+  },
+  "word-character-counter": {
+    "name": "Kelime, Karakter ve Cümle Sayacı",
+    "title": "Kelime, Karakter, Cümle &amp; Paragraf Sayacı - Gerçek Zamanlı Metin İstatistikleri",
+    "description": "Toplam kelime, karakter (boşluklu ve boşluksuz), cümle, paragraf sayısını, okuma süresini ve konuşma süresini gerçek zamanlı olarak hesaplayın."
+  },
+  "world-clock-timezone-converter": {
+    "name": "Dünya Saati ve Saat Dilimi Dönüştürücü",
+    "title": "Dünya Saati &amp; Saat Dilimi Dönüştürücü - Küresel Toplantı Saati Koordinatörü",
+    "description": "Canlı saatlerle küresel saat dilimleri (New York, Londra, Tokyo, Sidney, San Francisco, Dubai) arasında toplantılar koordine edin."
+  },
+  "world-currency-symbols": {
+    "name": "Dünya Para Birimi Sembol ve Kod Referansı",
+    "title": "Dünya Para Birimi Sembolleri &amp; ISO 4217 Kodları Hızlı Başvuru Rehberi",
+    "description": "Dünya para birimi sembolleri, ISO 4217 üç harfli kodları (USD, EUR, GBP, JPY), HTML karakter varlıkları ve biçimlendirme kurallarını içeren kapsamlı rehber."
+  },
+  "xml-formatter-validator": {
+    "name": "XML Biçimlendirici ve Doğrulayıcı",
+    "title": "XML Biçimlendirici &amp; Doğrulayıcı - Çevrimiçi XML Düzenleyici &amp; Söz Dizimi Denetimi",
+    "description": "DOMParser hata algılama ve etiket girintileme özellikleriyle XML belgelerini biçimlendirin, girintileyin, güzelleştirin ve doğrulayın."
+  },
+  "xml-sitemap-generator": {
+    "name": "XML Site Haritası (Sitemap) Oluşturucu",
+    "title": "URL'lerden XML Site Haritası Oluşturucu - Google Search Console XML Üretici",
+    "description": "Özel changefreq ve priority etiketleriyle bir URL listesinden geçerli, standartlara uygun sitemap.xml dosyaları oluşturun."
+  },
+  "yaml-toml-json-converter": {
+    "name": "YAML / TOML / JSON Yapılandırma Dönüştürücü",
+    "title": "YAML, TOML &amp; JSON Çoklu Format Yapılandırma Dönüştürücü",
+    "description": "Yapılandırılmış yazılım ayarlarını istemci taraflı söz dizimi biçimlendirme ve hata algılama ile YAML, TOML ve JSON arasında dönüştürün."
+  },
+  "thumbnail-previewer": {
+    "name": "YouTube ve Reels Küçük Resim (Thumbnail) Önizleyici - CTR ve Mobil Akış Taslakları",
+    "title": "YouTube ve Reels Küçük Resim Önizleyici - CTR ve Mobil Akış Taslaklarını Test Edin | MultiTools Hub",
+    "description": "Canlı Masaüstü, Mobil ve Karanlık Mod akış taslaklarında YouTube küçük resim tıklama oranınızı (CTR), başlık kontrastını ve okunabilirliğini test edin. %100 ücretsiz istemci taraflı araç."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "YouTube Hashtag ve Anahtar Kelime Biçimlendirici",
+    "title": "YouTube Hashtag &amp; Anahtar Kelime Biçimlendirici - Temiz #Etiketler",
+    "description": "YouTube hashtag'lerini # ön ekleriyle temizleyin, biçimlendirin ve yinelenenleri kaldırın; noktalama işaretlerini silin, çok kelimeli etiketleri camelCase yapın ve öne çıkan 3 hashtag alanıyla sınırlandırın."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "YouTube Başlık, Açıklama ve Etiket Sayacı",
+    "title": "YouTube Başlık, Açıklama &amp; Etiket Sayacı - Canlı Karakter Limitleri",
+    "description": "Resmi YouTube karakter limitlerini gerçek zamanlı olarak takip edin: Başlık (maks. 100, ideal 70), Açıklama (maks. 5000, 150 karakter snippet önizlemesi) ve Etiketler (maks. 500)."
+  }
+}

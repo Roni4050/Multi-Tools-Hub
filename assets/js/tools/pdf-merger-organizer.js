@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
       fileListEl.classList.add('hidden');
       mergeBtn.disabled = true;
       clearBtn.disabled = true;
-      if (totalStatsEl) totalStatsEl.textContent = '0 files • 0 pages';
+      if (totalStatsEl) totalStatsEl.textContent = (window.MTH_T?window.MTH_T("0 files • 0 pages"):'0 files • 0 pages');
       return;
     }
 
@@ -214,7 +214,7 @@ document.addEventListener('DOMContentLoaded', () => {
       mergeBtn.disabled = true;
       progressContainer.classList.remove('hidden');
       progressBar.style.width = '10%';
-      progressText.textContent = 'Initializing merged document...';
+      progressText.textContent = (window.MTH_T?window.MTH_T("Initializing merged document..."):'Initializing merged document...');
 
       try {
         const mergedPdf = await window.PDFLib.PDFDocument.create();
@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         }
 
-        progressText.textContent = 'Finalizing and generating PDF...';
+        progressText.textContent = (window.MTH_T?window.MTH_T("Finalizing and generating PDF..."):'Finalizing and generating PDF...');
         progressBar.style.width = '95%';
 
         const pdfBytes = await mergedPdf.save();
@@ -253,7 +253,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => URL.revokeObjectURL(downloadUrl), 5000);
 
         progressBar.style.width = '100%';
-        progressText.textContent = 'Merge complete!';
+        progressText.textContent = (window.MTH_T?window.MTH_T("Merge complete!"):'Merge complete!');
         window.showToast('PDF merged and downloaded successfully!', 'success');
       } catch (err) {
         console.error('Merge error:', err);

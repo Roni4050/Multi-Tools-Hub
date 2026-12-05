@@ -18,13 +18,13 @@
         if (mode === 'tsv2csv') {
           modeTsv2Csv.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 shadow-sm text-indigo-600 dark:text-indigo-400';
           modeCsv2Tsv.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900';
-          inputLabel.textContent = 'Source (Tab-Separated)';
-          outputLabel.textContent = 'Result (Comma-Separated)';
+          inputLabel.textContent = (window.MTH_T?window.MTH_T("Source (Tab-Separated)"):'Source (Tab-Separated)');
+          outputLabel.textContent = (window.MTH_T?window.MTH_T("Result (Comma-Separated)"):'Result (Comma-Separated)');
         } else {
           modeCsv2Tsv.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 shadow-sm text-indigo-600 dark:text-indigo-400';
           modeTsv2Csv.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900';
-          inputLabel.textContent = 'Source (Comma-Separated)';
-          outputLabel.textContent = 'Result (Tab-Separated)';
+          inputLabel.textContent = (window.MTH_T?window.MTH_T("Source (Comma-Separated)"):'Source (Comma-Separated)');
+          outputLabel.textContent = (window.MTH_T?window.MTH_T("Result (Tab-Separated)"):'Result (Tab-Separated)');
         }
         convert();
       }
@@ -106,7 +106,7 @@
       clearBtn.addEventListener('click', () => {
         tsvInput.value = '';
         tsvOutput.value = '';
-        inputStats.textContent = '0 chars';
+        inputStats.textContent = (window.MTH_T?window.MTH_T("0 chars"):'0 chars');
       });
 
       copyBtn.addEventListener('click', () => {

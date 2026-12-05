@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Ücretsiz Çevrimiçi Araç | MultiTools Hub",
+  "tool.welcomeTpl": "Ücretsiz çevrimiçi {name} aracına hoş geldiniz. Hız ve gizlilik için geliştirilen bu araçta tüm işlemler %100 yerel olarak tarayıcınızda çalışır; hiçbir dosya veya hassas parametre asla bir sunucuya yüklenmez. Anında ve güvenilir çıktılarla {name} işlemlerinizi kolayca halledin.",
+  "tool.metaEnjoyTpl": "Ücretsiz çevrimiçi {name}. Sıfır sunucu yüklemesi ve anında indirmeyle hızlı, güvenli tarayıcı içi işleme.",
+  "tool.uploadDragTitleTpl": "{name} Dosyalarını Yükleyin veya Sürükleyip Bırakın",
+  "tool.supportedInputsTpl": "Desteklenen girdiler: {inputs} • Çıktı: {output} • Çoklu dosya desteklenir",
+  "tool.processConvertBtnTpl": "{name} ile İşle ve Dönüştür",
+  "tool.howWorksTpl": "{name} Nasıl Çalışır?",
+  "tool.faqKeepPrivateQ": "{name} dönüştürme işlemi dosyalarımı nasıl gizli tutar?",
+  "tool.faqKeepPrivateA": "Tüm kod çözme ve kodlama işlemleri JavaScript ve WebAssembly kullanılarak %100 yerel olarak web tarayıcınızın içinde çalışır. Dosyalarınız asla harici sunuculara yüklenmez veya bulutta saklanmaz.",
+  "tool.faqBatchQ": "Birden fazla {fmt} dosyasını toplu olarak dönüştürebilir miyim?",
+  "tool.faqBatchA": "Evet. Birden fazla {fmt} dosyasını aynı anda sıraya alabilir, dönüştürülen her dosyayı tek tek indirebilir veya toplu dışa aktarma için \"Tümünü ZIP Olarak İndir\" seçeneğine tıklayabilirsiniz.",
+  "tool.faqDetailsQ": "{name} için biçim ayrıntıları ve sınırlamalar nelerdir?",
+  "tool.viewAll300": "300 Aracın Tümünü Görüntüle",
+  "tool.relatedUtilities": "İlgili Araçlar"
+}

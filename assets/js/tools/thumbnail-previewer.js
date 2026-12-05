@@ -80,16 +80,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (charStatusEl) {
         if (len === 0) {
-          charStatusEl.textContent = 'Empty';
+          charStatusEl.textContent = (window.MTH_T?window.MTH_T("Empty"):'Empty');
           charStatusEl.className = 'text-slate-400';
         } else if (len < 30) {
-          charStatusEl.textContent = 'Short (Consider adding keywords)';
+          charStatusEl.textContent = (window.MTH_T?window.MTH_T("Short (Consider adding keywords)"):'Short (Consider adding keywords)');
           charStatusEl.className = 'text-amber-500 font-medium';
         } else if (len <= 65) {
-          charStatusEl.textContent = 'Optimal length (Great visibility)';
+          charStatusEl.textContent = (window.MTH_T?window.MTH_T("Optimal length (Great visibility)"):'Optimal length (Great visibility)');
           charStatusEl.className = 'text-emerald-500 font-medium';
         } else {
-          charStatusEl.textContent = 'May truncate on mobile feeds';
+          charStatusEl.textContent = (window.MTH_T?window.MTH_T("May truncate on mobile feeds"):'May truncate on mobile feeds');
           charStatusEl.className = 'text-rose-500 font-medium';
         }
       }

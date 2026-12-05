@@ -21,7 +21,7 @@
         const prefix = parseInt(prefIn.value, 10);
 
         if (!/^(\d{1,3}\.){3}\d{1,3}$/.test(ipStr)) {
-          resRange.textContent = 'Invalid IPv4 Format';
+          resRange.textContent = (window.MTH_T?window.MTH_T("Invalid IPv4 Format"):'Invalid IPv4 Format');
           return;
         }
 

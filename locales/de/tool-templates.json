@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} – Kostenloses Online-Tool | MultiTools Hub",
+  "tool.welcomeTpl": "Willkommen beim kostenlosen Online-Tool {name}. Entwickelt für höchste Geschwindigkeit und Datenschutz, läuft die gesamte Verarbeitung zu 100 % lokal in Ihrem Browser – es werden niemals Dateien oder sensible Parameter auf einen Server hochgeladen. Erledigen Sie {name}-Aufgaben mühelos mit sofortigen, zuverlässigen Ergebnissen.",
+  "tool.metaEnjoyTpl": "Kostenloses Online-Tool {name}. Schnelle, sichere Browser-Verarbeitung ohne Server-Uploads und mit sofortigem Download.",
+  "tool.uploadDragTitleTpl": "{name}-Dateien hochladen oder per Drag & Drop ablegen",
+  "tool.supportedInputsTpl": "Unterstützte Eingaben: {inputs} • Ausgabe: {output} • Mehrere Dateien unterstützt",
+  "tool.processConvertBtnTpl": "Mit {name} verarbeiten & konvertieren",
+  "tool.howWorksTpl": "So funktioniert {name}",
+  "tool.faqKeepPrivateQ": "Wie schützt die {name}-Konvertierung die Privatsphäre meiner Dateien?",
+  "tool.faqKeepPrivateA": "Die gesamte Dekodierung und Kodierung läuft mit JavaScript und WebAssembly zu 100 % lokal in Ihrem Webbrowser. Ihre Dateien werden niemals auf externe Server hochgeladen oder in der Cloud gespeichert.",
+  "tool.faqBatchQ": "Kann ich mehrere {fmt}-Dateien im Stapel konvertieren?",
+  "tool.faqBatchA": "Ja. Sie können mehrere {fmt}-Dateien gleichzeitig in die Warteschlange stellen, jede konvertierte Datei einzeln herunterladen oder für den Stapel-Export auf „Alle als ZIP herunterladen“ klicken.",
+  "tool.faqDetailsQ": "Welche Formatdetails und Einschränkungen gelten für {name}?",
+  "tool.viewAll300": "Alle 300 Tools anzeigen",
+  "tool.relatedUtilities": "Verwandte Dienstprogramme"
+}

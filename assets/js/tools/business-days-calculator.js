@@ -29,7 +29,7 @@
           }
 
           resEl.textContent = businessDays + ' Working Days';
-          metaEl.textContent = 'Out of ' + totalDays + ' total calendar days (' + weekends + ' weekend days excluded)';
+          metaEl.textContent = (window.MTH_T?window.MTH_T("Out of")+" ":'Out of ') + totalDays + ' total calendar days (' + weekends + ' weekend days excluded)';
         }
 
         startIn.addEventListener('input', calculate);

@@ -181,7 +181,7 @@ document.addEventListener('DOMContentLoaded', () => {
       imgListEl.classList.add('hidden');
       imgCompileBtn.disabled = true;
       imgClearBtn.disabled = true;
-      if (imgStatsEl) imgStatsEl.textContent = '0 items queued';
+      if (imgStatsEl) imgStatsEl.textContent = (window.MTH_T?window.MTH_T("0 items queued"):'0 items queued');
       return;
     }
 
@@ -350,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
       imgCompileBtn.disabled = true;
       imgProgress.classList.remove('hidden');
       imgProgressBar.style.width = '10%';
-      imgProgressText.textContent = 'Initializing PDF document...';
+      imgProgressText.textContent = (window.MTH_T?window.MTH_T("Initializing PDF document..."):'Initializing PDF document...');
 
       try {
         const pdfDoc = await window.PDFLib.PDFDocument.create();
@@ -426,7 +426,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         imgProgressBar.style.width = '100%';
-        imgProgressText.textContent = 'Finalizing PDF...';
+        imgProgressText.textContent = (window.MTH_T?window.MTH_T("Finalizing PDF..."):'Finalizing PDF...');
 
         const pdfBytes = await pdfDoc.save();
         const blob = new Blob([pdfBytes], { type: 'application/pdf' });
@@ -514,7 +514,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     pdf2ImgProgress.classList.remove('hidden');
     pdf2ImgProgressBar.style.width = '15%';
-    pdf2ImgProgressText.textContent = 'Parsing PDF structure...';
+    pdf2ImgProgressText.textContent = (window.MTH_T?window.MTH_T("Parsing PDF structure..."):'Parsing PDF structure...');
 
     try {
       const loadingTask = window.pdfjsLib.getDocument({ data: arrayBuffer });
@@ -634,7 +634,7 @@ document.addEventListener('DOMContentLoaded', () => {
       pdf2ImgDownloadZipBtn.disabled = true;
       pdf2ImgProgress.classList.remove('hidden');
       pdf2ImgProgressBar.style.width = '20%';
-      pdf2ImgProgressText.textContent = 'Packaging pages into ZIP archive...';
+      pdf2ImgProgressText.textContent = (window.MTH_T?window.MTH_T("Packaging pages into ZIP archive..."):'Packaging pages into ZIP archive...');
 
       try {
         const zip = new window.JSZip();
@@ -767,7 +767,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     pdf2TxtProgress.classList.remove('hidden');
     pdf2TxtProgressBar.style.width = '20%';
-    pdf2TxtProgressText.textContent = 'Extracting text streams...';
+    pdf2TxtProgressText.textContent = (window.MTH_T?window.MTH_T("Extracting text streams..."):'Extracting text streams...');
 
     try {
       const pdf = await window.pdfjsLib.getDocument({ data: arrayBuffer }).promise;

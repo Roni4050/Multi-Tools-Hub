@@ -20,8 +20,8 @@
         let months = 0;
 
         if (monthlyPmt <= balance * r) {
-          resMo.textContent = 'Never';
-          resYrs.textContent = 'Monthly payment is too low to cover interest!';
+          resMo.textContent = (window.MTH_T?window.MTH_T("Never"):'Never');
+          resYrs.textContent = (window.MTH_T?window.MTH_T("Monthly payment is too low to cover interest!"):'Monthly payment is too low to cover interest!');
           return;
         }
 

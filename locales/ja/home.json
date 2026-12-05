@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 日常作業のための無料オンラインツール363選",
+    "description": "PDF 変換、画像編集、計算機、テキスト ユーティリティのための 363 の無料オンライン ツールを探索してください。ダウンロードや登録は必要ありません。速く、簡単、そして無料。",
+    "ogAlt": "MultiTools Hub オンラインユーティリティスイート"
+  },
+  "hero": {
+    "eyebrow": "363種類のブラウザ完結ユーティリティ · クライアントサイド実行 · アップロード不要",
+    "h1": "日常作業のための無料オンラインツール",
+    "searchAriaLabel": "363種類の無料オンラインツールをすべて検索",
+    "searchPlaceholder": "363種類のツールを検索...",
+    "clearSearch": "検索をクリア",
+    "matchingTools": "一致したツール",
+    "dismiss": "閉じる",
+    "allMatchingShown": "一致したツールをすべて表示中",
+    "kbdNavigate": "移動",
+    "kbdOpen": "開く",
+    "kbdClose": "閉じる",
+    "tryLabel": "試してみる：",
+    "subtext": "PDF 変換、画像編集、計算機、テキスト ユーティリティのための 363 の無料オンライン ツールを探索してください。ダウンロードや登録は必要ありません。速く、簡単、そして無料。"
+  },
+  "recents": {
+    "title": "最近使用したツール",
+    "clearHistory": "履歴をクリア",
+    "clearedToast": "最近使用したツールの履歴をクリアしました"
+  },
+  "popular": {
+    "eyebrow": "厳選セレクション",
+    "heading": "人気の日常ツール"
+  },
+  "categories": {
+    "eyebrow": "13の専用スイート",
+    "heading": "カテゴリから探す",
+    "subtext": "全363種類のツールを、アクセスしやすい静的ページを備えた13の専用スイートに整理しています。",
+    "toolsBadge": "{count}ツール",
+    "exploreSuite": "スイートを見る"
+  },
+  "featured": {
+    "eyebrow": "専門ユーティリティ",
+    "heading": "注目の専門ツール",
+    "subtext": "デジタルパブリッシャー、メディア編集者、システムエンジニア向けの専用ユーティリティ。"
+  },
+  "directory": {
+    "eyebrow": "閲覧・絞り込み",
+    "heading": "全ツールディレクトリ",
+    "showingInitial": "363種類中24件を表示",
+    "showingRange": "{total}件中{shown}件を表示",
+    "showingRangeInCat": "{category}内の{total}件中{shown}件を表示",
+    "zeroToolsFound": "条件に一致するツールは見つかりませんでした",
+    "sortBy": "並び替え：",
+    "sortRecommended": "おすすめ順",
+    "sortNameAsc": "名前順 (A–Z)",
+    "sortNameDesc": "名前順 (Z–A)",
+    "sortCategory": "カテゴリ順",
+    "resetFilters": "フィルターをリセット",
+    "scrollLeft": "カテゴリを左にスクロール",
+    "scrollRight": "カテゴリを右にスクロール",
+    "noResultsTitle": "一致するツールが見つかりません",
+    "noResultsDesc": "入力内容に誤りがないか確認するか、現在のカテゴリフィルターをリセットしてください。",
+    "resetFilterAndSearch": "フィルターと検索をリセット",
+    "loadMore": "さらに読み込む (+24)",
+    "favorites": "お気に入り",
+    "allTools": "すべてのツール"
+  },
+  "searchDropdown": {
+    "recentSearches": "最近の検索",
+    "clearAll": "すべて削除",
+    "removeQuery": "「{query}」を削除",
+    "quickCategoryFilters": "クイックカテゴリフィルター",
+    "tipPrefix": "ヒント：",
+    "tipMiddle": "または",
+    "tipSuffix": "を入力してカテゴリを絞り込めます",
+    "escToClose": "で閉じる",
+    "searchOrSelect": "検索またはカテゴリを選択",
+    "totalAvailable": "全363種類のツールが利用可能",
+    "oneToolFound": "1件のツールが見つかりました",
+    "toolsFoundFor": "「{query}」に一致するツールが{count}件見つかりました",
+    "matchingRanked": "関連度順で{count}件のツールが一致しました",
+    "noToolsMatching": "「{query}」に一致するツールは見つかりませんでした",
+    "noToolsHint": "一般的な形式（PDF、JPG、PNG、JSON、QR、税金など）で検索するか、13のカテゴリから探してみてください。",
+    "clearSearch": "検索をクリア"
+  },
+  "architecture": {
+    "eyebrow": "クライアントサイドアーキテクチャ",
+    "heading": "ブラウザ完結ツール。ファイルを完全に自分の手元に。",
+    "subtext": "MultiTools Hubはブラウザ上で直接ユーティリティを実行します。ファイル変換、ドキュメント編集、計算処理をお使いのマシン上でローカルに完結できます。",
+    "card1Title": "WebAssembly & Web Workers",
+    "card1Desc": "最新のWebAssemblyと非同期バックグラウンドワーカーにより、負荷の高い計算や変換処理をブラウザ上で直接実行します。",
+    "card2Title": "サーバーへのファイルアップロード不要",
+    "card2Desc": "対応ツールはドキュメント、画像、データをデバイス上でローカルに処理します。ファイルが外部サーバーにアップロードされることはありません。",
+    "card3Title": "インストール不要",
+    "card3Desc": "デスクトップおよびモバイルのブラウザからすぐに利用可能。ソフトウェアのインストール、サブスクリプション契約、アカウント作成は不要です。",
+    "card4Title": "デフォルトでプライバシー保護",
+    "card4Desc": "ブックマークや履歴はブラウザのローカルストレージ内に厳重に保持され、外部のテレメトリサービスに送信されることはありません。"
+  }
+}

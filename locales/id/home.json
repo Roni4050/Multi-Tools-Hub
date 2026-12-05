@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 363 Alat Online Gratis untuk Tugas Sehari-hari",
+    "description": "Jelajahi 363 alat online gratis untuk konversi PDF, pengeditan gambar, kalkulator, dan utilitas teks. Tidak diperlukan pengunduhan atau registrasi. Cepat, mudah, dan gratis.",
+    "ogAlt": "Rangkaian Utilitas Online MultiTools Hub"
+  },
+  "hero": {
+    "eyebrow": "363 utilitas di browser · Eksekusi sisi klien · Tanpa unggahan",
+    "h1": "Alat Online Gratis untuk Tugas Sehari-hari",
+    "searchAriaLabel": "Cari semua 363 alat online gratis",
+    "searchPlaceholder": "Cari 363 alat...",
+    "clearSearch": "Hapus pencarian",
+    "matchingTools": "Alat yang Cocok",
+    "dismiss": "Tutup",
+    "allMatchingShown": "Semua alat yang cocok ditampilkan",
+    "kbdNavigate": "navigasi",
+    "kbdOpen": "buka",
+    "kbdClose": "tutup",
+    "tryLabel": "Coba:",
+    "subtext": "Jelajahi 363 alat online gratis untuk konversi PDF, pengeditan gambar, kalkulator, dan utilitas teks. Tidak diperlukan pengunduhan atau registrasi. Cepat, mudah, dan gratis."
+  },
+  "recents": {
+    "title": "Alat yang baru digunakan",
+    "clearHistory": "Hapus Riwayat",
+    "clearedToast": "Riwayat alat terbaru dihapus"
+  },
+  "popular": {
+    "eyebrow": "Pilihan terkurasi",
+    "heading": "Alat Populer Sehari-hari"
+  },
+  "categories": {
+    "eyebrow": "13 rangkaian khusus",
+    "heading": "Jelajahi Berdasarkan Kategori",
+    "subtext": "Seluruh 363 alat disusun ke dalam 13 rangkaian khusus dengan halaman statis yang mudah ditelusuri.",
+    "toolsBadge": "{count} Alat",
+    "exploreSuite": "Jelajahi Rangkaian"
+  },
+  "featured": {
+    "eyebrow": "Utilitas spesialis",
+    "heading": "Alat Spesialis Unggulan",
+    "subtext": "Utilitas khusus untuk penerbit digital, editor media, dan insinyur sistem."
+  },
+  "directory": {
+    "eyebrow": "Jelajahi & saring",
+    "heading": "Direktori Semua Alat",
+    "showingInitial": "Menampilkan 24 dari 363 alat",
+    "showingRange": "Menampilkan {shown} dari {total} alat",
+    "showingRangeInCat": "Menampilkan {shown} dari {total} alat di {category}",
+    "zeroToolsFound": "0 alat ditemukan sesuai kriteria Anda",
+    "sortBy": "Urutkan berdasarkan:",
+    "sortRecommended": "Direkomendasikan",
+    "sortNameAsc": "Nama (A–Z)",
+    "sortNameDesc": "Nama (Z–A)",
+    "sortCategory": "Kategori",
+    "resetFilters": "Atur Ulang Filter",
+    "scrollLeft": "Gulir kategori ke kiri",
+    "scrollRight": "Gulir kategori ke kanan",
+    "noResultsTitle": "Alat yang Cocok Tidak Ditemukan",
+    "noResultsDesc": "Coba periksa kesalahan ketik atau atur ulang filter kategori Anda saat ini.",
+    "resetFilterAndSearch": "Atur Ulang Filter & Pencarian",
+    "loadMore": "Muat Lebih Banyak Alat (+24)",
+    "favorites": "Favorit",
+    "allTools": "Semua Alat"
+  },
+  "searchDropdown": {
+    "recentSearches": "Pencarian Terbaru",
+    "clearAll": "Hapus Semua",
+    "removeQuery": "Hapus {query}",
+    "quickCategoryFilters": "Filter kategori cepat",
+    "tipPrefix": "Tips: Ketik",
+    "tipMiddle": "atau",
+    "tipSuffix": "untuk filter kategori",
+    "escToClose": "untuk menutup",
+    "searchOrSelect": "Cari atau pilih kategori",
+    "totalAvailable": "Total 363 alat tersedia",
+    "oneToolFound": "1 alat ditemukan",
+    "toolsFoundFor": "{count} alat ditemukan untuk \"{query}\"",
+    "matchingRanked": "{count} alat yang cocok diurutkan berdasarkan relevansi",
+    "noToolsMatching": "Tidak ada alat yang cocok dengan \"{query}\"",
+    "noToolsHint": "Coba cari berdasarkan format umum (misalnya PDF, JPG, PNG, JSON, QR, Pajak) atau jelajahi 13 kategori kami.",
+    "clearSearch": "Hapus Pencarian"
+  },
+  "architecture": {
+    "eyebrow": "Arsitektur sisi klien",
+    "heading": "Alat Berbasis Browser. Kendali Penuh atas File Anda.",
+    "subtext": "MultiTools Hub menjalankan utilitas langsung di browser Anda. Lakukan konversi file, pengeditan dokumen, dan perhitungan secara lokal di komputer Anda sendiri.",
+    "card1Title": "WebAssembly & Web Workers",
+    "card1Desc": "Jalankan perhitungan dan konversi berat langsung di browser Anda menggunakan WebAssembly modern dan background worker asinkron.",
+    "card2Title": "Tanpa Unggahan File ke Server",
+    "card2Desc": "Alat yang didukung memproses dokumen, gambar, dan data secara lokal di perangkat Anda. File Anda tidak pernah diunggah ke server jarak jauh.",
+    "card3Title": "Tanpa Perlu Instalasi",
+    "card3Desc": "Akses instan di browser desktop dan seluler. Tidak perlu instalasi perangkat lunak, langganan, atau pembuatan akun.",
+    "card4Title": "Privasi Secara Default",
+    "card4Desc": "Markah dan riwayat Anda tetap tersimpan sepenuhnya di penyimpanan lokal browser Anda dan tidak pernah dikirim ke layanan telemetri eksternal."
+  }
+}

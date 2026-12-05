@@ -101,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Birth weekday & Zodiac
     if (birthWeekdayEl) {
-      birthWeekdayEl.textContent = 'Born on ' + WEEKDAYS[dob.getDay()];
+      birthWeekdayEl.textContent = (window.MTH_T?window.MTH_T("Born on")+" ":'Born on ') + WEEKDAYS[dob.getDay()];
     }
     if (zodiacEl) {
       zodiacEl.textContent = getZodiac(dob.getMonth() + 1, dob.getDate());
@@ -110,8 +110,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const diffMs = target.getTime() - dob.getTime();
 
     if (diffMs < 0) {
-      if (resEl) resEl.textContent = 'Target date is before date of birth';
-      if (timePrecisionEl) timePrecisionEl.textContent = 'Please choose a future target date';
+      if (resEl) resEl.textContent = (window.MTH_T?window.MTH_T("Target date is before date of birth"):'Target date is before date of birth');
+      if (timePrecisionEl) timePrecisionEl.textContent = (window.MTH_T?window.MTH_T("Please choose a future target date"):'Please choose a future target date');
       if (breakEl) breakEl.textContent = '--';
       return;
     }

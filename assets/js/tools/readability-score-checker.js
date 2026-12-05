@@ -17,9 +17,9 @@
           const text = textIn.value.trim();
           if (!text) {
             scoreEl.textContent = '0';
-            gradeEl.textContent = 'Grade 0';
-            avgEl.textContent = '0 words';
-            labelEl.textContent = 'Empty';
+            gradeEl.textContent = (window.MTH_T?window.MTH_T("Grade 0"):'Grade 0');
+            avgEl.textContent = (window.MTH_T?window.MTH_T("0 words"):'0 words');
+            labelEl.textContent = (window.MTH_T?window.MTH_T("Empty"):'Empty');
             return;
           }
 
@@ -42,7 +42,7 @@
           const grade = Math.round(0.39 * (totalWords / totalSentences) + 11.8 * (syllables / totalWords) - 15.59);
 
           scoreEl.textContent = boundedEase;
-          gradeEl.textContent = 'Grade ' + Math.max(1, grade);
+          gradeEl.textContent = (window.MTH_T?window.MTH_T("Grade")+" ":'Grade ') + Math.max(1, grade);
           avgEl.textContent = Math.round(totalWords / totalSentences) + ' words';
 
           let label = 'Standard';

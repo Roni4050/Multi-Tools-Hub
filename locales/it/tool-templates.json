@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Strumento Online Gratuito | MultiTools Hub",
+  "tool.welcomeTpl": "Benvenuto nello strumento online gratuito {name}. Progettato per velocità e privacy, tutta l'elaborazione avviene al 100% localmente nel tuo browser: nessun file o parametro sensibile viene mai caricato su un server. Gestisci facilmente le attività di {name} con risultati immediati e affidabili.",
+  "tool.metaEnjoyTpl": "{name} gratuito online. Elaborazione nel browser veloce e sicura con zero caricamenti su server e download istantanei.",
+  "tool.uploadDragTitleTpl": "Carica o Trascina e Rilascia File {name}",
+  "tool.supportedInputsTpl": "Formati supportati: {inputs} • Output: {output} • Supporto per più file",
+  "tool.processConvertBtnTpl": "Elabora e Converti con {name}",
+  "tool.howWorksTpl": "Come funziona {name}",
+  "tool.faqKeepPrivateQ": "In che modo la conversione con {name} mantiene privati i miei file?",
+  "tool.faqKeepPrivateA": "Tutta la decodifica e la codifica avvengono al 100% localmente all'interno del browser tramite JavaScript e WebAssembly. I tuoi file non vengono mai caricati su server esterni né archiviati nel cloud.",
+  "tool.faqBatchQ": "Posso convertire in blocco più file {fmt}?",
+  "tool.faqBatchA": "Sì. Puoi mettere in coda più file {fmt} contemporaneamente, scaricare singolarmente ciascun file convertito oppure fare clic su \"Scarica Tutto come ZIP\" per l'esportazione in blocco.",
+  "tool.faqDetailsQ": "Quali sono i dettagli del formato e le limitazioni per {name}?",
+  "tool.viewAll300": "Visualizza Tutti i 300 Strumenti",
+  "tool.relatedUtilities": "Utilità Correlate"
+}

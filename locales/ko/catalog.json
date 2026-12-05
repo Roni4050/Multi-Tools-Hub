@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": ".htaccess 리디렉션 규칙 생성기",
+    "title": ".htaccess 301/302 리디렉션 규칙 생성기 - Apache URL Rewrite",
+    "description": "Apache .htaccess 301 영구 리디렉션 및 302 임시 리디렉션, HTTP에서 HTTPS로의 강제 전환, WWW 리디렉션 규칙을 생성합니다."
+  },
+  "add-subtract-dates-calculator": {
+    "name": "날짜 더하기 및 빼기 계산기",
+    "title": "날짜 더하기 및 빼기 - 미래 &amp; 과거 날짜 계산기",
+    "description": "기준 날짜에서 원하는 일, 주, 개월 또는 연수를 더하거나 빼서 정확한 미래 또는 과거 날짜를 계산합니다."
+  },
+  "add-prefix-suffix-lines": {
+    "name": "줄별 접두사 및 접미사 추가",
+    "title": "줄별 접두사 &amp; 접미사 추가 - 일괄 줄 앞/뒤 텍스트 추가 도구",
+    "description": "여러 줄의 텍스트 앞에 접두사를 붙이거나 뒤에 접미사를 추가하고, 따옴표, 괄호 또는 HTML 태그로 일괄 감쌀 수 있습니다."
+  },
+  "age-calculator": {
+    "name": "나이 계산기 & 생일 카운트다운",
+    "title": "나이 계산기 - 정확한 연, 개월, 일 &amp; 다음 생일 계산",
+    "description": "연, 개월, 일, 시간, 분 단위로 정확한 나이를 계산하고 다음 생일까지 남은 기간을 카운트다운으로 확인하세요."
+  },
+  "kdp-bleed-calculator": {
+    "name": "Amazon KDP 및 인쇄 재단 여백 계산기 - 책등 너비 & 표지 청사진",
+    "title": "Amazon KDP 및 인쇄 재단 여백 계산기 - 책등 너비 & 표지 청사진 | MultiTools Hub",
+    "description": "정확한 Amazon KDP 표지 치수, 책등 너비 및 0.125인치 인쇄 재단 여백(Bleed)을 인치와 300 DPI 픽셀 단위로 계산합니다. 대화형 시각적 청사진 템플릿 생성기입니다."
+  },
+  "angle-converter": {
+    "name": "각도 변환기",
+    "title": "각도 변환기 - 도(Degree), 라디안(Radian) &amp; 그레이드(Gradian)",
+    "description": "기하학 및 삼각함수 각도를 도(°), 라디안(rad), 그레이드(grad) 및 분각(Arcminutes) 단위로 상호 변환합니다."
+  },
+  "area-converter": {
+    "name": "넓이(면적) 변환기",
+    "title": "넓이 변환기 - 제곱피트, 제곱미터, 에이커 &amp; 헥타르",
+    "description": "부동산, 토지 및 실내 면적을 제곱피트(sq ft), 제곱미터(sq m), 에이커, 헥타르 단위로 변환합니다."
+  },
+  "aspect-ratio-calculator": {
+    "name": "화면 비율 & 4MP 업스케일 해상도 계산기",
+    "title": "화면 비율 & 4MP 업스케일 해상도 계산기",
+    "description": "정확한 화면 비율(16:9, 9:16, 4:5)과 총 메가픽셀을 계산하고, 4MP 마이크로 스톡 제출 기준(Adobe Stock, Shutterstock)을 확인하며 업스케일 해상도를 즉시 산출합니다."
+  },
+  "aspect-ratio-lock-box": {
+    "name": "화면 비율 고정 박스 미리보기",
+    "title": "화면 비율 고정 박스 계산기 &amp; 반응형 캔버스 미리보기",
+    "description": "표준 16:9, 4:3, 1:1, 21:9, 9:16 화면 비율에 맞는 크기를 계산하고 실시간 반응형 박스 미리보기 및 CSS 코드를 생성합니다."
+  },
+  "auto-loan-calculator": {
+    "name": "자동차 할부 및 대출 계산기",
+    "title": "자동차 할부 &amp; 대출 계산기 - 월 납입금 &amp; 세금",
+    "description": "차량 가격, 선수금, 보상 판매 금액, 판매세율, 연이율(APR) 및 대출 기간을 반영하여 월 자동차 할부 납입금을 계산합니다."
+  },
+  "avery-5160-label-maker": {
+    "name": "Avery 5160 / 반송 주소 라벨 일괄 제작 도구",
+    "title": "Avery 5160 / 반송 주소 라벨 일괄 제작 도구 - 30면 용지",
+    "description": "표준 8.5x11인치 US Letter 규격의 30면 Avery 5160 반송 주소 라벨을 브라우저에서 바로 서식 지정하고 인쇄하세요."
+  },
+  "avif-to-bmp": {
+    "name": "AVIF to BMP 변환기",
+    "title": "AVIF to BMP 변환기 - 무료 온라인 AVIF BMP 변환",
+    "description": "AVIF 이미지를 온라인에서 무료로 BMP 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "avif-to-gif": {
+    "name": "AVIF to GIF 변환기",
+    "title": "AVIF to GIF 변환기 - 무료 온라인 AVIF GIF 변환",
+    "description": "AVIF 이미지를 온라인에서 무료로 GIF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "avif-to-jpg": {
+    "name": "AVIF to JPG 변환기",
+    "title": "AVIF to JPG 변환기 - 무료 온라인 AVIF JPG 변환",
+    "description": "AVIF 이미지를 온라인에서 무료로 JPG 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "avif-to-pdf": {
+    "name": "AVIF to PDF 변환기",
+    "title": "AVIF to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "차세대 AVIF 이미지를 어디서나 열람 가능한 PDF 문서로 변환합니다."
+  },
+  "avif-to-png": {
+    "name": "AVIF to PNG 변환기",
+    "title": "AVIF to PNG 변환기 - 무료 온라인 AVIF PNG 변환",
+    "description": "AVIF 이미지를 온라인에서 무료로 PNG 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "avif-to-webp": {
+    "name": "AVIF to WebP 변환기",
+    "title": "AVIF to WebP 변환기 - 무료 온라인 AVIF WebP 변환",
+    "description": "AVIF 이미지를 온라인에서 무료로 WebP 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "barcode-generator": {
+    "name": "바코드 생성기 (Code128, EAN-13, UPC-A)",
+    "title": "바코드 생성기 - Code128, EAN-13, UPC-A &amp; Code39",
+    "description": "체크 디지트 검증과 SVG/PNG 다운로드를 지원하는 고해상도 유통 및 재고 관리용 바코드(Code128, EAN-13, UPC-A, Code39)를 생성합니다."
+  },
+  "base64-file-data-url-generator": {
+    "name": "Base64 파일 및 폰트 Data URL 생성기",
+    "title": "Base64 파일 &amp; 폰트 Data URL 생성기 - 이미지, 폰트, PDF &amp; 아이콘",
+    "description": "로컬 이미지(PNG, SVG, JPG, WebP), 웹 폰트(WOFF2, TTF) 및 문서를 인라인 Base64 Data URL과 바로 사용할 수 있는 CSS @font-face 또는 HTML &lt;img&gt; 태그로 변환합니다."
+  },
+  "base64-to-image": {
+    "name": "Base64 문자열 이미지 디코더",
+    "title": "Base64 문자열 이미지 디코더 - 미리보기 &amp; 다운로드",
+    "description": "원시 Base64 문자열이나 데이터 URI를 자동 MIME 감지(PNG, JPEG, WebP, SVG, GIF)를 통해 다운로드 가능한 이미지 파일로 디코딩합니다."
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Base64 텍스트 인코더 & 디코더",
+    "title": "Base64 텍스트 인코더 &amp; 디코더 - 온라인 Base64 UTF-8 도구",
+    "description": "다국어 유니코드 문자를 완벽하게 지원하여 일반 텍스트를 Base64로 인코딩하거나 Base64 문자열을 UTF-8로 디코딩합니다."
+  },
+  "binary-octal-hex-translator": {
+    "name": "2진수, 8진수 & 16진수 텍스트 변환기",
+    "title": "2진수, 8진수 &amp; 16진수 텍스트 변환기 - ASCII &amp; 바이트 인코딩",
+    "description": "일반 텍스트를 2진수(01001000), 16진수(Hex), 8진수 표기로 변환하고 즉시 디코딩합니다."
+  },
+  "bmp-to-avif": {
+    "name": "BMP to AVIF 변환기",
+    "title": "BMP to AVIF 변환기 - 무료 온라인 BMP AVIF 변환",
+    "description": "BMP 이미지를 온라인에서 무료로 AVIF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "bmp-to-gif": {
+    "name": "BMP to GIF 변환기",
+    "title": "BMP to GIF 변환기 - 무료 온라인 BMP GIF 변환",
+    "description": "BMP 이미지를 온라인에서 무료로 GIF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "bmp-to-jpg": {
+    "name": "BMP to JPG 변환기",
+    "title": "BMP to JPG 변환기 - 무료 온라인 BMP JPG 변환",
+    "description": "BMP 이미지를 온라인에서 무료로 JPG 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "bmp-to-pdf": {
+    "name": "BMP to PDF 변환기",
+    "title": "BMP to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "비압축 Windows 비트맵(BMP) 그래픽을 표준 PDF 문서로 변환합니다."
+  },
+  "bmp-to-tiff": {
+    "name": "BMP to TIFF 변환기",
+    "title": "BMP to TIFF 변환기 - 무료 온라인 BMP TIFF 변환",
+    "description": "BMP 이미지를 온라인에서 무료로 TIFF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "bmr-tdee-calculator": {
+    "name": "기초대사량(BMR) & 일일 소비 칼로리(TDEE) 계산기",
+    "title": "BMR &amp; TDEE 계산기 - 기초대사량 &amp; 유지 칼로리",
+    "description": "Mifflin-St Jeor 공식을 사용하여 기초대사량(BMR)과 총 일일 에너지 소비량(TDEE)을 계산합니다."
+  },
+  "body-fat-calculator": {
+    "name": "체지방률 계산기",
+    "title": "체지방률 계산기 - 미국 해군(US Navy) 줄자 측정 방식",
+    "description": "공식 미국 해군(US Navy) 둘레 줄자 측정 공식을 사용하여 체지방률과 제지방 근육량을 추정합니다."
+  },
+  "bmi-calculator": {
+    "name": "체질량지수(BMI) 계산기",
+    "title": "체질량지수(BMI) &amp; 적정 체중 범위 계산기 - WHO 기준",
+    "description": "WHO 가이드라인에 따라 BMI, 비만도 등급(저체중, 정상, 과체중, 비만) 및 권장 건강 체중 범위를 계산합니다."
+  },
+  "break-even-calculator": {
+    "name": "손익분기점 계산기",
+    "title": "손익분기점 계산기 - 판매량 &amp; 매출 분석",
+    "description": "고정 간접비와 단위당 변동비를 기준으로 손익분기점에 도달하기 위해 필요한 정확한 제품 수량 또는 서비스 시간을 계산합니다."
+  },
+  "browser-storage-inspector": {
+    "name": "브라우저 LocalStorage & 쿠키 검사기",
+    "title": "브라우저 LocalStorage &amp; 쿠키 검사기 - 저장소 사용량 &amp; 출처 키 뷰어",
+    "description": "출처(Origin) 키를 안전하게 검사하고, localStorage 및 sessionStorage의 바이트 사용량을 추정하며, 테스트 키를 추가/삭제하고 브라우저 출처 보안 정책을 파악할 수 있습니다."
+  },
+  "bulk-image-resizer": {
+    "name": "대량 이미지 크기 조절 및 자르기 - 무료 일괄 도구",
+    "title": "대량 이미지 크기 조절 및 자르기 - 무료 일괄 도구 | MultiTools Hub",
+    "description": "브라우저에서 수십 장의 이미지 크기를 동시에 조절하고 자르세요. 가로세로 비율 유지, 사용자 지정 픽셀 크기, 중앙 자르기 및 전체 ZIP 다운로드를 지원합니다. 100% 비공개로 처리됩니다."
+  },
+  "bulk-webp-converter": {
+    "name": "대량 WebP 변환기 - WebP, JPG, PNG 압축 및 변환",
+    "title": "대량 WebP 변환기 - WebP, JPG, PNG 압축 및 변환 | MultiTools Hub",
+    "description": "최대 50개의 이미지를 WebP, JPEG 또는 PNG로 일괄 변환합니다. 실시간 파일 용량 절감 계산기, 화질 조절 슬라이더 및 원클릭 ZIP 다운로드를 제공하며 100% 클라이언트 측에서 처리됩니다."
+  },
+  "business-days-calculator": {
+    "name": "영업일 및 근무일 계산기",
+    "title": "영업일 &amp; 근무일 계산기 - 주말 &amp; 공휴일 제외",
+    "description": "토요일, 일요일 및 선택적 법정 공휴일을 자동으로 제외하고 두 날짜 사이의 영업일(근무일) 수를 계산합니다."
+  },
+  "canonical-hreflang-generator": {
+    "name": "Canonical & hreflang 태그 생성기",
+    "title": "Canonical &amp; hreflang 태그 생성기 - 중복 콘텐츠 방지 &amp; 다국어 SEO",
+    "description": "중복 콘텐츠 페널티를 방지하고 글로벌 SEO를 위한 다국어 hreflang 속성을 구성합니다."
+  },
+  "case-converter": {
+    "name": "영문 대소문자 변환기",
+    "title": "대소문자 변환기 - UPPERCASE, lowercase, Title Case, camelCase, snake_case",
+    "description": "텍스트 표기를 UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case 간에 손쉽게 변환합니다."
+  },
+  "char-encoding-byte-checker": {
+    "name": "문자 인코딩 & 바이트 길이 확인기",
+    "title": "문자 인코딩 &amp; 바이트 길이 확인기 - UTF-8, UTF-16, ASCII &amp; Hex",
+    "description": "UTF-8, UTF-16 및 ASCII 문자 인코딩의 정확한 바이트 길이를 확인하고 멀티바이트 이모지와 유니코드 코드 포인트를 검사합니다."
+  },
+  "cidr-ipv4-calculator": {
+    "name": "CIDR 서브넷 & IPv4 대역 계산기",
+    "title": "CIDR 서브넷 &amp; IPv4 대역 계산기 - 넷마스크, 가용 호스트 &amp; 브로드캐스트",
+    "description": "네트워크 엔지니어링 및 클라우드 VPC를 위해 IPv4 CIDR 서브넷 마스크, 네트워크 주소, 브로드캐스트 IP, 사용 가능한 호스트 범위 및 와일드카드 마스크를 계산합니다."
+  },
+  "coin-flip-dice-roller": {
+    "name": "동전 던지기 & 다면체 주사위 굴리기",
+    "title": "동전 던지기 &amp; 주사위 굴리기 - d6, d20, d100 &amp; 3D CSS 애니메이션",
+    "description": "가상 동전(앞면/뒷면)을 던지거나 기록 추적 기능이 있는 테이블탑 RPG용 다면체 주사위(d4, d6, d8, d10, d12, d20, d100)를 굴려보세요."
+  },
+  "final-grade-exam-calculator": {
+    "name": "대학 및 고등학교 기말고사 목표 점수 계산기",
+    "title": "대학 및 고등학교 기말고사 목표 점수 계산기 | MultiTools Hub",
+    "description": "합격하거나 A, B, C 학점을 받기 위해 기말고사에서 몇 점을 받아야 하는지 계산합니다. 학기 중 가중치 과제 성적 계산기와 미국 4.0 GPA 변환 기능이 포함되어 있습니다."
+  },
+  "color-blindness-simulator": {
+    "name": "색각 이상(색맹) 시뮬레이터",
+    "title": "색각 이상 시뮬레이터 - 적색맹(Protanopia), 녹색맹(Deuteranopia) &amp; 청색맹(Tritanopia) 팔레트 확인",
+    "description": "적색맹(Protanopia), 녹색맹(Deuteranopia) 및 청색맹(Tritanopia) 사용자에게 브랜드 색상과 디자인 팔레트가 어떻게 보이는지 시뮬레이션합니다."
+  },
+  "color-contrast-checker": {
+    "name": "색상 대비 검사기 (WCAG AA/AAA)",
+    "title": "색상 대비 검사기 (WCAG AA/AAA) - 웹 접근성 테스터",
+    "description": "텍스트 전경색과 배경색 간의 정확한 휘도 대비율을 계산하여 WCAG 2.1 AA 및 AAA 접근성 표준 준수 여부를 확인합니다."
+  },
+  "color-palette-extractor": {
+    "name": "색상 팔레트 & HEX 추출기 - 주요 색상 샘플링",
+    "title": "색상 팔레트 & HEX 추출기 - 주요 색상 샘플링 | MultiTools Hub",
+    "description": "모든 이미지에서 상위 8개의 주요 조화 색상을 추출합니다. 원클릭으로 HEX, RGB, HSL 값을 복사하고 CSS 변수를 내보내며 SVG 색상 편집기와 바로 연동할 수 있습니다."
+  },
+  "color-shade-tint-generator": {
+    "name": "색상 명도(Tint), 음영(Shade) & 단색 톤 생성기",
+    "title": "색상 명도 &amp; 음영 생성기 - Hex 팔레트 스튜디오",
+    "description": "모든 기본 HEX 색상에서 10단계의 명도(흰색 혼합)와 10단계의 음영(검은색 혼합)을 생성하고 원클릭으로 복사할 수 있습니다."
+  },
+  "compound-interest-calculator": {
+    "name": "복리 이자 & 투자 성장 계산기",
+    "title": "복리 이자 &amp; 투자 성장 계산기 - 자산 증식 시뮬레이터",
+    "description": "초기 투자금, 매월 정기 적립금, 연이율 및 복리 주기를 반영하여 시간에 따른 복리 이자 성장 금액을 계산합니다."
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "콘크리트, 자갈 & 멀치 부피 계산기",
+    "title": "콘크리트, 자갈 &amp; 멀치 부피 계산기 - 조경 자재",
+    "description": "파티오, 슬래브 및 조경 화단에 필요한 콘크리트, 자갈, 정원용 멀치의 세제곱야드, 세제곱피트 및 60lb/80lb 포대 수량을 계산합니다."
+  },
+  "csp-header-builder": {
+    "name": "Content Security Policy (CSP) 헤더 빌더",
+    "title": "Content Security Policy (CSP) 헤더 빌더 - XSS 방어 생성기",
+    "description": "default-src, script-src, img-src, frame-ancestors 등의 지시문을 포함하여 강력한 HTTP Content-Security-Policy 헤더와 HTML 메타 태그를 구성하고 생성합니다."
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "전환율(CR) & 이탈률 계산기",
+    "title": "전환율 &amp; 이탈률 계산기 - 퍼널 애널리틱스",
+    "description": "웹 트래픽 코호트 전반의 웹사이트 전환율(CR %), 이탈률 및 리드 확보 비율을 계산합니다."
+  },
+  "cooking-measurement-converter": {
+    "name": "요리 계량 단위 변환기",
+    "title": "요리 계량 &amp; 부피 변환 도우미 - 컵, 스푼 &amp; 그램",
+    "description": "재료 밀도 조회 기능을 통해 컵, 큰술(tablespoon), 작은술(teaspoon), 밀리리터(ml) 및 온스(oz) 간의 주방 계량 단위를 변환합니다."
+  },
+  "cors-header-explainer": {
+    "name": "CORS 헤더 & Preflight 분석 도구",
+    "title": "CORS 헤더 &amp; Preflight 분석기 - 교차 출처 리소스 공유 도우미",
+    "description": "Access-Control-Allow-Origin, Methods, Headers 등 교차 출처 리소스 공유(CORS) 헤더를 진단 및 구성하고 OPTIONS preflight 요청을 시뮬레이션합니다."
+  },
+  "countdown-event-widget": {
+    "name": "이벤트 카운트다운 위젯 설정기",
+    "title": "이벤트 카운트다운 위젯 설정기 - 실시간 일/시간 &amp; 임베드용 HTML 스니펫",
+    "description": "제품 출시, 블랙 프라이데이 세일, 결혼식 또는 시험을 위한 맞춤형 실시간 카운트다운 타이머를 만들고 반응형 HTML/CSS 임베드 코드를 생성합니다."
+  },
+  "countdown-timer-alarm": {
+    "name": "오디오 알람 카운트다운 타이머",
+    "title": "카운트다운 타이머 &amp; 알람 - 전체 화면 주방 &amp; 회의 타이머",
+    "description": "전체 화면 모드와 반복되는 Web Audio 알람이 포함된 맞춤형 분/초 카운트다운 타이머를 설정하세요."
+  },
+  "cron-expression-builder": {
+    "name": "Cron 표현식 빌더 & 미리보기",
+    "title": "Cron 표현식 빌더 &amp; 일정 미리보기 - 읽기 쉬운 Crontab",
+    "description": "직관적인 UI 선택기로 5필드 Cron 구문 일정을 손쉽게 구성하고 향후 실행 예정 일시를 알기 쉬운 형태로 미리 봅니다."
+  },
+  "css-beautifier-minifier": {
+    "name": "CSS 포매터(Beautifier) & 압축기(Minifier)",
+    "title": "CSS 포매터 &amp; 압축기 - 온라인 CSS 정렬 &amp; 최적화 도구",
+    "description": "복잡한 스타일시트를 중괄호와 들여쓰기로 깔끔하게 정렬하거나, 웹페이지 로딩 속도를 높이기 위해 CSS를 압축(Minify)합니다."
+  },
+  "css-border-radius-generator": {
+    "name": "CSS Border-Radius 생성기",
+    "title": "CSS Border-Radius 생성기 - 시각적 8포인트 부드러운 모서리 메이커",
+    "description": "대화형 드래그 캔버스와 코드 생성기를 사용하여 유기적인 곡선, 알약 모양 및 맞춤형 8포인트 비대칭 CSS border-radius 디자인을 만드세요."
+  },
+  "css-box-shadow-generator": {
+    "name": "CSS Box-Shadow 생성기",
+    "title": "CSS Box-Shadow 생성기 - 시각적 다중 레이어 그림자 디자이너",
+    "description": "실시간 대화형 미리보기, 다중 그림자 레이어, inset 옵션, 블러, 스프레드, 색상 조절 및 즉시 CSS 코드 출력을 통해 세련된 CSS 박스 그림자를 디자인하세요."
+  },
+  "css-clip-path-generator": {
+    "name": "CSS Clip-Path 도형 메이커",
+    "title": "CSS Clip-Path 도형 메이커 - 다각형, 원 &amp; 삼각형 생성기",
+    "description": "다각형, 원, 별, 셰브론, 육각형, 말풍선 등 맞춤형 CSS clip-path 도형을 실시간 시각적 미리보기와 함께 디자인하고 CSS 코드로 내보냅니다."
+  },
+  "css-flexbox-grid-helper": {
+    "name": "CSS Flexbox & Grid 플레이그라운드 도우미",
+    "title": "CSS Flexbox &amp; CSS Grid 대화형 플레이그라운드 &amp; 레이아웃 생성기",
+    "description": "flex-direction, justify-content, align-items, gap 및 CSS grid-template 레이아웃을 시각적인 드래그 조작과 실시간 생성 CSS로 테스트해 보세요."
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "CSV / TSV 열 정리기 & 중복 제거기",
+    "title": "CSV &amp; TSV 열 정리기, 중복 제거기 &amp; 데이터 정제기",
+    "description": "지저분한 CSV 및 TSV 스프레드시트를 깔끔하게 정리하세요: 셀 공백 제거, 빈 행 삭제, 기본 키 열 기준 중복 제거 및 깨진 따옴표 복구."
+  },
+  "csv-column-extractor": {
+    "name": "CSV 열 추출기 & 뷰어",
+    "title": "CSV 열 추출기 &amp; 뷰어 - 열 필터링, 순서 변경 &amp; 내보내기",
+    "description": "완전 오프라인 상태에서 CSV 데이터셋의 특정 열을 추출하고, 열 순서를 바꾸고, 행을 필터링하고, 서식이 지정된 표를 미리 본 뒤 맞춤형 CSV 또는 JSON 파일로 내보내세요."
+  },
+  "csv-to-json": {
+    "name": "CSV to JSON 변환기",
+    "title": "CSV to JSON 변환기 - 스프레드시트 CSV를 JSON 배열로 변환",
+    "description": "자동 타입 파싱을 통해 스프레드시트 CSV 또는 TSV 데이터를 깔끔하고 구조화된 객체의 JSON 배열로 변환합니다."
+  },
+  "qr-code-generator": {
+    "name": "맞춤형 QR 코드 생성기 - 벡터 SVG & 고해상도 PNG",
+    "title": "맞춤형 QR 코드 생성기 - 벡터 SVG & 고해상도 PNG | MultiTools Hub",
+    "description": "웹사이트, Wi-Fi 네트워크, vCard 및 이메일용 고해상도 QR 코드를 생성합니다. 사용자 지정 색상, 오류 복원 수준, 선명한 SVG 및 PNG 내보내기를 100% 무료로 제공합니다."
+  },
+  "customs-duty-calculator": {
+    "name": "관세 & 수입 총원가(Landed Cost) 계산기",
+    "title": "관세 &amp; 수입 총원가 계산기 - 수입 관세 &amp; 항만 수수료",
+    "description": "CIF 상품 가액, 수입 관세, 통관 수수료 및 항만 유지비 등을 포함하여 수입 상업 물품의 총 수입 원가(Landed Cost)를 추정합니다."
+  },
+  "daily-water-intake-calculator": {
+    "name": "일일 권장 수분 섭취량 계산기",
+    "title": "일일 권장 수분 섭취량 계산기 - 체중, 활동량 &amp; 기후 기준 수분 보충",
+    "description": "체중과 운동 강도를 바탕으로 하루에 섭취해야 할 권장 물의 양을 리터, 액량 온스 및 컵 단위로 계산합니다."
+  },
+  "data-transfer-speed-converter": {
+    "name": "데이터 전송 속도 변환기",
+    "title": "데이터 전송 속도 변환기 - Mbps, MB/s, Gbps &amp; 다운로드 시간",
+    "description": "네트워크 대역폭(Megabits/sec)과 파일 다운로드 속도(Megabytes/sec)를 상호 변환하고 예상 다운로드 소요 시간을 계산합니다."
+  },
+  "date-difference-calculator": {
+    "name": "날짜 차이 & 일수 계산기",
+    "title": "날짜 차이 계산기 - 두 날짜 사이의 일, 주, 개월 수",
+    "description": "영업일 내역을 포함하여 두 날짜 사이의 정확한 일수, 주수, 개월 수 및 연수를 계산합니다."
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "부채 상환 / 눈덩이 방식 vs. 눈사태 방식 플래너",
+    "title": "부채 상환 / 눈덩이(Snowball) vs. 눈사태(Avalanche) 플래너 - 조기 부채 탈출",
+    "description": "심리적 동기 부여에 유리한 부채 눈덩이(Snowball) 방식과 수학적 이자 절감 효과가 큰 눈사태(Avalanche) 방식을 비교 분석합니다."
+  },
+  "digital-storage-converter": {
+    "name": "디지털 저장 용량 변환기",
+    "title": "디지털 저장 용량 변환기 - Bytes, KB, MB, GB, TB &amp; PB (2진법 vs 10진법)",
+    "description": "데이터 저장 용량을 Bytes, Kilobytes, Megabytes, Gigabytes, Terabytes 및 Petabytes 단위로 변환합니다."
+  },
+  "discount-sale-price-calculator": {
+    "name": "할인율, 쿠폰 & 세일 가격 계산기",
+    "title": "할인율, 쿠폰 &amp; 세일 가격 계산기 - 중복 할인 적용",
+    "description": "기본 할인율, 중복 프로모션 쿠폰, 재고 정리 할인 및 지방 판매세를 반영한 최종 구매 가격을 계산합니다."
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "DPI & 인쇄 크기 계산기",
+    "title": "DPI &amp; 인쇄 크기 계산기 - 픽셀을 인치 &amp; CM로 변환",
+    "description": "300 DPI(사진 인쇄), 150 DPI(포스터), 72 DPI(웹 디스플레이) 기준으로 픽셀 해상도에 따른 인치 및 센티미터 인쇄 크기를 계산합니다."
+  },
+  "duplicate-word-finder": {
+    "name": "문단 내 중복 단어 찾기",
+    "title": "중복 단어 찾기 - 연속 중복 단어 &amp; 고빈도 단어 강조 표시",
+    "description": "실수로 두 번 입력된 단어(예: &quot;the the&quot;, &quot;in in&quot;)나 연속 반복 구문을 찾아내고 텍스트 내 고빈도 단어를 실시간 시각적 하이라이트로 분석합니다."
+  },
+  "electricity-cost-calculator": {
+    "name": "전력 소비량(와트) & 월 전기요금 계산기",
+    "title": "전력 소비량(와트) &amp; 월 전기요금 계산기 - 가전제품 에너지 비용",
+    "description": "컴퓨터, 채굴기, 에어컨 및 일반 가전제품의 일일, 월간 및 연간 전기요금을 계산합니다."
+  },
+  "emergency-fund-calculator": {
+    "name": "비상금 목표액 계산기",
+    "title": "비상금 목표액 계산기 - 3, 6 &amp; 12개월 안전망",
+    "description": "월세, 식비, 공과금 및 부채 상환금 등 필수 월 지출을 기준으로 3개월, 6개월 및 12개월 분의 정확한 비상 안전 자금 목표액을 계산합니다."
+  },
+  "energy-converter": {
+    "name": "에너지 & 열량 변환기",
+    "title": "에너지 &amp; 열량 변환기 - 줄(J), 칼로리, 킬로와트시(kWh), BTU",
+    "description": "에너지와 열량을 줄(J), 킬로줄(kJ), 칼로리(kcal), 킬로와트시(kWh) 및 영국 열량 단위(BTU) 간에 변환합니다."
+  },
+  "etsy-title-tag-checker": {
+    "name": "Etsy 상품 제목 & 태그 글자 수 검사기",
+    "title": "Etsy 상품 제목 &amp; 태그 글자 수 검사기 - 최대 140자 &amp; 13개 태그",
+    "description": "Etsy 상품 제목의 글자 수(최대 140자)를 확인하고 태그당 20자 제한 및 중복 검사 기능을 통해 13개의 Etsy 검색 태그를 모두 검증합니다."
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Etsy, eBay & Amazon FBA 수수료 및 수익 계산기 (미국)",
+    "title": "Etsy, eBay & Amazon FBA 수수료 및 수익 계산기 (미국) | MultiTools Hub",
+    "description": "2026년 최신 기준의 정확한 Etsy, eBay, Amazon FBA 판매 수수료, 순수익률, 투자수익률(ROI) 및 손익분기점 가격을 계산합니다. 100% 무료, 실시간 클라이언트 측 처리."
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "행사 티켓 & RSVP 카드 메이커",
+    "title": "행사 티켓 &amp; RSVP 카드 메이커 - 절취선 티켓 디자인",
+    "description": "절취선(Perforated stub), 순차 좌석 번호, 바코드, 행사 일시 및 장소 정보가 포함된 입장권을 디자인하세요."
+  },
+  "extract-emails-from-text": {
+    "name": "텍스트에서 이메일 주소 추출",
+    "title": "텍스트에서 이메일 주소 추출 - 일괄 이메일 추출기 &amp; 필터",
+    "description": "서식이 없는 텍스트, 로그, 문서 및 코드 블록에서 유효한 모든 이메일 주소를 찾아 추출하고 중복을 제거합니다."
+  },
+  "extract-phone-numbers": {
+    "name": "텍스트에서 전화번호 추출",
+    "title": "텍스트에서 전화번호 추출 - 전화번호 추출기 &amp; 포매터",
+    "description": "서식이 없는 텍스트, 이메일 및 연락처 기록에서 국제 및 미국 전화번호를 찾아 파싱하고 추출합니다."
+  },
+  "extract-urls-from-text": {
+    "name": "텍스트 & HTML에서 URL 추출",
+    "title": "텍스트 &amp; HTML에서 URL 추출 - 일괄 링크 추출기 &amp; 내보내기",
+    "description": "정리되지 않은 텍스트, 로그 또는 HTML 마크업에서 중복을 제거하고 모든 HTTP, HTTPS 및 FTP 웹 주소를 추출합니다."
+  },
+  "favicon-generator": {
+    "name": "파비콘(Favicon) & PWA 앱 아이콘 생성기 - ZIP 패키지 빌더",
+    "title": "파비콘(Favicon) & PWA 앱 아이콘 생성기 - ZIP 패키지 빌더 | MultiTools Hub",
+    "description": "무료 파비콘 및 PWA 앱 아이콘 생성기입니다. 모든 이미지나 로고를 16x16, 32x32, 48x48, 180x180 Apple Touch, 192x192, 512x512 PWA 아이콘으로 변환하고 site.webmanifest와 함께 원클릭 ZIP 다운로드를 제공합니다."
+  },
+  "find-and-replace-text": {
+    "name": "텍스트 찾기 및 바꾸기",
+    "title": "온라인 텍스트 찾기 &amp; 바꾸기 - Regex &amp; 대소문자 구분 매처",
+    "description": "대소문자 구분 및 전체 일괄 치환 기능을 통해 문서와 텍스트에서 단어나 Regex 패턴을 검색하고 바꿉니다."
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "비행시간 & 시차 적응(Jet Lag) 회복 플래너",
+    "title": "비행시간 &amp; 시차 적응 회복 플래너 - 수면 &amp; 생체 리듬 조절",
+    "description": "시간대 시차와 비행기 도착 시간을 계산하고, 동쪽 및 서쪽 방향 장거리 비행에 맞춘 개인 맞춤형 생체 리듬 빛 노출, 멜라토닌 및 수면 일정을 계획합니다."
+  },
+  "flip-rotate-image-batch": {
+    "name": "이미지 일괄 뒤집기 & 회전 도구",
+    "title": "이미지 일괄 뒤집기 &amp; 회전 도구 - 좌우, 상하 &amp; 90°",
+    "description": "HTML5 Canvas에서 직접 사진을 실시간으로 좌우 반전(거울), 상하 반전하거나 90°, 180°, 270° 회전시키고 즉시 일괄 내보내기하세요."
+  },
+  "invoice-receipt-generator": {
+    "name": "무료 PDF 송장(Invoice) & 영수증 생성기 (미국 비즈니스 표준)",
+    "title": "무료 PDF 송장(Invoice) & 영수증 생성기 (미국 비즈니스 표준) | MultiTools Hub",
+    "description": "맞춤형 브랜드 로고, 판매세, 할인 및 품목별 내역이 포함된 전문적인 US Letter(8.5x11인치) PDF 송장과 영수증을 생성하세요. 100% 무료이며 비공개 클라이언트 측 브라우저 생성을 지원합니다."
+  },
+  "freelance-rate-calculator": {
+    "name": "프리랜서 시급 & 프로젝트 단가 계산기",
+    "title": "프리랜서 시급 &amp; 프로젝트 단가 계산기 - 목표 수익 기준",
+    "description": "연간 목표 소득, 사업 경비, 청구 가능 시간 및 세금 여유분을 기준으로 필요한 프리랜서 시간당 청구 단가를 계산합니다."
+  },
+  "fuel-economy-converter": {
+    "name": "연비 & 주행 연료 효율 변환기",
+    "title": "연비 변환기 - 미국 MPG, 영국 MPG, L/100km &amp; km/L",
+    "description": "차량 연비 수치를 미국 마일/갤런(US MPG), 영국 임페리얼 MPG, 100km당 리터(L/100km) 및 km/L 단위로 변환합니다."
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "주행 유류비 & 연비(MPG) 계산기",
+    "title": "주행 유류비 &amp; MPG 계산기 - 로드트립 주유 비용",
+    "description": "이동 거리, 연비(MPG) 및 유가를 바탕으로 주행 유류비, 필요한 연료량(갤런) 및 탑승객별 분담 비용을 계산합니다."
+  },
+  "gif-to-pdf": {
+    "name": "GIF to PDF 변환기",
+    "title": "GIF to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "GIF 이미지와 프레임 정지 화면을 여러 페이지 또는 단일 페이지 PDF 파일로 변환합니다."
+  },
+  "gif-to-tiff": {
+    "name": "GIF to TIFF 변환기",
+    "title": "GIF to TIFF 변환기 - 무료 온라인 GIF TIFF 변환",
+    "description": "GIF 이미지를 온라인에서 무료로 TIFF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "gift-voucher-maker": {
+    "name": "기프트 바우처 & 상품권 레이아웃 메이커",
+    "title": "기프트 바우처 &amp; 상품권 레이아웃 메이커 - 인쇄용 쿠폰",
+    "description": "사용자 지정 금액, 프로모션 코드 및 테두리를 적용해 세련된 인쇄용 기프트 상품권, 할인 바우처 및 리워드 쿠폰을 디자인하세요."
+  },
+  "git-command-builder": {
+    "name": "Git 명령어 빠른 참조 & 빌더",
+    "title": "Git 명령어 빌더 &amp; 빠른 참조 - 대화형 CLI 치트 시트",
+    "description": "커밋 되돌리기, 브랜치 생성, 스태시(Stash), 리베이스(Rebase), 원격 저장소 및 긴급 복구 등 일반적인 개발 시나리오를 위한 원클릭 복사 지원 대화형 Git 명령어 빌더입니다."
+  },
+  "google-serp-previewer": {
+    "name": "Google 검색결과(SERP) 스니펫 미리보기",
+    "title": "Google SERP 스니펫 &amp; 픽셀 길이 미리보기 - 데스크톱 &amp; 모바일 시뮬레이션",
+    "description": "Google 검색 엔진 결과 페이지(SERP)를 실시간으로 시뮬레이션하여 제목 픽셀 너비(600px 제한)와 설명문 잘림 여부를 측정합니다."
+  },
+  "gpa-cgpa-calculator": {
+    "name": "학기 평점(GPA) & 누적 평점(CGPA) 계산기",
+    "title": "GPA &amp; 누적 CGPA 계산기 - 4.0 / 4.3 만점 학점 계산기",
+    "description": "이수 학점 가중치를 반영하여 학기 평점(GPA)과 전체 누적 평점(CGPA)을 계산합니다."
+  },
+  "gradient-css-generator": {
+    "name": "그라데이션 CSS & PNG 생성기",
+    "title": "그라데이션 CSS &amp; PNG 생성기 - 선형 &amp; 방사형 그라데이션",
+    "description": "다중 색상 지점의 선형 및 방사형 그라데이션을 디자인하고 각도 회전을 조절한 뒤 순수 CSS 코드를 복사하거나 고해상도 배경화면 PNG로 다운로드하세요."
+  },
+  "graphql-rest-query-builder": {
+    "name": "GraphQL / REST 쿼리 문자열 빌더",
+    "title": "GraphQL &amp; REST 쿼리 파라미터 URL 문자열 빌더",
+    "description": "중첩된 GraphQL 쿼리를 구성하거나 배열 인덱싱 및 대괄호 인코딩을 지원하는 복잡한 REST URL 쿼리 파라미터를 인코딩합니다."
+  },
+  "grayscale-bw-image-filter": {
+    "name": "그레이스케일 & 흑백(B&W) 이미지 필터",
+    "title": "그레이스케일 &amp; 흑백 이미지 필터 - 고대비 모노크롬",
+    "description": "사용자 지정 임계값 제어를 통해 사진을 예술적인 흑백, 고대비 모노크롬 또는 섬세한 선화 스케치 아트로 변환합니다."
+  },
+  "group-expense-splitter": {
+    "name": "모임 지출 & 더치페이 계산기",
+    "title": "모임 지출 &amp; 더치페이 계산기 - 공동 비용 &amp; 팁 계산기",
+    "description": "맞춤형 세금과 팁 비율을 적용해 식당 계산서, 단체 여행 경비 또는 공동 주거 비용을 공평하게 정산합니다."
+  },
+  "hash-generator": {
+    "name": "해시 생성기 (SHA-1, SHA-256, SHA-512)",
+    "title": "해시 생성기 (SHA-1, SHA-256, SHA-384, SHA-512) - Web Crypto 해시",
+    "description": "실시간으로 SHA-1, SHA-256, SHA-384 및 SHA-512 알고리즘 전반에 걸쳐 텍스트 문자열의 암호화 해시 체크섬을 계산합니다."
+  },
+  "heic-to-bmp": {
+    "name": "HEIC to BMP 변환기",
+    "title": "HEIC to BMP 변환기 - 무료 온라인 HEIC BMP 변환",
+    "description": "HEIC 이미지를 온라인에서 무료로 BMP 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "heic-to-ico": {
+    "name": "HEIC to ICO 변환기",
+    "title": "HEIC to ICO 변환기 - 무료 온라인 HEIC ICO 변환",
+    "description": "HEIC 이미지를 온라인에서 무료로 ICO 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "heic-to-pdf": {
+    "name": "HEIC to PDF 변환기",
+    "title": "HEIC to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "브라우저에서 Apple iPhone HEIC 및 HEIF 사진을 표준 PDF 문서로 변환합니다."
+  },
+  "heic-to-tiff": {
+    "name": "HEIC to TIFF 변환기",
+    "title": "HEIC to TIFF 변환기 - 무료 온라인 HEIC TIFF 변환",
+    "description": "HEIC 이미지를 온라인에서 무료로 TIFF 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "heic-to-webp": {
+    "name": "HEIC to WebP 변환기",
+    "title": "HEIC to WebP 변환기 - 무료 온라인 HEIC WebP 변환",
+    "description": "HEIC 이미지를 온라인에서 무료로 WebP 형식으로 변환하세요. 화질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "고등학교 가중 vs. 비가중 GPA 계산기",
+    "title": "고등학교 가중 vs. 비가중 GPA 계산기 - AP &amp; Honors 가산점",
+    "description": "Honors(+0.5) 및 AP/IB 수업(+1.0)에 대한 자동 난이도 가산점을 적용해 비가중(4.0) 및 가중(5.0) 척도 모두에서 고등학교 GPA를 계산합니다."
+  },
+  "html-beautifier-minifier": {
+    "name": "HTML 포매터(Beautifier) & 압축기(Minifier)",
+    "title": "HTML 포매터 &amp; 압축기 - 온라인 HTML 코드 정렬 도구",
+    "description": "들여쓰기가 엉킨 지저분한 HTML을 깔끔한 탭 간격으로 정렬하거나 불필요한 공백과 주석을 제거하여 HTML을 압축합니다."
+  },
+  "html-entities-encoder-decoder": {
+    "name": "HTML 엔티티 인코더 / 디코더",
+    "title": "HTML 엔티티 인코더 &amp; 디코더 - HTML 이스케이프 &amp; 언이스케이프",
+    "description": "XSS 공격을 방지하기 위해 특수 HTML 문자(&amp;, &lt;, &gt;, &quot;, &#039;)를 엔티티 이름(&amp;amp;, &amp;lt;) 또는 16진수 코드로 변환합니다."
+  },
+  "html-meta-tag-generator": {
+    "name": "HTML 메타 태그 생성기",
+    "title": "HTML 메타 태그 생성기 - 표준 Head 태그 &amp; SEO 스니펫",
+    "description": "HTML 문서용 표준 SEO 메타 태그, charset, viewport, author, description, keywords 및 robots 태그를 생성합니다."
+  },
+  "html-table-generator": {
+    "name": "CSV/텍스트 기반 HTML 테이블 생성기",
+    "title": "HTML 테이블 생성기 - CSV, TSV &amp; 표 형식 텍스트를 시맨틱 HTML 테이블로 변환",
+    "description": "원시 CSV, Excel 행 또는 일반 표 형식 텍스트를 줄무늬 행, 호버 효과 및 복사 가능한 코드가 포함된 접근성 높은 시맨틱 HTML 테이블로 변환합니다."
+  },
+  "html-to-pdf": {
+    "name": "HTML to PDF 변환기",
+    "title": "HTML to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "HTML 웹페이지, 스타일이 지정된 마크업 및 CSS를 표준 PDF 문서로 변환합니다."
+  },
+  "http-header-status-explorer": {
+    "name": "HTTP 헤더 & 상태 코드 탐색기",
+    "title": "HTTP 상태 코드 &amp; 표준 헤더 탐색기 - 1xx ~ 5xx 레퍼런스",
+    "description": "HTTP 응답 상태 코드(200, 301, 401, 403, 404, 500), 캐싱 시맨틱 및 브라우저 동작 설명이 포함된 표준 요청/응답 헤더를 살펴봅니다."
+  },
+  "http-status-codes": {
+    "name": "HTTP 상태 코드 조회",
+    "title": "HTTP 상태 코드 레퍼런스 &amp; 조회 - 온라인 REST API 상태 가이드",
+    "description": "1xx, 2xx, 3xx, 4xx 및 5xx 클래스 전반의 모든 표준 RFC HTTP 상태 코드를 즉시 조회할 수 있는 대화형 치트 시트입니다."
+  },
+  "iban-swift-validator": {
+    "name": "IBAN & SWIFT/BIC 형식 유효성 검사기",
+    "title": "국제 은행 계좌 번호(IBAN) &amp; SWIFT/BIC 형식 유효성 검사기",
+    "description": "MOD-97 체크섬 알고리즘(ISO 7064)을 사용하여 국제 은행 계좌 번호(IBAN)를 검증하고 SWIFT / BIC 은행 코드의 유효성을 검사합니다."
+  },
+  "ico-to-pdf": {
+    "name": "ICO to PDF 변환기",
+    "title": "ICO to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "Windows 아이콘(ICO) 파일 및 앱 파비콘을 인쇄 가능한 PDF 형식으로 변환합니다."
+  },
+  "ics-to-pdf": {
+    "name": "ICS to PDF 변환기",
+    "title": "ICS to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "iCalendar(.ics) 회의 초대장, 행사 안건 및 일정을 PDF로 변환합니다."
+  },
+  "ideal-body-weight-calculator": {
+    "name": "이상적 표준 체중 계산기",
+    "title": "이상적 표준 체중 계산기 - Devine, Robinson &amp; Miller 공식",
+    "description": "클래식 의학 공식(Devine, Robinson, Miller, Hamwi)을 사용하여 신장과 성별에 따른 이상적 표준 체중(IBW)을 계산합니다."
+  },
+  "image-blur-pixelate": {
+    "name": "이미지 흐림(Blur) & 민감 영역 모자이크 도구",
+    "title": "이미지 흐림 &amp; 민감 영역 모자이크 도구 - 얼굴 &amp; 개인정보 가리기",
+    "description": "공유하기 전에 민감한 개인정보를 보호할 수 있도록 얼굴, 차량 번호판, 신용카드 번호 및 인증 정보를 흐리게 처리하거나 모자이크(픽셀화)합니다."
+  },
+  "image-border-frame": {
+    "name": "이미지 테두리 & 액자 스튜디오",
+    "title": "이미지 테두리 &amp; 액자 스튜디오 - 맞춤형 사진 테두리",
+    "description": "사진에 단색 테두리, 캡션이 달린 빈티지 폴라로이드 액자 또는 우드 파스파르투 매팅 효과를 추가하세요."
+  },
+  "image-cropper": {
+    "name": "이미지 자르기 (소셜 & 사용자 지정 비율)",
+    "title": "이미지 자르기 - 사용자 지정 &amp; 소셜 미디어 화면 비율",
+    "description": "실시간 대화형 캔버스 드래그 핸들이나 소셜 표준 프리셋(1:1 정사각형, 16:9 가로형, 9:16 스토리/릴스, 4:5 인스타그램 세로형)으로 이미지를 자르세요."
+  },
+  "image-converter": {
+    "name": "이미지 포맷 변환기 - JPG, PNG, WEBP, SVG 일괄 변환기",
+    "title": "이미지 포맷 변환기 - JPG, PNG, WEBP, SVG 일괄 변환기 | MultiTools Hub",
+    "description": "JPG, PNG, WEBP 형식 간 이미지를 일괄 변환합니다. 래스터 이미지를 확장 가능한 SVG로 임베드하거나 SVG 벡터를 1x, 2x, 3x 고해상도 PNG/JPG로 래스터화하세요. 서버 업로드 없이 100% 클라이언트 측에서 처리됩니다."
+  },
+  "image-to-ascii-art": {
+    "name": "이미지를 ASCII 아트로 변환기",
+    "title": "이미지 ASCII 아트 생성기 - 사진을 텍스트 아트로 변환",
+    "description": "문자 밀도, 해상도 너비 및 대비 반전을 사용자 지정하여 사진과 로고를 정교한 ASCII 문자 아트로 변환합니다."
+  },
+  "image-to-base64": {
+    "name": "이미지 Base64 인코더",
+    "title": "이미지 Base64 인코더 - Data URI &amp; HTML 임베드 생성기",
+    "description": "업로드한 모든 이미지(PNG, JPG, SVG, WebP, GIF)를 표준 Base64 Data URI 문자열, CSS background-image 규칙 및 HTML img 태그로 변환합니다."
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "이미지 워터마크 & EXIF 메타데이터 제거기",
+    "title": "이미지 워터마크 & EXIF 메타데이터 제거기",
+    "description": "브라우저에서 숨겨진 GPS 좌표와 EXIF 카메라 메타데이터를 깔끔하게 제거하세요. 마이크로 스톡 검수용 맞춤형 저작권 또는 타일형 워터마크를 적용할 수 있으며 100% 비공개로 처리됩니다."
+  },
+  "incoterms-cost-helper": {
+    "name": "Incoterms 비용 분담 도우미",
+    "title": "Incoterms 2020 책임 매트릭스 &amp; 비용 분담 도우미",
+    "description": "11개 공식 Incoterms 2020 표준 전반에 걸쳐 매수인과 매도인의 선적 의무, 운임 비용, 수출 통관 및 위험 이전 시점을 확인하세요."
+  },
+  "inflation-calculator": {
+    "name": "인플레이션 및 구매력 계산기",
+    "title": "인플레이션 및 구매력 계산기 - CPI 과거 가치 계산",
+    "description": "누적 인플레이션율 복리 계산을 통해 시간에 따른 구매력 하락과 동등한 화폐 가치를 계산합니다."
+  },
+  "instagram-grid-splitter": {
+    "name": "Instagram 3x3 / 3x4 그리드 분할기",
+    "title": "Instagram 3x3 / 3x4 그리드 분할기 - 대형 프로필 피드 그리드",
+    "description": "파노라마 사진을 3x1 배너, 3x3 정사각형(9타일) 또는 3x4 그리드(12타일)로 분할하여 매끄러운 대형 Instagram 프로필 피드 레이아웃을 만듭니다."
+  },
+  "instagram-caption-spacer": {
+    "name": "Instagram 캡션 줄바꿈 및 공백 도구",
+    "title": "Instagram 캡션 줄바꿈 및 공백 도구 - 깔끔한 여백",
+    "description": "Instagram 캡션에 깔끔한 투명 공백 문자를 삽입하여 문단이 한데 뭉쳐 읽기 어려워지는 것을 방지합니다."
+  },
+  "paper-size-converter": {
+    "name": "국제 용지 규격 변환기",
+    "title": "국제 용지 규격 변환기 - ISO 216(A4, A3) &amp; 미국 규격",
+    "description": "ISO 216 시리즈(A0~A8, B, C 봉투 규격)와 북미 규격(Letter, Legal, Tabloid) 간 용지 크기를 mm, 인치 및 300 DPI 픽셀 단위로 변환합니다."
+  },
+  "plug-voltage-guide": {
+    "name": "해외 플러그 및 전압 안내",
+    "title": "해외 전기 플러그 및 전압 디렉터리 - A~N 유형",
+    "description": "50개 이상의 인기 여행지에 대한 전기 플러그 유형(A~N), 상용 전압(110V vs 220-240V) 및 주파수(50Hz vs 60Hz)를 조회합니다."
+  },
+  "travel-budget-planner": {
+    "name": "해외 로밍 및 여행 예산 플래너",
+    "title": "해외 여행 예산 &amp; eSIM 로밍 플래너",
+    "description": "일일 호텔 숙박비, 식비, 관광비, 현지 교통비, eSIM 로밍 모바일 데이터 요금 및 비상 예비비 등 해외 여행 예산을 계산합니다."
+  },
+  "iso-country-code-lookup": {
+    "name": "ISO 국가 코드 조회",
+    "title": "ISO 3166 국가 코드 디렉터리 - Alpha-2, Alpha-3 &amp; 국제전화 코드",
+    "description": "ISO 3166 국가 코드(Alpha-2, Alpha-3, 숫자 코드), 국제전화 국가 번호(+1, +44) 및 인터넷 최상위 도메인(TLD)을 검색할 수 있는 디렉터리입니다."
+  },
+  "js-beautifier-minifier": {
+    "name": "JavaScript 포맷터 및 압축기",
+    "title": "JavaScript 포맷터 &amp; 압축기 - 온라인 JS 코드 정리 도구",
+    "description": "JavaScript 코드를 구문 간격에 맞춰 정렬 및 들여쓰기하거나 공백과 주석을 제거하여 안전하게 압축합니다."
+  },
+  "jpg-to-avif": {
+    "name": "JPG to AVIF 변환기",
+    "title": "JPG to AVIF 변환기 - 온라인 무료 JPG AVIF 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 AVIF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-bmp": {
+    "name": "JPG to BMP 변환기",
+    "title": "JPG to BMP 변환기 - 온라인 무료 JPG BMP 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 BMP 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-gif": {
+    "name": "JPG to GIF 변환기",
+    "title": "JPG to GIF 변환기 - 온라인 무료 JPG GIF 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 GIF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-ico": {
+    "name": "JPG to ICO 변환기",
+    "title": "JPG to ICO 변환기 - 온라인 무료 JPG ICO 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 ICO 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-pdf": {
+    "name": "JPG를 PDF로",
+    "title": "JPG to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "브라우저에서 직접 JPG/JPEG 사진과 스캔 파일을 깔끔한 A4 맞춤 PDF 문서로 변환합니다."
+  },
+  "jpg-to-png": {
+    "name": "JPG to PNG 변환기",
+    "title": "JPG to PNG 변환기 - 온라인 무료 JPG PNG 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 PNG 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-tiff": {
+    "name": "JPG to TIFF 변환기",
+    "title": "JPG to TIFF 변환기 - 온라인 무료 JPG TIFF 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 TIFF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "jpg-to-webp": {
+    "name": "JPG to WebP 변환기",
+    "title": "JPG to WebP 변환기 - 온라인 무료 JPG WebP 변환",
+    "description": "JPG 이미지를 온라인에서 무료로 WebP 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "json-yaml-converter": {
+    "name": "JSON / YAML 변환기",
+    "title": "JSON to YAML &amp; YAML to JSON 변환기 - 온라인 설정 파일 변환",
+    "description": "중첩 객체 들여쓰기 및 유효성 검사를 지원하여 JSON과 YAML 설정 형식 간 양방향 변환을 수행합니다."
+  },
+  "json-formatter-validator": {
+    "name": "JSON 포맷터, 검증기 및 트리 뷰어",
+    "title": "JSON 포맷터, 검증기 &amp; 트리 뷰어 - 온라인 JSON 정리 도구",
+    "description": "구문 오류 감지, 노드 수 계산 및 사용자 지정 들여쓰기를 통해 JSON을 서식 지정, 검증, 정리 및 검사합니다."
+  },
+  "json-key-flattener": {
+    "name": "JSON 키 평탄화 및 복원기",
+    "title": "JSON 키 평탄화 &amp; 복원기 - 중첩 JSON을 점(.) 표기법으로 변환",
+    "description": "깊게 중첩된 JSON 객체를 평면적인 점(.) 표기법 키-값 쌍으로 변환하거나, 평면 키-값 쌍을 다시 중첩된 계층형 JSON 구조로 되돌립니다."
+  },
+  "json-minifier": {
+    "name": "JSON 압축기 및 최소화 도구",
+    "title": "JSON 압축기 &amp; 최소화 도구 - 온라인 JSON 공백 제거",
+    "description": "모든 공백과 들여쓰기를 제거하여 JSON 데이터를 압축하고 최소화함으로써 페이로드 전송 크기를 줄입니다."
+  },
+  "json-schema-validator": {
+    "name": "JSON 스키마 검증기 및 샘플 생성기",
+    "title": "JSON 스키마 검증기 &amp; 샘플 데이터 생성기 - Draft-07 &amp; 2020-12",
+    "description": "JSON Schema 사양에 따라 JSON 페이로드를 검증하고, JSON 포인터로 상세 검증 오류를 확인하며, 스키마를 준수하는 목(Mock) 샘플을 자동 생성합니다."
+  },
+  "json-to-csv": {
+    "name": "JSON to CSV 변환기",
+    "title": "JSON to CSV 변환기 - JSON 배열을 Excel CSV 표로 변환",
+    "description": "자동 헤더 감지 및 다운로드 기능을 통해 객체의 JSON 배열을 RFC 4180 호환 CSV 테이블로 변환합니다."
+  },
+  "json-ld-schema-generator": {
+    "name": "JSON-LD 스키마 생성기",
+    "title": "JSON-LD 스키마 생성기 - Article, FAQ, Product 구조화 데이터",
+    "description": "WebApplication, Article, FAQ 및 Product를 위한 Google 표준 준수 Schema.org JSON-LD 구조화 데이터를 생성합니다."
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "JWT 만료 및 클레임 검사기",
+    "title": "JWT 토큰 만료 &amp; 클레임 검사기 - 클라이언트 측 페이로드 디코더",
+    "description": "클라이언트 측에서 JSON Web Token(JWT)을 검사하여 디코딩된 헤더 및 페이로드 클레임(iat, exp, nbf)을 확인하고, 만료까지 남은 시간을 계산하며 토큰 유효성을 안전하게 점검합니다."
+  },
+  "jwt-payload-decoder": {
+    "name": "JWT 페이로드 디코더 및 검사기",
+    "title": "JWT 페이로드 디코더 &amp; 검사기 - 온라인 JSON Web Token 디버거",
+    "description": "로컬에서 JSON Web Token(JWT)을 검사하고 디코딩하여 헤더 알고리즘, 페이로드 클레임, 만료 일시 및 발급 타임스탬프를 확인합니다."
+  },
+  "keyboard-event-tester": {
+    "name": "키보드 KeyCode 및 이벤트 테스터",
+    "title": "키보드 KeyCode &amp; 이벤트 테스터 - 온라인 키 이벤트 검사기",
+    "description": "아무 키나 눌러 JavaScript 키보드 이벤트(event.key, event.code, keyCode, which, location, 보조 키)를 확인합니다."
+  },
+  "keyword-density-analyzer": {
+    "name": "키워드 밀도 및 단어 빈도 분석기",
+    "title": "키워드 밀도 &amp; 빈도 분석기 - 콘텐츠 SEO 최적화 도구",
+    "description": "키워드 밀도 백분율, 총 단어 수, 그리고 1단어, 2단어 및 3단어 구문의 출현 빈도를 실시간으로 분석합니다."
+  },
+  "keyword-match-type-wrapper": {
+    "name": "키워드 검색 유형 래퍼",
+    "title": "키워드 검색 유형 래퍼 - Google Ads용 확장, 구문 및 일치 검색",
+    "description": "검색 키워드 목록을 Google 및 Bing Ads용 확장 검색, &quot;구문 검색&quot;, [일치 검색] 및 +변형 확장 검색 형식으로 일괄 변환합니다."
+  },
+  "keyword-permutation-generator": {
+    "name": "키워드 조합 생성기",
+    "title": "키워드 조합 &amp; 순열 매트릭스 - 롱테일 키워드 확장 도구",
+    "description": "여러 접두사, 핵심 키워드 및 지역 목록을 결합하여 SEO 및 PPC 캠페인용 가능한 모든 키워드 조합을 생성합니다."
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX를 PDF로",
+    "title": "LaTeX to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "학술용 LaTeX 및 과학 수식 마크업 텍스트를 깔끔한 PDF 문서로 컴파일합니다."
+  },
+  "length-converter": {
+    "name": "길이 및 거리 변환기",
+    "title": "길이 &amp; 거리 변환기 - 미터법 및 야드파운드법 단위 계산기",
+    "description": "미터, 킬로미터, 피트, 인치, 마일, 야드 및 해리 간 단위를 고정밀로 계산하여 변환합니다."
+  },
+  "line-break-remover-joiner": {
+    "name": "줄바꿈 제거 및 문단 연결기",
+    "title": "줄바꿈 제거 &amp; 문단 연결기 - PDF 복사 줄바꿈 오류 수정",
+    "description": "끊어진 줄을 매끄러운 문장으로 합치고, 불필요한 PDF 강제 줄바꿈을 제거하거나, 사용자 지정 구분 기호로 줄을 연결합니다."
+  },
+  "linux-chmod-calculator": {
+    "name": "Linux chmod 권한 계산기",
+    "title": "Linux chmod 권한 계산기 - 8진수 및 기호 표기법 변환기",
+    "description": "대화형 체크박스를 통해 8진수 표기법(예: 755, 644) 및 기호 명령어로 Linux와 Unix 파일 권한을 계산합니다."
+  },
+  "live-currency-converter": {
+    "name": "실시간 / 사용자 설정 환율 변환기",
+    "title": "실시간 &amp; 사용자 설정 환율 변환기 - 다중 통화 환전 계산기",
+    "description": "수동 사용자 지정 환율, 타임스탬프 확인 및 역방향 계산을 지원하여 USD, EUR, GBP, JPY, CAD, AUD, CHF, INR 간 환율을 변환합니다."
+  },
+  "storage-benchmark-viewer": {
+    "name": "LocalStorage / SessionStorage 벤치마크 및 뷰어",
+    "title": "브라우저 LocalStorage &amp; SessionStorage 성능 벤치마크 도구",
+    "description": "브라우저의 localStorage 및 sessionStorage 쓰기 속도와 처리량(MB/sec)을 안전하게 테스트 및 벤치마크하고 로컬 오리진 용량 제한을 확인합니다."
+  },
+  "log-to-pdf": {
+    "name": "PDF로 로그",
+    "title": "LOG to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "서버 시스템 로그, 디버그 추적 및 감사 로그를 고정폭 글꼴의 PDF 보고서로 변환합니다."
+  },
+  "dummy-user-json-generator": {
+    "name": "Lorem Ipsum / 더미 사용자 JSON 생성기",
+    "title": "더미 사용자 &amp; 목 데이터 JSON 생성기 - 실제 같은 목 API 레코드",
+    "description": "즉시 복사 및 JSON 다운로드를 지원하는 사용자 정의 가능한 목(Mock) 사용자 레코드 배열(ID, UUID, 이름, 이메일, 아바타, 역할, 회사, 전화번호)을 생성합니다."
+  },
+  "lorem-ipsum-generator": {
+    "name": "Lorem Ipsum 더미 텍스트 생성기",
+    "title": "Lorem Ipsum &amp; 더미 텍스트 생성기 - 자리 표시자 문구 도구",
+    "description": "목업 및 UI 프로토타입을 위한 표준 라틴어 Lorem Ipsum 자리 표시자 문단, 문장, 단어 및 목록 항목을 생성합니다."
+  },
+  "mac-address-formatter-lookup": {
+    "name": "MAC 주소 포맷터 및 제조사 OUI 조회",
+    "title": "MAC 주소 포맷터 &amp; 하드웨어 제조사 OUI 조회 도구",
+    "description": "MAC 주소를 표준 콜론, 하이픈 또는 Cisco 점 형식으로 서식 지정하고, 멀티캐스트/유니캐스트 상태를 확인하며 IEEE OUI(Organizationally Unique Identifier)를 조회합니다."
+  },
+  "macro-split-calculator": {
+    "name": "다량영양소 비율 계산기",
+    "title": "다량영양소 비율 계산기 - 목표별 탄수화물, 단백질 및 지방 그램",
+    "description": "총 목표 칼로리와 식단 유형(균형식, 저탄수화물, 키토, 고단백)을 기반으로 일일 목표 단백질, 탄수화물 및 지방 그램 수를 계산합니다."
+  },
+  "markdown-table-generator": {
+    "name": "Markdown 표 생성기",
+    "title": "Markdown 표 생성기 - 대화형 편집기 &amp; CSV 변환기",
+    "description": "복사 가능한 Markdown 및 HTML 미리보기를 제공하며 열 정렬을 포함해 깔끔한 GitHub 스타일 Markdown 표를 만들고 편집하며 CSV 데이터를 변환합니다."
+  },
+  "markdown-to-html-previewer": {
+    "name": "Markdown to HTML 실시간 미리보기",
+    "title": "Markdown to HTML 실시간 미리보기 - 실시간 Markdown 파서 &amp; 렌더러",
+    "description": "Markdown을 작성하면 즉시 HTML 마크업 변환, 서식이 적용된 시각적 미리보기 및 원클릭 HTML 복사를 제공합니다."
+  },
+  "markdown-to-pdf": {
+    "name": "PDF로 마크다운",
+    "title": "Markdown to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "GitHub Flavored Markdown(제목, 목록, 코드, 인용문)을 서식이 적용된 PDF로 렌더링합니다."
+  },
+  "meme-caption-generator": {
+    "name": "밈 캡션 및 상단/하단 텍스트 생성기",
+    "title": "밈 캡션 &amp; 상단/하단 텍스트 생성기 - 클래식 밈 메이커",
+    "description": "굵은 Impact 글꼴, 검은색 테두리 윤곽선, 대문자 상단/하단 텍스트 및 사용자 지정 글꼴 크기로 클래식 바이럴 밈을 제작합니다."
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "미터법 대 야드파운드법 변환 요약표",
+    "title": "미터법 vs 야드파운드법 빠른 변환 요약표 &amp; 조회 도구",
+    "description": "길이(km/마일), 질량(kg/파운드), 부피(리터/갤런), 온도 및 압력에 대한 즉석 다중 단위 변환 요약표입니다."
+  },
+  "morse-code-translator": {
+    "name": "모스 부호 번역기 및 오디오 재생기",
+    "title": "모스 부호 번역기 &amp; 오디오 재생기 - 인코딩, 디코딩 및 비프음 재생",
+    "description": "일반 텍스트를 모스 부호로 번역하고 점과 선을 읽을 수 있는 영문으로 디코딩하며 통합 Web Audio API 사운드 재생을 지원합니다."
+  },
+  "accented-character-helper": {
+    "name": "다국어 특수문자 및 악센트 문자 도우미",
+    "title": "다국어 특수문자 &amp; 악센트 문자 도우미 - 빠른 발음 구별 기호 복사",
+    "description": "스페인어, 프랑스어, 독일어의 악센트 모음, 움라우트, 곡절 악센트, 세디유, 물결표 및 외국어 문장부호를 클릭 한 번으로 복사하는 키보드 유틸리티입니다."
+  },
+  "net-worth-calculator": {
+    "name": "순자산 계산기",
+    "title": "순자산 계산기 - 자산 대 부채 대차대조표",
+    "description": "금융 자산(현금, 투자 자산, 부동산) 합계에서 부채(주택담보대출, 신용카드 부채)를 차감하여 실제 순자산 대차대조표를 계산합니다."
+  },
+  "number-base-converter": {
+    "name": "진법 변환기 (2진수, 16진수, 10진수)",
+    "title": "진법 변환기 - 2진수(Binary), 8진수, 10진수 &amp; 16진수",
+    "description": "10진수(Base 10), 2진수(Base 2), 16진수(Base 16) 및 8진수(Base 8) 간 정수 숫자를 변환합니다."
+  },
+  "number-to-words-converter": {
+    "name": "숫자 영문 표기 및 금액 변환기",
+    "title": "숫자 영문 표기 &amp; 금액 변환기 - 수표 작성 및 법률 문서용 숫자",
+    "description": "숫자 값(예: 1,452.50)을 수표, 계약서 및 청구서에 사용되는 공식 영문 단어와 통화 텍스트로 변환합니다."
+  },
+  "open-graph-generator": {
+    "name": "Open Graph 메타 태그 생성기",
+    "title": "Open Graph 메타 태그 생성기 - Facebook, LinkedIn &amp; Discord 미리보기",
+    "description": "풍부한 소셜 미디어 카드를 위한 Open Graph(og:title, og:image, og:url, og:description) 메타 태그를 생성합니다."
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "배란일 및 가임기 계산기",
+    "title": "배란일 &amp; 가임기 계산기 - 임신 캘린더 플래너",
+    "description": "평균 생리 주기를 기준으로 예상 배란일과 6일간의 가임기를 계산합니다."
+  },
+  "paint-wallpaper-calculator": {
+    "name": "페인트 및 벽지 롤 소요량 계산기",
+    "title": "페인트 &amp; 벽지 롤 소요량 계산기 - 벽 면적 추정 도구",
+    "description": "벽면 면적을 계산하고 창문과 문 면적을 제외한 뒤 필요한 페인트 갤런 수 또는 벽지 롤 수를 정확히 산출합니다."
+  },
+  "palindrome-anagram-checker": {
+    "name": "회문 및 애너그램 검사기",
+    "title": "회문 &amp; 애너그램 검사기 - 단어 유희 &amp; 글자 빈도 도구",
+    "description": "단어나 구문이 회문(거꾸로 읽어도 같은 말)인지 또는 다른 구문의 애너그램인지 확인합니다."
+  },
+  "password-strength-analyzer": {
+    "name": "비밀번호 강도 분석기 및 생성기",
+    "title": "비밀번호 강도 분석기 &amp; 생성기 - 보안 엔트로피 검사기",
+    "description": "비밀번호 보안 수준, 해독 예상 시간 및 엔트로피 비트를 테스트하거나 사용자 지정 기호를 포함한 강력한 무작위 비밀번호를 생성합니다."
+  },
+  "pdf-to-avif": {
+    "name": "PDF를 AVIF로",
+    "title": "PDF to AVIF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 문서 페이지를 차세대 고효율 AVIF 이미지로 변환합니다."
+  },
+  "pdf-to-bmp": {
+    "name": "PDF를 BMP로",
+    "title": "PDF to BMP - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 문서 페이지를 무압축 24비트 Windows 비트맵(BMP) 이미지로 렌더링합니다."
+  },
+  "pdf-to-gif": {
+    "name": "PDF를 GIF로",
+    "title": "PDF to GIF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "색상 양자화를 적용해 PDF 파일의 페이지를 표준 GIF 이미지 파일로 렌더링합니다."
+  },
+  "pdf-to-ico": {
+    "name": "PDF를 ICO로",
+    "title": "PDF to ICO - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 페이지 그래픽을 다중 해상도 Windows 파비콘 ICO 파일로 추출합니다."
+  },
+  "pdf-to-jpg": {
+    "name": "PDF를 JPG로",
+    "title": "PDF to JPG - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "일괄 ZIP 내보내기를 지원하여 PDF 페이지를 고해상도 JPG 이미지로 추출 및 렌더링합니다."
+  },
+  "pdf-to-markdown": {
+    "name": "PDF를 마크다운으로",
+    "title": "PDF to Markdown - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 문서 구조와 텍스트를 깔끔한 GitHub Flavored Markdown으로 변환합니다."
+  },
+  "pdf-to-png": {
+    "name": "PDF를 PNG로",
+    "title": "PDF to PNG - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "여러 페이지로 구성된 PDF 문서에서 선명한 고화질 PNG 이미지 그래픽을 렌더링합니다."
+  },
+  "pdf-to-srt": {
+    "name": "PDF를 SRT로",
+    "title": "PDF to SRT - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 대본 문서에서 타임스탬프가 포함된 자막 줄과 대사를 추출하여 SRT로 변환합니다."
+  },
+  "pdf-to-tiff": {
+    "name": "PDF를 TIFF로",
+    "title": "PDF to TIFF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "인쇄 및 아카이브 용도로 PDF 페이지를 기본 무압축 TIFF 이미지 형식으로 변환합니다."
+  },
+  "pdf-to-txt": {
+    "name": "PDF를 TXT로",
+    "title": "PDF to TXT - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "Unicode를 완벽히 보존하면서 모든 PDF 문서에서 순수 일반 텍스트 콘텐츠를 추출합니다."
+  },
+  "pdf-to-webp": {
+    "name": "PDF를 WebP로",
+    "title": "PDF to WebP - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "PDF 페이지를 웹용으로 가볍고 고성능인 WebP 이미지로 변환합니다."
+  },
+  "photo-brightness-contrast": {
+    "name": "사진 밝기, 대비 및 채도 조절기",
+    "title": "사진 밝기, 대비 &amp; 채도 조절기 - 온라인 사진 보정 도구",
+    "description": "HTML5 Canvas 픽셀 처리를 사용하여 이미지 노출, 밝기, 대비, 색상 채도 및 색조 회전을 실시간으로 미세 조정합니다."
+  },
+  "photo-collage-maker": {
+    "name": "사진 콜라주 및 그리드 메이커",
+    "title": "사진 콜라주 &amp; 그리드 메이커 - 다중 사진 캔버스 레이아웃",
+    "description": "간격을 자유롭게 조절하여 여러 장의 사진을 2x2 그리드, 나란히 비교, 3분할 레이아웃 및 6분할 스토리보드로 결합합니다."
+  },
+  "placeholder-image-url-builder": {
+    "name": "자리 표시자 이미지 URL 빌더",
+    "title": "자리 표시자 이미지 URL 빌더 - Lorem Picsum, Placehold.co &amp; 더미 이미지",
+    "description": "정확한 크기, 사용자 지정 텍스트, 배경색, 흐림 및 흑백 필터가 적용된 맞춤형 더미/자리 표시자 이미지 URL을 생성하고 클릭 한 번으로 복사합니다."
+  },
+  "png-to-avif": {
+    "name": "PNG to AVIF 변환기",
+    "title": "PNG to AVIF 변환기 - 온라인 무료 PNG AVIF 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 AVIF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-bmp": {
+    "name": "PNG to BMP 변환기",
+    "title": "PNG to BMP 변환기 - 온라인 무료 PNG BMP 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 BMP 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-gif": {
+    "name": "PNG to GIF 변환기",
+    "title": "PNG to GIF 변환기 - 온라인 무료 PNG GIF 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 GIF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-ico": {
+    "name": "PNG to ICO 변환기",
+    "title": "PNG to ICO 변환기 - 온라인 무료 PNG ICO 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 ICO 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-jpg": {
+    "name": "PNG to JPG 변환기",
+    "title": "PNG to JPG 변환기 - 온라인 무료 PNG JPG 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 JPG 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-pdf": {
+    "name": "PNG를 PDF로",
+    "title": "PNG to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "투명도를 유지하거나 사용자 지정 배경을 적용해 PNG 그래픽을 PDF 페이지로 변환합니다."
+  },
+  "png-to-tiff": {
+    "name": "PNG to TIFF 변환기",
+    "title": "PNG to TIFF 변환기 - 온라인 무료 PNG TIFF 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 TIFF 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "png-to-webp": {
+    "name": "PNG to WebP 변환기",
+    "title": "PNG to WebP 변환기 - 온라인 무료 PNG WebP 변환",
+    "description": "PNG 이미지를 온라인에서 무료로 WebP 형식으로 변환합니다. 품질 조절, 투명도 제어 및 즉시 ZIP 다운로드가 가능한 빠르고 고품질의 일괄 변환 도구입니다."
+  },
+  "pomodoro-focus-timer": {
+    "name": "뽀모도로 집중 타이머",
+    "title": "뽀모도로 집중 타이머 - 오디오 알림이 있는 25/5 생산성 간격 도구",
+    "description": "알림음과 함께 25분 집중 작업과 5분 회복 휴식으로 구성된 클래식 뽀모도로 기법으로 집중력과 생산성을 높입니다."
+  },
+  "power-converter": {
+    "name": "일률 및 전력 변환기",
+    "title": "일률 &amp; 전력 변환기 - 와트, 킬로와트(kW), 마력(hp) &amp; 미터법 마력",
+    "description": "와트(W), 킬로와트(kW), 기계 마력(hp) 및 미터법 마력(PS) 간 기계적 및 전기적 일률 단위를 변환합니다."
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "출산 예정일 계산기",
+    "title": "출산 예정일 계산기 - 분만 예정일(EDD) 계산",
+    "description": "네겔레 법칙(Naegele&#039;s Rule)을 사용하여 예상 분만 예정일(EDD)과 현재 임신 주수 및 일수를 계산합니다."
+  },
+  "pressure-converter": {
+    "name": "압력 변환기",
+    "title": "압력 변환기 - psi, bar, kPa, atm, mmHg &amp; 파스칼",
+    "description": "제곱인치당 파운드(psi), bar, 킬로파스칼(kPa), 기압(atm) 및 수은주 밀리미터(mmHg) 간 압력 단위를 변환합니다."
+  },
+  "pod-mockup-badge-generator": {
+    "name": "주문형 인쇄(POD) 목업 텍스트 및 배지 생성기",
+    "title": "주문형 인쇄(POD) 목업 텍스트 &amp; 배지 생성기 - 티셔츠 그래픽 메이커",
+    "description": "사용자 지정 슬로건, 별 아이콘 및 투명 PNG 다운로드 기능을 갖춘 빈티지 원형 배지, 곡선 티셔츠 텍스트 및 스티커 라벨을 디자인합니다."
+  },
+  "privacy-policy-generator": {
+    "name": "개인정보 처리방침 생성기",
+    "title": "개인정보 처리방침 생성기 - GDPR &amp; CCPA 준수 웹 템플릿",
+    "description": "웹사이트, 웹 앱 및 SaaS 플랫폼을 위한 표준 사용자 지정 개인정보 처리방침 약관을 몇 초 만에 생성합니다."
+  },
+  "profit-margin-markup-calculator": {
+    "name": "이익률, 매출총이익률 및 마크업 계산기",
+    "title": "이익률, 매출총이익률 &amp; 마크업 계산기 - 소매 가격 책정",
+    "description": "단위 원가를 기준으로 매출총이익률(%), 마크업 비율(%), 총 이익 금액 및 최적의 소매 판매 가격을 계산합니다."
+  },
+  "px-to-rem-converter": {
+    "name": "PX to REM / EM / VW 변환기",
+    "title": "PX to REM / EM / VW CSS 변환기 - 웹 타이포그래피 단위 스케일러",
+    "description": "사용자 지정 루트 기본 글꼴 크기를 기준으로 CSS 픽셀 단위(px)를 반응형 REM, EM 및 뷰포트 너비(VW) 단위로 변환합니다."
+  },
+  "qr-code-scanner-decoder": {
+    "name": "QR 코드 스캐너 / 디코더 (이미지 및 카메라)",
+    "title": "QR 코드 스캐너 / 디코더 (이미지 &amp; 카메라) - 온라인 QR 코드 스캔",
+    "description": "별도의 모바일 앱을 설치하지 않고도 업로드한 사진, 스크린샷 또는 실시간 카메라 피드에서 직접 QR 코드를 스캔하고 디코딩합니다."
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "빠른 체크리스트 및 작업 메모장 (로컬)",
+    "title": "빠른 체크리스트 &amp; 작업 메모장 - 비공개 LocalStorage 할 일 관리자",
+    "description": "브라우저에 100% 로컬 저장되는 카테고리, 완료 체크박스, 취소선, 진행률 표시기 및 즉시 Markdown 내보내기를 지원하는 가볍고 빠른 로컬 작업 관리자입니다."
+  },
+  "local-scratchpad-notes": {
+    "name": "빠른 스크래치패드 및 로컬 메모",
+    "title": "빠른 스크래치패드 &amp; 로컬 메모 - 브라우저 오프라인 메모장",
+    "description": "텍스트를 브라우저 localStorage에 자동으로 로컬 저장하며 내보내기와 글자 수 통계를 지원하는 즉각적이고 비공개적인 메모장입니다."
+  },
+  "random-wheel-spinner": {
+    "name": "무작위 선택 돌림판 룰렛",
+    "title": "무작위 선택 돌림판 룰렛 - 360° 캔버스 추첨 휠",
+    "description": "다채로운 사용자 지정 결정 룰렛을 돌려 무작위 당첨자, 이벤트 응모자 또는 일상의 선택지를 고릅니다."
+  },
+  "random-number-lottery-generator": {
+    "name": "난수 및 복권 번호 생성기",
+    "title": "난수 &amp; 복권 번호 생성기 - 암호학적으로 안전한 진정한 난수",
+    "description": "Web Crypto를 사용하여 원하는 범위(최소/최대) 내의 진정한 난수를 생성하거나 복권 번호(Powerball, Mega Millions)를 추출합니다."
+  },
+  "readability-score-checker": {
+    "name": "가독성 점수 검사기 (Flesch Reading Ease)",
+    "title": "가독성 점수 검사기 - Flesch Reading Ease &amp; 학년 수준",
+    "description": "콘텐츠의 Flesch Reading Ease 점수, Flesch-Kincaid 학년 수준, 평균 문장 길이 및 음절 수를 계산합니다."
+  },
+  "receipt-packing-slip-generator": {
+    "name": "영수증 및 포장 명세서 생성기 (PDF)",
+    "title": "영수증 &amp; 포장 명세서 생성기 (PDF) - 배송 명세서",
+    "description": "운송장 번호, SKU 및 수량이 포함된 항목별 물류 창고 포장 명세서, 구매 영수증 및 납품서를 다운로드 가능한 PDF 형식으로 생성합니다."
+  },
+  "recipe-serving-scaler": {
+    "name": "레시피 인분 배수 및 계량 조절기",
+    "title": "레시피 인분 배수 &amp; 계량 조절기 - 재료 분량 자동 환산",
+    "description": "손님 수 또는 원하는 인분에 따라 요리 레시피의 재료 분량을 분수 단위로 자동 환산하여 늘리거나 줄입니다."
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Regex 치트시트 및 자주 쓰는 패턴 테스터",
+    "title": "정규 표현식(Regex) 치트시트 &amp; 대화형 패턴 테스터",
+    "description": "이메일, URL, IPv4, 전화번호, UUID, Hex 색상 및 슬러그 등 실무 패턴에 대해 정규 표현식을 테스트하고 실시간 일치 하이라이트를 확인합니다."
+  },
+  "regex-tester": {
+    "name": "Regex 테스터 및 매처",
+    "title": "정규 표현식(Regex) 테스터 - 온라인 Regex 매처 &amp; 설명 도구",
+    "description": "일치 하이라이트, 캡처 그룹 및 플래그 설정(g, i, m, s)을 통해 정규 표현식을 실시간으로 테스트, 디버깅 및 평가합니다."
+  },
+  "remove-duplicate-lines": {
+    "name": "중복 줄 제거 도구",
+    "title": "중복 줄 제거 도구 - 온라인 텍스트 중복 제거 &amp; 정렬",
+    "description": "대소문자 구분 옵션과 함께 목록, 로그 파일, 이메일 명단 또는 데이터베이스 덤프에서 중복된 줄을 즉시 제거합니다."
+  },
+  "remove-empty-lines": {
+    "name": "빈 줄 및 공백 줄 제거기",
+    "title": "빈 줄 제거 도구 - 온라인 빈 행 정리",
+    "description": "빈 줄, 공백만 있는 행 및 앞뒤 들여쓰기를 제거하여 텍스트 파일과 코드 블록을 깔끔하게 정리합니다."
+  },
+  "rent-vs-buy-calculator": {
+    "name": "전월세 대 주택 매수 비교 계산기",
+    "title": "전월세 vs 주택 매수 계산기 - 5년, 10년 &amp; 30년 자산 비교",
+    "description": "자산 가치 상승, 유지비 및 재산세를 고려하여 주택 매수와 임대 후 차액 투자 시의 재무적 결과를 비교합니다."
+  },
+  "reverse-text-flip": {
+    "name": "텍스트 및 단어 뒤집기 도구",
+    "title": "텍스트 &amp; 단어 뒤집기 도구 - 온라인 텍스트 좌우/상하 반전",
+    "description": "전체 텍스트 문자열을 거꾸로 뒤집거나, 단어 순서를 반전시키거나, 글자를 상하 반전 및 거울 반전시킵니다."
+  },
+  "roas-cpa-calculator": {
+    "name": "RoAS 및 CPA 광고 캠페인 계산기",
+    "title": "RoAS &amp; CPA 광고 캠페인 계산기 - 마케팅 ROI &amp; CPC",
+    "description": "디지털 광고 캠페인의 광고 수익률(ROAS), 전환당 비용(CPA), 클릭당 비용(CPC) 및 클릭률(CTR)을 계산합니다."
+  },
+  "robots-txt-generator": {
+    "name": "robots.txt 생성기",
+    "title": "robots.txt 생성기 - 검색 크롤러 지시문 &amp; 사이트맵 연결",
+    "description": "사용자 지정 크롤링 지연 시간 및 사이트맵 링크를 포함하여 Googlebot, Bingbot 및 AI 스크래퍼용 유효한 robots.txt 지시문을 작성합니다."
+  },
+  "roman-numeral-converter": {
+    "name": "로마 숫자 변환기",
+    "title": "로마 숫자 변환기 - 아라비아 숫자(1-3999)와 로마 숫자(I, V, X, L, C, D, M)",
+    "description": "아라비아 숫자를 로마 숫자로 변환하고 감산 표기법을 포함한 로마 숫자를 정수로 파싱합니다."
+  },
+  "rot13-caesar-cipher": {
+    "name": "ROT13 및 카이사르 암호 도구",
+    "title": "ROT13 &amp; 카이사르 암호 인코더 / 디코더 - 치환 암호 도구",
+    "description": "스포일러 방지 및 퍼즐용으로 ROT13, 카이사르 암호 시프트(1-25) 및 기본 치환 암호를 인코딩하고 디코딩합니다."
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Roth IRA 대 Traditional IRA 비교 도구",
+    "title": "Roth IRA vs Traditional IRA 비교 도구 - 현재 과세 vs 은퇴 후 과세",
+    "description": "현재 세율 구간과 예상 은퇴 후 세율 구간을 바탕으로 Roth IRA와 Traditional IRA 중 어느 쪽이 세후 은퇴 자금이 더 유리한지 비교합니다."
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "둥근 모서리 및 그림자 효과 생성기",
+    "title": "둥근 모서리 &amp; 그림자 효과 생성기 - 세련된 UI 스크린샷",
+    "description": "사진 및 앱 스크린샷에 세련된 둥근 모서리(border-radius), 부드러운 입체 그림자 및 투명 여백을 추가합니다."
+  },
+  "rss-to-pdf": {
+    "name": "RSS를 PDF로",
+    "title": "RSS to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "RSS / Atom 신디케이트 뉴스 피드와 블로그 피드를 정리된 PDF 요약본으로 변환합니다."
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "러닝 페이스, 거리 및 완주 시간 계산기",
+    "title": "러닝 페이스, 거리 &amp; 완주 시간 계산기 - 5K, 10K, 하프 &amp; 풀 마라톤",
+    "description": "5K, 10K, 하프 마라톤 및 풀 마라톤 대회의 러닝 페이스(분/마일 또는 분/km), 거리 및 예상 완주 시간을 계산합니다."
+  },
+  "sat-act-score-converter": {
+    "name": "SAT / ACT 점수 백분위 및 목표 플래너",
+    "title": "SAT to ACT 점수 변환기 &amp; 전국 백분위 환산 도구",
+    "description": "공식 College Board 및 ACT 점수 환산 가이드라인과 전국 백분위 기준을 사용하여 SAT(400-1600) 점수와 ACT(1-36) 점수를 상호 변환합니다."
+  },
+  "schengen-calculator": {
+    "name": "솅겐 조약 90/180일 체류일 계산기",
+    "title": "솅겐 90/180일 비자 체류일 계산기 - 이동 기간 규정 준수 확인",
+    "description": "유럽 솅겐 지역 출입국 날짜를 추적하여 임의의 180일 기간 내 엄격한 90일 체류 한도 규정을 준수하는지 확인합니다."
+  },
+  "screen-viewport-checker": {
+    "name": "화면 및 뷰포트 크기 확인기",
+    "title": "화면, 창 &amp; 뷰포트 크기 확인기 - 실시간 디스플레이 해상도",
+    "description": "디스플레이 해상도, 뷰포트 내부 너비/높이, 장치 픽셀 비율(Retina), 화면 방향 및 CSS 미디어 쿼리 중단점을 실시간으로 확인합니다."
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "화면 종횡비 및 해상도 도우미",
+    "title": "화면 종횡비 &amp; 해상도 도우미 - 16:9, 4:3, 21:9 &amp; 사용자 지정",
+    "description": "일치하는 종횡비(16:9, 4:3, 21:9, 1:1, 9:16)를 찾고 누락된 너비 또는 높이 치수를 계산합니다."
+  },
+  "screenshot-frame-backdrop": {
+    "name": "스크린샷 프레임 및 그라데이션 배경 메이커",
+    "title": "스크린샷 프레임 &amp; 그라데이션 배경 메이커 - 마케팅 목업",
+    "description": "앱 스크린샷을 세련된 macOS 창 헤더(빨간색, 노란색, 초록색 버튼), 브라우저 주소창 및 선명한 그라데이션 배경으로 감쌉니다."
+  },
+  "semver-comparer-bump": {
+    "name": "SemVer 비교 및 버전 업 도구",
+    "title": "SemVer 비교 &amp; 버전 업 도구 - 시맨틱 버저닝 도우미",
+    "description": "시맨틱 버전 문자열(SemVer 2.0.0)을 검증하고 두 버전 간의 우선순위를 비교하며 메이저, 마이너, 패치 및 프리릴리스 버전 증가를 계산합니다."
+  },
+  "sentence-shuffler": {
+    "name": "문장 섞기 및 문단 서식 지정기",
+    "title": "문장 섞기 &amp; 문단 서식 지정기 - 텍스트 무작위 배열 &amp; 재구성",
+    "description": "문장 순서를 무작위로 섞고, 글머리 기호 목록을 섞거나 순서를 뒤집으며, 빈 줄을 제거하고 깔끔한 간격과 글머리 기호로 문단을 정리합니다."
+  },
+  "simple-interest-calculator": {
+    "name": "단리 이자 계산기",
+    "title": "단리 이자 계산기 - I = P × r × t 공식",
+    "description": "대출, 약속어음 및 단기 부채에 대한 단리 이자, 총 상환액 및 발생 이자를 계산합니다."
+  },
+  "sleep-cycle-calculator": {
+    "name": "수면 주기 및 취침·기상 시간 계산기",
+    "title": "수면 주기 계산기 - 90분 생체 수면 사이클 플래너",
+    "description": "자연스러운 90분 REM 수면 주기를 기반으로 상쾌하게 깨어날 수 있는 최적의 취침 시간 또는 기상 시간을 계산합니다."
+  },
+  "social-media-fancy-fonts": {
+    "name": "소셜 미디어 프로필 특수 글꼴 생성기",
+    "title": "소셜 미디어 프로필 특수 글꼴 생성기 - 20종 이상의 Unicode 스타일",
+    "description": "일반 텍스트를 Instagram 프로필과 Twitter 게시물용 20종 이상의 멋진 Unicode 글꼴(𝗕𝗼𝗹𝗱, 𝘐𝘵𝘢𝘭𝘪𝘤, 𝔉𝔯𝔞𝔨𝔱𝔲𝔯, 𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎, 𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜, Ⓒⓘⓡⓒⓛⓔⓓ)로 변환합니다."
+  },
+  "safe-zone-checker": {
+    "name": "소셜 미디어 안전 영역 검사기 - YouTube Shorts, Reels, TikTok",
+    "title": "소셜 미디어 안전 영역 검사기 - YouTube Shorts, Reels, TikTok | MultiTools Hub",
+    "description": "YouTube Shorts, Instagram Reels 및 TikTok용 9:16 세로 영상 및 이미지의 안전 영역을 확인합니다. 클라이언트 측에서 UI 버튼 가림과 캡션 영역을 테스트하고 합성 가이드를 다운로드하세요."
+  },
+  "sort-lines": {
+    "name": "텍스트 줄 정렬 (A-Z, Z-A, 길이순)",
+    "title": "텍스트 줄 정렬 - 알파벳순, 역순 &amp; 길이별 정렬 도구",
+    "description": "목록과 텍스트 줄을 알파벳순(A-Z 또는 Z-A), 자연스러운 영숫자순 또는 줄 글자 수 길이순으로 정렬합니다."
+  },
+  "speed-converter": {
+    "name": "속도 및 속력 변환기",
+    "title": "속도 &amp; 속력 변환기 - mph, km/h, 노트(knots), m/s",
+    "description": "시간당 마일(mph), 시간당 킬로미터(km/h), 노트(knots) 및 초당 미터(m/s) 간 속도와 속력을 변환합니다."
+  },
+  "sql-in-clause-formatter": {
+    "name": "SQL IN 절 및 대량 값 목록 포맷터",
+    "title": "SQL IN 절 포맷터 - 목록을 따옴표가 포함된 SQL 쿼리로 변환",
+    "description": "스프레드시트의 ID, SKU 또는 문자열 목록을 배치 청킹을 지원하는 올바른 형식의 SQL `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` 절로 변환합니다."
+  },
+  "sql-query-formatter": {
+    "name": "SQL 쿼리 포맷터",
+    "title": "SQL 쿼리 포맷터 - 온라인 SQL 정리 &amp; 키워드 대문자 변환기",
+    "description": "표준 들여쓰기, 키워드 대문자 변환 및 깔끔한 절 정렬을 통해 복잡한 SQL 쿼리를 보기 좋게 정리합니다."
+  },
+  "srt-to-pdf": {
+    "name": "SRT를 PDF로",
+    "title": "SRT to PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "영화 및 동영상 SRT 자막을 서식과 타임스탬프가 포함된 PDF 대본 문서로 변환합니다."
+  },
+  "stopwatch-lap-recorder": {
+    "name": "스톱워치 및 랩 타임 기록기",
+    "title": "스톱워치 &amp; 랩 타임 기록기 - 밀리초 단위 정밀 측정",
+    "description": "밀리초 정밀도로 구간 랩 타임을 추적하고 구간 차이를 기록하며 랩 로그를 내보냅니다."
+  },
+  "html-tag-stripper": {
+    "name": "HTML 태그 제거 및 일반 텍스트 추출",
+    "title": "HTML 태그 제거 &amp; 일반 텍스트 추출 - 온라인 HTML 정리 &amp; 태그 제거기",
+    "description": "서식이 지정된 웹 페이지에서 모든 HTML 마크업 태그, 스크립트 및 CSS 스타일을 제거하여 순수 텍스트만 추출합니다."
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Stripe, PayPal 및 결제 대행사 수수료 계산기",
+    "title": "Stripe, PayPal &amp; 결제 대행사 수수료 계산기 - 순정산액",
+    "description": "국내외 판매 시 Stripe(2.9% + $0.30), PayPal, Shopify Payments의 결제 처리 수수료와 순정산액을 계산합니다."
+  },
+  "svg-minifier-beautifier": {
+    "name": "SVG 코드 압축 및 정리 도구",
+    "title": "SVG 코드 압축 &amp; 정리 도구 - 깔끔한 벡터 코드",
+    "description": "SVG 마크업에서 메타데이터, 주석, 빈 태그를 제거해 파일 크기를 줄이거나, 적절한 들여쓰기로 SVG 코드를 보기 좋게 정리합니다."
+  },
+  "svg-color-changer": {
+    "name": "SVG 색상 변경기 및 PNG 내보내기 - 온라인 벡터 색상 수정",
+    "title": "SVG 색상 변경기 & PNG 내보내기 - 온라인 벡터 색상 수정 | MultiTools Hub",
+    "description": "브라우저에서 바로 SVG 벡터 파일의 색상을 변경하고 고해상도 PNG(1x, 2x, 4x)로 내보내세요. 채우기 및 선 색상 자동 감지, 실시간 미리보기, 100% 프라이버시 보장."
+  },
+  "svg-to-avif": {
+    "name": "SVG → AVIF 변환기",
+    "title": "SVG → AVIF 변환기 - 온라인 무료 SVG AVIF 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 AVIF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-bmp": {
+    "name": "SVG → BMP 변환기",
+    "title": "SVG → BMP 변환기 - 온라인 무료 SVG BMP 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 BMP 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-data-uri": {
+    "name": "SVG → Data URI / CSS 배경 생성기",
+    "title": "SVG → Data URI / CSS 배경 생성기 - 인라인 벡터 코드",
+    "description": "인라인 웹 개발을 위해 SVG 코드를 URL 인코딩된 Data URI, Base64 문자열, CSS background-image 규칙 및 HTML img 태그로 변환합니다."
+  },
+  "svg-to-gif": {
+    "name": "SVG → GIF 변환기",
+    "title": "SVG → GIF 변환기 - 온라인 무료 SVG GIF 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 GIF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-ico": {
+    "name": "SVG → ICO 변환기",
+    "title": "SVG → ICO 변환기 - 온라인 무료 SVG ICO 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 ICO 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-jpg": {
+    "name": "SVG → JPG 변환기",
+    "title": "SVG → JPG 변환기 - 온라인 무료 SVG JPG 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 JPG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "pdf-to-svg": {
+    "name": "PDF → SVG",
+    "title": "PDF → SVG - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "브라우저에서 직접 PDF 페이지를 정밀한 확장형 벡터 SVG 그래픽으로 변환하세요."
+  },
+  "svg-to-pdf": {
+    "name": "SVG → PDF",
+    "title": "SVG → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "벡터 SVG 일러스트레이션을 래스터화하여 선명한 고화질 PDF 페이지로 결합합니다."
+  },
+  "svg-to-png": {
+    "name": "SVG → PNG 변환기",
+    "title": "SVG → PNG 변환기 - 온라인 무료 SVG PNG 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 PNG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-tiff": {
+    "name": "SVG → TIFF 변환기",
+    "title": "SVG → TIFF 변환기 - 온라인 무료 SVG TIFF 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 TIFF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "svg-to-webp": {
+    "name": "SVG → WebP 변환기",
+    "title": "SVG → WebP 변환기 - 온라인 무료 SVG WebP 변환",
+    "description": "SVG 이미지를 온라인에서 무료로 WebP 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "temperature-converter": {
+    "name": "온도 변환기",
+    "title": "온도 변환기 - 섭씨(°C), 화씨(°F), 켈빈(K)",
+    "description": "표준 과학 열역학 공식을 사용하여 섭씨, 화씨, 켈빈 온도 단위를 상호 변환합니다."
+  },
+  "terms-disclaimer-generator": {
+    "name": "이용약관 및 면책 조항 생성기",
+    "title": "이용약관 &amp; 법적 면책 조항 생성기 - 웹사이트 약관 템플릿",
+    "description": "웹사이트 및 온라인 유틸리티용 표준 이용약관, 책임 제한 면책 조항, 사용자 동의서를 작성합니다."
+  },
+  "text-diff-checker": {
+    "name": "텍스트 비교(Diff) 도구",
+    "title": "텍스트 Diff / 비교 도구 - 온라인 나란히 차이점 확인",
+    "description": "두 텍스트 조각이나 코드 블록을 나란히 비교하여 추가, 삭제, 수정된 줄을 실시간으로 강조 표시합니다."
+  },
+  "text-slug-generator": {
+    "name": "텍스트 슬러그 및 URL 퍼머링크 생성기",
+    "title": "텍스트 슬러그 &amp; URL 퍼머링크 생성기 - 깔끔한 SEO URL 문자열",
+    "description": "유니코드 음역 변환을 적용해 기사 제목과 헤드라인을 깔끔한 소문자 하이픈 연결 URL 슬러그로 변환합니다."
+  },
+  "text-to-speech-reader": {
+    "name": "텍스트 음성 변환(TTS) 리더",
+    "title": "텍스트 음성 변환(TTS) 리더 - 브라우저 음성 합성기",
+    "description": "브라우저 기본 SpeechSynthesis API를 사용해 기사를 듣고, 문장을 교정하며, 작성된 텍스트를 음성으로 변환하세요."
+  },
+  "tiff-to-bmp": {
+    "name": "TIFF → BMP 변환기",
+    "title": "TIFF → BMP 변환기 - 온라인 무료 TIFF BMP 변환",
+    "description": "TIFF 이미지를 온라인에서 무료로 BMP 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "tiff-to-gif": {
+    "name": "TIFF → GIF 변환기",
+    "title": "TIFF → GIF 변환기 - 온라인 무료 TIFF GIF 변환",
+    "description": "TIFF 이미지를 온라인에서 무료로 GIF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "tiff-to-jpg": {
+    "name": "TIFF → JPG 변환기",
+    "title": "TIFF → JPG 변환기 - 온라인 무료 TIFF JPG 변환",
+    "description": "TIFF 이미지를 온라인에서 무료로 JPG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF → PDF",
+    "title": "TIFF → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "탁상 출판용 TIFF 이미지와 다중 스트립 스캔 파일을 하나의 통합 PDF 파일로 변환합니다."
+  },
+  "tiff-to-png": {
+    "name": "TIFF → PNG 변환기",
+    "title": "TIFF → PNG 변환기 - 온라인 무료 TIFF PNG 변환",
+    "description": "TIFF 이미지를 온라인에서 무료로 PNG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "tiff-to-webp": {
+    "name": "TIFF → WebP 변환기",
+    "title": "TIFF → WebP 변환기 - 온라인 무료 TIFF WebP 변환",
+    "description": "TIFF 이미지를 온라인에서 무료로 WebP 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "TikTok / Reels 후킹 문구 및 CTA 아이디어 포매터",
+    "title": "TikTok / Reels 후킹 문구 &amp; CTA 아이디어 포매터 - 바이럴 영상 후크",
+    "description": "테크, 비즈니스, 금융, 라이프스타일, 교육 분야별로 정리된 50개 이상의 바이럴 3초 후킹 공식과 행동 유도(CTA) 프롬프트를 탐색하세요."
+  },
+  "time-unit-converter": {
+    "name": "시간 단위 변환기",
+    "title": "시간 단위 변환기 - 밀리초, 초, 분, 시간, 일, 주",
+    "description": "밀리초(ms), 초(s), 분(min), 시간(hr), 일, 주, 년 단위를 높은 정밀도로 상호 변환합니다."
+  },
+  "timezone-meeting-overlap": {
+    "name": "시간대 회의 가능 시간 찾기",
+    "title": "시간대 회의 가능 시간 찾기 - 글로벌 다중 도시 근무 시간",
+    "description": "여러 글로벌 시간대(뉴욕, 런던, 도쿄, 시드니)에서 겹치는 업무 시간을 찾아 국제 팀 회의를 예약하세요."
+  },
+  "tip-split-bill-calculator": {
+    "name": "팁 및 더치페이 계산기 (간편 식사)",
+    "title": "팁 &amp; 더치페이 계산기 (간편 식사) - 레스토랑 팁 계산",
+    "description": "레스토랑 팁(15%, 18%, 20%, 25%)을 계산하고 일행 수만큼 금액을 균등 분할하며 합계를 올림 처리합니다."
+  },
+  "tsv-to-csv-converter": {
+    "name": "TSV → CSV 변환기",
+    "title": "TSV → CSV &amp; CSV → TSV 변환기 - 빠른 탭 구분자 변환기",
+    "description": "사용자 지정 구분자와 따옴표 이스케이프 옵션을 사용해 탭 구분 값(TSV)을 쉼표 구분 값(CSV)으로 또는 그 반대로 빠르게 변환합니다."
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Twitch / 방송 오버레이 안전 영역 가이드",
+    "title": "Twitch / 방송 오버레이 안전 영역 가이드 - 1080p 방송 레이아웃",
+    "description": "Twitch, Kick, YouTube Live용 1920x1080 캔버스에서 웹캠 오버레이, 채팅창, 팔로워 알림 및 게임 HUD UI의 안전 영역을 확인합니다."
+  },
+  "twitter-card-generator": {
+    "name": "Twitter / X 카드 태그 생성기",
+    "title": "Twitter 카드 메타 태그 생성기 - X용 리치 소셜 카드",
+    "description": "작성자 핸들과 이미지 미리보기가 포함된 Twitter/X 카드 메타 태그(summary, summary_large_image, player)를 생성합니다."
+  },
+  "txt-to-pdf": {
+    "name": "TXT → PDF",
+    "title": "TXT → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "일반 텍스트 파일을 깔끔한 서식과 페이지 매김이 적용된 스타일리시한 PDF로 변환합니다."
+  },
+  "unix-timestamp-converter": {
+    "name": "Unix 타임스탬프 및 에포크 변환기",
+    "title": "Unix 타임스탬프 변환기 &amp; 에포크 날짜 포매터 - 초 &amp; 밀리초",
+    "description": "Unix 에포크 타임스탬프를 사람이 읽을 수 있는 날짜(UTC 및 로컬 시간)로 변환하거나, 날짜를 10자리 초 및 13자리 밀리초로 변환합니다."
+  },
+  "url-encoder-decoder": {
+    "name": "URL 인코더 및 디코더",
+    "title": "URL 인코더 &amp; 디코더 - 온라인 퍼센트 인코딩 도구",
+    "description": "문자열을 퍼센트 인코딩된 URI 구성 요소(%20, %2F)로 인코딩하거나 인코딩된 URL을 다시 읽을 수 있는 문자열로 디코딩합니다."
+  },
+  "passport-photo-maker": {
+    "name": "미국 2x2 여권 및 비자 사진 제작기 - 인쇄용 시트 생성기",
+    "title": "미국 2x2 여권 & 비자 사진 제작기 - 인쇄용 시트 생성기 | MultiTools Hub",
+    "description": "무료 미국 2x2인치 여권 및 비자 사진 제작기. 생체인식 눈 및 머리 가이드라인에 맞춰 자르고 정렬한 뒤 단일 600x600px(300 DPI) 사진이나 CVS, Walgreens, Walmart 인화용 6장짜리 4x6 인쇄 시트로 다운로드하세요. 100% 프라이버시 보장."
+  },
+  "us-401k-retirement-calculator": {
+    "name": "미국 401(k) 은퇴 자산 성장 및 회사 매칭 계산기",
+    "title": "미국 401(k) 은퇴 자산 성장 &amp; 회사 매칭 계산기",
+    "description": "401(k) 근로자 급여 납입금, 고용주 매칭 기여금, 연간 시장 복리 수익률을 반영하여 은퇴 자금 규모를 예측합니다."
+  },
+  "us-zip-areacode-lookup": {
+    "name": "미국 지역번호 및 ZIP 코드 조회 및 검증기",
+    "title": "미국 지역번호 & ZIP 코드 조회 및 검증기 | MultiTools Hub",
+    "description": "모든 미국 전화 지역번호(예: 뉴욕 212, LA 310) 즉시 오프라인 검색 및 주, 주도, 시간대 데이터를 포함한 5자리 우편 ZIP 코드 형식 검증을 제공합니다."
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "미국 자동차 리스 vs 할부 구매 비교 도구",
+    "title": "미국 자동차 리스 vs 대출 비교 계산기 - 월 납입금 &amp; 총비용",
+    "description": "월 납입금, 머니 팩터 환산, 잔존 가치, 감가상각 및 3년 순비용 비교를 통해 신차 리스와 구매를 비교합니다."
+  },
+  "baby-name-initials-checker": {
+    "name": "미국 아기 이름 음절 및 이니셜 확인기",
+    "title": "아기 이름 모노그램 이니셜 &amp; 음절 리듬 확인기",
+    "description": "아기 이름 조합이 민망한 약어 이니셜을 만들지 않는지 확인하고, 모노그램 글자 순서를 점검하며, 음성학적 음절 리듬을 분석합니다."
+  },
+  "baking-pan-size-converter": {
+    "name": "미국 베이킹 팬 호환 크기 변환기",
+    "title": "미국 베이킹 팬 호환 크기 &amp; 부피 변환기 - 케이크 팬 대체 비율",
+    "description": "정확한 표면적과 재료 배율 비율을 계산해 9x13인치 직사각형, 8x8 정사각형, 9인치 원형 케이크 팬 간의 레시피를 변환합니다."
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "미국 양도소득세 계산기",
+    "title": "미국 양도소득세 계산기 - 단기 vs 장기 양도소득",
+    "description": "IRS 0%, 15%, 20% 장기 세율 구간 또는 일반 단기 세율을 적용해 주식, 암호화폐, 부동산 매각에 대한 연방 세금을 계산합니다."
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "미국 자녀 세액공제 및 부양가족 돌봄 공제 계산기",
+    "title": "미국 자녀 세액공제(CTC) &amp; 부양가족 돌봄 세액공제 계산기",
+    "description": "자녀 세액공제(17세 미만 적격 자녀 1인당 $2,000), 환급 가능한 추가 자녀 세액공제(ACTC) 및 AGI 단계적 축소 기준을 추정합니다."
+  },
+  "us-closing-costs-calculator": {
+    "name": "미국 매수인 및 매도인 클로징 비용 계산기",
+    "title": "미국 클로징 비용 계산기 - 대출 수수료, 권원 보험 &amp; 에스크로 선납금",
+    "description": "대출 실행 수수료, 감정평가비, 권원 조사비, 양도세 및 에스크로 선납금을 포함한 매수인과 매도인의 일반적 클로징 비용(주택 가격의 2%~5%)을 추정합니다."
+  },
+  "us-college-gpa-converter": {
+    "name": "미국 대학 4.0 만점 GPA 변환기",
+    "title": "미국 대학 4.0 만점 GPA 변환기 - 등급, 백분율 &amp; 10.0 척도",
+    "description": "백분율 성적, 알파벳 등급 및 해외 10.0 또는 20.0 성적 체계를 표준 미국 대학 4.0 누적 GPA 척도로 변환합니다."
+  },
+  "us-cover-letter-builder": {
+    "name": "미국 커버레터 섹션 빌더",
+    "title": "미국 커버레터 섹션 빌더 - 전문 비즈니스 레터 포매터",
+    "description": "연락처 헤더 블록, 채용 담당자 인사말, 도입 문단, 성과 글머리 기호, 마무리 인사가 포함된 맞춤형 미국 기업 커버레터를 작성하세요."
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "미국 신용카드 상환 및 이자 계산기",
+    "title": "미국 신용카드 상환 &amp; 이자 계산기 - 최소 납입 vs 고정 상환 전략",
+    "description": "최소 납입액만 낼 때와 매월 고정 금액을 상환할 때 신용카드 부채를 완납하는 데 걸리는 기간과 총 절감 이자를 확인하세요."
+  },
+  "dst-shift-calculator": {
+    "name": "미국 서머타임(DST) 전환 계산기",
+    "title": "미국 서머타임(DST) 전환 계산기 - 시작일 &amp; 종료일",
+    "description": "애리조나주와 하와이주 예외 사항을 포함하여 올해 및 향후 연도의 미국 서머타임(DST) 시계 조정 정확한 날짜와 시간을 확인하세요."
+  },
+  "signature-generator": {
+    "name": "미국 디지털 서명 및 이니셜 제작기 - 투명 PNG 및 SVG",
+    "title": "미국 디지털 서명 & 이니셜 제작기 - 투명 PNG & SVG | MultiTools Hub",
+    "description": "온라인에서 자연스러운 디지털 서명과 이니셜을 만드세요. 마우스나 스타일러스로 직접 그리거나 우아한 필기체 캘리그라피 폰트로 입력할 수 있습니다. 고해상도 투명 PNG 및 벡터 SVG 다운로드. 100% 프라이버시 보장."
+  },
+  "oven-temperature-converter": {
+    "name": "미국 화씨-섭씨 주방 오븐 온도 변환기",
+    "title": "미국 오븐 온도 변환기 - 화씨, 섭씨, 가스 마크 &amp; 컨벡션 팬",
+    "description": "미국 화씨(°F), 유럽 섭씨(°C), 영국 가스 마크 간에 베이킹 온도를 변환하고 -25°F 컨벡션 팬 보정을 자동으로 적용합니다."
+  },
+  "us-federal-holidays-calendar": {
+    "name": "미국 연방 공휴일 및 연휴 달력 도우미",
+    "title": "미국 연방 공휴일 &amp; 연휴 달력 - 공식 공휴일 플래너",
+    "description": "원하는 연도의 미국 공식 연방 공휴일 11개를 모두 확인하고, 대체 공휴일을 점검하며, 휴가를 조합해 4~5일 연휴를 계획하세요."
+  },
+  "us-home-affordability-calculator": {
+    "name": "미국 주택 구매 여력(28/36 규칙) 계산기",
+    "title": "미국 주택 구매 여력 계산기 - 28/36 총부채상환비율(DTI) 규칙",
+    "description": "표준 모기지 심사 지침(전면 DTI 28% 및 후면 DTI 36% 비율)을 사용하여 최대 주택 매입 가능 가격과 대출 한도를 산출합니다."
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "미국 HSA 납입금 트래커",
+    "title": "미국 HSA 납입금 트래커 - 3중 세제 혜택 건강 저축 계산기",
+    "description": "IRS 법정 한도(2025년 기준 개인 $4,300 / 가족 $8,550) 대비 연간 건강 저축 계좌(HSA) 납입금을 추적하고 3중 세금 절감액을 계산합니다."
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "미국 유치원 및 학교 입학 기준일 확인기",
+    "title": "미국 유치원 &amp; 초등학교 입학 기준일 자격 확인기",
+    "description": "자녀의 생년월일과 주별 법정 연령 기준일에 따라 유치원 입학이 가능한 학년도를 확인합니다."
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "미국 잔디, 페인트, 콘크리트 및 멀치 DIY 자재 계산기",
+    "title": "미국 잔디, 페인트, 콘크리트 & 멀치 DIY 자재 계산기 | MultiTools Hub",
+    "description": "페인트 갤런, 정원 멀치 입방야드(2 및 3 cu ft 포대), 콘크리트 슬래브(60 및 80 lb 포대), 잔디 씨앗 등 주택 개량 자재 수량을 미국 관습 단위로 정확하게 계산합니다."
+  },
+  "business-card-letterhead-maker": {
+    "name": "미국 레터헤드 및 명함 인쇄 레이아웃 제작기 (PDF)",
+    "title": "미국 레터헤드 & 명함 인쇄 레이아웃 제작기 (PDF) | MultiTools Hub",
+    "description": "브라우저에서 바로 8.5x11인치 US Letter 용지에 10장 배열 표준 3.5x2인치 미국 명함(Avery 5371 호환)과 공식 기업 레터헤드 PDF를 생성합니다."
+  },
+  "us-vin-decoder-validator": {
+    "name": "미국 번호판 및 VIN 형식 디코더 / 검증기",
+    "title": "미국 번호판 & VIN 형식 디코더 / 검증기 | MultiTools Hub",
+    "description": "공식 NHTSA Modulo-11 체크 디지트 검증을 사용하여 17자리 미국 차량 식별 번호(VIN)를 오프라인으로 검증하고, 원산지, 제조사, 연식 및 50개 주 번호판 형식 가이드를 확인하세요."
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "미국 주행거리 세금 공제 계산기",
+    "title": "미국 주행거리 세금 공제 계산기 - IRS 표준 마일리지 요율 (2025/2026)",
+    "description": "공식 IRS 표준 마일리지 요율을 사용해 업무, 의료, 이사, 자선 목적 운전 비용의 공제액을 계산하여 과세 소득을 줄이세요."
+  },
+  "military-time-date-calculator": {
+    "name": "미국 군용 시간(24시간제) 및 날짜 기간 계산기",
+    "title": "미국 군용 시간(24시간제) & 날짜 기간 계산기 | MultiTools Hub",
+    "description": "12시간 AM/PM 시간을 음성 발음 표기와 함께 24시간 미국 군용 시간으로 변환하고, 정확한 날짜 기간 및 주말 제외 영업일을 계산하며 날짜 더하기/빼기를 수행합니다."
+  },
+  "mortgage-loan-calculator": {
+    "name": "미국 모기지 및 대출 계산기 - 월 상환액 및 상환 스케줄",
+    "title": "미국 모기지 & 대출 계산기 - 월 상환액 & 상환 스케줄 | MultiTools Hub",
+    "description": "무료 미국 모기지 및 대출 계산기. 원금 및 이자, 재산세, 주택 소유자 보험, PMI에 대한 실시간 월 상환액 내역과 CSV 내보내기 지원 상환 스케줄표를 제공합니다. 100% 프라이버시 보장."
+  },
+  "moving-box-truck-estimator": {
+    "name": "미국 이사 박스 및 트럭 크기 계산기",
+    "title": "미국 이사 박스 &amp; 렌탈 트럭 계산기 - U-Haul / Penske 트럭 규격",
+    "description": "침실 수를 기준으로 필요한 이사 박스(소형, 중형, 옷장용) 수량과 적합한 이사 트럭 크기(10ft, 15ft, 20ft, 26ft)를 산출합니다."
+  },
+  "overtime-pay-calculator": {
+    "name": "미국 초과근무 수당 및 교대 수당 계산기",
+    "title": "미국 초과근무 수당 계산기 - FLSA 1.5배 &amp; 2배 수당",
+    "description": "연방 공정근로기준법(FLSA) 초과근무 수당(주당 40시간 초과 시 1.5배), 주말 교대 수당, 공휴일 2배 급여를 계산합니다."
+  },
+  "us-paycheck-calculator": {
+    "name": "미국 급여 실수령액 계산기",
+    "title": "미국 급여 실수령액 계산기 - 연방세 &amp; FICA 세금 계산",
+    "description": "연방 소득세, Social Security(6.2%), Medicare(1.45%) 및 주세를 공제한 후의 실수령액을 격주, 반월, 월별 급여 명세서 내역과 함께 추정합니다."
+  },
+  "pet-age-in-human-years": {
+    "name": "미국 반려동물 나이-사람 나이 환산 계산기",
+    "title": "반려동물 나이 사람 나이 환산 계산기 - AAHA 반려견 &amp; 반려묘 생애 주기 기준",
+    "description": "최신 수의학 공식(소형, 중형, 대형견 품종별 수명 반영)을 사용하여 반려견이나 반려묘의 나이를 사람 나이로 환산합니다."
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "미국 재산세 및 에스크로 계산기",
+    "title": "미국 재산세 &amp; 에스크로 계산기 - 월 모기지 예치금 내역",
+    "description": "지역 카운티 세율, 밀리지(millage) 세율 및 주택 시장 가치를 바탕으로 월별 재산세 에스크로 및 주택 보험 예치금 납부액을 계산합니다."
+  },
+  "real-estate-commission-calculator": {
+    "name": "미국 부동산 중개 수수료 및 에이전트 분배 계산기",
+    "title": "미국 부동산 중개 수수료 & 에이전트 분배 계산기 | MultiTools Hub",
+    "description": "부동산 중개인 수수료 분배 비율, 매도 측 대 매수 측 중개사 몫, 프랜차이즈 로열티, 데스크 비용 및 자영업세 공제 후 순수익을 계산합니다."
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "미국 재융자(리파이낸싱) 손익분기점 계산기",
+    "title": "미국 모기지 재융자 손익분기점 계산기 - 클로징 비용 vs 월 절감액",
+    "description": "재융자 클로징 비용을 회수하는 데 필요한 정확한 개월 수를 계산하고, 기존 모기지와 신규 대출 금리 간의 총 이자 절감액을 분석합니다."
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "미국 임대 수익률 및 Cap Rate 계산기",
+    "title": "미국 임대 부동산 수익률 &amp; 자본환원율(Cap Rate) 계산기",
+    "description": "순영업소득(NOI), 자본환원율(Cap Rate %), 총 임대 수익률 및 현금 수익률(Cash-on-Cash) 등 부동산 투자 수익성을 분석합니다."
+  },
+  "resume-action-verb-checker": {
+    "name": "미국 이력서 행동 동사 및 키워드 검사기",
+    "title": "이력서 행동 동사 &amp; 파워 워드 검사기 - ATS 임팩트 최적화",
+    "description": "이력서 항목에서 약하거나 수동적인 표현을 찾아 리더십, 엔지니어링, 성장 분야의 임팩트 있는 행동 동사로 교체합니다."
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "미국 로드트립 유류비 및 휴게소 시간 계산기",
+    "title": "미국 로드트립 유류비 &amp; 이동 시간 계산기 - 연료비 &amp; 휴게 정차",
+    "description": "차량 연비(MPG)와 휘발유 가격을 바탕으로 대륙 횡단 고속도로 주행에 필요한 연료비, 갤런 수, 운전 시간 및 권장 휴식 시간을 계산합니다."
+  },
+  "salary-to-hourly-converter": {
+    "name": "미국 연봉-시급 변환기",
+    "title": "미국 연봉-시급 변환기 - 연봉, 월급, 주급 &amp; 시급 환산",
+    "description": "연간 표준 근무 시간 2,080시간을 기준으로 연봉을 정확한 시급, 일급, 주급 및 초과근무 수당 배수로 변환합니다."
+  },
+  "sales-tax-tip-calculator": {
+    "name": "미국 판매세 및 팁 분할 계산기",
+    "title": "미국 판매세 & 팁 분할 계산기 | MultiTools Hub",
+    "description": "정확한 미국 주 판매세와 레스토랑 식사 팁 비율(15%, 18%, 20%, 25%)을 계산하고 일행과 금액을 균등 분할하세요. 100% 프라이버시 보장 클라이언트 측 처리."
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "미국 판매세 역산 계산기",
+    "title": "미국 판매세 역산 계산기 - 영수증 합계에서 세전 소계 추출",
+    "description": "사용자 지정 주 및 시 세율을 바탕으로 최종 영수증 합계에서 세전 금액, 순수 가격 및 납부한 정확한 판매세를 역산합니다."
+  },
+  "grade-percentage-to-letter": {
+    "name": "미국 학교 백분율 점수-알파벳 학점 변환기",
+    "title": "미국 성적 백분율-학점 변환기 - 표준 &amp; 고등학교 등급 척도",
+    "description": "백분율 시험 점수를 GPA 평점, 합격/불합격 기준 및 우등 표창 기준과 함께 알파벳 학점(A+, A, A-, B+, B, C, D, F)으로 변환합니다."
+  },
+  "us-lease-proration-calculator": {
+    "name": "미국 보증금 및 임대료 일할 계산기",
+    "title": "미국 보증금 &amp; 임대료 일할 계산기 - 월중 입주 임대료",
+    "description": "월중 입주 날짜에 따른 정확한 일할 계산 임대료(은행식 30일 기준 vs 실제 달력 일수)와 보증금을 포함한 총 입주 비용을 계산합니다."
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "미국 자영업자(1099) 세금 및 분기별 예납액 계산기",
+    "title": "미국 자영업자(1099) 세금 &amp; 분기별 예상 납부액 계산기",
+    "description": "Schedule SE 자영업세(15.3%), 순이익 조정(92.35%) 및 IRS 분기별 예상 세금 납부서(1040-ES) 금액을 계산합니다."
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "미국 신발, 셔츠 및 반지 사이즈 변환기",
+    "title": "미국 신발, 의류 &amp; 반지 사이즈 국제 변환기",
+    "description": "미국 신발 사이즈를 영국(UK), 유럽(EU), 일본(CM) 사이즈로 변환하고, 손가락 지름/둘레 밀리미터를 표준 미국 반지 호수로 변환합니다."
+  },
+  "us-small-business-startup-calculator": {
+    "name": "미국 소상공인 창업 비용 계산기",
+    "title": "미국 소상공인 창업 비용 계산기 - 초기 자본 &amp; 운영 자금 플래너",
+    "description": "신규 사업을 위한 일회성 자본 지출, LLC 설립 비용, 초기 재고 매입 및 6개월간 운영 자금 현금 활주로(runway)를 계산합니다."
+  },
+  "shipping-label-envelope-printer": {
+    "name": "미국 표준 봉투 및 배송 라벨 인쇄기 (4x6 및 Avery 5160)",
+    "title": "미국 표준 봉투 & 배송 라벨 인쇄기 (4x6 & Avery 5160) | MultiTools Hub",
+    "description": "로컬 즉시 인쇄를 위해 4x6인치 감열 배송 라벨, Avery 5160 접착식 주소 라벨 시트(US Letter 페이지당 30개) 및 #10 비즈니스 봉투 PDF를 생성합니다."
+  },
+  "us-student-loan-calculator": {
+    "name": "미국 학자금 대출 상환 및 상환표 계산기",
+    "title": "미국 학자금 대출 상환 &amp; 상환표 계산기 - 표준 상환 vs IDR 플랜",
+    "description": "월 학자금 대출 상환액과 10~25년 상환 일정에 따른 총 이자를 계산하고, 표준 상환 방식과 소득 연동 상환(IDR) 플랜을 비교합니다."
+  },
+  "us-timezone-meeting-planner": {
+    "name": "미국 시간대 회의 플래너 (EST, CST, MST, PST)",
+    "title": "미국 시간대 회의 플래너 (EST, CST, MST, PST) | MultiTools Hub",
+    "description": "미국 6개 전체 시간대(동부, 중부, 산악, 태평양, 알래스카, 하와이)에 걸쳐 원격 팀 회의와 고객 통화를 조율하세요. 시각적 업무 시간 중첩 확인 및 원클릭 초대장 복사 기능 지원."
+  },
+  "us-tipping-guide-calculator": {
+    "name": "미국 팁 매너 및 봉사료 가이드",
+    "title": "미국 팁 매너 &amp; 팁 계산기 - 외식, 배달 &amp; 차량 공유",
+    "description": "더치페이 분할 기능과 함께 미국 레스토랑(18%, 20%, 22%), 음식 배달, 차량 공유, 바텐더 및 미용실의 적정 팁을 계산합니다."
+  },
+  "wedding-budget-allocator": {
+    "name": "미국 결혼식 / 행사 예산 배분기",
+    "title": "미국 결혼식 &amp; 행사 예산 배분기 - 업계 표준 비용 배분",
+    "description": "전체 결혼식 또는 연회 예산을 예식장, 케이터링, 사진 촬영, 플라워 장식, 의상 및 비상 예비비 항목별로 배분합니다."
+  },
+  "yard-sqft-acre-converter": {
+    "name": "미국 야드, 제곱피트 및 에이커 면적 변환기",
+    "title": "미국 토지 면적 변환기 - 제곱피트, 제곱야드, 에이커 &amp; 헥타르",
+    "description": "부동산 및 토지 면적을 제곱피트(sq ft), 제곱야드, 에이커(43,560 sq ft) 및 미터법 헥타르 단위로 변환합니다."
+  },
+  "user-agent-inspector": {
+    "name": "User-Agent 및 브라우저 검사기",
+    "title": "User-Agent &amp; 브라우저 기능 검사기 - 클라이언트 환경 확인",
+    "description": "브라우저 내비게이터의 User-Agent 문자열, 플랫폼, 엔진, 언어, 쿠키 및 최신 HTML5 Web API 지원 여부를 검사합니다."
+  },
+  "utm-campaign-url-builder": {
+    "name": "UTM 캠페인 URL 빌더",
+    "title": "UTM 캠페인 URL 빌더 - Google Analytics 캠페인 추적",
+    "description": "URL에 표준 Google Analytics UTM 추적 매개변수(utm_source, utm_medium, utm_campaign, utm_term, utm_content)를 추가합니다."
+  },
+  "uuid-nanoid-generator": {
+    "name": "UUID 및 NanoID 생성기",
+    "title": "UUID &amp; NanoID 생성기 - 암호학적으로 안전한 고유 ID",
+    "description": "브라우저 기본 Web Crypto를 사용해 암호학적으로 안전한 v4 UUID와 URL 안전 NanoID를 대량으로 생성합니다."
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "VAT 역과세 및 국경 간 세율 도우미",
+    "title": "EU VAT 역과세 &amp; 국경 간 B2B 세율 계산기",
+    "description": "유럽연합(EU) 국경 간 부가가치세(VAT)를 계산하고, B2B 역과세 면제(제196조)를 적용하며, 공급가액 대 총 청구액을 산출합니다."
+  },
+  "vcard-qr-generator": {
+    "name": "vCard 연락처 QR 생성기",
+    "title": "vCard 연락처 QR 생성기 - 디지털 명함 QR",
+    "description": "휴대폰 주소록에 즉시 저장할 수 있도록 이름, 전화번호, 이메일, 웹사이트 및 회사 정보가 담긴 표준 vCard 3.0 QR 코드를 생성합니다."
+  },
+  "vcf-to-pdf": {
+    "name": "VCF → PDF",
+    "title": "VCF → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "vCard(.vcf) 주소록 연락처와 전화 기록을 읽기 쉬운 PDF 디렉터리로 변환합니다."
+  },
+  "vintage-sepia-filter": {
+    "name": "빈티지, 세피아 및 필름 톤 필터",
+    "title": "빈티지, 세피아 &amp; 필름 톤 필터 - 레트로 사진 감성",
+    "description": "사진에 따뜻한 세피아, 70년대 레트로 필름 톤, 향수를 자극하는 폴라로이드 감성 및 은은한 비네팅 음영을 적용하세요."
+  },
+  "volume-converter": {
+    "name": "부피 및 액체 용량 변환기",
+    "title": "부피 &amp; 액체 변환기 - 리터, 갤런, 컵, 밀리리터 &amp; Fl Oz",
+    "description": "액체 부피를 리터, 미국 갤런, 액량 온스(fl oz), 컵, 큰술, 밀리리터 및 세제곱미터 단위로 변환합니다."
+  },
+  "vtt-to-pdf": {
+    "name": "VTT → PDF",
+    "title": "VTT → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "WebVTT 웹 비디오 자막 파일을 읽기 편한 서식의 PDF 대본 문서로 변환합니다."
+  },
+  "webp-to-avif": {
+    "name": "WebP → AVIF 변환기",
+    "title": "WebP → AVIF 변환기 - 온라인 무료 WebP AVIF 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 AVIF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-bmp": {
+    "name": "WebP → BMP 변환기",
+    "title": "WebP → BMP 변환기 - 온라인 무료 WebP BMP 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 BMP 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-gif": {
+    "name": "WebP → GIF 변환기",
+    "title": "WebP → GIF 변환기 - 온라인 무료 WebP GIF 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 GIF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-ico": {
+    "name": "WebP → ICO 변환기",
+    "title": "WebP → ICO 변환기 - 온라인 무료 WebP ICO 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 ICO 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-jpg": {
+    "name": "WebP → JPG 변환기",
+    "title": "WebP → JPG 변환기 - 온라인 무료 WebP JPG 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 JPG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-pdf": {
+    "name": "WebP → PDF",
+    "title": "WebP → PDF - 무료 온라인 브라우저 도구 | MultiTools Hub",
+    "description": "최신 WebP 웹 그래픽을 고해상도 인쇄용 PDF 문서로 변환합니다."
+  },
+  "webp-to-png": {
+    "name": "WebP → PNG 변환기",
+    "title": "WebP → PNG 변환기 - 온라인 무료 WebP PNG 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 PNG 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "webp-to-tiff": {
+    "name": "WebP → TIFF 변환기",
+    "title": "WebP → TIFF 변환기 - 온라인 무료 WebP TIFF 변환",
+    "description": "WebP 이미지를 온라인에서 무료로 TIFF 형식으로 변환하세요. 화질 조절, 투명도 제어, 즉시 ZIP 다운로드를 지원하는 빠르고 고품질의 일괄 변환을 제공합니다."
+  },
+  "weight-mass-converter": {
+    "name": "무게 및 질량 변환기",
+    "title": "무게 &amp; 질량 변환기 - kg, lbs, oz, stone, g, 메트릭 톤",
+    "description": "킬로그램, 파운드, 온스, 그램, 밀리그램, 스톤, 메트릭 톤 단위를 양방향으로 즉시 변환합니다."
+  },
+  "weighted-grade-calculator": {
+    "name": "가중치 기말고사 목표 점수 계산기",
+    "title": "가중치 기말고사 목표 점수 계산기 - 기말고사 최소 필요 점수",
+    "description": "과목을 통과하거나 목표 학점(A, B, C)을 확보하기 위해 기말고사에서 받아야 하는 최소 점수를 계산합니다."
+  },
+  "wifi-qr-code-generator": {
+    "name": "Wi-Fi QR 코드 카드 생성기",
+    "title": "Wi-Fi QR 코드 카드 생성기 - 인쇄용 게스트 Wi-Fi 카드",
+    "description": "손님과 고객이 휴대폰 카메라만 비춰 즉시 연결할 수 있도록 QR 코드가 포함된 인쇄용 Wi-Fi 안내 텐트 카드를 생성합니다."
+  },
+  "word-character-counter": {
+    "name": "단어, 글자 수 및 문장 카운터",
+    "title": "단어, 글자 수, 문장 &amp; 문단 카운터 - 실시간 텍스트 통계",
+    "description": "총 단어 수, 글자 수(공백 포함 및 제외), 문장 수, 문단 수, 읽기 시간 및 말하기 시간을 실시간으로 계산합니다."
+  },
+  "world-clock-timezone-converter": {
+    "name": "세계 시계 및 시간대 변환기",
+    "title": "세계 시계 &amp; 시간대 변환기 - 글로벌 회의 시간 조율기",
+    "description": "실시간 시계를 통해 전 세계 시간대(뉴욕, 런던, 도쿄, 시드니, 샌프란시스코, 두바이)에 걸친 회의를 조율하세요."
+  },
+  "world-currency-symbols": {
+    "name": "세계 통화 기호 및 코드 레퍼런스",
+    "title": "세계 통화 기호 &amp; ISO 4217 코드 빠른 참조",
+    "description": "전 세계 통화 기호, ISO 4217 세 글자 코드(USD, EUR, GBP, JPY), HTML 문자 엔티티 및 표기 관례를 포괄적으로 제공합니다."
+  },
+  "xml-formatter-validator": {
+    "name": "XML 포매터 및 검증기",
+    "title": "XML 포매터 &amp; 검증기 - 온라인 XML 정렬 &amp; 문법 검사",
+    "description": "DOMParser 오류 감지와 태그 들여쓰기 기능을 통해 XML 문서를 서식화하고 들여쓰며, 보기 좋게 정리하고 유효성을 검사합니다."
+  },
+  "xml-sitemap-generator": {
+    "name": "XML 사이트맵 생성기",
+    "title": "URL 기반 XML 사이트맵 생성기 - Google Search Console XML 빌더",
+    "description": "사용자 지정 changefreq 및 priority 태그를 사용해 URL 목록으로부터 유효하고 표준을 준수하는 sitemap.xml 파일을 생성합니다."
+  },
+  "yaml-toml-json-converter": {
+    "name": "YAML / TOML / JSON 설정 변환기",
+    "title": "YAML, TOML &amp; JSON 다중 형식 설정 변환기",
+    "description": "클라이언트 측 문법 서식 지정과 오류 감지 기능을 통해 구조화된 소프트웨어 설정을 YAML, TOML, JSON 간에 변환합니다."
+  },
+  "thumbnail-previewer": {
+    "name": "YouTube 및 Reels 썸네일 미리보기 - CTR 및 모바일 피드 목업 테스트",
+    "title": "YouTube & Reels 썸네일 미리보기 - CTR & 모바일 피드 목업 테스트 | MultiTools Hub",
+    "description": "실시간 데스크톱, 모바일 및 다크 모드 피드 목업에서 YouTube 썸네일의 CTR, 제목 대비 및 가독성을 테스트하세요. 100% 무료 클라이언트 측 도구입니다."
+  },
+  "youtube-hashtag-formatter": {
+    "name": "YouTube 해시태그 및 키워드 포매터",
+    "title": "YouTube 해시태그 &amp; 키워드 포매터 - 깔끔한 #태그",
+    "description": "# 접두사가 붙은 YouTube 해시태그를 정리, 서식화 및 중복 제거하고, 구두점을 삭제하며, 여러 단어 태그를 camelCase로 변환하고 주요 노출 해시태그 3개로 제한합니다."
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "YouTube 제목, 설명 및 태그 글자 수 카운터",
+    "title": "YouTube 제목, 설명 &amp; 태그 글자 수 카운터 - 실시간 글자 수 제한",
+    "description": "YouTube 공식 글자 수 제한을 실시간으로 추적합니다: 제목(최대 100자, 권장 70자), 설명(최대 5,000자, 미리보기 스니펫 150자), 태그(최대 500자)."
+  }
+}

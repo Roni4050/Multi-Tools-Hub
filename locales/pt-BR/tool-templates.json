@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Ferramenta Online Gratuita | MultiTools Hub",
+  "tool.welcomeTpl": "Boas-vindas à ferramenta online gratuita {name}. Criada para oferecer velocidade e privacidade, todo o processamento roda 100% localmente no seu navegador — nenhum arquivo ou parâmetro confidencial é enviado a um servidor. Realize tarefas com {name} facilmente e obtenha resultados instantâneos e confiáveis.",
+  "tool.metaEnjoyTpl": "{name} online gratuito. Processamento rápido e seguro no navegador, com zero uploads para servidores e downloads instantâneos.",
+  "tool.uploadDragTitleTpl": "Envie ou Arraste e Solte Arquivos para {name}",
+  "tool.supportedInputsTpl": "Entradas compatíveis: {inputs} • Saída: {output} • Suporte a múltiplos arquivos",
+  "tool.processConvertBtnTpl": "Processar e Converter com {name}",
+  "tool.howWorksTpl": "Como {name} Funciona",
+  "tool.faqKeepPrivateQ": "Como a conversão em {name} mantém meus arquivos privados?",
+  "tool.faqKeepPrivateA": "Toda a decodificação e codificação são executadas 100% localmente dentro do seu navegador usando JavaScript e WebAssembly. Seus arquivos nunca são enviados para servidores externos nem armazenados na nuvem.",
+  "tool.faqBatchQ": "Posso converter vários arquivos {fmt} em lote?",
+  "tool.faqBatchA": "Sim. Você pode colocar vários arquivos {fmt} na fila de uma vez, baixar cada arquivo convertido individualmente ou clicar em \"Baixar Tudo como ZIP\" para exportação em lote.",
+  "tool.faqDetailsQ": "Quais são os detalhes e limitações de formato para {name}?",
+  "tool.viewAll300": "Ver Todas as 300 Ferramentas",
+  "tool.relatedUtilities": "Utilitários Relacionados"
+}

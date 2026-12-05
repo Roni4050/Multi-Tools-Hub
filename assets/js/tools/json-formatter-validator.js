@@ -14,7 +14,7 @@
           if (!val) {
             output.value = '';
             statusBar.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400';
-            statusBar.textContent = 'Please enter JSON string to format.';
+            statusBar.textContent = (window.MTH_T?window.MTH_T("Please enter JSON string to format."):'Please enter JSON string to format.');
             return;
           }
           let indent = 2;
@@ -26,12 +26,12 @@
             const res = JSON.stringify(parsed, null, indent);
             output.value = res;
             statusBar.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-            statusBar.textContent = 'Valid JSON! Byte size: ' + new Blob([res]).size + ' bytes';
+            statusBar.textContent = (window.MTH_T?window.MTH_T("Valid JSON! Byte size:")+" ":'Valid JSON! Byte size: ') + new Blob([res]).size + ' bytes';
             if (window.showToast) window.showToast('JSON is valid and formatted!', 'success');
           } catch (e) {
             output.value = '';
             statusBar.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800';
-            statusBar.textContent = 'Syntax Error: ' + e.message;
+            statusBar.textContent = (window.MTH_T?window.MTH_T("Syntax Error:")+" ":'Syntax Error: ') + e.message;
             if (window.showToast) window.showToast('Invalid JSON syntax: ' + e.message, 'error');
           }
         }
@@ -50,7 +50,7 @@
         btnClear.addEventListener('click', () => {
           input.value = '';
           output.value = '';
-          statusBar.textContent = 'Ready to format JSON';
+          statusBar.textContent = (window.MTH_T?window.MTH_T("Ready to format JSON"):'Ready to format JSON');
         });
         btnCopy.addEventListener('click', () => {
           if (!output.value) return;

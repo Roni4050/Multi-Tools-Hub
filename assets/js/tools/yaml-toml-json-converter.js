@@ -30,8 +30,8 @@
         const text = inText.value.trim();
 
         if (mode === 'json2yaml') {
-          lblIn.textContent = 'Source JSON';
-          lblOut.textContent = 'Converted YAML';
+          lblIn.textContent = (window.MTH_T?window.MTH_T("Source JSON"):'Source JSON');
+          lblOut.textContent = (window.MTH_T?window.MTH_T("Converted YAML"):'Converted YAML');
           try {
             const parsed = JSON.parse(text);
             outText.value = objToYaml(parsed);
@@ -39,8 +39,8 @@
             outText.value = '# Error: Invalid JSON syntax';
           }
         } else {
-          lblIn.textContent = 'Source YAML';
-          lblOut.textContent = 'Converted JSON';
+          lblIn.textContent = (window.MTH_T?window.MTH_T("Source YAML"):'Source YAML');
+          lblOut.textContent = (window.MTH_T?window.MTH_T("Converted JSON"):'Converted JSON');
           // Simple key-value yaml line parser
           try {
             const lines = text.split('\n');

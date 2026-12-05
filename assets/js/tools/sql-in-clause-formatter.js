@@ -10,7 +10,7 @@
         const text = rawIn.value.trim();
         if (!text) {
           outSql.value = '';
-          statCount.textContent = '0 items formatted';
+          statCount.textContent = (window.MTH_T?window.MTH_T("0 items formatted"):'0 items formatted');
           return;
         }
 

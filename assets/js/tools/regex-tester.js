@@ -12,8 +12,8 @@
           const flags = flagsIn.value;
           const str = textIn.value;
           if (!pat) {
-            matchesDiv.textContent = 'Enter regex pattern.';
-            countBadge.textContent = '0 Matches';
+            matchesDiv.textContent = (window.MTH_T?window.MTH_T("Enter regex pattern."):'Enter regex pattern.');
+            countBadge.textContent = (window.MTH_T?window.MTH_T("0 Matches"):'0 Matches');
             return;
           }
 
@@ -51,7 +51,7 @@
             }
           } catch (e) {
             matchesDiv.innerHTML = '<span class="text-rose-600">Regex compilation error: ' + e.message + '</span>';
-            countBadge.textContent = 'Error';
+            countBadge.textContent = (window.MTH_T?window.MTH_T("Error"):'Error');
           }
         }
 

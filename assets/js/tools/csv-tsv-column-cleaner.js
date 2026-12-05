@@ -11,8 +11,8 @@
         const text = dirtyIn.value;
         if (!text.trim()) {
           cleanOut.value = '';
-          statRows.textContent = '0 rows';
-          statDups.textContent = '0 duplicates';
+          statRows.textContent = (window.MTH_T?window.MTH_T("0 rows"):'0 rows');
+          statDups.textContent = (window.MTH_T?window.MTH_T("0 duplicates"):'0 duplicates');
           return;
         }
 

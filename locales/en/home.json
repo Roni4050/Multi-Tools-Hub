@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 363 Free Online Tools for Everyday Tasks",
+    "description": "Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free.",
+    "ogAlt": "MultiTools Hub Online Utility Suite"
+  },
+  "hero": {
+    "eyebrow": "363 in-browser utilities · Client-side execution · Zero uploads",
+    "h1": "Free Online Tools for Everyday Tasks",
+    "searchAriaLabel": "Search all 363 free online tools",
+    "searchPlaceholder": "Search 363 tools...",
+    "clearSearch": "Clear search",
+    "matchingTools": "Matching Tools",
+    "dismiss": "Dismiss",
+    "allMatchingShown": "All matching tools shown",
+    "kbdNavigate": "navigate",
+    "kbdOpen": "open",
+    "kbdClose": "close",
+    "tryLabel": "Try:",
+    "subtext": "Explore 363 free online tools for PDF conversion, image editing, calculators, and text utilities. No downloads or registration required. Fast, easy, and free."
+  },
+  "recents": {
+    "title": "Recently used tools",
+    "clearHistory": "Clear History",
+    "clearedToast": "Recent tools history cleared"
+  },
+  "popular": {
+    "eyebrow": "Curated selection",
+    "heading": "Popular Everyday Tools"
+  },
+  "categories": {
+    "eyebrow": "13 dedicated suites",
+    "heading": "Browse by Category",
+    "subtext": "All 363 tools organized into 13 dedicated suites with static crawlable pages.",
+    "toolsBadge": "{count} Tools",
+    "exploreSuite": "Explore Suite"
+  },
+  "featured": {
+    "eyebrow": "Specialist utilities",
+    "heading": "Featured Specialist Tools",
+    "subtext": "Dedicated utilities for digital publishers, media editors, and systems engineers."
+  },
+  "directory": {
+    "eyebrow": "Browse & filter",
+    "heading": "All Tools Directory",
+    "showingInitial": "Showing 24 of 363 tools",
+    "showingRange": "Showing {shown} of {total} tools",
+    "showingRangeInCat": "Showing {shown} of {total} tools in {category}",
+    "zeroToolsFound": "0 tools found matching your criteria",
+    "sortBy": "Sort by:",
+    "sortRecommended": "Recommended",
+    "sortNameAsc": "Name (A–Z)",
+    "sortNameDesc": "Name (Z–A)",
+    "sortCategory": "Category",
+    "resetFilters": "Reset Filters",
+    "scrollLeft": "Scroll categories left",
+    "scrollRight": "Scroll categories right",
+    "noResultsTitle": "No Matching Tools Found",
+    "noResultsDesc": "Try checking for typos or resetting your current category filter.",
+    "resetFilterAndSearch": "Reset Filter & Search",
+    "loadMore": "Load More Tools (+24)",
+    "favorites": "Favorites",
+    "allTools": "All Tools"
+  },
+  "searchDropdown": {
+    "recentSearches": "Recent Searches",
+    "clearAll": "Clear All",
+    "removeQuery": "Remove {query}",
+    "quickCategoryFilters": "Quick category filters",
+    "tipPrefix": "Tip: Type",
+    "tipMiddle": "or",
+    "tipSuffix": "for category filter",
+    "escToClose": "to close",
+    "searchOrSelect": "Search or select category",
+    "totalAvailable": "363 total tools available",
+    "oneToolFound": "1 tool found",
+    "toolsFoundFor": "{count} tools found for \"{query}\"",
+    "matchingRanked": "{count} matching tools ranked by relevance",
+    "noToolsMatching": "No tools found matching \"{query}\"",
+    "noToolsHint": "Try searching by general format (e.g., PDF, JPG, PNG, JSON, QR, Tax) or browse our 13 categories.",
+    "clearSearch": "Clear Search"
+  },
+  "architecture": {
+    "eyebrow": "Client-side architecture",
+    "heading": "Browser-Based Tools. Complete Control Over Your Files.",
+    "subtext": "MultiTools Hub runs utilities directly in your browser. Perform file conversions, document edits, and calculations locally on your own machine.",
+    "card1Title": "WebAssembly & Web Workers",
+    "card1Desc": "Execute demanding calculations and conversions directly in your browser using modern WebAssembly and asynchronous background workers.",
+    "card2Title": "Zero Server File Uploads",
+    "card2Desc": "Supported tools process documents, images, and data locally on your device. Your files are never uploaded to remote servers.",
+    "card3Title": "No Installation Required",
+    "card3Desc": "Instant access across desktop and mobile browsers. No software installation, subscriptions, or account creation needed.",
+    "card4Title": "Privacy by Default",
+    "card4Desc": "Your bookmarks and history remain strictly inside your browser's local storage and are never transmitted to external telemetry services."
+  }
+}

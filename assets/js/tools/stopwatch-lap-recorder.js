@@ -29,12 +29,12 @@
             clearInterval(timer);
             elapsed += Date.now() - startTime;
             isRunning = false;
-            btnToggle.textContent = 'Resume';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Resume"):'Resume');
           } else {
             startTime = Date.now();
             timer = setInterval(update, 10);
             isRunning = true;
-            btnToggle.textContent = 'Pause';
+            btnToggle.textContent = (window.MTH_T?window.MTH_T("Pause"):'Pause');
           }
         });
 
@@ -53,7 +53,7 @@
           elapsed = 0;
           laps = [];
           display.textContent = '00:00.00';
-          btnToggle.textContent = 'Start';
+          btnToggle.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
           lapsDiv.innerHTML = '';
         });
       });

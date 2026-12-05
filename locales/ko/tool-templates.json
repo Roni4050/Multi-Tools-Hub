@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - 무료 온라인 도구 | MultiTools Hub",
+  "tool.welcomeTpl": "무료 온라인 {name}에 오신 것을 환영합니다. 속도와 개인정보 보호를 위해 설계되어 모든 처리는 브라우저에서 100% 로컬로 실행되며 파일이나 민감한 매개변수가 서버로 업로드되지 않습니다. 즉각적이고 신뢰할 수 있는 결과로 {name} 작업을 손쉽게 처리하세요.",
+  "tool.metaEnjoyTpl": "무료 온라인 {name}. 서버 업로드 없는 빠르고 안전한 브라우저 처리 및 즉시 다운로드.",
+  "tool.uploadDragTitleTpl": "{name} 파일 업로드 또는 드래그 앤 드롭",
+  "tool.supportedInputsTpl": "지원 입력 형식: {inputs} • 출력 형식: {output} • 다중 파일 지원",
+  "tool.processConvertBtnTpl": "{name}(으)로 처리 및 변환",
+  "tool.howWorksTpl": "{name} 작동 원리",
+  "tool.faqKeepPrivateQ": "{name} 변환 시 내 파일의 개인정보는 어떻게 보호되나요?",
+  "tool.faqKeepPrivateA": "모든 디코딩과 인코딩은 JavaScript와 WebAssembly를 사용하여 웹 브라우저 내부에서 100% 로컬로 실행됩니다. 파일은 외부 서버에 업로드되거나 클라우드에 저장되지 않습니다.",
+  "tool.faqBatchQ": "여러 {fmt} 파일을 일괄 변환할 수 있나요?",
+  "tool.faqBatchA": "네. 여러 {fmt} 파일을 한 번에 대기열에 추가하고, 변환된 각 파일을 개별적으로 다운로드하거나 \"모두 ZIP으로 다운로드\"를 클릭하여 일괄 내보내기할 수 있습니다.",
+  "tool.faqDetailsQ": "{name}의 형식 세부 정보 및 제한 사항은 무엇인가요?",
+  "tool.viewAll300": "300개 도구 모두 보기",
+  "tool.relatedUtilities": "관련 유틸리티"
+}

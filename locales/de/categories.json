@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "home": "Startseite",
+    "categories": "Kategorien",
+    "inBrowserToolsCount": "{count} Browser-Tools",
+    "filterPlaceholder": "{count} {name}-Tools filtern...",
+    "clearFilter": "Filter löschen",
+    "showingAll": "Alle {count} Tools werden angezeigt",
+    "showingFiltered": "Zeige {matched} von {total} Tools",
+    "inBrowserBadge": "100 % im Browser",
+    "noMatchTitle": "Keine passenden Tools in {name}",
+    "noMatchDesc": "Versuchen Sie es mit einem anderen Suchbegriff oder erkunden Sie unten weitere Kategorien.",
+    "resetFilter": "Filter zurücksetzen",
+    "exploreTitle": "Weitere spezialisierte Suiten entdecken",
+    "exploreDesc": "363 kostenlose clientseitige Tools in 13 durchdachten Suiten.",
+    "allTools": "Alle Tools",
+    "pageTitleSuffix": "({count} kostenlose Online-Tools) | MultiTools Hub",
+    "metaDescSuffix": "Entdecken Sie {count} kostenlose Browser-Tools. Ohne Uploads, schnell und zu 100 % privat.",
+    "collectionSuffix": "{name}-Tool-Sammlung"
+  },
+  "items": {
+    "pdf": {
+      "shortName": "PDF-Suite",
+      "name": "PDF-Suite",
+      "h1": "Kostenlose Online-PDF-Tools & Dokumentenkonverter",
+      "homeDesc": "PDF-Dokumente konvertieren, komprimieren, extrahieren, zusammenführen und teilen.",
+      "description": "Konvertieren, komprimieren, zusammenführen, teilen und extrahieren Sie PDF-Dokumente direkt im Browser. Schnelle, sichere und zu 100 % private clientseitige Verarbeitung."
+    },
+    "converters": {
+      "shortName": "Konverter",
+      "name": "Konverter-Suite",
+      "h1": "Kostenlose Online-Datei-, Einheiten- & Formatkonverter",
+      "homeDesc": "Bilder, Einheiten, Währungen, Maße und Dateien umwandeln.",
+      "description": "Universelle Konvertierungswerkzeuge für Bilder, Videoformate, Einheiten, Maße, Währungen und Datenstrukturen mit sofortiger Verarbeitung im Browser."
+    },
+    "developer": {
+      "shortName": "Entwickler",
+      "name": "Entwickler-Suite",
+      "h1": "Unverzichtbare Online-Entwicklertools & Formatierer",
+      "homeDesc": "JSON-, JWT-, SQL-Formatierer, Regex-Tester, UUIDs und Dev-Tools.",
+      "description": "Formatieren, validieren, debuggen und prüfen Sie JSON, JWT, SQL, Regex-Muster, UUIDs und Netzwerkdaten ganz ohne Server-Telemetrie."
+    },
+    "utility": {
+      "shortName": "Dienstprogramme",
+      "name": "Dienstprogramme-Suite",
+      "h1": "Praktische Alltagsrechner & Online-Dienstprogramme",
+      "homeDesc": "QR-Codes, Barcodes, Passwörter, Timer, Rechner und Helfer.",
+      "description": "Nützliche Alltagshelfer wie QR-Code-Generatoren, Passwort-Analysen, Barcodes, Datumsrechner und schnelle Dienstprogramme."
+    },
+    "finance": {
+      "shortName": "Finanzen & Steuern",
+      "name": "Finanz- & Steuer-Suite",
+      "h1": "Kostenlose Online-Finanz-, Kredit- & Steuerrechner",
+      "homeDesc": "Umsatzsteuer, MwSt., Zinseszins, Kredite und Rechnungsrechner.",
+      "description": "Berechnen Sie Umsatzsteuer, Mehrwertsteuer, Zinseszins, Hypothekenraten, Autokredite, Gewinnmargen und grenzüberschreitende Handelsrechnungen."
+    },
+    "image": {
+      "shortName": "Bild-Tools",
+      "name": "Bild-Tools-Suite",
+      "h1": "Kostenlose browserbasierte Bildbearbeitungs- & Skalierungstools",
+      "homeDesc": "Bilder skalieren, zuschneiden, komprimieren, Paletten extrahieren und bearbeiten.",
+      "description": "Skalieren, beschneiden, konvertieren und optimieren Sie Bilder oder extrahieren Sie Farbpaletten direkt auf Ihrem Gerät mit leistungsstarker Browser-Canvas-Technologie."
+    },
+    "creator": {
+      "shortName": "Creator",
+      "name": "Creator- & Social-Suite",
+      "h1": "Spezialisierte Tools für Digital Creator & Publisher",
+      "homeDesc": "Amazon KDP-Beschnitt, YouTube-Tags, Etsy-Gebühren und Etiketten-Tools.",
+      "description": "Speziell entwickelte Werkzeuge für Amazon KDP-Publisher, Etsy-Händler, Videoeditoren und Digital Creator zur Berechnung von Beschnitt, Gebühren, Tags und Sicherheitsbereichen."
+    },
+    "text": {
+      "shortName": "Text & Listen",
+      "name": "Text- & Listen-Suite",
+      "h1": "Tools für Textbearbeitung, Diff-Vergleiche & Listenbereinigung",
+      "homeDesc": "Diff-Vergleich, Duplikatfinder, Groß-/Kleinschreibung und Wortzähler.",
+      "description": "Vergleichen Sie Textunterschiede, entfernen Sie Duplikate, sortieren Sie Zeilen, ändern Sie die Groß-/Kleinschreibung, zählen Sie Wörter und bereinigen Sie formatierte Texte im Stapel."
+    },
+    "productivity": {
+      "shortName": "Produktivität",
+      "name": "Produktivitäts-Suite",
+      "h1": "Tools für Fokus, Zeitmanagement & produktive Arbeitsabläufe",
+      "homeDesc": "Pomodoro-Fokus-Timer, Datumsrechner und Meeting-Planer.",
+      "description": "Steigern Sie Ihre tägliche Produktivität mit Pomodoro-Timern, Arbeitstagerechnern, Meeting-Planern und fokussierten Zeiterfassungs-Tools."
+    },
+    "seo": {
+      "shortName": "SEO",
+      "name": "SEO- & Webmaster-Suite",
+      "h1": "Kostenlose Online-SEO-Tools & Webmaster-Werkzeuge",
+      "homeDesc": "SERP-Vorschauen, Meta-Tags, Sitemaps, robots.txt und Weiterleitungen.",
+      "description": "Erstellen Sie XML-Sitemaps, robots.txt-Dateien, .htaccess-Weiterleitungsregeln, Canonical-Tags und Vorschauen für Google-SERP-Snippets."
+    },
+    "usa-lifestyle": {
+      "shortName": "US-Standards",
+      "name": "US-Standards-Suite",
+      "h1": "Rechner für US-Standards, Größen & Steuern",
+      "homeDesc": "Avery-Etiketten, W-2-Steuerschätzer und US-Größenberechnungen.",
+      "description": "Rechner und Vorlagen, die speziell auf US-Standards, Avery-Etikettenlayouts, W-2-Steuerschätzungen und imperiale Maße abgestimmt sind."
+    },
+    "health": {
+      "shortName": "Gesundheit",
+      "name": "Gesundheits- & Fitness-Suite",
+      "h1": "Rechner für Gesundheit, Ernährung & Körperwerte",
+      "homeDesc": "BMI, BMR, TDEE, Körperfett, Kalorienverbrauch und Flüssigkeitsbedarf.",
+      "description": "Berechnen Sie BMI, BMR, TDEE, Körperfettanteil, Zielherzfrequenz und täglichen Kalorienverbrauch anhand validierter physiologischer Formeln."
+    },
+    "global": {
+      "shortName": "Welthandel",
+      "name": "Welthandels-Suite",
+      "h1": "Rechner für internationalen Handel, Zölle & Zolltarife",
+      "homeDesc": "HS-Codes, Einfuhrzölle, Zollabgaben und Incoterms-Abfragen.",
+      "description": "Schlagen Sie HS-Codes nach, schätzen Sie Einfuhrzölle, navigieren Sie durch die Incoterms-2020-Regeln und führen Sie internationale Handelsberechnungen durch."
+    }
+  }
+}

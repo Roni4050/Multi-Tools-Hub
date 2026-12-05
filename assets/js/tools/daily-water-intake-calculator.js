@@ -19,7 +19,7 @@
           const glasses = Math.round(floz / 8);
 
           lOut.textContent = liters + ' Liters';
-          cupsOut.textContent = 'Approx. ' + glasses + ' Glasses (8 oz each) / ' + floz + ' fl oz';
+          cupsOut.textContent = (window.MTH_T?window.MTH_T("Approx.")+" ":'Approx. ') + glasses + ' Glasses (8 oz each) / ' + floz + ' fl oz';
         }
 
         wIn.addEventListener('input', calculate);

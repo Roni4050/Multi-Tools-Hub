@@ -39,7 +39,7 @@
 
           const minW = (18.5 * meters * meters).toFixed(1);
           const maxW = (24.9 * meters * meters).toFixed(1);
-          healthyEl.textContent = 'Healthy Weight Range: ' + minW + ' - ' + maxW + ' kg';
+          healthyEl.textContent = (window.MTH_T?window.MTH_T("Healthy Weight Range:")+" ":'Healthy Weight Range: ') + minW + ' - ' + maxW + ' kg';
         }
 
         [hIn, hUnit, wIn, wUnit].forEach(el => el.addEventListener('input', calculate));

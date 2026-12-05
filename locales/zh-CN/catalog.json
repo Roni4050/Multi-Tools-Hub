@@ -1,0 +1,1817 @@
+{
+  "htaccess-redirect-generator": {
+    "name": ".htaccess 重定向规则生成器",
+    "title": ".htaccess 301/302 重定向规则生成器 - Apache URL 重写",
+    "description": "生成 Apache .htaccess 301 永久重定向和 302 临时重定向、HTTP 强制跳转 HTTPS 以及 WWW 重定向规则。"
+  },
+  "add-subtract-dates-calculator": {
+    "name": "日期加减天数计算器",
+    "title": "日期加减天数计算器 - 未来与过去日期计算",
+    "description": "从起始日期加上或减去任意天数、周数、月数或年数，精确计算未来或过去的日期。"
+  },
+  "add-prefix-suffix-lines": {
+    "name": "文本行批量添加前缀与后缀",
+    "title": "文本行批量添加前缀与后缀 - 批量行首/行尾追加工具",
+    "description": "为多行文本批量添加前缀、追加后缀，或用引号、括号、HTML 标签包裹文本行。"
+  },
+  "age-calculator": {
+    "name": "年龄计算器与生日倒计时",
+    "title": "年龄计算器 - 精确年、月、日及下次生日倒计时",
+    "description": "精确计算您的年龄（以年、月、日、小时和分钟计），并提供距离下一次生日的倒计时。"
+  },
+  "kdp-bleed-calculator": {
+    "name": "Amazon KDP 与印刷出血位计算器 - 书脊宽度与封面蓝图",
+    "title": "Amazon KDP 与印刷出血位计算器 - 书脊宽度与封面蓝图 | MultiTools Hub",
+    "description": "精确计算 Amazon KDP 封面尺寸、书脊宽度以及 0.125 英寸印刷出血边距（支持英寸和 300 DPI 像素单位），提供交互式可视化蓝图模板生成器。"
+  },
+  "angle-converter": {
+    "name": "角度换算器",
+    "title": "角度换算器 - 度、弧度与百分度",
+    "description": "在度（°）、弧度（rad）、百分度（grad）和角分之间换算几何与三角角度。"
+  },
+  "area-converter": {
+    "name": "面积换算器",
+    "title": "面积换算器 - 平方英尺、平方米、英亩与公顷",
+    "description": "在平方英尺（sq ft）、平方米（sq m）、英亩和公顷之间换算房产、土地和房间表面积。"
+  },
+  "aspect-ratio-calculator": {
+    "name": "宽高比与 4MP 放大分辨率计算器",
+    "title": "宽高比与 4MP 放大分辨率计算器",
+    "description": "即时计算精确宽高比（16:9、9:16、4:5）和总百万像素（Megapixels），验证图库网站（Adobe Stock、Shutterstock）的 4MP 投稿门槛，并计算放大尺寸。"
+  },
+  "aspect-ratio-lock-box": {
+    "name": "宽高比锁定框预览器",
+    "title": "宽高比锁定框计算器与响应式画布预览器",
+    "description": "计算标准 16:9、4:3、1:1、21:9 和 9:16 宽高比的匹配尺寸，支持实时响应式方框预览与 CSS 代码生成。"
+  },
+  "auto-loan-calculator": {
+    "name": "汽车贷款与月供计算器",
+    "title": "汽车贷款与月供计算器 - 月供金额与税费",
+    "description": "综合考虑车辆价格、首付金额、旧车折抵、销售税率、年利率（APR）和贷款期限，计算每月汽车贷款还款额。"
+  },
+  "avery-5160-label-maker": {
+    "name": "Avery 5160 / 回邮地址标签批量制作工具",
+    "title": "Avery 5160 / 回邮地址标签批量制作工具 - 每页 30 枚排版",
+    "description": "直接在浏览器中排版并打印标准 8.5x11 英寸 US Letter 纸张的 30 格 Avery 5160 回邮地址标签。"
+  },
+  "avif-to-bmp": {
+    "name": "AVIF 转 BMP 转换器",
+    "title": "AVIF 转 BMP 转换器 - 免费在线将 AVIF 转换为 BMP",
+    "description": "免费在线将 AVIF 图像转换为 BMP 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "avif-to-gif": {
+    "name": "AVIF 转 GIF 转换器",
+    "title": "AVIF 转 GIF 转换器 - 免费在线将 AVIF 转换为 GIF",
+    "description": "免费在线将 AVIF 图像转换为 GIF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "avif-to-jpg": {
+    "name": "AVIF 转 JPG 转换器",
+    "title": "AVIF 转 JPG 转换器 - 免费在线将 AVIF 转换为 JPG",
+    "description": "免费在线将 AVIF 图像转换为 JPG 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "avif-to-pdf": {
+    "name": "AVIF 转 PDF",
+    "title": "AVIF 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将新一代 AVIF 图像转换为通用可查看的 PDF 文档。"
+  },
+  "avif-to-png": {
+    "name": "AVIF 转 PNG 转换器",
+    "title": "AVIF 转 PNG 转换器 - 免费在线将 AVIF 转换为 PNG",
+    "description": "免费在线将 AVIF 图像转换为 PNG 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "avif-to-webp": {
+    "name": "AVIF 转 WebP 转换器",
+    "title": "AVIF 转 WebP 转换器 - 免费在线将 AVIF 转换为 WebP",
+    "description": "免费在线将 AVIF 图像转换为 WebP 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "barcode-generator": {
+    "name": "条形码生成器（Code128、EAN-13、UPC-A）",
+    "title": "条形码生成器 - Code128、EAN-13、UPC-A 与 Code39",
+    "description": "生成高分辨率零售与库存条形码（Code128、EAN-13、UPC-A、Code39），支持校验位验证及 SVG/PNG 下载。"
+  },
+  "base64-file-data-url-generator": {
+    "name": "Base64 文件与字体 Data URL 生成器",
+    "title": "Base64 文件与字体 Data URL 生成器 - 图像、字体、PDF 与图标",
+    "description": "将本地图像（PNG、SVG、JPG、WebP）、网页字体（WOFF2、TTF）和文档转换为内联 Base64 Data URL，并生成即用型 CSS @font-face 或 HTML &lt;img&gt; 标签。"
+  },
+  "base64-to-image": {
+    "name": "Base64 字符串转图像解码器",
+    "title": "Base64 字符串转图像解码器 - 预览与下载",
+    "description": "将原始 Base64 字符串或 Data URI 解码为可下载的图像文件，支持自动 MIME 类型检测（PNG、JPEG、WebP、SVG、GIF）。"
+  },
+  "base64-text-encoder-decoder": {
+    "name": "Base64 文本编码器与解码器",
+    "title": "Base64 文本编码器与解码器 - 在线 Base64 UTF-8 工具",
+    "description": "将纯文本编码为 Base64 或将 Base64 字符串解码为 UTF-8 文本，完整支持国际 Unicode 字符。"
+  },
+  "binary-octal-hex-translator": {
+    "name": "二进制、八进制与十六进制文本转换器",
+    "title": "二进制、八进制与十六进制文本转换器 - ASCII 与字节编码",
+    "description": "将纯文本转换为二进制（01001000）、十六进制和八进制表示，并支持即时解码。"
+  },
+  "bmp-to-avif": {
+    "name": "BMP 转 AVIF 转换器",
+    "title": "BMP 转 AVIF 转换器 - 免费在线将 BMP 转换为 AVIF",
+    "description": "免费在线将 BMP 图像转换为 AVIF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "bmp-to-gif": {
+    "name": "BMP 转 GIF 转换器",
+    "title": "BMP 转 GIF 转换器 - 免费在线将 BMP 转换为 GIF",
+    "description": "免费在线将 BMP 图像转换为 GIF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "bmp-to-jpg": {
+    "name": "BMP 转 JPG 转换器",
+    "title": "BMP 转 JPG 转换器 - 免费在线将 BMP 转换为 JPG",
+    "description": "免费在线将 BMP 图像转换为 JPG 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "bmp-to-pdf": {
+    "name": "BMP 转 PDF",
+    "title": "BMP 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将未压缩的 Windows 位图（BMP）图形转换为标准 PDF 文档。"
+  },
+  "bmp-to-tiff": {
+    "name": "BMP 转 TIFF 转换器",
+    "title": "BMP 转 TIFF 转换器 - 免费在线将 BMP 转换为 TIFF",
+    "description": "免费在线将 BMP 图像转换为 TIFF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "bmr-tdee-calculator": {
+    "name": "BMR 与每日热量消耗（TDEE）计算器",
+    "title": "BMR 与 TDEE 计算器 - 基础代谢率与维持热量",
+    "description": "使用 Mifflin-St Jeor 公式计算您的基础代谢率（BMR）和每日总能量消耗（TDEE）。"
+  },
+  "body-fat-calculator": {
+    "name": "体脂率计算器",
+    "title": "体脂率计算器 - 美国海军围度测量法",
+    "description": "使用官方美国海军体围卷尺测量公式估算体脂率与瘦体重。"
+  },
+  "bmi-calculator": {
+    "name": "身体质量指数（BMI）计算器",
+    "title": "身体质量指数（BMI）与理想体重范围计算器 - WHO 标准",
+    "description": "根据 WHO 指南计算您的 BMI、体重分类（偏瘦、正常、超重、肥胖）以及建议的健康体重范围。"
+  },
+  "break-even-calculator": {
+    "name": "盈亏平衡点计算器",
+    "title": "盈亏平衡点计算器 - 销量与营收分析",
+    "description": "根据固定运营成本和单位变动成本，精确计算实现收支平衡所需的产品销量或服务小时数。"
+  },
+  "browser-storage-inspector": {
+    "name": "浏览器 LocalStorage 与 Cookie 检查器",
+    "title": "浏览器 LocalStorage 与 Cookie 检查器 - 存储占用与同源键值查看器",
+    "description": "安全检查当前源（Origin）键名，估算 localStorage 和 sessionStorage 的字节占用大小，添加或删除测试键值，并了解浏览器同源安全策略。"
+  },
+  "bulk-image-resizer": {
+    "name": "批量图像调整大小与裁剪工具 - 免费批处理工具",
+    "title": "批量图像调整大小与裁剪工具 - 免费批处理工具 | MultiTools Hub",
+    "description": "在浏览器中同时调整和裁剪数十张图像。支持保持宽高比、自定义像素尺寸、居中裁剪，并全部打包为 ZIP 下载。100% 保护隐私。"
+  },
+  "bulk-webp-converter": {
+    "name": "批量 WebP 转换器 - 压缩并转换为 WebP、JPG、PNG",
+    "title": "批量 WebP 转换器 - 压缩并转换为 WebP、JPG、PNG | MultiTools Hub",
+    "description": "批量将最多 50 张图像转换为 WebP、JPEG 或 PNG。提供实时文件体积节省计算器、可调画质滑块及一键 ZIP 下载。100% 客户端本地处理。"
+  },
+  "business-days-calculator": {
+    "name": "工作日天数计算器",
+    "title": "工作日天数计算器 - 排除周末与节假日",
+    "description": "计算两个日期之间的有效工作日天数，自动排除周六、周日以及可选的法定节假日。"
+  },
+  "canonical-hreflang-generator": {
+    "name": "Canonical 与 hreflang 标签生成器",
+    "title": "Canonical 与 hreflang 标签生成器 - 重复内容与多语言 SEO",
+    "description": "避免重复内容惩罚，并为全球 SEO 配置国际多语言 hreflang 属性。"
+  },
+  "case-converter": {
+    "name": "字母大小写转换器",
+    "title": "字母大小写转换器 - 全大写、全小写、标题大小写、驼峰与蛇形命名",
+    "description": "在全大写（UPPERCASE）、全小写（lowercase）、标题大小写（Title Case）、句首大写（Sentence case）、小驼峰（camelCase）、大驼峰（PascalCase）、蛇形（snake_case）和短横线（kebab-case）之间转换文本大小写。"
+  },
+  "char-encoding-byte-checker": {
+    "name": "字符编码与字节长度检查器",
+    "title": "字符编码与字节长度检查器 - UTF-8、UTF-16、ASCII 与十六进制",
+    "description": "精确检查 UTF-8、UTF-16 和 ASCII 字符编码下的字节长度，检测多字节表情符号（Emoji），并查看 Unicode 码点。"
+  },
+  "cidr-ipv4-calculator": {
+    "name": "CIDR 子网与 IPv4 地址范围计算器",
+    "title": "CIDR 子网与 IPv4 地址范围计算器 - 子网掩码、可用主机数与广播地址",
+    "description": "计算 IPv4 CIDR 子网掩码、网络地址、广播 IP、可用主机范围和通配符掩码，适用于网络工程与云端 VPC 配置。"
+  },
+  "coin-flip-dice-roller": {
+    "name": "抛硬币与多面骰子模拟器",
+    "title": "抛硬币与骰子模拟器 - d6、d20、d100 与 3D CSS 动画",
+    "description": "投掷虚拟硬币（正面/反面）或掷多面桌面 RPG 骰子（d4、d6、d8、d10、d12、d20、d100），并支持历史记录追踪。"
+  },
+  "final-grade-exam-calculator": {
+    "name": "大学与高中期末考试成绩计算器",
+    "title": "大学与高中期末考试成绩计算器 | MultiTools Hub",
+    "description": "计算期末考试需要达到多少分才能及格或获得 A、B、C 等级。包含加权学期平时成绩计算器及美国 4.0 GPA 换算。"
+  },
+  "color-blindness-simulator": {
+    "name": "色盲视觉模拟器",
+    "title": "色盲视觉模拟器 - 红色盲、绿色盲与蓝色盲配色检测",
+    "description": "模拟您的品牌色彩和设计调色板在红色盲（Protanopia）、绿色盲（Deuteranopia）和蓝色盲（Tritanopia）用户眼中的视觉效果。"
+  },
+  "color-contrast-checker": {
+    "name": "色彩对比度检查器（WCAG AA/AAA）",
+    "title": "色彩对比度检查器（WCAG AA/AAA）- 无障碍可访问性测试",
+    "description": "精确计算文本前景色与背景色之间的亮度对比度，验证是否符合 WCAG 2.1 AA 和 AAA 无障碍标准。"
+  },
+  "color-palette-extractor": {
+    "name": "调色板与 HEX 取色提取器 - 采样主色调",
+    "title": "调色板与 HEX 取色提取器 - 采样主色调 | MultiTools Hub",
+    "description": "从任意图像中提取前 8 种主色调与协调色。一键复制 HEX、RGB、HSL 色值，导出 CSS 变量，并直接联动我们的 SVG 色彩编辑器。"
+  },
+  "color-shade-tint-generator": {
+    "name": "颜色明度、暗度与单色调生成器",
+    "title": "颜色浅色与深色渐变生成器 - HEX 调色板工作室",
+    "description": "基于任意基础 HEX 颜色生成 10 级浅色（混入白色）和 10 级深色（混入黑色）色阶，支持一键复制。"
+  },
+  "compound-interest-calculator": {
+    "name": "复利与投资增长计算器",
+    "title": "复利与投资增长计算器 - 财富增长测算",
+    "description": "根据初始本金、每月定期定投金额、年化利率和复利频率，计算长期复利投资增长收益。"
+  },
+  "concrete-gravel-mulch-calculator": {
+    "name": "混凝土、碎石与覆盖物用量计算器",
+    "title": "混凝土、碎石与覆盖物用量计算器 - 园林建材测算",
+    "description": "计算庭院、地面浇筑及园林花坛所需的混凝土、碎石和花园覆盖物的立方码、立方英尺及 60 磅/80 磅袋装数量。"
+  },
+  "csp-header-builder": {
+    "name": "内容安全策略（CSP）响应头生成器",
+    "title": "内容安全策略（CSP）响应头生成器 - XSS 防御工具",
+    "description": "配置并生成可靠的 HTTP Content-Security-Policy 响应头与 HTML meta 标签，支持 default-src、script-src、img-src 和 frame-ancestors 等指令。"
+  },
+  "conversion-bounce-rate-calculator": {
+    "name": "转化率与跳出率计算器",
+    "title": "转化率与跳出率计算器 - 漏斗分析工具",
+    "description": "计算不同网站流量群体的转化率（CR %）、跳出率及潜在客户获取百分比。"
+  },
+  "cooking-measurement-converter": {
+    "name": "烹饪计量单位换算器",
+    "title": "烹饪计量与体积换算助手 - 量杯、汤匙与克",
+    "description": "在量杯、汤匙、茶匙、毫升和盎司之间换算厨房计量单位，支持常见食材密度查询。"
+  },
+  "cors-header-explainer": {
+    "name": "CORS 响应头与预检请求解析工具",
+    "title": "CORS 响应头与预检请求解析器 - 跨域资源共享助手",
+    "description": "诊断并配置跨域资源共享（CORS）响应头：Access-Control-Allow-Origin、Methods、Headers，并模拟 OPTIONS 预检请求。"
+  },
+  "countdown-event-widget": {
+    "name": "活动倒计时小组件配置器",
+    "title": "活动倒计时小组件配置器 - 实时天数、小时与可嵌入 HTML 代码片段",
+    "description": "为产品发布、黑色星期五促销、婚礼或考试创建可自定义的实时倒计时器，并生成可嵌入的响应式 HTML/CSS 代码片段。"
+  },
+  "countdown-timer-alarm": {
+    "name": "带声音提醒的倒计时器",
+    "title": "倒计时器与闹钟 - 全屏厨房与会议计时器",
+    "description": "设置自定义分钟和秒数的倒计时器，支持全屏模式与循环 Web Audio 提示音。"
+  },
+  "cron-expression-builder": {
+    "name": "Cron 表达式生成器与预览工具",
+    "title": "Cron 表达式生成器与调度预览 - 易读 Crontab 工具",
+    "description": "通过直观的界面选择器构建 5 字段 Cron 调度语法，并以通俗易懂的方式预览未来触发时间。"
+  },
+  "css-beautifier-minifier": {
+    "name": "CSS 格式化与压缩工具",
+    "title": "CSS 格式化与压缩工具 - 在线 CSS 美化与优化",
+    "description": "用清晰的大括号和缩进格式化杂乱的样式表，或压缩 CSS 以加快网页加载速度。"
+  },
+  "css-border-radius-generator": {
+    "name": "CSS Border-Radius 圆角生成器",
+    "title": "CSS Border-Radius 生成器 - 可视化 8 点平滑圆角制作",
+    "description": "通过交互式可视化拖拽画布与代码生成器，创建自然曲线形状、胶囊样式及自定义 8 点非对称 CSS border-radius 设计。"
+  },
+  "css-box-shadow-generator": {
+    "name": "CSS Box-Shadow 阴影生成器",
+    "title": "CSS Box-Shadow 生成器 - 可视化多层阴影设计师",
+    "description": "设计现代美观的 CSS 盒阴影效果，支持实时交互预览、多层阴影叠加、内阴影（inset）、模糊度、扩展半径、颜色调整以及即时 CSS 代码输出。"
+  },
+  "css-clip-path-generator": {
+    "name": "CSS Clip-Path 裁剪形状生成器",
+    "title": "CSS Clip-Path 形状制作器 - 多边形、圆形与三角形生成器",
+    "description": "设计自定义 CSS clip-path 裁剪形状，包括多边形、圆形、星形、箭头、六边形和对话气泡，支持实时视觉预览与 CSS 代码导出。"
+  },
+  "css-flexbox-grid-helper": {
+    "name": "CSS Flexbox 与 Grid 布局演练助手",
+    "title": "CSS Flexbox 与 CSS Grid 交互式演练场及布局生成器",
+    "description": "通过可视化交互操作与实时生成的 CSS，灵活调试 flex-direction、justify-content、align-items、gap 以及 CSS grid-template 布局。"
+  },
+  "csv-tsv-column-cleaner": {
+    "name": "CSV / TSV 列清洗与去重工具",
+    "title": "CSV 与 TSV 列清洗、去重与清理工具",
+    "description": "清洗杂乱的 CSV 和 TSV 电子表格：去除单元格首尾空格、删除空行、按主键列去除重复项并修复破损引号。"
+  },
+  "csv-column-extractor": {
+    "name": "CSV 列提取器与查看器",
+    "title": "CSV 列提取器与查看器 - 筛选、重排与导出列",
+    "description": "从 CSV 数据集中提取指定列、重新排列列顺序、筛选行、预览格式化表格，并完全离线导出自定义 CSV 或 JSON 文件。"
+  },
+  "csv-to-json": {
+    "name": "CSV 转 JSON 转换器",
+    "title": "CSV 转 JSON 转换器 - 将表格 CSV 转换为 JSON 数组",
+    "description": "将电子表格 CSV 或 TSV 数据转换为整洁、结构化的 JSON 对象数组，并支持自动类型解析。"
+  },
+  "qr-code-generator": {
+    "name": "自定义 QR 二维码生成器 - 矢量 SVG 与高清 PNG",
+    "title": "自定义 QR 二维码生成器 - 矢量 SVG 与高清 PNG | MultiTools Hub",
+    "description": "为网站、Wi-Fi 网络、电子名片（vCard）和电子邮件生成高分辨率 QR 二维码。支持自定义配色、容错等级及清晰 SVG 与 PNG 导出。100% 免费。"
+  },
+  "customs-duty-calculator": {
+    "name": "关税与落地成本估算器",
+    "title": "关税与落地成本估算器 - 进口关税与港口费用",
+    "description": "估算商业进口货物的总落地成本，涵盖 CIF 货值、进口关税、报关代理费和港口维护费。"
+  },
+  "daily-water-intake-calculator": {
+    "name": "每日饮水量计算器",
+    "title": "每日饮水量计算器 - 根据体重、运动量与气候计算补水需求",
+    "description": "根据体重和运动强度计算您每日建议的饮水量（以升、液盎司和杯数计）。"
+  },
+  "data-transfer-speed-converter": {
+    "name": "数据传输速度换算器",
+    "title": "数据传输速度换算器 - Mbps、MB/s、Gbps 与下载时间",
+    "description": "在网络带宽（兆比特/秒）与文件下载速度（兆字节/秒）之间换算，并计算预计下载耗时。"
+  },
+  "date-difference-calculator": {
+    "name": "日期差值与间隔天数计算器",
+    "title": "日期差值计算器 - 计算两个日期间的天数、周数与月数",
+    "description": "精确计算任意两个日历日期之间的天数、周数、月数和年数，并附带工作日明细。"
+  },
+  "debt-snowball-avalanche-calculator": {
+    "name": "债务还清 / 雪球法与雪崩法规划器",
+    "title": "债务还清 / 雪球法与雪崩法规划器 - 加速无债生活",
+    "description": "对比债务雪球法（心理激励优势）与债务雪崩法（利息节省最大化）的还款效果。"
+  },
+  "digital-storage-converter": {
+    "name": "数字存储容量换算器",
+    "title": "数字存储容量换算器 - Byte、KB、MB、GB、TB 与 PB（二进制与十进制）",
+    "description": "在字节（Bytes）、千字节（KB）、兆字节（MB）、吉字节（GB）、太字节（TB）和拍字节（PB）之间换算数据存储容量。"
+  },
+  "discount-sale-price-calculator": {
+    "name": "折扣、优惠券与促销价计算器",
+    "title": "折扣、优惠券与促销价计算器 - 叠加优惠测算",
+    "description": "计算打折比例、叠加促销优惠券、清仓折扣以及当地消费税后的最终价格。"
+  },
+  "dpi-print-dimension-calculator": {
+    "name": "DPI 与印刷尺寸计算器",
+    "title": "DPI 与印刷尺寸计算器 - 像素转英寸与厘米",
+    "description": "根据像素分辨率，在 300 DPI（照片冲印）、150 DPI（海报）和 72 DPI（网页显示）下计算英寸和厘米印刷尺寸。"
+  },
+  "duplicate-word-finder": {
+    "name": "段落重复词查找器",
+    "title": "重复词查找器 - 高亮连续重复词与高频词汇",
+    "description": "查找文本中误写的连续重复单词（例如 &quot;the the&quot;、&quot;in in&quot;）及重复短语，并通过实时视觉高亮分析高频词汇出现次数。"
+  },
+  "electricity-cost-calculator": {
+    "name": "电器功率与每月电费计算器",
+    "title": "电器功率与每月电费计算器 - 家电能耗测算",
+    "description": "计算电脑、矿机、空调和家用电器的每日、每月及每年电费支出。"
+  },
+  "emergency-fund-calculator": {
+    "name": "应急备用金目标计算器",
+    "title": "应急备用金目标计算器 - 3 个月、6 个月与 12 个月安全垫",
+    "description": "根据每月的房租、饮食、水电费及债务还款等必要支出，精确计算 3 个月、6 个月和 12 个月的应急备用金目标金额。"
+  },
+  "energy-converter": {
+    "name": "能量与热量换算器",
+    "title": "能量与热量换算器 - 焦耳、卡路里、千瓦时（kWh）、BTU",
+    "description": "在焦耳（J）、千焦（kJ）、大卡/卡路里（kcal）、千瓦时（kWh）和英热单位（BTU）之间换算能量与热量。"
+  },
+  "etsy-title-tag-checker": {
+    "name": "Etsy 商品标题与标签字数检查器",
+    "title": "Etsy 商品标题与标签字数检查器 - 140 字符与 13 个标签",
+    "description": "检查 Etsy 商品标题字符数（上限 140 个字符），并验证全部 13 个 Etsy 搜索标签是否符合每个标签最多 20 个字符的严格限制以及重复标签检测。"
+  },
+  "ecommerce-fee-calculator": {
+    "name": "Etsy、eBay 与 Amazon FBA 费用及利润计算器（美国站）",
+    "title": "Etsy、eBay 与 Amazon FBA 费用及利润计算器（美国站） | MultiTools Hub",
+    "description": "精确计算 2026 年 Etsy、eBay 和 Amazon FBA 销售费用、净利润率、投资回报率（ROI）及盈亏平衡价格。100% 免费、实时、客户端本地计算。"
+  },
+  "event-ticket-rsvp-maker": {
+    "name": "活动门票与 RSVP 邀请卡制作器",
+    "title": "活动门票与 RSVP 邀请卡制作器 - 带撕裂副券门票",
+    "description": "设计带有易撕副券、连续座位编号、条形码以及活动日期/场地信息的入场门票。"
+  },
+  "extract-emails-from-text": {
+    "name": "从文本中提取电子邮箱地址",
+    "title": "从文本中提取电子邮箱地址 - 批量邮箱提取与过滤工具",
+    "description": "从无格式文本、日志、文档和代码块中查找、提取并去重所有有效的电子邮箱地址。"
+  },
+  "extract-phone-numbers": {
+    "name": "从文本中提取电话号码",
+    "title": "从文本中提取电话号码 - 电话号码抓取与格式化工具",
+    "description": "从无格式文本、电子邮件和联系人记录中查找、解析并提取国际及美国电话号码。"
+  },
+  "extract-urls-from-text": {
+    "name": "从文本与 HTML 中提取 URL 链接",
+    "title": "从文本与 HTML 中提取 URL 链接 - 批量链接抓取与导出工具",
+    "description": "从杂乱文本、日志或 HTML 标记中提取所有 HTTP、HTTPS 和 FTP 网址，并支持去除重复项。"
+  },
+  "favicon-generator": {
+    "name": "Favicon 与 PWA 应用图标生成器 - ZIP 打包构建工具",
+    "title": "Favicon 与 PWA 应用图标生成器 - ZIP 打包构建工具 | MultiTools Hub",
+    "description": "免费 Favicon 与 PWA 应用图标生成器。将任意图像或徽标转换为 16x16、32x32、48x48、180x180 Apple Touch、192x192 及 512x512 PWA 图标，附带 site.webmanifest 并支持一键 ZIP 下载。"
+  },
+  "find-and-replace-text": {
+    "name": "查找与替换文本",
+    "title": "在线查找与替换文本 - Regex 正则与区分大小写匹配",
+    "description": "在文档和文本中搜索并替换单词或 Regex 正则表达式模式，支持区分大小写与全局替换。"
+  },
+  "flight-time-jet-lag-planner": {
+    "name": "飞行时间与倒时差恢复规划器",
+    "title": "飞行时间与倒时差恢复规划器 - 睡眠与昼夜节律调整",
+    "description": "计算时区偏移与航班抵达时间，并为向东或向西的长途航班制定个性化的昼夜节律光照、褪黑素和睡眠时间表。"
+  },
+  "flip-rotate-image-batch": {
+    "name": "图像批量翻转与旋转工具",
+    "title": "图像批量翻转与旋转工具 - 水平、垂直翻转与 90° 旋转",
+    "description": "直接在 HTML5 画布上实时水平（镜像）翻转、垂直翻转或将照片旋转 90°、180° 和 270°，支持即时批量导出。"
+  },
+  "invoice-receipt-generator": {
+    "name": "免费 PDF 发票与收据生成器（美国商业标准）",
+    "title": "免费 PDF 发票与收据生成器（美国商业标准） | MultiTools Hub",
+    "description": "生成专业的 US Letter（8.5x11 英寸）规格 PDF 发票和收据，支持自定义品牌标识、销售税、折扣和分项明细。100% 免费、隐私安全，完全在浏览器客户端生成。"
+  },
+  "freelance-rate-calculator": {
+    "name": "自由职业时薪与项目报价计算器",
+    "title": "自由职业时薪与项目报价计算器 - 目标年收入测算",
+    "description": "根据年度目标收入、业务成本、可计费工时和税费预留，计算您所需的自由职业每小时计费标准。"
+  },
+  "fuel-economy-converter": {
+    "name": "燃油经济性与油耗换算器",
+    "title": "燃油经济性换算器 - 美规 MPG、英规 MPG、L/100km 与 km/L",
+    "description": "在美规每加仑英里数（US MPG）、英制每加仑英里数（UK Imperial MPG）、百公里油耗（L/100km）和每升公里数（km/L）之间换算车辆燃油效率指标。"
+  },
+  "fuel-trip-cost-calculator": {
+    "name": "自驾油耗与行程油费计算器",
+    "title": "自驾油费与 MPG 计算器 - 公路旅行燃油费用",
+    "description": "根据行驶里程、MPG 油耗和油价，计算汽油行程费用、所需燃油加仑数以及每位乘客分摊的出行成本。"
+  },
+  "gif-to-pdf": {
+    "name": "GIF 转 PDF",
+    "title": "GIF 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 GIF 图像与静止帧转换为多页或单页 PDF 文件。"
+  },
+  "gif-to-tiff": {
+    "name": "GIF 转 TIFF 转换器",
+    "title": "GIF 转 TIFF 转换器 - 免费在线将 GIF 转换为 TIFF",
+    "description": "免费在线将 GIF 图像转换为 TIFF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "gift-voucher-maker": {
+    "name": "礼品券与礼券版面制作器",
+    "title": "礼品券与礼券版面制作器 - 可打印代金券",
+    "description": "设计精美可打印的礼品卡、折扣券和奖励优惠券，支持自定义面额、优惠码与边框样式。"
+  },
+  "git-command-builder": {
+    "name": "Git 命令速查与生成器",
+    "title": "Git 命令生成器与速查手册 - 交互式 CLI 备忘表",
+    "description": "面向常见开发场景的交互式 Git 命令生成器：撤销提交、分支管理、暂存（Stash）、变基（Rebase）、远程仓库及紧急修复，支持一键复制。"
+  },
+  "google-serp-previewer": {
+    "name": "Google SERP 搜索结果摘要预览器",
+    "title": "Google SERP 摘要与像素宽度预览器 - 桌面端与移动端模拟",
+    "description": "实时模拟 Google 搜索引擎结果页面（SERP），测量标题像素宽度（600px 截断线）与描述截断效果。"
+  },
+  "gpa-cgpa-calculator": {
+    "name": "GPA 与累计 CGPA 计算器",
+    "title": "GPA 与累计 CGPA 计算器 - 4.0 / 4.3 制绩点计算",
+    "description": "结合课程加权学分，计算您的学期平均绩点（GPA）和累计总绩点（CGPA）。"
+  },
+  "gradient-css-generator": {
+    "name": "渐变 CSS 与 PNG 生成器",
+    "title": "渐变 CSS 与 PNG 生成器 - 线性与径向渐变",
+    "description": "设计多色标线性渐变和径向渐变，自定义旋转角度度数，复制纯 CSS 代码，或下载高清壁纸 PNG。"
+  },
+  "graphql-rest-query-builder": {
+    "name": "GraphQL / REST 查询字符串生成器",
+    "title": "GraphQL 与 REST 查询参数 URL 字符串生成器",
+    "description": "构建嵌套 GraphQL 查询或编码复杂的 REST URL 查询参数，支持数组索引与方括号编码。"
+  },
+  "grayscale-bw-image-filter": {
+    "name": "灰度与黑白图像滤镜",
+    "title": "灰度与黑白图像滤镜 - 高对比度单色效果",
+    "description": "通过可自定义的阈值控制，将照片转换为艺术黑白效果、高对比度单色图像或精细线条素描。"
+  },
+  "group-expense-splitter": {
+    "name": "多人 AA 账单与费用分摊计算器",
+    "title": "多人费用与账单分摊计算器 - 共同支出与小费计算",
+    "description": "按自定义税率和小费百分比均摊餐厅账单、团体旅行费用或合租公寓开支。"
+  },
+  "hash-generator": {
+    "name": "哈希值生成器（SHA-1、SHA-256、SHA-512）",
+    "title": "哈希值生成器（SHA-1、SHA-256、SHA-384、SHA-512）- Web Crypto 哈希",
+    "description": "实时计算文本字符串在 SHA-1、SHA-256、SHA-384 和 SHA-512 算法下的加密哈希校验值。"
+  },
+  "heic-to-bmp": {
+    "name": "HEIC 转 BMP 转换器",
+    "title": "HEIC 转 BMP 转换器 - 免费在线将 HEIC 转换为 BMP",
+    "description": "免费在线将 HEIC 图像转换为 BMP 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "heic-to-ico": {
+    "name": "HEIC 转 ICO 转换器",
+    "title": "HEIC 转 ICO 转换器 - 免费在线将 HEIC 转换为 ICO",
+    "description": "免费在线将 HEIC 图像转换为 ICO 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "heic-to-pdf": {
+    "name": "HEIC 转 PDF",
+    "title": "HEIC 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "在浏览器中将 Apple iPhone 的 HEIC 和 HEIF 照片转换为标准 PDF 文档。"
+  },
+  "heic-to-tiff": {
+    "name": "HEIC 转 TIFF 转换器",
+    "title": "HEIC 转 TIFF 转换器 - 免费在线将 HEIC 转换为 TIFF",
+    "description": "免费在线将 HEIC 图像转换为 TIFF 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "heic-to-webp": {
+    "name": "HEIC 转 WebP 转换器",
+    "title": "HEIC 转 WebP 转换器 - 免费在线将 HEIC 转换为 WebP",
+    "description": "免费在线将 HEIC 图像转换为 WebP 格式。快速高质量批量转换，支持画质调节、透明度控制及一键 ZIP 打包下载。"
+  },
+  "us-weighted-high-school-gpa-calculator": {
+    "name": "高中加权与非加权 GPA 计算器",
+    "title": "高中加权与非加权 GPA 计算器 - AP 与荣誉课程加分",
+    "description": "按非加权（4.0 制）和加权（5.0 制）标准计算您的高中 GPA，自动计入荣誉课程（+0.5）及 AP/IB 课程（+1.0）的难度加分。"
+  },
+  "html-beautifier-minifier": {
+    "name": "HTML 格式化与压缩工具",
+    "title": "HTML 格式化与压缩工具 - 在线 HTML 代码美化器",
+    "description": "使用整洁的制表符缩进格式化杂乱的 HTML 代码，或移除多余空格与注释以压缩 HTML。"
+  },
+  "html-entities-encoder-decoder": {
+    "name": "HTML 实体编码器 / 解码器",
+    "title": "HTML 实体编码器与解码器 - 转义与反转义 HTML",
+    "description": "将特殊 HTML 字符（&amp;、&lt;、&gt;、&quot;、&#039;）转换为实体名称（&amp;amp;、&amp;lt;）或十六进制编码，以防范 XSS 攻击。"
+  },
+  "html-meta-tag-generator": {
+    "name": "HTML Meta 标签生成器",
+    "title": "HTML Meta 标签生成器 - 标准头部标签与 SEO 片段",
+    "description": "为您的 HTML 文档生成标准 SEO meta 标签、字符集、视口（viewport）、作者、页面描述、关键词及 robots 爬虫指令标签。"
+  },
+  "html-table-generator": {
+    "name": "CSV/文本转 HTML 表格生成器",
+    "title": "HTML 表格生成器 - 将 CSV、TSV 与制表符文本转换为语义化 HTML 表格",
+    "description": "将原始 CSV、Excel 表格行或纯制表符文本转换为无障碍、语义化且样式整洁的 HTML 表格，支持斑马纹行、悬停状态及代码一键复制。"
+  },
+  "html-to-pdf": {
+    "name": "HTML 转 PDF",
+    "title": "HTML 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 HTML 网页、带样式的标记语言及 CSS 转换为标准 PDF 文档。"
+  },
+  "http-header-status-explorer": {
+    "name": "HTTP 响应头与状态码浏览器",
+    "title": "HTTP 状态码与标准响应头浏览器 - 1xx 至 5xx 参考",
+    "description": "浏览 HTTP 响应状态码（200、301、401、403、404、500）、缓存语义以及标准请求/响应头，并附带浏览器行为说明。"
+  },
+  "http-status-codes": {
+    "name": "HTTP 状态码查询",
+    "title": "HTTP 状态码参考与查询 - 在线 REST API 状态指南",
+    "description": "即时查询 1xx、2xx、3xx、4xx 和 5xx 类别的所有标准 RFC HTTP 状态码，提供交互式速查参考。"
+  },
+  "iban-swift-validator": {
+    "name": "IBAN 与 SWIFT/BIC 格式验证器",
+    "title": "国际银行账号（IBAN）与 SWIFT/BIC 格式验证器",
+    "description": "使用 MOD-97 校验和算法（ISO 7064）验证国际银行账号（IBAN），并校验 SWIFT / BIC 银行代码格式。"
+  },
+  "ico-to-pdf": {
+    "name": "ICO 转 PDF",
+    "title": "ICO 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 Windows 图标（ICO）文件和网站 Favicon 图标转换为可打印的 PDF 格式。"
+  },
+  "ics-to-pdf": {
+    "name": "ICS 转 PDF",
+    "title": "ICS 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 iCalendar（.ics）会议邀请、活动议程与日程安排转换为 PDF。"
+  },
+  "ideal-body-weight-calculator": {
+    "name": "理想体重计算器",
+    "title": "理想体重计算器 - Devine、Robinson 与 Miller 公式",
+    "description": "采用经典医学公式（Devine、Robinson、Miller、Hamwi），根据身高和性别计算理想体重（IBW）。"
+  },
+  "image-blur-pixelate": {
+    "name": "图像模糊与敏感区域马赛克工具",
+    "title": "图像模糊与敏感区域马赛克工具 - 遮挡人脸与隐私细节",
+    "description": "对人脸、车牌号、信用卡号和敏感凭证进行模糊或像素化打码，在分享图像前保护隐私信息。"
+  },
+  "image-border-frame": {
+    "name": "图像边框与相框工作室",
+    "title": "图像边框与相框工作室 - 自定义照片边框",
+    "description": "为您的照片添加纯色边框、可自定义文字说明的复古拍立得相框，或木质卡纸装裱边框。"
+  },
+  "image-cropper": {
+    "name": "图像裁剪器（社交平台与自定义比例）",
+    "title": "图像裁剪器 - 自定义与社交媒体宽高比",
+    "description": "通过实时交互式画布拖拽手柄或常用社交媒体预设比例裁剪图像：1:1 正方形、16:9 横屏、9:16 快拍/Reels 短视频、4:5 Instagram 竖图。"
+  },
+  "image-converter": {
+    "name": "图像格式转换器 - JPG、PNG、WEBP、SVG 批量转换",
+    "title": "图像格式转换器 - JPG、PNG、WEBP、SVG 批量转换 | MultiTools Hub",
+    "description": "在 JPG、PNG、WEBP 格式之间批量转换图像。支持将位图嵌入为可缩放 SVG，或将 SVG 矢量图按 1x、2x 或 3x 栅格化为高 DPI PNG/JPG。100% 客户端本地处理，零上传。"
+  },
+  "image-to-ascii-art": {
+    "name": "图像转 ASCII 字符画生成器",
+    "title": "图像转 ASCII 字符画生成器 - 将照片转换为文本艺术",
+    "description": "将照片和徽标转换为精细的 ASCII 字符画，支持自定义字符密度、分辨率宽度与反色对比度。"
+  },
+  "image-to-base64": {
+    "name": "图像转 Base64 编码器",
+    "title": "图像转 Base64 编码器 - Data URI 与 HTML 嵌入生成器",
+    "description": "将任意上传的图像（PNG、JPG、SVG、WebP、GIF）转换为标准 Base64 Data URI 字符串、CSS background-image 规则及 HTML img 标签。"
+  },
+  "image-watermark-exif-cleaner": {
+    "name": "图像水印与 EXIF 元数据清除器",
+    "title": "图像水印与 EXIF 元数据清除器",
+    "description": "在浏览器中彻底清除隐藏的 GPS 坐标与 EXIF 相机元数据。支持为图库样张添加自定义版权水印或平铺水印。100% 隐私安全。"
+  },
+  "incoterms-cost-helper": {
+    "name": "Incoterms 贸易术语成本分摊助手",
+    "title": "Incoterms 2020 责任矩阵与成本分摊助手",
+    "description": "确定所有 11 项官方 Incoterms 2020 国际贸易术语标准下买卖双方的运输义务、运费承担、出口清关及风险转移节点。"
+  },
+  "inflation-calculator": {
+    "name": "通胀与购买力计算器",
+    "title": "通胀与购买力计算器 - CPI 历史价值",
+    "description": "使用累计通胀率复利计算购买力贬值情况以及不同时期的等值货币金额。"
+  },
+  "instagram-grid-splitter": {
+    "name": "Instagram 3x3 / 3x4 网格切图工具",
+    "title": "Instagram 3x3 / 3x4 网格切图工具 - 个人主页巨幅九宫格",
+    "description": "将全景照片切割为 3x1 横幅、3x3 方格（9 宫格）或 3x4 网格（12 格），打造无缝拼接的 Instagram 主页巨幅网格。"
+  },
+  "instagram-caption-spacer": {
+    "name": "Instagram 文案换行与空白分隔工具",
+    "title": "Instagram 文案换行与空白分隔工具 - 整洁排版间距",
+    "description": "在 Instagram 文案中插入干净的不可见空白分隔符，防止段落合并成难以阅读的大段文字。"
+  },
+  "paper-size-converter": {
+    "name": "国际纸张尺寸转换器",
+    "title": "国际纸张尺寸转换器 - ISO 216（A4、A3）&amp; 美国标准",
+    "description": "在 ISO 216 系列（A0 至 A8、B、C 信封）与北美纸张尺寸（Letter、Legal、Tabloid）之间转换标准尺寸，支持毫米、英寸和 300 DPI 像素。"
+  },
+  "plug-voltage-guide": {
+    "name": "国际插头与电压指南",
+    "title": "国际电源插头与电压目录 - A 至 N 型插头",
+    "description": "查询超过 50 个热门旅游目的地的电源插头类型（A 至 N 型）、市电电压（110V 与 220-240V）及频率（50Hz 与 60Hz）。"
+  },
+  "travel-budget-planner": {
+    "name": "国际漫游与旅行预算规划器",
+    "title": "国际旅行预算 &amp; eSIM 漫游规划器",
+    "description": "计算跨国旅行预算：每日酒店住宿、餐饮、观光游览、当地交通、eSIM 漫游移动流量费用及应急备用金。"
+  },
+  "iso-country-code-lookup": {
+    "name": "ISO 国家代码查询工具",
+    "title": "ISO 3166 国家代码目录 - Alpha-2、Alpha-3 &amp; 国际区号",
+    "description": "可搜索的 ISO 3166 国家代码（Alpha-2、Alpha-3、数字代码）、国际长途电话区号（+1、+44）及互联网顶级域名（TLD）目录。"
+  },
+  "js-beautifier-minifier": {
+    "name": "JavaScript 美化与压缩工具",
+    "title": "JavaScript 美化 &amp; 压缩工具 - 在线 JS 代码格式化器",
+    "description": "按语法缩进格式化 JavaScript 代码，或通过去除空格和注释安全地压缩脚本。"
+  },
+  "jpg-to-avif": {
+    "name": "JPG 转 AVIF 转换器",
+    "title": "JPG 转 AVIF 转换器 - 免费在线将 JPG 转换为 AVIF",
+    "description": "免费在线将 JPG 图片转换为 AVIF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-bmp": {
+    "name": "JPG 转 BMP 转换器",
+    "title": "JPG 转 BMP 转换器 - 免费在线将 JPG 转换为 BMP",
+    "description": "免费在线将 JPG 图片转换为 BMP 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-gif": {
+    "name": "JPG 转 GIF 转换器",
+    "title": "JPG 转 GIF 转换器 - 免费在线将 JPG 转换为 GIF",
+    "description": "免费在线将 JPG 图片转换为 GIF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-ico": {
+    "name": "JPG 转 ICO 转换器",
+    "title": "JPG 转 ICO 转换器 - 免费在线将 JPG 转换为 ICO",
+    "description": "免费在线将 JPG 图片转换为 ICO 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-pdf": {
+    "name": "JPG 转 PDF",
+    "title": "JPG 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "直接在浏览器中将 JPG/JPEG 照片和扫描件转换为整洁的 A4 适配 PDF 文档。"
+  },
+  "jpg-to-png": {
+    "name": "JPG 转 PNG 转换器",
+    "title": "JPG 转 PNG 转换器 - 免费在线将 JPG 转换为 PNG",
+    "description": "免费在线将 JPG 图片转换为 PNG 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-tiff": {
+    "name": "JPG 转 TIFF 转换器",
+    "title": "JPG 转 TIFF 转换器 - 免费在线将 JPG 转换为 TIFF",
+    "description": "免费在线将 JPG 图片转换为 TIFF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "jpg-to-webp": {
+    "name": "JPG 转 WebP 转换器",
+    "title": "JPG 转 WebP 转换器 - 免费在线将 JPG 转换为 WebP",
+    "description": "免费在线将 JPG 图片转换为 WebP 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "json-yaml-converter": {
+    "name": "JSON / YAML 转换器",
+    "title": "JSON 转 YAML &amp; YAML 转 JSON 转换器 - 在线配置格式互转",
+    "description": "JSON 与 YAML 配置文件格式的双向转换器，支持嵌套对象缩进与语法校验。"
+  },
+  "json-formatter-validator": {
+    "name": "JSON 格式化、校验与树形查看器",
+    "title": "JSON 格式化、校验 &amp; 树形查看器 - 在线 JSON 美化工具",
+    "description": "格式化、校验、美化并检查 JSON 数据，支持语法错误检测、节点计数与自定义缩进。"
+  },
+  "json-key-flattener": {
+    "name": "JSON 键名扁平化与还原工具",
+    "title": "JSON 键名扁平化 &amp; 还原工具 - 将嵌套 JSON 转换为点号路径格式",
+    "description": "将深层嵌套的 JSON 对象转换为扁平的点号分隔键值对，或将扁平键值对还原为嵌套层级结构的 JSON。"
+  },
+  "json-minifier": {
+    "name": "JSON 精简与压缩工具",
+    "title": "JSON 精简 &amp; 压缩工具 - 在线去除 JSON 空白字符",
+    "description": "通过去除所有空白字符和缩进来压缩和精简 JSON 数据，减小传输负载体积。"
+  },
+  "json-schema-validator": {
+    "name": "JSON Schema 校验器与示例生成器",
+    "title": "JSON Schema 校验器 &amp; 示例数据生成器 - Draft-07 &amp; 2020-12",
+    "description": "根据 JSON Schema 规范校验 JSON 数据，查看包含 JSON 指针的详细错误报告，并自动生成符合 Schema 的模拟示例数据。"
+  },
+  "json-to-csv": {
+    "name": "JSON 转 CSV 转换器",
+    "title": "JSON 转 CSV 转换器 - 将 JSON 数组转换为 Excel CSV 表格",
+    "description": "将 JSON 对象数组转换为符合 RFC 4180 标准的 CSV 表格，支持自动表头识别与文件下载。"
+  },
+  "json-ld-schema-generator": {
+    "name": "JSON-LD Schema 生成器",
+    "title": "JSON-LD Schema 生成器 - 文章、FAQ 与产品结构化数据",
+    "description": "为 WebApplication、文章（Article）、常见问题（FAQ）和产品（Product）生成符合 Google 规范的 Schema.org JSON-LD 结构化数据。"
+  },
+  "jwt-expiry-claim-inspector": {
+    "name": "JWT 过期时间与声明检查器",
+    "title": "JWT 令牌过期时间 &amp; 声明检查器 - 客户端载荷解码器",
+    "description": "在客户端本地检查 JSON Web Token（JWT）：查看解码后的头部 &amp; 载荷声明（iat、exp、nbf），计算距离过期的时间，并安全审计令牌有效性。"
+  },
+  "jwt-payload-decoder": {
+    "name": "JWT 载荷解码与检查器",
+    "title": "JWT 载荷解码 &amp; 检查器 - 在线 JSON Web Token 调试工具",
+    "description": "在本地检查和解码 JSON Web Token（JWT），查看头部算法、载荷声明、过期日期和签发时间戳。"
+  },
+  "keyboard-event-tester": {
+    "name": "键盘 KeyCode 与事件测试器",
+    "title": "键盘 KeyCode &amp; 事件测试器 - 在线按键事件检查器",
+    "description": "按下任意键即可查看 JavaScript 键盘事件属性（event.key、event.code、keyCode、which、location 及修饰键状态）。"
+  },
+  "keyword-density-analyzer": {
+    "name": "关键词密度与词频分析器",
+    "title": "关键词密度 &amp; 词频分析器 - 内容 SEO 优化工具",
+    "description": "实时分析关键词密度百分比、总字数以及单词、双词和三词短语的出现频率。"
+  },
+  "keyword-match-type-wrapper": {
+    "name": "关键词匹配类型包装器",
+    "title": "关键词匹配类型包装器 - 适用于 Google Ads 的广泛、词组 &amp; 完全匹配",
+    "description": "将搜索关键词列表批量转换为适用于 Google 和 Bing 广告的广泛匹配、&quot;词组匹配&quot;、[完全匹配] 及 +修饰匹配格式。"
+  },
+  "keyword-permutation-generator": {
+    "name": "关键词排列组合生成器",
+    "title": "关键词组合 &amp; 排列矩阵 - 长尾关键词批量扩展工具",
+    "description": "将多组前缀词、核心词和地域词列表排列组合为所有可能的关键词，适用于 SEO 和 PPC 广告投放。"
+  },
+  "latex-to-pdf": {
+    "name": "LaTeX 转 PDF",
+    "title": "LaTeX 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将学术 LaTeX 文本和科学数学公式标记编译为整洁的 PDF 文档。"
+  },
+  "length-converter": {
+    "name": "长度与距离转换器",
+    "title": "长度 &amp; 距离转换器 - 公制 &amp; 英制单位计算器",
+    "description": "支持米、千米、英尺、英寸、英里、码和海里之间的高精度长度单位换算。"
+  },
+  "line-break-remover-joiner": {
+    "name": "换行符移除与段落合并工具",
+    "title": "换行符移除 &amp; 段落合并工具 - 修复 PDF 复制断行间距",
+    "description": "将断裂的多行文本合并为流畅句子，移除 PDF 复制产生的多余硬回车，或使用自定义分隔符连接多行。"
+  },
+  "linux-chmod-calculator": {
+    "name": "Linux chmod 权限计算器",
+    "title": "Linux chmod 权限计算器 - 八进制 &amp; 符号表示法转换",
+    "description": "通过直观的交互式复选框计算 Linux 和 Unix 文件权限，生成八进制表示（如 755、644）及符号命令。"
+  },
+  "live-currency-converter": {
+    "name": "实时 / 可配置货币汇率转换器",
+    "title": "实时 &amp; 可配置货币汇率转换器 - 多币种汇率计算器",
+    "description": "支持 USD、EUR、GBP、JPY、CAD、AUD、CHF 和 INR 之间的货币换算，提供手动自定义汇率、时间戳验证与反向计算。"
+  },
+  "storage-benchmark-viewer": {
+    "name": "LocalStorage / SessionStorage 基准测试与查看器",
+    "title": "浏览器 LocalStorage &amp; SessionStorage 性能基准测试工具",
+    "description": "安全测试并评估浏览器 localStorage 和 sessionStorage 的写入速度、吞吐量（MB/秒），并查看当前源的本地存储容量上限。"
+  },
+  "log-to-pdf": {
+    "name": "LOG 转 PDF",
+    "title": "LOG 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将服务器系统日志、调试跟踪记录和审计日志转换为等宽字体的 PDF 报告。"
+  },
+  "dummy-user-json-generator": {
+    "name": "Lorem Ipsum / 模拟用户 JSON 生成器",
+    "title": "模拟用户 &amp; 测试数据 JSON 生成器 - 逼真的模拟 API 记录",
+    "description": "生成可自定义的模拟用户记录数组（含 ID、UUID、姓名、邮箱、头像、角色、公司、电话），支持一键复制和 JSON 下载。"
+  },
+  "lorem-ipsum-generator": {
+    "name": "Lorem Ipsum 占位文本生成器",
+    "title": "Lorem Ipsum &amp; 占位文本生成器 - 排版填充文案工具",
+    "description": "生成标准的拉丁文 Lorem Ipsum 占位段落、句子、单词和列表项，适用于界面原型与版式设计。"
+  },
+  "mac-address-formatter-lookup": {
+    "name": "MAC 地址格式化与厂商 OUI 查询",
+    "title": "MAC 地址格式化 &amp; 硬件厂商 OUI 查询工具",
+    "description": "将 MAC 地址格式化为标准冒号、连字符或 Cisco 点分格式，检查单播/组播状态，并查询 IEEE 组织唯一标识符（OUI）。"
+  },
+  "macro-split-calculator": {
+    "name": "宏量营养素分配计算器",
+    "title": "宏量营养素分配计算器 - 按目标计算碳水、蛋白质 &amp; 脂肪克数",
+    "description": "根据每日总热量目标与饮食偏好（均衡饮食、低碳水、生酮 Keto、高蛋白）计算蛋白质、碳水化合物和脂肪的每日目标克数。"
+  },
+  "markdown-table-generator": {
+    "name": "Markdown 表格生成器",
+    "title": "Markdown 表格生成器 - 交互式编辑器 &amp; CSV 转换器",
+    "description": "创建、编辑和对齐列数据，并将 CSV 数据转换为格式规范的 GitHub 风格 Markdown 表格，支持复制 Markdown 代码和 HTML 预览。"
+  },
+  "markdown-to-html-previewer": {
+    "name": "Markdown 转 HTML 实时预览器",
+    "title": "Markdown 转 HTML 实时预览器 - 实时 Markdown 解析 &amp; 渲染器",
+    "description": "编写 Markdown 文本，即时转换为 HTML 标记语言，提供排版视觉预览和一键复制 HTML 功能。"
+  },
+  "markdown-to-pdf": {
+    "name": "Markdown 转 PDF",
+    "title": "Markdown 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 GitHub 风格 Markdown（标题、列表、代码块、引用）渲染为排版精美的 PDF 文档。"
+  },
+  "meme-caption-generator": {
+    "name": "表情包配文与上下文字生成器",
+    "title": "表情包配文 &amp; 上下文字生成器 - 经典 Meme 制作工具",
+    "description": "制作经典病毒式传播表情包，支持粗体 Impact 字体、黑色描边轮廓、全大写上下文字以及自定义字号。"
+  },
+  "metric-imperial-conversion-sheet": {
+    "name": "公制与英制单位换算速查表工具",
+    "title": "公制与英制快速换算速查表 &amp; 查询工具",
+    "description": "提供长度（千米/英里）、质量（千克/磅）、体积（升/加仑）、温度和压力的即时多单位换算速查表。"
+  },
+  "morse-code-translator": {
+    "name": "摩尔斯电码翻译器与音频播放器",
+    "title": "摩尔斯电码翻译器 &amp; 音频播放器 - 编码、解码 &amp; 蜂鸣播放",
+    "description": "将纯文本转换为摩尔斯电码，或将点划序列解码为可读英文文本，集成 Web Audio API 声音播放功能。"
+  },
+  "accented-character-helper": {
+    "name": "多语言字符与重音字母助手",
+    "title": "多语言字符 &amp; 重音字母助手 - 变音符号快速复制",
+    "description": "便捷的一键复制虚拟键盘工具，包含西班牙语、法语和德语中的重音元音、变音符号、抑扬符、软音符、波浪号及外语标点。"
+  },
+  "net-worth-calculator": {
+    "name": "个人净资产计算器",
+    "title": "净资产计算器 - 资产与负债资产负债表",
+    "description": "汇总金融资产（现金、投资、房地产）并减去负债（房贷、信用卡欠款），计算您的真实净资产负债表。"
+  },
+  "number-base-converter": {
+    "name": "进制转换器（二进制、十六进制、十进制）",
+    "title": "进制转换器 - 二进制、八进制、十进制 &amp; 十六进制",
+    "description": "在十进制、二进制、十六进制和八进制之间相互转换整数数值。"
+  },
+  "number-to-words-converter": {
+    "name": "数字转英文单词与货币大写工具",
+    "title": "数字转英文单词 &amp; 货币转换器 - 支票填写 &amp; 法律文书数字",
+    "description": "将数值（例如 1,452.50）转换为规范的英文单词和货币表述，适用于支票填写、合同和发票。"
+  },
+  "open-graph-generator": {
+    "name": "Open Graph 元标签生成器",
+    "title": "Open Graph 元标签生成器 - Facebook、LinkedIn &amp; Discord 预览",
+    "description": "生成用于展示富媒体社交媒体分享卡片的 Open Graph（og:title、og:image、og:url、og:description）元标签。"
+  },
+  "ovulation-fertile-window-calculator": {
+    "name": "排卵期与易孕窗口计算器",
+    "title": "排卵期 &amp; 易孕窗口计算器 - 受孕日历规划工具",
+    "description": "根据平均月经周期长度推算可能的排卵日以及 6 天易孕窗口期。"
+  },
+  "paint-wallpaper-calculator": {
+    "name": "油漆与壁纸卷用量计算器",
+    "title": "油漆 &amp; 壁纸卷覆盖面积计算器 - 墙面面积估算器",
+    "description": "计算墙面平方英尺面积，扣除门窗开口面积，并精确估算所需的油漆加仑数或壁纸卷数。"
+  },
+  "palindrome-anagram-checker": {
+    "name": "回文与变位词（字谜）检查器",
+    "title": "回文 &amp; 变位词检查器 - 文字游戏 &amp; 字母频率工具",
+    "description": "检查单词或短语是否为回文（正读反读完全相同），或判定两段文本是否互为变位词。"
+  },
+  "password-strength-analyzer": {
+    "name": "密码强度分析与生成器",
+    "title": "密码强度分析 &amp; 生成器 - 安全熵值检测器",
+    "description": "检测密码安全性、破解耗时估算与信息熵位数，或生成包含自定义符号的高强度随机密码。"
+  },
+  "pdf-to-avif": {
+    "name": "PDF 转 AVIF",
+    "title": "PDF 转 AVIF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 文档页面转换为新一代高压缩比 AVIF 图像。"
+  },
+  "pdf-to-bmp": {
+    "name": "PDF 转 BMP",
+    "title": "PDF 转 BMP - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 文档页面渲染为未压缩的 24 位 Windows 位图（BMP）图像。"
+  },
+  "pdf-to-gif": {
+    "name": "PDF 转 GIF",
+    "title": "PDF 转 GIF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "通过色彩量化将 PDF 文件页面渲染为标准 GIF 图像文件。"
+  },
+  "pdf-to-ico": {
+    "name": "PDF 转 ICO",
+    "title": "PDF 转 ICO - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 页面图形提取为多分辨率 Windows 网站图标 ICO 文件。"
+  },
+  "pdf-to-jpg": {
+    "name": "PDF 转 JPG",
+    "title": "PDF 转 JPG - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 页面提取并渲染为高分辨率 JPG 图像，支持批量 ZIP 导出。"
+  },
+  "pdf-to-markdown": {
+    "name": "PDF 转 Markdown",
+    "title": "PDF 转 Markdown - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 文档结构和文本转换为整洁的 GitHub 风格 Markdown。"
+  },
+  "pdf-to-png": {
+    "name": "PDF 转 PNG",
+    "title": "PDF 转 PNG - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "从任意多页 PDF 文档渲染出高清晰度、边缘锐利的 PNG 图像。"
+  },
+  "pdf-to-srt": {
+    "name": "PDF 转 SRT",
+    "title": "PDF 转 SRT - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "从 PDF 台本文档中提取带时间戳的字幕行和对话，生成 SRT 文件。"
+  },
+  "pdf-to-tiff": {
+    "name": "PDF 转 TIFF",
+    "title": "PDF 转 TIFF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 页面转换为适合印刷与归档的基线未压缩 TIFF 图像格式。"
+  },
+  "pdf-to-txt": {
+    "name": "PDF 转 TXT",
+    "title": "PDF 转 TXT - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "从任意 PDF 文档中提取纯文本内容，完整保留 Unicode 字符。"
+  },
+  "pdf-to-webp": {
+    "name": "PDF 转 WebP",
+    "title": "PDF 转 WebP - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PDF 页面转换为适合网页展示的轻量高性能 WebP 图像。"
+  },
+  "photo-brightness-contrast": {
+    "name": "照片亮度、对比度与饱和度调节器",
+    "title": "照片亮度、对比度 &amp; 饱和度调节器 - 在线照片调色工具",
+    "description": "利用 HTML5 Canvas 像素级处理技术，实时微调图片曝光度、亮度、对比度、色彩饱和度和色相旋转。"
+  },
+  "photo-collage-maker": {
+    "name": "照片拼贴与网格制作器",
+    "title": "照片拼贴 &amp; 网格制作器 - 多图画布排版",
+    "description": "将多张照片组合为 2x2 网格、并排对比图、3 图布局和 6 图故事板，支持自定义间距。"
+  },
+  "placeholder-image-url-builder": {
+    "name": "占位图 URL 构建器",
+    "title": "占位图 URL 构建器 - Lorem Picsum、Placehold.co &amp; 测试图片",
+    "description": "生成可自定义尺寸、文字、背景色、模糊和灰度滤镜的模拟占位图 URL，支持一键复制。"
+  },
+  "png-to-avif": {
+    "name": "PNG 转 AVIF 转换器",
+    "title": "PNG 转 AVIF 转换器 - 免费在线将 PNG 转换为 AVIF",
+    "description": "免费在线将 PNG 图片转换为 AVIF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-bmp": {
+    "name": "PNG 转 BMP 转换器",
+    "title": "PNG 转 BMP 转换器 - 免费在线将 PNG 转换为 BMP",
+    "description": "免费在线将 PNG 图片转换为 BMP 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-gif": {
+    "name": "PNG 转 GIF 转换器",
+    "title": "PNG 转 GIF 转换器 - 免费在线将 PNG 转换为 GIF",
+    "description": "免费在线将 PNG 图片转换为 GIF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-ico": {
+    "name": "PNG 转 ICO 转换器",
+    "title": "PNG 转 ICO 转换器 - 免费在线将 PNG 转换为 ICO",
+    "description": "免费在线将 PNG 图片转换为 ICO 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-jpg": {
+    "name": "PNG 转 JPG 转换器",
+    "title": "PNG 转 JPG 转换器 - 免费在线将 PNG 转换为 JPG",
+    "description": "免费在线将 PNG 图片转换为 JPG 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-pdf": {
+    "name": "PNG 转 PDF",
+    "title": "PNG 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 PNG 图像转换为 PDF 页面，支持保留透明通道或设置自定义背景色。"
+  },
+  "png-to-tiff": {
+    "name": "PNG 转 TIFF 转换器",
+    "title": "PNG 转 TIFF 转换器 - 免费在线将 PNG 转换为 TIFF",
+    "description": "免费在线将 PNG 图片转换为 TIFF 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "png-to-webp": {
+    "name": "PNG 转 WebP 转换器",
+    "title": "PNG 转 WebP 转换器 - 免费在线将 PNG 转换为 WebP",
+    "description": "免费在线将 PNG 图片转换为 WebP 格式。快速高质量批量转换，支持画质调节、透明度控制以及即时 ZIP 打包下载。"
+  },
+  "pomodoro-focus-timer": {
+    "name": "番茄工作法专注计时器",
+    "title": "番茄工作法专注计时器 - 25/5 高效工作间隔与音频提醒",
+    "description": "通过经典的 25 分钟番茄工作冲刺与 5 分钟恢复休息提升专注力与效率，配有提示铃声。"
+  },
+  "power-converter": {
+    "name": "功率转换器",
+    "title": "功率转换器 - 瓦特、千瓦 (kW)、马力 (hp) &amp; 公制马力",
+    "description": "在瓦特 (W)、千瓦 (kW)、机械马力 (hp) 和公制马力 (PS) 之间转换机械与电功率数值。"
+  },
+  "pregnancy-due-date-calculator": {
+    "name": "预产期计算器",
+    "title": "预产期计算器 - 预计分娩日期 (EDD)",
+    "description": "使用 Naegele&#039;s Rule（内格莱法则）计算您的预计分娩日期 (EDD) 以及当前的孕周和天数。"
+  },
+  "pressure-converter": {
+    "name": "压强单位转换器",
+    "title": "压强转换器 - psi、bar、kPa、atm、mmHg &amp; 帕斯卡",
+    "description": "在磅力每平方英寸 (psi)、巴 (bar)、千帕 (kPa)、标准大气压 (atm) 和毫米汞柱 (mmHg) 之间转换压强单位。"
+  },
+  "pod-mockup-badge-generator": {
+    "name": "按需印刷（POD）样机文字与徽章生成器",
+    "title": "按需印刷样机文字 &amp; 徽章生成器 - T 恤图案设计工具",
+    "description": "设计复古圆形徽章、弧形 T 恤文字和贴纸标签，支持自定义标语、星形装饰以及透明背景 PNG 下载。"
+  },
+  "privacy-policy-generator": {
+    "name": "隐私政策生成器",
+    "title": "隐私政策生成器 - 符合 GDPR &amp; CCPA 规范的网页模板",
+    "description": "几秒内为网站、Web 应用和 SaaS 平台生成标准、可自定义的隐私政策协议。"
+  },
+  "profit-margin-markup-calculator": {
+    "name": "利润率、毛利率与加价率计算器",
+    "title": "利润率、毛利率 &amp; 加价率计算器 - 零售定价工具",
+    "description": "根据单位成本计算毛利率百分比、加价率百分比、总利润金额以及最佳零售价。"
+  },
+  "px-to-rem-converter": {
+    "name": "PX 转 REM / EM / VW 转换器",
+    "title": "PX 转 REM / EM / VW CSS 转换器 - 网页排版单位换算",
+    "description": "结合自定义根元素基准字号，将 CSS 像素单位 (px) 转换为响应式的 REM、EM 和视口宽度 (VW) 单位。"
+  },
+  "qr-code-scanner-decoder": {
+    "name": "QR 二维码扫描与解码器（图片与摄像头）",
+    "title": "QR 二维码扫描与解码器（图片 &amp; 摄像头）- 在线扫码",
+    "description": "无需安装第三方手机应用，直接从上传的照片、截图或实时摄像头画面中扫描并解码 QR 二维码。"
+  },
+  "quick-checklist-task-scratchpad": {
+    "name": "快速清单与任务便签本（本地存储）",
+    "title": "快速清单 &amp; 任务便签本 - 私密 LocalStorage 待办管理器",
+    "description": "轻量快速的本地任务管理器，支持分类、完成复选框、删除线、进度指示与一键 Markdown 导出，数据 100% 存储在您的浏览器中。"
+  },
+  "local-scratchpad-notes": {
+    "name": "快速草稿本与本地笔记备忘录",
+    "title": "快速草稿本 &amp; 本地笔记备忘录 - 浏览器离线草稿本",
+    "description": "即开即用的私密草稿本，将文本自动保存到浏览器 localStorage，支持文件导出与字符统计。"
+  },
+  "random-wheel-spinner": {
+    "name": "随机选择决策大转盘",
+    "title": "随机选择决策大转盘 - 360° Canvas 抽奖转盘",
+    "description": "转动色彩丰富的自定义决策大转盘，用于随机抽取中奖者、活动参与者或日常决策选择。"
+  },
+  "random-number-lottery-generator": {
+    "name": "随机数与彩票选号生成器",
+    "title": "随机数 &amp; 彩票选号生成器 - 密码学真随机数",
+    "description": "利用 Web Crypto 在任意自定义区间（最小值/最大值）内生成真随机数，或生成彩票选号（Powerball、Mega Millions）。"
+  },
+  "readability-score-checker": {
+    "name": "文本可读性评分检测器（Flesch 阅读易度）",
+    "title": "可读性评分检测器 - Flesch 阅读易度 &amp; 年级水平",
+    "description": "计算文本的 Flesch 阅读易度评分、Flesch-Kincaid 年级水平、平均句长及音节数。"
+  },
+  "receipt-packing-slip-generator": {
+    "name": "收据与装箱单生成器 (PDF)",
+    "title": "收据 &amp; 装箱单生成器 (PDF) - 物流发货单",
+    "description": "生成包含物流单号、SKU 和数量明细的仓库装箱单、采购收据与送货单，支持下载 PDF 格式。"
+  },
+  "recipe-serving-scaler": {
+    "name": "食谱份量倍增与缩放器",
+    "title": "食谱份量倍增 &amp; 缩放器 - 食材用量按比例调整",
+    "description": "根据用餐人数或目标份数按比例放大或缩小烹饪食谱，自动计算分数形式食材用量。"
+  },
+  "regex-cheatsheet-tester": {
+    "name": "Regex 速查表与常用模式测试器",
+    "title": "正则表达式 (Regex) 速查表 &amp; 交互式模式测试器",
+    "description": "使用邮箱、URL、IPv4、电话、UUID、十六进制颜色和 Slug 等常用生产级模式测试正则表达式，实时高亮匹配结果。"
+  },
+  "regex-tester": {
+    "name": "Regex 测试与匹配器",
+    "title": "正则表达式 (Regex) 测试器 - 在线 Regex 匹配 &amp; 解析工具",
+    "description": "实时测试、调试和评估正则表达式，支持匹配高亮、捕获组查看以及修饰符配置（g、i、m、s）。"
+  },
+  "remove-duplicate-lines": {
+    "name": "删除重复行工具",
+    "title": "删除重复行工具 - 在线文本去重 &amp; 排序",
+    "description": "快速清除列表、日志文件、邮箱名单或数据库导出内容中的重复行，支持区分大小写选项。"
+  },
+  "remove-empty-lines": {
+    "name": "删除空行与纯空白行",
+    "title": "删除空行工具 - 在线清除空白行",
+    "description": "通过清除空行、仅含空白字符的行以及首尾缩进，清理文本文件与代码块。"
+  },
+  "rent-vs-buy-calculator": {
+    "name": "租房与买房对比计算器",
+    "title": "租房与买房对比计算器 - 5 年、10 年 &amp; 30 年财富对比",
+    "description": "综合房产增值、维护费用与房产税，对比购买房产与租房并将差额用于投资的长期财务结果。"
+  },
+  "reverse-text-flip": {
+    "name": "文本与单词反转工具",
+    "title": "文本 &amp; 单词反转工具 - 在线镜像、倒置 &amp; 翻转文字",
+    "description": "将整段字符串倒序排列、反转单词顺序、上下颠倒字母，或将文字左右镜像翻转。"
+  },
+  "roas-cpa-calculator": {
+    "name": "RoAS 与 CPA 广告投放计算器",
+    "title": "RoAS &amp; CPA 广告投放计算器 - 营销 ROI &amp; CPC",
+    "description": "计算数字广告活动的广告支出回报率 (ROAS)、单次获客成本 (CPA)、单次点击成本 (CPC) 与点击率 (CTR)。"
+  },
+  "robots-txt-generator": {
+    "name": "robots.txt 生成器",
+    "title": "robots.txt 生成器 - 搜索引擎爬虫指令 &amp; 站点地图链接",
+    "description": "为 Googlebot、Bingbot 和 AI 爬虫构建规范的 robots.txt 指令，支持自定义抓取延迟和站点地图链接。"
+  },
+  "roman-numeral-converter": {
+    "name": "罗马数字转换器",
+    "title": "罗马数字转换器 - 阿拉伯数字 (1-3999) 转罗马数字 (I, V, X, L, C, D, M)",
+    "description": "支持减法记数规则，将阿拉伯数字转换为罗马数字，或将罗马数字解析还原为整数。"
+  },
+  "rot13-caesar-cipher": {
+    "name": "ROT13 与凯撒密码工具",
+    "title": "ROT13 &amp; 凯撒密码加解密工具 - 替换密码工具",
+    "description": "对文本进行 ROT13、凯撒密码位移（1-25）及基础替换密码的编解码，适用于剧透隐藏与解谜游戏。"
+  },
+  "roth-vs-traditional-ira-calculator": {
+    "name": "Roth IRA 与传统 IRA 对比工具",
+    "title": "Roth IRA 与传统 IRA 对比工具 - 现时纳税与延后纳税对比",
+    "description": "根据您当前的税率档位与预期退休后的税率档位，对比 Roth IRA 与传统 IRA 哪种能带来更高的税后退休可支配资金。"
+  },
+  "rounded-corners-drop-shadow": {
+    "name": "圆角与投影效果制作器",
+    "title": "圆角 &amp; 投影效果制作器 - 精致 UI 截图美化",
+    "description": "为照片和应用截图添加现代圆角（border-radius）、柔和悬浮投影和透明内边距。"
+  },
+  "rss-to-pdf": {
+    "name": "RSS 转 PDF",
+    "title": "RSS 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 RSS / Atom 聚合新闻源与博客订阅内容整合编译为 PDF 摘要。"
+  },
+  "pace-distance-finish-time-calculator": {
+    "name": "跑步配速、距离与完赛时间计算器",
+    "title": "跑步配速、距离 &amp; 完赛时间计算器 - 5K、10K、半马 &amp; 全马",
+    "description": "计算 5 公里、10 公里、半程马拉松与全程马拉松赛事的跑步配速（分钟/英里或分钟/公里）、距离和完赛时间。"
+  },
+  "sat-act-score-converter": {
+    "name": "SAT / ACT 分数百分位与目标规划器",
+    "title": "SAT 转 ACT 分数换算器 &amp; 全美百分位对照工具",
+    "description": "依据官方 College Board 和 ACT 分数对照指南，在 SAT（400-1600）和 ACT（1-36）分数之间进行换算，并提供全美百分位排名基准。"
+  },
+  "schengen-calculator": {
+    "name": "申根区 90/180 天停留计算器",
+    "title": "申根区 90/180 天签证停留计算器 - 滚动窗口合规计算",
+    "description": "追踪欧洲申根区的出入境日期，核查在任意 180 天滚动窗口内是否严格符合最多停留 90 天的规定。"
+  },
+  "screen-viewport-checker": {
+    "name": "屏幕与视口尺寸检测器",
+    "title": "屏幕、窗口 &amp; 视口尺寸检测器 - 实时显示分辨率与视口参数",
+    "description": "实时监测显示器分辨率、视口内部宽高、设备像素比（Retina）、屏幕方向以及 CSS 媒体查询断点。"
+  },
+  "screen-aspect-ratio-helper": {
+    "name": "屏幕宽高比与分辨率助手",
+    "title": "屏幕宽高比 &amp; 分辨率助手 - 16:9、4:3、21:9 及自定义比例",
+    "description": "查找匹配的宽高比（16:9、4:3、21:9、1:1、9:16），并按比例计算缺失的宽度或高度尺寸。"
+  },
+  "screenshot-frame-backdrop": {
+    "name": "截图外框与渐变背景制作器",
+    "title": "截图外框 &amp; 渐变背景制作器 - 营销展示样机",
+    "description": "为应用截图套上精致的 macOS 窗口标题栏（红黄绿三色按钮）、浏览器地址栏以及绚丽的渐变背景。"
+  },
+  "semver-comparer-bump": {
+    "name": "SemVer 版本比较与递增工具",
+    "title": "SemVer 版本比较 &amp; 版本号递增工具 - 语义化版本助手",
+    "description": "校验语义化版本字符串（SemVer 2.0.0），比较两个版本的优先级顺序，并计算主版本、次版本、修订号和预发布版本的递增结果。"
+  },
+  "sentence-shuffler": {
+    "name": "句子打乱与段落格式化工具",
+    "title": "句子打乱 &amp; 段落格式化工具 - 随机重排 &amp; 重构文本",
+    "description": "随机打乱句子顺序、重排项目符号列表、倒序排列、移除空行，并用整洁的间距和项目符号格式化段落。"
+  },
+  "simple-interest-calculator": {
+    "name": "单利计算器",
+    "title": "单利计算器 - I = P × r × t 公式",
+    "description": "计算贷款、本票和短期债务的单利利息、总还款额及累计利息。"
+  },
+  "sleep-cycle-calculator": {
+    "name": "睡眠周期与入睡起床时间计算器",
+    "title": "睡眠周期计算器 - 90 分钟昼夜节律睡眠波段规划",
+    "description": "基于人体自然的 90 分钟快速眼动（REM）睡眠周期，计算最佳入睡时间或神清气爽的起床时间。"
+  },
+  "social-media-fancy-fonts": {
+    "name": "社交媒体简介花体字生成器",
+    "title": "社交媒体简介花体字生成器 - 20+ 种 Unicode 字体样式",
+    "description": "将普通文本转换为 20 多种花式 Unicode 字体：𝗕𝗼𝗹𝗱、𝘐𝘵𝘢𝘭𝘪𝘤、𝔉𝔯𝔞𝔨𝔱𝔲𝔯、𝒞𝒶𝓁𝓁𝒾𝑔𝓇𝒶𝓅𝒽𝓎、𝔻𝕠𝕦𝕓𝕝𝕖-𝕊𝕥𝕣𝕦𝕔𝕜、Ⓒⓘⓡⓒⓛⓔⓓ，适用于 Instagram 简介和 Twitter 帖文。"
+  },
+  "safe-zone-checker": {
+    "name": "社交媒体安全区域检查器 - YouTube Shorts、Reels、TikTok",
+    "title": "社交媒体安全区域检查器 - YouTube Shorts、Reels、TikTok | MultiTools Hub",
+    "description": "检查 YouTube Shorts、Instagram Reels 和 TikTok 的 9:16 竖屏视频与图片安全区域。在本地测试界面按钮遮挡与字幕区域，并下载合成参考图。"
+  },
+  "sort-lines": {
+    "name": "文本行排序工具（A-Z、Z-A、长度）",
+    "title": "文本行排序工具 - 字母顺序、倒序 &amp; 行长度排序",
+    "description": "按字母顺序（A-Z 或 Z-A）、自然字母数字顺序或行字符长度对列表和文本行进行排序。"
+  },
+  "speed-converter": {
+    "name": "速度与速率转换器",
+    "title": "速度 &amp; 速率转换器 - mph、km/h、节、m/s",
+    "description": "在英里每小时 (mph)、千米每小时 (km/h)、节 (knots) 和米每秒 (m/s) 之间进行速度单位换算。"
+  },
+  "sql-in-clause-formatter": {
+    "name": "SQL IN 子句与批量值列表格式化工具",
+    "title": "SQL IN 子句格式化工具 - 将列表转换为带引号的 SQL 查询",
+    "description": "将电子表格中的 ID、SKU 或字符串列表转换为规范格式的 SQL `WHERE id IN (&#039;a&#039;, &#039;b&#039;, &#039;c&#039;)` 子句，支持分批切分。"
+  },
+  "sql-query-formatter": {
+    "name": "SQL 查询格式化工具",
+    "title": "SQL 查询格式化工具 - 在线 SQL 美化 &amp; 关键字大写",
+    "description": "使用标准缩进、关键字大写和整洁的子句对齐方式格式化复杂的 SQL 查询语句。"
+  },
+  "srt-to-pdf": {
+    "name": "SRT 转 PDF",
+    "title": "SRT 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将电影和视频的 SRT 字幕文件转换为带时间戳且排版整洁的 PDF 台本文稿。"
+  },
+  "stopwatch-lap-recorder": {
+    "name": "秒表与分段计圈记录器",
+    "title": "秒表 &amp; 分段计圈记录器 - 毫秒级精准计时",
+    "description": "以毫秒级精度记录分段计圈时间、统计间隔时间差，并导出计圈记录日志。"
+  },
+  "html-tag-stripper": {
+    "name": "HTML 标签剥离转纯文本工具",
+    "title": "HTML 标签剥离转纯文本工具 - 在线 HTML 清理 &amp; 标签移除",
+    "description": "从格式化的网页内容中剥离所有 HTML 标记标签、脚本和 CSS 样式，提取纯正的无格式文本。"
+  },
+  "stripe-paypal-fee-calculator": {
+    "name": "Stripe、PayPal 与支付网关手续费计算器",
+    "title": "Stripe、PayPal &amp; 支付网关手续费计算器 - 净到账金额计算",
+    "description": "计算 Stripe（2.9% + $0.30）、PayPal 和 Shopify Payments 在本地及跨境销售中的商户手续费与净到账金额。"
+  },
+  "svg-minifier-beautifier": {
+    "name": "SVG 代码压缩与美化工具",
+    "title": "SVG 代码压缩 &amp; 美化工具 - 精简矢量代码",
+    "description": "压缩 SVG 标记以移除元数据、注释和空标签从而减小文件体积，或使用规范缩进美化 SVG 代码。"
+  },
+  "svg-color-changer": {
+    "name": "SVG 改色与 PNG 导出工具 - 在线重新着色矢量图",
+    "title": "SVG 改色与 PNG 导出工具 - 在线重新着色矢量图 | MultiTools Hub",
+    "description": "直接在浏览器中为 SVG 矢量文件重新着色并导出高分辨率 PNG（1x、2x、4x）。支持自动识别填充与描边颜色、实时预览，100% 保护隐私。"
+  },
+  "svg-to-avif": {
+    "name": "SVG 转 AVIF 转换器",
+    "title": "SVG 转 AVIF 转换器 - 免费在线将 SVG 转换为 AVIF",
+    "description": "免费在线将 SVG 图像转换为 AVIF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-bmp": {
+    "name": "SVG 转 BMP 转换器",
+    "title": "SVG 转 BMP 转换器 - 免费在线将 SVG 转换为 BMP",
+    "description": "免费在线将 SVG 图像转换为 BMP 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-data-uri": {
+    "name": "SVG 转 Data URI / CSS 背景代码生成器",
+    "title": "SVG 转 Data URI / CSS 背景代码生成器 - 内联矢量代码",
+    "description": "将 SVG 代码转换为 URL 编码的 Data URI、Base64 字符串、CSS background-image 规则及 HTML img 标签，方便网页内联开发。"
+  },
+  "svg-to-gif": {
+    "name": "SVG 转 GIF 转换器",
+    "title": "SVG 转 GIF 转换器 - 免费在线将 SVG 转换为 GIF",
+    "description": "免费在线将 SVG 图像转换为 GIF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-ico": {
+    "name": "SVG 转 ICO 转换器",
+    "title": "SVG 转 ICO 转换器 - 免费在线将 SVG 转换为 ICO",
+    "description": "免费在线将 SVG 图像转换为 ICO 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-jpg": {
+    "name": "SVG 转 JPG 转换器",
+    "title": "SVG 转 JPG 转换器 - 免费在线将 SVG 转换为 JPG",
+    "description": "免费在线将 SVG 图像转换为 JPG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "pdf-to-svg": {
+    "name": "PDF 转 SVG",
+    "title": "PDF 转 SVG - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "直接在浏览器中将 PDF 页面转换为高精度可缩放矢量 SVG 图形。"
+  },
+  "svg-to-pdf": {
+    "name": "SVG 转 PDF",
+    "title": "SVG 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将矢量 SVG 插图栅格化并合并为高清晰度的 PDF 页面。"
+  },
+  "svg-to-png": {
+    "name": "SVG 转 PNG 转换器",
+    "title": "SVG 转 PNG 转换器 - 免费在线将 SVG 转换为 PNG",
+    "description": "免费在线将 SVG 图像转换为 PNG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-tiff": {
+    "name": "SVG 转 TIFF 转换器",
+    "title": "SVG 转 TIFF 转换器 - 免费在线将 SVG 转换为 TIFF",
+    "description": "免费在线将 SVG 图像转换为 TIFF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "svg-to-webp": {
+    "name": "SVG 转 WebP 转换器",
+    "title": "SVG 转 WebP 转换器 - 免费在线将 SVG 转换为 WebP",
+    "description": "免费在线将 SVG 图像转换为 WebP 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "temperature-converter": {
+    "name": "温度单位换算器",
+    "title": "温度单位换算器 - 摄氏度 (°C)、华氏度 (°F)、开尔文 (K)",
+    "description": "使用标准科学热力学公式在摄氏度、华氏度和开尔文之间精确换算温度。"
+  },
+  "terms-disclaimer-generator": {
+    "name": "服务条款与免责声明生成器",
+    "title": "服务条款 &amp; 法律免责声明生成器 - 网站协议模板",
+    "description": "为网站和在线工具生成标准的服务条款、责任限制免责声明及用户协议。"
+  },
+  "text-diff-checker": {
+    "name": "文本差异对比工具",
+    "title": "文本差异 / 对比工具 - 在线并排差异检查器",
+    "description": "并排对比两段文本或代码块，实时高亮显示新增、删除和修改的行。"
+  },
+  "text-slug-generator": {
+    "name": "文本 Slug 与 URL 固定链接生成器",
+    "title": "文本 Slug &amp; URL 固定链接生成器 - 规范 SEO URL 字符串",
+    "description": "将文章标题转换为干净、小写、连字符分隔的 URL Slug，并支持 Unicode 音译转换。"
+  },
+  "text-to-speech-reader": {
+    "name": "文本转语音 (TTS) 朗读器",
+    "title": "文本转语音 (TTS) 朗读器 - 浏览器语音合成器",
+    "description": "利用浏览器原生 SpeechSynthesis API 朗读文章、校对文稿并将文字内容转换为语音。"
+  },
+  "tiff-to-bmp": {
+    "name": "TIFF 转 BMP 转换器",
+    "title": "TIFF 转 BMP 转换器 - 免费在线将 TIFF 转换为 BMP",
+    "description": "免费在线将 TIFF 图像转换为 BMP 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "tiff-to-gif": {
+    "name": "TIFF 转 GIF 转换器",
+    "title": "TIFF 转 GIF 转换器 - 免费在线将 TIFF 转换为 GIF",
+    "description": "免费在线将 TIFF 图像转换为 GIF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "tiff-to-jpg": {
+    "name": "TIFF 转 JPG 转换器",
+    "title": "TIFF 转 JPG 转换器 - 免费在线将 TIFF 转换为 JPG",
+    "description": "免费在线将 TIFF 图像转换为 JPG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "tiff-to-pdf": {
+    "name": "TIFF 转 PDF",
+    "title": "TIFF 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将桌面出版 TIFF 图像及多条带扫描件转换为统一的 PDF 文件。"
+  },
+  "tiff-to-png": {
+    "name": "TIFF 转 PNG 转换器",
+    "title": "TIFF 转 PNG 转换器 - 免费在线将 TIFF 转换为 PNG",
+    "description": "免费在线将 TIFF 图像转换为 PNG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "tiff-to-webp": {
+    "name": "TIFF 转 WebP 转换器",
+    "title": "TIFF 转 WebP 转换器 - 免费在线将 TIFF 转换为 WebP",
+    "description": "免费在线将 TIFF 图像转换为 WebP 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "tiktok-reels-hook-generator": {
+    "name": "TikTok / Reels 爆款开头与行动号召生成器",
+    "title": "TikTok / Reels 爆款开头 &amp; 行动号召创意生成器 - 热门视频钩子",
+    "description": "探索 50+ 爆款黄金 3 秒开头公式与行动号召（CTA）提示词，按科技、商业、财经、生活方式和教育等垂直领域分类。"
+  },
+  "time-unit-converter": {
+    "name": "时间单位换算器",
+    "title": "时间单位换算器 - 毫秒、秒、分钟、小时、天、周",
+    "description": "在毫秒 (ms)、秒 (s)、分钟 (min)、小时 (hr)、天、周和年之间进行高精度换算。"
+  },
+  "timezone-meeting-overlap": {
+    "name": "跨时区会议重叠时段查找器",
+    "title": "跨时区会议重叠时段查找器 - 全球多城市工作时间协调",
+    "description": "查找纽约、伦敦、东京、悉尼等全球多个时区之间的重叠工作时间，轻松安排跨国团队会议。"
+  },
+  "tip-split-bill-calculator": {
+    "name": "小费与 AA 账单分摊计算器（快捷用餐）",
+    "title": "小费 &amp; AA 账单分摊计算器（快捷用餐）- 餐厅小费计算",
+    "description": "快速计算餐厅小费比例（15%、18%、20%、25%），在同行人数间平均分摊账单并支持总额取整。"
+  },
+  "tsv-to-csv-converter": {
+    "name": "TSV 转 CSV 转换器",
+    "title": "TSV 转 CSV &amp; CSV 转 TSV 转换器 - 快速制表符分隔格式转换",
+    "description": "快速将制表符分隔值 (TSV) 转换为逗号分隔值 (CSV) 或反向转换，支持自定义分隔符与引号转义。"
+  },
+  "twitch-stream-overlay-safezone": {
+    "name": "Twitch / 直播画面安全区参考工具",
+    "title": "Twitch / 直播画面安全区参考工具 - 1080p 直播布局指南",
+    "description": "在 1920x1080 画布上校验 Twitch、Kick 和 YouTube Live 直播中的摄像头叠加层、聊天框、关注提醒及游戏 HUD UI 安全区域。"
+  },
+  "twitter-card-generator": {
+    "name": "Twitter / X Card 元标签生成器",
+    "title": "Twitter Card 元标签生成器 - X 平台富媒体社交卡片",
+    "description": "生成支持创作者账号及图片预览的 Twitter/X Card 元标签（summary、summary_large_image、player）。"
+  },
+  "txt-to-pdf": {
+    "name": "TXT 转 PDF",
+    "title": "TXT 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将纯文本文件转换为排版整洁、分页规范的精美 PDF 文档。"
+  },
+  "unix-timestamp-converter": {
+    "name": "Unix 时间戳与纪元时间转换器",
+    "title": "Unix 时间戳转换器 &amp; 纪元日期格式化工具 - 秒与毫秒",
+    "description": "将 Unix 纪元时间戳转换为可读日期（UTC 与本地时间），或将日期解析为 10 位秒级和 13 位毫秒级时间戳。"
+  },
+  "url-encoder-decoder": {
+    "name": "URL 编码与解码器",
+    "title": "URL 编码 &amp; 解码器 - 在线百分号编码工具",
+    "description": "将字符串编码为百分号编码的 URI 组件（%20、%2F），或将已编码的 URL 解码还原为可读字符串。"
+  },
+  "passport-photo-maker": {
+    "name": "美国 2x2 英寸护照与签证照片制作工具 - 冲印排版生成器",
+    "title": "美国 2x2 英寸护照与签证照片制作工具 - 冲印排版生成器 | MultiTools Hub",
+    "description": "免费美国 2x2 英寸护照与签证照片制作工具。裁剪并对齐生物识别眼部与头部辅助线，下载单张 600x600 px（300 DPI）照片或适用于 CVS、Walgreens、Walmart 冲印的 4x6 寸 6 连张排版图。100% 保护隐私。"
+  },
+  "us-401k-retirement-calculator": {
+    "name": "美国 401(k) 退休账户增长与雇主配比计算器",
+    "title": "美国 401(k) 退休账户增长 &amp; 雇主配比计算器",
+    "description": "结合 401(k) 员工薪资延税缴存、雇主配比缴存及年度市场复利增长，测算您的退休储备金规模。"
+  },
+  "us-zip-areacode-lookup": {
+    "name": "美国电话区号与邮政编码查询及校验器",
+    "title": "美国电话区号与邮政编码查询及校验器 | MultiTools Hub",
+    "description": "支持离线即时查询所有美国电话区号（如纽约 212、洛杉矶 310）并校验 5 位邮政编码格式，附带所属州、首府和时区数据。"
+  },
+  "us-auto-lease-vs-buy-calculator": {
+    "name": "美国汽车长租与贷款买车对比工具",
+    "title": "美国汽车长租与贷款购车对比计算器 - 月供 &amp; 总成本分析",
+    "description": "对比新车长租（Lease）与全款/贷款购车方案，涵盖月供、资金系数换算、残值、折旧及 3 年净成本对比。"
+  },
+  "baby-name-initials-checker": {
+    "name": "美国宝宝名字音节与首字母缩写检查器",
+    "title": "宝宝名字花押字首字母 &amp; 音节韵律检查器",
+    "description": "检查宝宝名字组合以避免尴尬的首字母缩写谐音，预览花押字（Monogram）字母顺序并分析语音音节韵律。"
+  },
+  "baking-pan-size-converter": {
+    "name": "美国烘焙烤盘等效尺寸换算器",
+    "title": "美国烘焙烤盘等效尺寸 &amp; 容积换算器 - 蛋糕模具替换计算",
+    "description": "通过精确计算底面积和食材倍率比例，在 9x13 英寸长方形、8x8 英寸正方形和 9 英寸圆形烤盘之间转换烘焙食谱用量。"
+  },
+  "us-capital-gains-tax-calculator": {
+    "name": "美国资本利得税估算器",
+    "title": "美国资本利得税估算器 - 短期与长期收益税率测算",
+    "description": "依据 IRS 长期资本利得税档位（0%、15%、20%）或短期普通所得税率，估算股票、加密货币和房产交易的联邦应纳税额。"
+  },
+  "us-child-tax-credit-calculator": {
+    "name": "美国儿童税收抵免与抚养费抵免估算器",
+    "title": "美国儿童税收抵免 (CTC) &amp; 抚养照护税收抵免估算器",
+    "description": "估算您的儿童税收抵免（17 岁以下符合条件儿童每人最高 $2,000）、可退还的额外儿童税收抵免 (ACTC) 及 AGI 递减起征门槛。"
+  },
+  "us-closing-costs-calculator": {
+    "name": "美国房产交易过户费估算器（买家与卖家）",
+    "title": "美国房产过户费估算器 - 贷款手续费、产权保险 &amp; 托管预付款",
+    "description": "估算典型买家与卖家房产交易过户费用（房价的 2% 至 5%），涵盖贷款发放费、房屋评估费、产权调查费、过户税及托管预付款。"
+  },
+  "us-college-gpa-converter": {
+    "name": "美国大学 4.0 制 GPA 成绩换算器",
+    "title": "美国大学 4.0 制 GPA 换算器 - 等级、百分制 &amp; 10.0 分制转换",
+    "description": "将百分制分数、字母等级以及国际通用的 10.0 分制或 20.0 分制成绩转换为标准美国大学 4.0 累计 GPA。"
+  },
+  "us-cover-letter-builder": {
+    "name": "美国求职信分段构建器",
+    "title": "美国求职信分段构建器 - 专业商务信函排版生成器",
+    "description": "快速拼装结构规范的美企专业求职信，包含顶部联系信息栏、招聘经理称呼、吸睛开篇段、成就要点及行动号召结尾。"
+  },
+  "us-credit-card-payoff-calculator": {
+    "name": "美国信用卡还款与利息计算器",
+    "title": "美国信用卡还款 &amp; 利息计算器 - 最低还款与固定月还策略对比",
+    "description": "测算仅还最低还款额与采用固定月供还清信用卡债务所需的时间，并计算可节省的总利息支出。"
+  },
+  "dst-shift-calculator": {
+    "name": "美国夏令时切换日期计算器",
+    "title": "美国夏令时切换日期计算器 - 春季拨快 &amp; 秋季拨慢时间表",
+    "description": "查询当前及未来年份美国夏令时 (DST) 调表的精确日期与时间，并标注亚利桑那州和夏威夷州等例外地区。"
+  },
+  "signature-generator": {
+    "name": "美国电子签名与姓名缩写制作器 - 透明 PNG 与 SVG",
+    "title": "美国电子签名与姓名缩写制作器 - 透明 PNG 与 SVG | MultiTools Hub",
+    "description": "在线生成逼真的电子手写签名和姓名首字母缩写。支持鼠标或触控笔手绘，或选用优雅的花体书法字体生成，可下载高清透明背景 PNG 和矢量 SVG。100% 保护隐私。"
+  },
+  "oven-temperature-converter": {
+    "name": "美国厨房烤箱华氏度与摄氏度换算器",
+    "title": "美国烤箱温度换算器 - 华氏度、摄氏度、燃气档位 &amp; 热风循环模式",
+    "description": "在美国华氏度 (°F)、欧洲摄氏度 (°C) 和英国燃气灶档位（Gas Mark）之间换算烘焙温度，并自动应用热风对流烤箱 -25°F 温差校准。"
+  },
+  "us-federal-holidays-calendar": {
+    "name": "美国联邦法定节假日与拼假长周末日历助手",
+    "title": "美国联邦法定节假日 &amp; 长周末日历 - 官方公共假期规划工具",
+    "description": "查看任意年份全部 11 个美国联邦官方公共假日及调休补假日期，并规划年假请假攻略以凑出 4 天或 5 天小长假。"
+  },
+  "us-home-affordability-calculator": {
+    "name": "美国购房预算与负担能力计算器（28/36 法则）",
+    "title": "美国购房负担能力计算器 - 28/36 债务收入比 (DTI) 法则",
+    "description": "依据标准房贷审批准则（前端 28% 与后端 36% DTI 债务收入比），评估您的最高可承受购房总价与贷款额度。"
+  },
+  "us-hsa-contribution-tracker": {
+    "name": "美国 HSA 健康储蓄账户缴存追踪器",
+    "title": "美国 HSA 缴存追踪器 - 三重税收优惠健康储蓄计算器",
+    "description": "对照 IRS 法定年度限额（2025 年个人 $4,300 / 家庭 $8,550）追踪健康储蓄账户 (HSA) 缴存进度，并测算三重税收减免收益。"
+  },
+  "kindergarten-cutoff-checker": {
+    "name": "美国幼儿园及小学入学截止年龄查询器",
+    "title": "美国幼儿园 &amp; 小学入学年龄截止日期资格查询器",
+    "description": "根据孩子出生日期以及各州法定入学年龄截止日期，判断孩子符合哪个学年的幼儿园入学资格。"
+  },
+  "lawn-paint-concrete-diy-estimator": {
+    "name": "美国草坪、油漆、混凝土与覆盖物 DIY 用量估算器",
+    "title": "美国草坪、油漆、混凝土与覆盖物 DIY 用量估算器 | MultiTools Hub",
+    "description": "以标准美制工程单位精确计算家装翻新材料用量：油漆加仑数、花园覆盖物（Mulch）立方码（2 及 3 立方英尺袋装）、混凝土浇筑量（60 及 80 磅袋装）及草籽用量。"
+  },
+  "business-card-letterhead-maker": {
+    "name": "美国信纸抬头与名片打印排版制作器 (PDF)",
+    "title": "美国信纸抬头与名片打印排版制作器 (PDF) | MultiTools Hub",
+    "description": "直接在浏览器中生成 8.5x11 英寸美国 Letter 纸张的 10 拼版标准 3.5x2 英寸名片（兼容 Avery 5371 规格）及正式企业信纸抬头 PDF。"
+  },
+  "us-vin-decoder-validator": {
+    "name": "美国车牌与车架号 (VIN) 格式解析及校验器",
+    "title": "美国车牌与车架号 (VIN) 格式解析及校验器 | MultiTools Hub",
+    "description": "使用官方 NHTSA Modulo-11 校验位算法离线验证任意 17 位美国车辆识别代码 (VIN)，解析原产国、品牌、车型年份，并提供全美 50 州车牌格式指南。"
+  },
+  "us-mileage-deduction-calculator": {
+    "name": "美国汽车里程抵税计算器",
+    "title": "美国汽车里程抵税计算器 - IRS 标准里程费率 (2025/2026)",
+    "description": "依据 IRS 官方标准里程费率计算商务出行、医疗、搬家和慈善驾驶的可抵扣里程费用，从而降低应税收入。"
+  },
+  "military-time-date-calculator": {
+    "name": "美国军用 24 小时制时间与日期跨度计算器",
+    "title": "美国军用 24 小时制时间与日期跨度计算器 | MultiTools Hub",
+    "description": "将 12 小时制 AM/PM 转换为附带读音提示的美国军用 24 小时制时间，计算精确日期间隔、排除周末的工作日天数以及日期加减推算。"
+  },
+  "mortgage-loan-calculator": {
+    "name": "美国房贷与贷款计算器 - 月供及摊销明细",
+    "title": "美国房贷与贷款计算器 - 月供及摊销明细 | MultiTools Hub",
+    "description": "免费美国房贷与贷款计算器。实时拆解每月还款中的本金与利息、房产税、房屋保险及 PMI 私人按揭保险，提供支持 CSV 导出的完整还款摊销表。100% 保护隐私。"
+  },
+  "moving-box-truck-estimator": {
+    "name": "美国搬家纸箱与货车尺寸估算器",
+    "title": "美国搬家纸箱 &amp; 租用货车估算器 - U-Haul / Penske 车型推荐",
+    "description": "根据卧室数量估算所需的搬家纸箱数量（小号、中号、挂衣箱），并推荐最合适的搬家货车尺寸（10ft、15ft、20ft、26ft）。"
+  },
+  "overtime-pay-calculator": {
+    "name": "美国加班费与班次津贴计算器",
+    "title": "美国加班费计算器 - FLSA 1.5 倍与双倍加班工资",
+    "description": "根据美国联邦公平劳动标准法 (FLSA) 计算周工时满 40 小时后的 1.5 倍加班工资、周末班次补贴以及节假日双倍薪资。"
+  },
+  "us-paycheck-calculator": {
+    "name": "美国税后实发工资估算器",
+    "title": "美国税后实发工资估算器 - 联邦税 &amp; FICA 薪资税计算器",
+    "description": "估算扣除联邦所得税、社会保障税（6.2%）、医疗保险税（1.45%）及州税后的实发工资，支持双周发、半月发和月发工资单明细拆解。"
+  },
+  "pet-age-in-human-years": {
+    "name": "美国宠物年龄换算人类年龄计算器",
+    "title": "宠物年龄换算人类年龄计算器 - AAHA 猫狗生命阶段标准",
+    "description": "采用现代兽医学公式计算宠物猫狗相当于人类的岁数（充分考虑小型、中型和大型犬种的不同寿命特征）。"
+  },
+  "us-property-tax-escrow-calculator": {
+    "name": "美国房产税与托管账户月供估算器",
+    "title": "美国房产税 &amp; 托管账户估算器 - 按月房贷预扣明细",
+    "description": "结合当地县级税率、千分比税率（Millage Rate）和房屋市场估值，计算每月需预存的房产税托管及房屋保险扣缴金额。"
+  },
+  "real-estate-commission-calculator": {
+    "name": "美国房产经纪人佣金与分成计算器",
+    "title": "美国房产经纪人佣金与分成计算器 | MultiTools Hub",
+    "description": "计算房地产经纪人的佣金分成比例、卖方与买方经纪公司分配份额、特许经营管理费、办公桌位费以及扣除自雇税后的净收入。"
+  },
+  "us-refinance-break-even-calculator": {
+    "name": "美国房贷再融资回本周期计算器",
+    "title": "美国房贷再融资回本计算器 - 过户费与月供节省对比",
+    "description": "精确计算收回再融资（Refinance）过户成本所需的月数，并分析现有房贷与新贷款利率之间的总利息节省空间。"
+  },
+  "us-rental-cap-rate-calculator": {
+    "name": "美国租房收益率与资本化率 (Cap Rate) 计算器",
+    "title": "美国出租房产收益率 &amp; 资本化率 (Cap Rate) 计算器",
+    "description": "分析投资性房产的核心指标：净运营收入 (NOI)、资本化率 (Cap Rate %)、毛租金收益率及现金流回报率（Cash-on-Cash）。"
+  },
+  "resume-action-verb-checker": {
+    "name": "美国简历行为动词与关键词检测器",
+    "title": "简历行为动词 &amp; 强效词汇检测器 - ATS 筛选优化助手",
+    "description": "扫描简历要点中软弱或被动的措辞，并替换为涵盖领导力、工程技术及业务增长领域的高影响力行为动词。"
+  },
+  "road-trip-gas-cost-calculator": {
+    "name": "美国自驾公路旅行油费与休息时间估算器",
+    "title": "美国自驾油费 &amp; 行程时间估算器 - 燃油成本 &amp; 沿途休整规划",
+    "description": "根据车辆油耗（MPG）和当地油价，计算跨州长途自驾的燃油费用、所需汽油加仑数、驾驶耗时及建议休息停靠次数。"
+  },
+  "salary-to-hourly-converter": {
+    "name": "美国年薪与时薪换算器",
+    "title": "美国年薪与时薪换算器 - 年薪、月薪、周薪 &amp; 时薪明细拆解",
+    "description": "按照每年 2,080 个标准工时，将年薪精确换算为时薪、日薪、周薪及加班倍率薪资。"
+  },
+  "sales-tax-tip-calculator": {
+    "name": "美国消费税与小费分摊计算器",
+    "title": "美国消费税与小费分摊计算器 | MultiTools Hub",
+    "description": "精确计算美国各州销售税、餐厅堂食小费比例（15%、18%、20%、25%），并与同行朋友均摊账单。100% 本地客户端运行，保护隐私。"
+  },
+  "us-sales-tax-reverse-calculator": {
+    "name": "美国消费税倒推计算器",
+    "title": "美国消费税倒推计算器 - 从小票总额反推税前金额",
+    "description": "支持自定义州税和市税税率，从最终收据总金额中反向计算出税前商品小计、净价及实际缴纳的销售税额。"
+  },
+  "grade-percentage-to-letter": {
+    "name": "美国学校百分制成绩转字母等级换算器",
+    "title": "美国百分制转字母等级换算器 - 标准 &amp; 高中评分体系",
+    "description": "将百分制考试分数转换为字母等级（A+、A、A-、B+、B、C、D、F），并附带 GPA 绩点、及格分数线及荣誉称号评定参考。"
+  },
+  "us-lease-proration-calculator": {
+    "name": "美国租房押金与按日折算租金计算器",
+    "title": "美国租房押金 &amp; 租金按比例折算计算器 - 月中入住租金核算",
+    "description": "计算月中入住的精确折算租金（对比银行家 30 天法与实际日历天数法），并汇总包含租房押金在内的入住总费用。"
+  },
+  "us-self-employment-tax-calculator": {
+    "name": "美国自雇人士 (1099) 税款与季度预缴估算器",
+    "title": "美国自雇人士 (1099) 税款 &amp; 季度预估缴税额计算器",
+    "description": "计算 Schedule SE 自雇税（15.3%）、净利润调整系数（92.35%）以及 IRS 季度预估缴税凭单金额（1040-ES）。"
+  },
+  "clothing-shoe-ring-size-converter": {
+    "name": "美国鞋码、服装尺码与戒指尺寸换算器",
+    "title": "美国鞋码、服饰 &amp; 戒指国际尺码对照换算器",
+    "description": "将美国鞋码换算为英码、欧码及日码厘米数，并将手指内径或周长毫米数换算为标准美国戒指号数。"
+  },
+  "us-small-business-startup-calculator": {
+    "name": "美国小微企业启动资金成本估算器",
+    "title": "美国小微企业启动成本估算器 - 资本支出 &amp; 运营现金流规划",
+    "description": "为初创企业核算一次性资本开支、LLC 公司注册费用、首批备货成本以及维持 6 个月运营的周转现金储备需求。"
+  },
+  "shipping-label-envelope-printer": {
+    "name": "美国标准信封与快递面单打印生成器（4x6 与 Avery 5160）",
+    "title": "美国标准信封与快递面单打印生成器（4x6 与 Avery 5160） | MultiTools Hub",
+    "description": "生成适用于本地即时打印的 4x6 英寸热敏快递面单、Avery 5160 不干胶地址标签页（每张 US Letter 纸 30 枚）以及 #10 商务信封 PDF。"
+  },
+  "us-student-loan-calculator": {
+    "name": "美国助学贷款还款与摊销计算器",
+    "title": "美国助学贷款还款 &amp; 摊销计算器 - 标准还款与收入驱动计划对比",
+    "description": "计算 10 至 25 年还款周期内的助学贷款月供与总利息，并对比标准固定还款与收入驱动还款（IDR）方案。"
+  },
+  "us-timezone-meeting-planner": {
+    "name": "美国多时区会议时间规划器（EST、CST、MST、PST）",
+    "title": "美国多时区会议时间规划器（EST、CST、MST、PST） | MultiTools Hub",
+    "description": "协调横跨美国全部 6 个时区（东部、中部、山地、太平洋、阿拉斯加、夏威夷）的远程团队会议与客户通话。支持工作时间重叠可视化与一键复制会议邀请。"
+  },
+  "us-tipping-guide-calculator": {
+    "name": "美国小费礼仪与服务费计算指南",
+    "title": "美国小费礼仪 &amp; 消费小费计算器 - 堂食、外卖 &amp; 网约车",
+    "description": "计算美国餐厅堂食（18%、20%、22%）、外卖配送、网约车、酒吧调酒师及美发沙龙的合理小费金额，并支持多人分摊账单。"
+  },
+  "wedding-budget-allocator": {
+    "name": "美国婚礼与宴会预算分配器",
+    "title": "美国婚礼 &amp; 活动预算分配器 - 行业标准开支比例拆解",
+    "description": "依据行业推荐比例，将婚礼或宴会总预算合理分配至婚宴场地、餐饮、摄影、花艺布置、礼服及应急备用金等项目。"
+  },
+  "yard-sqft-acre-converter": {
+    "name": "美国码、平方英尺与英亩土地面积换算器",
+    "title": "美国土地面积换算器 - 平方英尺、平方码、英亩 &amp; 公顷",
+    "description": "在平方英尺 (sq ft)、平方码、英亩（43,560 sq ft）和公制公顷之间精确换算房地产与地块面积。"
+  },
+  "user-agent-inspector": {
+    "name": "User-Agent 与浏览器环境检测器",
+    "title": "User-Agent &amp; 浏览器特性检测器 - 客户端运行环境检查",
+    "description": "检测您当前浏览器的 navigator User-Agent 字符串、操作系统平台、内核引擎、语言设置、Cookie 状态及现代 HTML5 Web API 支持情况。"
+  },
+  "utm-campaign-url-builder": {
+    "name": "UTM 营销活动追踪链接生成器",
+    "title": "UTM 营销活动链接生成器 - Google Analytics 流量归因追踪",
+    "description": "为网址添加标准的 Google Analytics UTM 追踪参数（utm_source、utm_medium、utm_campaign、utm_term、utm_content）。"
+  },
+  "uuid-nanoid-generator": {
+    "name": "UUID 与 NanoID 唯一标识符生成器",
+    "title": "UUID &amp; NanoID 生成器 - 密码学安全唯一 ID 批量生成",
+    "description": "利用浏览器原生 Web Crypto API 批量生成符合密码学安全标准的 v4 UUID 及 URL 安全的 NanoID。"
+  },
+  "vat-reverse-charge-calculator": {
+    "name": "欧盟 VAT 增值税反向征收与跨境税率计算助手",
+    "title": "欧盟 VAT 反向征收 &amp; 跨境 B2B 税率计算器",
+    "description": "计算欧盟跨境增值税 (VAT)，适用 B2B 反向征收免税条款（第 196 条），并从发票金额中拆解含税总额与不含税净额。"
+  },
+  "vcard-qr-generator": {
+    "name": "vCard 电子名片二维码生成器",
+    "title": "vCard 电子名片 QR 码生成器 - 数字化商务名片二维码",
+    "description": "生成包含姓名、电话、邮箱、网站和公司信息的标准 vCard 3.0 二维码，扫码即可一键保存至手机通讯录。"
+  },
+  "vcf-to-pdf": {
+    "name": "VCF 转 PDF",
+    "title": "VCF 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 vCard (.vcf) 通讯录联系人与电话记录转换为排版清晰的 PDF 通讯录手册。"
+  },
+  "vintage-sepia-filter": {
+    "name": "复古、怀旧棕褐与胶片色调滤镜",
+    "title": "复古、怀旧棕褐 &amp; 胶片色调滤镜 - 经典胶片摄影质感",
+    "description": "为您的照片添加温暖的棕褐色（Sepia）、70 年代复古胶片色调、怀旧宝丽来暖光以及柔和的暗角阴影效果。"
+  },
+  "volume-converter": {
+    "name": "体积与液体容量换算器",
+    "title": "体积 &amp; 液体容量换算器 - 升、加仑、量杯、毫升 &amp; 液盎司",
+    "description": "在升、美制加仑、液盎司、量杯、汤匙、毫升和立方米之间精确换算液体容积。"
+  },
+  "vtt-to-pdf": {
+    "name": "VTT 转 PDF",
+    "title": "VTT 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将 WebVTT 网页视频字幕文件转换为便于阅读的排版文稿 PDF。"
+  },
+  "webp-to-avif": {
+    "name": "WebP 转 AVIF 转换器",
+    "title": "WebP 转 AVIF 转换器 - 免费在线将 WebP 转换为 AVIF",
+    "description": "免费在线将 WebP 图像转换为 AVIF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-bmp": {
+    "name": "WebP 转 BMP 转换器",
+    "title": "WebP 转 BMP 转换器 - 免费在线将 WebP 转换为 BMP",
+    "description": "免费在线将 WebP 图像转换为 BMP 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-gif": {
+    "name": "WebP 转 GIF 转换器",
+    "title": "WebP 转 GIF 转换器 - 免费在线将 WebP 转换为 GIF",
+    "description": "免费在线将 WebP 图像转换为 GIF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-ico": {
+    "name": "WebP 转 ICO 转换器",
+    "title": "WebP 转 ICO 转换器 - 免费在线将 WebP 转换为 ICO",
+    "description": "免费在线将 WebP 图像转换为 ICO 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-jpg": {
+    "name": "WebP 转 JPG 转换器",
+    "title": "WebP 转 JPG 转换器 - 免费在线将 WebP 转换为 JPG",
+    "description": "免费在线将 WebP 图像转换为 JPG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-pdf": {
+    "name": "WebP 转 PDF",
+    "title": "WebP 转 PDF - 免费在线浏览器工具 | MultiTools Hub",
+    "description": "将现代 WebP 网页图形转换为高分辨率的可打印 PDF 文档。"
+  },
+  "webp-to-png": {
+    "name": "WebP 转 PNG 转换器",
+    "title": "WebP 转 PNG 转换器 - 免费在线将 WebP 转换为 PNG",
+    "description": "免费在线将 WebP 图像转换为 PNG 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "webp-to-tiff": {
+    "name": "WebP 转 TIFF 转换器",
+    "title": "WebP 转 TIFF 转换器 - 免费在线将 WebP 转换为 TIFF",
+    "description": "免费在线将 WebP 图像转换为 TIFF 格式。支持快速、高质量批量转换，可调画质与透明度控制，并支持一键打包下载 ZIP。"
+  },
+  "weight-mass-converter": {
+    "name": "重量与质量单位换算器",
+    "title": "重量 &amp; 质量换算器 - 千克、磅、盎司、英石、克、公吨",
+    "description": "在千克、磅、盎司、克、毫克、英石和公吨之间进行即时双向重量换算。"
+  },
+  "weighted-grade-calculator": {
+    "name": "加权期末目标成绩计算器",
+    "title": "加权期末目标成绩计算器 - 期末考多少分才能达标？",
+    "description": "计算通过课程或达到目标字母等级（A、B、C）所需的最低期末考试分数。"
+  },
+  "wifi-qr-code-generator": {
+    "name": "Wi-Fi 二维码台卡生成器",
+    "title": "Wi-Fi 二维码卡片生成器 - 可打印访客 Wi-Fi 连接卡",
+    "description": "生成带有二维码的可打印 Wi-Fi 桌面立卡，让访客与顾客只需用手机相机扫码即可秒连网络。"
+  },
+  "word-character-counter": {
+    "name": "字数、字符与句子统计器",
+    "title": "字数、字符、句子 &amp; 段落统计器 - 实时文本数据统计",
+    "description": "实时统计总词数、字符数（含空格与不含空格）、句子数、段落数、预计阅读时长及朗读时长。"
+  },
+  "world-clock-timezone-converter": {
+    "name": "世界时钟与时区转换器",
+    "title": "世界时钟 &amp; 时区转换器 - 全球会议时间协调工具",
+    "description": "借助实时世界时钟，轻松协调纽约、伦敦、东京、悉尼、旧金山和迪拜等全球时区的会议时间。"
+  },
+  "world-currency-symbols": {
+    "name": "世界货币符号与代码速查表",
+    "title": "世界货币符号 &amp; ISO 4217 代码快速参考指南",
+    "description": "收录全球货币符号、ISO 4217 三位字母代码（USD、EUR、GBP、JPY）、HTML 字符实体及常用金额格式规范的完整目录。"
+  },
+  "xml-formatter-validator": {
+    "name": "XML 格式化与校验器",
+    "title": "XML 格式化 &amp; 校验器 - 在线 XML 美化与语法检查",
+    "description": "借助 DOMParser 语法错误检测与规范标签缩进，对 XML 文档进行格式化、缩进排版、美化与有效性验证。"
+  },
+  "xml-sitemap-generator": {
+    "name": "XML 网站地图生成器",
+    "title": "从 URL 列表生成 XML 网站地图 - Google Search Console XML 构建器",
+    "description": "根据 URL 列表生成符合规范的 sitemap.xml 文件，并支持自定义更新频率（changefreq）和权重优先级（priority）标签。"
+  },
+  "yaml-toml-json-converter": {
+    "name": "YAML / TOML / JSON 配置文件转换器",
+    "title": "YAML、TOML &amp; JSON 多格式配置文件转换器",
+    "description": "在客户端完成 YAML、TOML 与 JSON 结构化软件配置文件之间的相互转换，支持语法格式化与错误检测。"
+  },
+  "thumbnail-previewer": {
+    "name": "YouTube 与 Reels 封面缩略图预览器 - 测试 CTR 与移动端信息流效果",
+    "title": "YouTube 与 Reels 封面缩略图预览器 - 测试 CTR 与移动端信息流效果 | MultiTools Hub",
+    "description": "在实时模拟的桌面端、移动端及深色模式信息流中测试您的 YouTube 视频封面点击率（CTR）潜质、标题对比度与可读性。100% 免费客户端工具。"
+  },
+  "youtube-hashtag-formatter": {
+    "name": "YouTube 话题标签与关键词格式化工具",
+    "title": "YouTube 话题标签 &amp; 关键词格式化工具 - 规范 #Tags 标签",
+    "description": "为 YouTube 话题标签自动清理、格式化并去重，统一添加 # 前缀、移除标点符号、将多词标签转为 camelCase 驼峰格式，并限制为最佳的 3 个精选标签位。"
+  },
+  "youtube-title-description-tag-counter": {
+    "name": "YouTube 标题、简介与标签字数计数器",
+    "title": "YouTube 标题、简介 &amp; 标签字数计数器 - 实时字符上限监控",
+    "description": "实时监控 YouTube 官方字符限制：视频标题（上限 100 字符，建议 70 字符内）、简介（上限 5000 字符，前 150 字符摘要预览）及视频标签（上限 500 字符）。"
+  }
+}

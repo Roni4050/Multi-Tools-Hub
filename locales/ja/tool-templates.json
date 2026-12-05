@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - 無料オンラインツール | MultiTools Hub",
+  "tool.welcomeTpl": "無料のオンライン「{name}」へようこそ。スピードとプライバシーを重視して設計されており、すべての処理はブラウザ内で100%ローカル実行されるため、ファイルや機密パラメーターがサーバーにアップロードされることは一切ありません。{name}の作業を瞬時に、高い信頼性でこなせます。",
+  "tool.metaEnjoyTpl": "無料のオンライン{name}。サーバーへのアップロード不要、高速・安全なブラウザ処理と即時ダウンロード。",
+  "tool.uploadDragTitleTpl": "{name}ファイルをアップロードまたはドラッグ＆ドロップ",
+  "tool.supportedInputsTpl": "対応入力: {inputs} • 出力: {output} • 複数ファイル対応",
+  "tool.processConvertBtnTpl": "{name}で処理・変換",
+  "tool.howWorksTpl": "{name}の仕組み",
+  "tool.faqKeepPrivateQ": "{name}変換ではどのようにファイルのプライバシーが保たれますか？",
+  "tool.faqKeepPrivateA": "すべてのデコードとエンコードは、JavaScriptとWebAssemblyを用いてWebブラウザ内で100%ローカルに実行されます。ファイルが外部サーバーにアップロードされたり、クラウドに保存されたりすることはありません。",
+  "tool.faqBatchQ": "複数の{fmt}ファイルを一括変換できますか？",
+  "tool.faqBatchA": "はい。複数の{fmt}ファイルを一度にキューへ追加し、変換後のファイルを個別にダウンロードするか、「すべてZIPでダウンロード」をクリックして一括書き出しできます。",
+  "tool.faqDetailsQ": "{name}のフォーマット詳細と制限事項は何ですか？",
+  "tool.viewAll300": "全300種類のツールを見る",
+  "tool.relatedUtilities": "関連ユーティリティ"
+}

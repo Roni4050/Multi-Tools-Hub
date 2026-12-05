@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 363 Công cụ Trực tuyến Miễn phí cho Công việc Hằng ngày",
+    "description": "Khám phá 363 công cụ trực tuyến miễn phí để chuyển đổi PDF, chỉnh sửa hình ảnh, máy tính và tiện ích văn bản. Không cần tải xuống hoặc đăng ký. Nhanh chóng, dễ dàng và miễn phí.",
+    "ogAlt": "Bộ Tiện ích Trực tuyến MultiTools Hub"
+  },
+  "hero": {
+    "eyebrow": "363 tiện ích trên trình duyệt · Thực thi phía máy khách · Không tải lên",
+    "h1": "Công cụ Trực tuyến Miễn phí cho Công việc Hằng ngày",
+    "searchAriaLabel": "Tìm kiếm trong tất cả 363 công cụ trực tuyến miễn phí",
+    "searchPlaceholder": "Tìm kiếm 363 công cụ...",
+    "clearSearch": "Xóa tìm kiếm",
+    "matchingTools": "Công cụ Phù hợp",
+    "dismiss": "Đóng",
+    "allMatchingShown": "Đã hiển thị tất cả công cụ phù hợp",
+    "kbdNavigate": "điều hướng",
+    "kbdOpen": "mở",
+    "kbdClose": "đóng",
+    "tryLabel": "Thử ngay:",
+    "subtext": "Khám phá 363 công cụ trực tuyến miễn phí để chuyển đổi PDF, chỉnh sửa hình ảnh, máy tính và tiện ích văn bản. Không cần tải xuống hoặc đăng ký. Nhanh chóng, dễ dàng và miễn phí."
+  },
+  "recents": {
+    "title": "Công cụ vừa dùng gần đây",
+    "clearHistory": "Xóa Lịch sử",
+    "clearedToast": "Đã xóa lịch sử công cụ gần đây"
+  },
+  "popular": {
+    "eyebrow": "Lựa chọn nổi bật",
+    "heading": "Công cụ Phổ biến Hằng ngày"
+  },
+  "categories": {
+    "eyebrow": "13 bộ công cụ chuyên biệt",
+    "heading": "Duyệt theo Danh mục",
+    "subtext": "Tất cả 363 công cụ được sắp xếp khoa học vào 13 bộ chuyên biệt với các trang tĩnh tối ưu hóa tìm kiếm.",
+    "toolsBadge": "{count} Công cụ",
+    "exploreSuite": "Khám phá Bộ công cụ"
+  },
+  "featured": {
+    "eyebrow": "Tiện ích chuyên sâu",
+    "heading": "Công cụ Chuyên biệt Nổi bật",
+    "subtext": "Tiện ích chuyên dụng dành cho nhà xuất bản số, biên tập viên đa phương tiện và kỹ sư hệ thống."
+  },
+  "directory": {
+    "eyebrow": "Duyệt & lọc",
+    "heading": "Danh bạ Tất cả Công cụ",
+    "showingInitial": "Đang hiển thị 24 trong tổng số 363 công cụ",
+    "showingRange": "Đang hiển thị {shown} trong tổng số {total} công cụ",
+    "showingRangeInCat": "Đang hiển thị {shown} trong tổng số {total} công cụ thuộc {category}",
+    "zeroToolsFound": "Không tìm thấy công cụ nào phù hợp với tiêu chí của bạn",
+    "sortBy": "Sắp xếp theo:",
+    "sortRecommended": "Đề xuất",
+    "sortNameAsc": "Tên (A–Z)",
+    "sortNameDesc": "Tên (Z–A)",
+    "sortCategory": "Danh mục",
+    "resetFilters": "Đặt lại Bộ lọc",
+    "scrollLeft": "Cuộn danh mục sang trái",
+    "scrollRight": "Cuộn danh mục sang phải",
+    "noResultsTitle": "Không Tìm thấy Công cụ Phù hợp",
+    "noResultsDesc": "Hãy kiểm tra lỗi chính tả hoặc đặt lại bộ lọc danh mục hiện tại.",
+    "resetFilterAndSearch": "Đặt lại Bộ lọc & Tìm kiếm",
+    "loadMore": "Tải thêm Công cụ (+24)",
+    "favorites": "Yêu thích",
+    "allTools": "Tất cả Công cụ"
+  },
+  "searchDropdown": {
+    "recentSearches": "Tìm kiếm Gần đây",
+    "clearAll": "Xóa Tất cả",
+    "removeQuery": "Xóa {query}",
+    "quickCategoryFilters": "Bộ lọc danh mục nhanh",
+    "tipPrefix": "Mẹo: Nhập",
+    "tipMiddle": "hoặc",
+    "tipSuffix": "để lọc theo danh mục",
+    "escToClose": "để đóng",
+    "searchOrSelect": "Tìm kiếm hoặc chọn danh mục",
+    "totalAvailable": "Có sẵn tổng cộng 363 công cụ",
+    "oneToolFound": "Tìm thấy 1 công cụ",
+    "toolsFoundFor": "Tìm thấy {count} công cụ cho \"{query}\"",
+    "matchingRanked": "{count} công cụ phù hợp được xếp hạng theo mức độ liên quan",
+    "noToolsMatching": "Không tìm thấy công cụ nào khớp với \"{query}\"",
+    "noToolsHint": "Hãy thử tìm theo định dạng phổ biến (ví dụ: PDF, JPG, PNG, JSON, QR, Tax) hoặc duyệt qua 13 danh mục của chúng tôi.",
+    "clearSearch": "Xóa Tìm kiếm"
+  },
+  "architecture": {
+    "eyebrow": "Kiến trúc phía máy khách",
+    "heading": "Công cụ Chạy trên Trình duyệt. Kiểm soát Hoàn toàn Tệp của Bạn.",
+    "subtext": "MultiTools Hub vận hành các tiện ích trực tiếp trong trình duyệt của bạn. Thực hiện chuyển đổi tệp, chỉnh sửa tài liệu và tính toán cục bộ ngay trên máy của bạn.",
+    "card1Title": "WebAssembly & Web Workers",
+    "card1Desc": "Thực thi các phép tính phức tạp và chuyển đổi nặng trực tiếp trên trình duyệt nhờ WebAssembly hiện đại và các tiến trình nền bất đồng bộ.",
+    "card2Title": "Không Tải Tệp lên Máy chủ",
+    "card2Desc": "Các công cụ được hỗ trợ xử lý tài liệu, hình ảnh và dữ liệu cục bộ trên thiết bị của bạn. Tệp của bạn không bao giờ bị tải lên máy chủ từ xa.",
+    "card3Title": "Không Cần Cài đặt",
+    "card3Desc": "Truy cập tức thì trên trình duyệt máy tính và di động. Không cần cài đặt phần mềm, đăng ký gói cước hay tạo tài khoản.",
+    "card4Title": "Mặc định Bảo mật",
+    "card4Desc": "Dấu trang và lịch sử của bạn được lưu giữ hoàn toàn trong bộ nhớ cục bộ của trình duyệt và không bao giờ gửi tới dịch vụ đo lường bên ngoài."
+  }
+}

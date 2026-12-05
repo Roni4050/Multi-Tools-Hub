@@ -17,13 +17,13 @@
 
           resOut.textContent = needed.toFixed(1) + '%';
           if (needed > 100) {
-            noteOut.textContent = 'Requires extra credit or grading curve to achieve target!';
+            noteOut.textContent = (window.MTH_T?window.MTH_T("Requires extra credit or grading curve to achieve target!"):'Requires extra credit or grading curve to achieve target!');
             noteOut.className = 'text-xs text-rose-600 font-bold mt-1';
           } else if (needed <= 50) {
-            noteOut.textContent = 'Easily achievable! Keep up the good work.';
+            noteOut.textContent = (window.MTH_T?window.MTH_T("Easily achievable! Keep up the good work."):'Easily achievable! Keep up the good work.');
             noteOut.className = 'text-xs text-emerald-600 font-bold mt-1';
           } else {
-            noteOut.textContent = 'Realistic target. Plan dedicated study time.';
+            noteOut.textContent = (window.MTH_T?window.MTH_T("Realistic target. Plan dedicated study time."):'Realistic target. Plan dedicated study time.');
             noteOut.className = 'text-xs text-slate-500 font-bold mt-1';
           }
         }

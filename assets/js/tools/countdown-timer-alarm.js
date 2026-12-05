@@ -36,7 +36,7 @@
           } else {
             clearInterval(timer);
             isRunning = false;
-            btnStart.textContent = 'Start';
+            btnStart.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
             playAlarm();
             if (window.showToast) window.showToast('Time is up!', 'success');
           }
@@ -46,7 +46,7 @@
           if (isRunning) {
             clearInterval(timer);
             isRunning = false;
-            btnStart.textContent = 'Resume';
+            btnStart.textContent = (window.MTH_T?window.MTH_T("Resume"):'Resume');
           } else {
             if (remaining === 0) {
               const m = parseInt(minsIn.value) || 0;
@@ -55,7 +55,7 @@
             }
             timer = setInterval(tick, 1000);
             isRunning = true;
-            btnStart.textContent = 'Pause';
+            btnStart.textContent = (window.MTH_T?window.MTH_T("Pause"):'Pause');
           }
         });
 
@@ -65,7 +65,7 @@
           const m = parseInt(minsIn.value) || 0;
           const s = parseInt(secsIn.value) || 0;
           remaining = (m * 60) + s;
-          btnStart.textContent = 'Start';
+          btnStart.textContent = (window.MTH_T?window.MTH_T("Start"):'Start');
           updateDisplay();
         });
 

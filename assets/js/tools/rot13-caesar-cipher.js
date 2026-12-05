@@ -8,7 +8,7 @@
 
         function applyRot() {
           const shift = parseInt(shiftIn.value);
-          valEl.textContent = 'ROT' + shift;
+          valEl.textContent = (window.MTH_T?window.MTH_T("ROT"):'ROT') + shift;
           const text = input.value;
 
           const res = text.replace(/[a-zA-Z]/g, c => {

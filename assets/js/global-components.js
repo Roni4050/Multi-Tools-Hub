@@ -19,11 +19,20 @@
   'use strict';
 
   /* ─────────────────────────────────────────────────────────────
-     1. PATH HELPER  — works from /, /index.html, /blog/, and /tools/
+     1. PATH & I18N HELPERS — works from /, /{lang}/, /blog/, /categories/, /tools/
   ───────────────────────────────────────────────────────────── */
   const isSubdir = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/categories/');
   const ROOT = (window.location.protocol === 'file:') ? (isSubdir ? '../' : './') : '/';
-  const BLOG_HREF = (window.location.protocol === 'file:') ? (isSubdir ? '../blog' : './blog') : '/blog';
+  const T = (key, fallback, vars) => (typeof window.MTH_T === 'function' ? window.MTH_T(key, vars, fallback) : fallback);
+  const LURL = (p) => {
+    if (window.location.protocol === 'file:') return ROOT + p.replace(/^\//, '');
+    if (window.MTH_I18N && typeof window.MTH_I18N.localizeUrl === 'function') {
+      return window.MTH_I18N.localizeUrl('/' + p.replace(/^\//, ''));
+    }
+    return '/' + p.replace(/^\//, '');
+  };
+  const HOME_HREF = (window.location.protocol === 'file:') ? (ROOT + 'index.html') : LURL('/');
+  const BLOG_HREF = (window.location.protocol === 'file:') ? (isSubdir ? '../blog' : './blog') : LURL('/blog');
 
   /* ─────────────────────────────────────────────────────────────
      2. MEGA-MENU DATA
@@ -208,50 +217,80 @@
   ───────────────────────────────────────────────────────────── */
   function buildMegaMenuItems(menu) {
     if (menu.isCategoryMenu) {
-      return menu.categories.map(c => `
-        <a href="${ROOT}categories/${c.cat}"
+      return menu.categories.map(c => {
+        const catLabel = T(`categories.items.${c.cat}.shortName`, c.label);
+        return `
+        <a href="${LURL('categories/' + c.cat)}"
            data-category="${c.cat}"
            class="gmm-cat-item flex items-center justify-between p-2.5 rounded-xl hover:bg-white/5 transition-colors group/cat cursor-pointer">
-          <span class="text-sm text-slate-300 group-hover/cat:text-white font-medium transition-colors">${c.label}</span>
+          <span class="text-sm text-slate-300 group-hover/cat:text-white font-medium transition-colors">${catLabel}</span>
           <span class="text-[11px] font-mono text-slate-500 group-hover/cat:text-slate-400 transition-colors tabular-nums">${c.count}</span>
-        </a>`).join('');
+        </a>`;
+      }).join('');
     }
 
     const colClass = menu.cols === 4 ? 'grid-cols-2 md:grid-cols-4' : menu.cols === 3 ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2';
     const textSize = menu.cols === 4 ? 'text-[11px]' : 'text-xs';
     const paddingSize = menu.cols === 4 ? 'p-1.5' : 'p-2';
 
-    const items = menu.items.map(([label, href]) => `
-      <a href="${ROOT}${href}"
+    const items = menu.items.map(([label, href]) => {
+      const slug = href.replace(/^tools\//, '');
+      const locTool = window.MTH_I18N && window.MTH_I18N.getCatalogTool ? window.MTH_I18N.getCatalogTool(slug) : null;
+      const displayLabel = (locTool && locTool.name) ? locTool.name : T(label, label);
+      return `
+      <a href="${LURL(href)}"
          class="flex items-center gap-2 ${paddingSize} rounded-lg text-slate-400 hover:text-white hover:bg-white/5 transition-colors group/item truncate"
-         title="${label}">
+         title="${displayLabel}">
         <i data-lucide="${menu.icon}" class="w-3.5 h-3.5 ${menu.color} flex-shrink-0 opacity-70 group-hover/item:opacity-100 transition-opacity"></i>
-        <span class="${textSize} font-medium truncate">${label}</span>
-      </a>`).join('');
+        <span class="${textSize} font-medium truncate">${displayLabel}</span>
+      </a>`;
+    }).join('');
 
     return `<div class="grid ${colClass} gap-x-2 gap-y-0.5 max-h-[58vh] overflow-y-auto pr-1 custom-scrollbar">${items}</div>`;
   }
 
   function buildDesktopMegaMenus() {
+    const labelKeyMap = {
+      pdf: 'common.nav.pdfSuite',
+      converters: 'common.nav.converters',
+      developer: 'common.nav.developer',
+      more: 'common.nav.moreSuites'
+    };
+    const taglineKeyMap = {
+      pdf: 'common.nav.pdfTagline',
+      converters: 'common.nav.convertersTagline',
+      developer: 'common.nav.developerTagline',
+      more: 'common.nav.moreSuitesTagline'
+    };
+    const viewAllKeyMap = {
+      pdf: 'common.nav.browseAllPdf',
+      converters: 'common.nav.browseAllConverters',
+      developer: 'common.nav.browseAllDev'
+    };
+
     return NAV_MENUS.map((menu, i) => {
       const alignClass = i === 0 ? 'left-0' : i === NAV_MENUS.length - 1 ? 'right-0' : 'left-1/2 -translate-x-1/2';
       const itemsHTML = buildMegaMenuItems(menu);
+      const menuLabel = T(labelKeyMap[menu.id] || menu.label, menu.label);
+      const menuTagline = T(taglineKeyMap[menu.id] || menu.tagline, menu.tagline);
+      const viewAllText = T(viewAllKeyMap[menu.id] || menu.viewAllLabel, menu.viewAllLabel);
+
       const footerHTML = menu.isCategoryMenu
         ? `<div class="mt-3 pt-3 border-t border-white/5 flex items-center justify-between">
-             <span class="text-xs text-slate-500">${menu.count} tools across 10 suites</span>
-             <a href="${ROOT}index.html"
+             <span class="text-xs text-slate-500">${T('common.nav.toolsIn10Suites', menu.count + ' tools across 10 suites')}</span>
+             <a href="${HOME_HREF}"
                 data-category="all"
                 class="gmm-cat-item text-xs font-semibold text-indigo-400 hover:text-indigo-300 flex items-center gap-1 transition-colors">
-               <span>Browse All 363</span>
+               <span>${T('common.nav.browseAll363', 'Browse All 363')}</span>
                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
              </a>
            </div>`
         : `<div class="mt-3 pt-3 border-t border-white/5 flex items-center justify-between">
-             <span class="text-xs text-slate-500">${menu.tagline}</span>
-             <a href="${ROOT}categories/${menu.viewAllCategory}"
+             <span class="text-xs text-slate-500">${menuTagline}</span>
+             <a href="${LURL('categories/' + menu.viewAllCategory)}"
                 data-category="${menu.viewAllCategory}"
                 class="gmm-view-all text-xs font-semibold text-indigo-400 hover:text-indigo-300 flex items-center gap-1.5 transition-colors">
-               <span>${menu.viewAllLabel}</span>
+               <span>${viewAllText}</span>
                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
              </a>
            </div>`;
@@ -259,7 +298,7 @@
       return `
         <div class="gmm-trigger relative" data-menu-id="${menu.id}">
           <button type="button" class="gmm-btn gap-1.5" aria-expanded="false" aria-haspopup="true">
-            <span>${menu.label}</span>
+            <span>${menuLabel}</span>
             <i data-lucide="chevron-down" stroke-width="1.5" class="w-3.5 h-3.5 text-zinc-500 gmm-chevron"></i>
           </button>
 
@@ -268,10 +307,10 @@
               <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/[0.08]">
                 <div class="flex items-center gap-2">
                   <i data-lucide="${menu.icon}" stroke-width="1.5" class="w-4 h-4 ${menu.color}"></i>
-                  <span class="text-sm font-medium text-zinc-100">${menu.label}</span>
-                  <span class="gmm-badge px-1.5 py-0.5 text-[11px] font-mono tabular-nums rounded">${menu.count} tools</span>
+                  <span class="text-sm font-medium text-zinc-100">${menuLabel}</span>
+                  <span class="gmm-badge px-1.5 py-0.5 text-[11px] font-mono tabular-nums rounded">${menu.count} ${T('common.nav.toolsSuffix', 'tools')}</span>
                 </div>
-                <span class="text-xs text-zinc-500 font-mono">${menu.isCategoryMenu ? '10 suites' : menu.tagline}</span>
+                <span class="text-xs text-zinc-500 font-mono">${menu.isCategoryMenu ? T('common.nav.suitesCount', '10 suites') : menuTagline}</span>
               </div>
               ${itemsHTML}
               ${footerHTML}
@@ -282,10 +321,6 @@
   }
 
   function buildMobileMenuSections() {
-    const sections = [
-      { label: 'Home', icon: 'home', href: `${ROOT}index.html`, isActive: true },
-    ];
-
     const categories = [
       { label: 'PDF Suite', count: 32, icon: 'file-text', color: 'text-rose-400', cat: 'pdf' },
       { label: 'Converters', count: 84, icon: 'refresh-cw', color: 'text-sky-400', cat: 'converters' },
@@ -303,21 +338,21 @@
     ];
 
     const catHTML = categories.map(c => `
-      <a href="${ROOT}categories/${c.cat}"
+      <a href="${LURL('categories/' + c.cat)}"
          data-category="${c.cat}"
          class="gm-cat-link flex items-center justify-between py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors cursor-pointer">
         <div class="flex items-center gap-3">
           <i data-lucide="${c.icon}" class="w-4 h-4 ${c.color} flex-shrink-0"></i>
-          <span class="text-sm font-medium">${c.label}</span>
+          <span class="text-sm font-medium">${T('categories.items.' + c.cat + '.shortName', c.label)}</span>
         </div>
         <span class="text-[10px] font-mono text-slate-600 tabular-nums">${c.count}</span>
       </a>`).join('');
 
     return `
       <div class="mb-5">
-        <a href="${ROOT}index.html" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 font-semibold text-sm">
+        <a href="${HOME_HREF}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl bg-indigo-500/10 text-indigo-400 font-semibold text-sm">
           <i data-lucide="home" class="w-4 h-4"></i>
-          <span>Home</span>
+          <span>${T('common.nav.home', 'Home')}</span>
         </a>
       </div>
 
@@ -325,34 +360,35 @@
         <button type="button" id="mm-saved-mobile" class="saved-tools-trigger w-full flex items-center justify-between py-2.5 px-3 rounded-xl bg-amber-500/10 hover:bg-amber-500/15 text-amber-400 font-semibold text-sm transition-colors">
           <div class="flex items-center gap-2.5">
             <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i>
-            <span>Saved Tools</span>
+            <span>${T('common.nav.savedTools', 'Saved Tools')}</span>
           </div>
           <span class="saved-tools-count-badge px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-amber-500 text-slate-950" style="display:none;">0</span>
         </button>
       </div>
 
       <div class="mb-2">
-        <p class="text-[10px] font-mono font-semibold text-slate-600 uppercase tracking-widest px-3 mb-2">Tool Categories</p>
+        <p class="text-[10px] font-mono font-semibold text-slate-600 uppercase tracking-widest px-3 mb-2">${T('common.nav.toolCategories', 'Tool Categories')}</p>
         <div class="space-y-0.5">
           ${catHTML}
         </div>
       </div>
 
       <div class="mt-5 pt-5 border-t border-white/5 space-y-0.5">
-        <p class="text-[10px] font-mono font-semibold text-slate-600 uppercase tracking-widest px-3 mb-2">Pages</p>
+        <p class="text-[10px] font-mono font-semibold text-slate-600 uppercase tracking-widest px-3 mb-2">${T('common.nav.pages', 'Pages')}</p>
         <a href="${BLOG_HREF}" class="flex items-center gap-3 py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors">
           <i data-lucide="book-open" class="w-4 h-4 text-indigo-400 flex-shrink-0"></i>
-          <span class="text-sm font-medium">Guides & Blog</span>
+          <span class="text-sm font-medium">${T('common.nav.guidesAndBlog', 'Guides & Blog')}</span>
         </a>
-        <a href="${ROOT}about" class="flex items-center gap-3 py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors">
+        <a href="${LURL('about')}" class="flex items-center gap-3 py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors">
           <i data-lucide="info" class="w-4 h-4 text-indigo-400 flex-shrink-0"></i>
-          <span class="text-sm font-medium">About</span>
+          <span class="text-sm font-medium">${T('common.nav.about', 'About')}</span>
         </a>
-        <a href="${ROOT}contact" class="flex items-center gap-3 py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors">
+        <a href="${LURL('contact')}" class="flex items-center gap-3 py-2.5 px-3 rounded-xl hover:bg-white/5 text-slate-400 hover:text-white transition-colors">
           <i data-lucide="mail" class="w-4 h-4 text-indigo-400 flex-shrink-0"></i>
-          <span class="text-sm font-medium">Contact Support</span>
+          <span class="text-sm font-medium">${T('common.nav.contactSupport', 'Contact Support')}</span>
         </a>
-      </div>`;
+      </div>
+      <div id="mobile-lang-selector-mount"></div>`;
   }
 
   function buildHeader() {
@@ -368,8 +404,8 @@
   <div id="gh-announce" class="gh-announce-bar ${announceHidden ? 'hidden' : ''}">
     <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-center gap-2 text-xs text-zinc-400">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0"></span>
-      <span>363 in-browser tools — zero uploads, zero tracking</span>
-      <button type="button" id="gh-announce-close" class="ml-2 text-zinc-500 hover:text-zinc-100 transition-colors p-1 rounded" title="Dismiss" aria-label="Dismiss announcement">
+      <span>${T('common.brand.announce', '363 in-browser tools — zero uploads, zero tracking')}</span>
+      <button type="button" id="gh-announce-close" class="ml-2 text-zinc-500 hover:text-zinc-100 transition-colors p-1 rounded" title="${T('common.brand.dismiss', 'Dismiss')}" aria-label="${T('common.brand.dismiss', 'Dismiss')}">
         <i data-lucide="x" stroke-width="1.5" class="w-3.5 h-3.5"></i>
       </button>
     </div>
@@ -380,49 +416,52 @@
     <div class="gh-nav-inner w-full max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
 
       <!-- Brand Lockup -->
-      <a href="${ROOT}index.html" class="gh-logo flex items-center gap-2.5 flex-shrink-0 group" aria-label="MultiTools Hub — Home">
+      <a href="${HOME_HREF}" class="gh-logo flex items-center gap-2.5 flex-shrink-0 group" aria-label="MultiTools Hub — ${T('common.nav.home', 'Home')}">
         <div class="gh-logo-icon w-7 h-7 rounded-lg flex items-center justify-center text-white flex-shrink-0">
           <i data-lucide="layers" stroke-width="1.5" class="w-4 h-4"></i>
         </div>
         <div class="flex items-center gap-2">
           <span class="text-[15px] font-semibold tracking-tight text-zinc-100 group-hover:text-white transition-colors">MultiTools Hub</span>
-          <span class="gh-tool-badge hidden sm:inline text-xs font-mono tabular-nums">363 tools</span>
+          <span class="gh-tool-badge hidden sm:inline text-xs font-mono tabular-nums">${T('common.brand.toolsCountBadge', '363 tools')}</span>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
       <nav class="gh-nav-desktop hidden lg:flex items-center gap-1" aria-label="Main Navigation">
 
-        <a href="${ROOT}index.html" class="gh-nav-link">
-          Home
+        <a href="${HOME_HREF}" class="gh-nav-link">
+          ${T('common.nav.home', 'Home')}
         </a>
 
         ${buildDesktopMegaMenus()}
 
         <a href="${BLOG_HREF}" class="gh-nav-link">
-          Blog
+          ${T('common.nav.blog', 'Blog')}
         </a>
-        <a href="${ROOT}about" class="gh-nav-link">
-          About
+        <a href="${LURL('about')}" class="gh-nav-link">
+          ${T('common.nav.about', 'About')}
         </a>
-        <a href="${ROOT}contact" class="gh-nav-link">
-          Contact
+        <a href="${LURL('contact')}" class="gh-nav-link">
+          ${T('common.nav.contact', 'Contact')}
         </a>
       </nav>
 
       <!-- Right-side Controls -->
       <div class="flex items-center gap-2 flex-shrink-0">
 
+        <!-- Language Selector -->
+        <div id="lang-selector-mount" class="flex-shrink-0"></div>
+
         <!-- Bookmarks -->
-        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn gap-2" title="Saved tools" aria-label="Open saved tools">
+        <button type="button" id="gh-bookmark-btn" class="saved-tools-trigger gh-ctrl-btn gap-2" title="${T('common.nav.savedTools', 'Saved tools')}" aria-label="${T('common.bookmarks.openSavedTools', 'Open saved tools')}">
           <i data-lucide="bookmark" stroke-width="1.5" class="w-4 h-4 text-amber-400"></i>
-          <span class="hidden md:inline">Saved</span>
+          <span class="hidden md:inline">${T('common.nav.saved', 'Saved')}</span>
           <span class="saved-tools-count-badge gh-bookmark-count px-1.5 py-0.5 text-[10px] font-mono tabular-nums font-semibold rounded bg-amber-500 text-slate-950" style="display:none;">0</span>
         </button>
 
         <!-- GitHub -->
         <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer"
-           class="hidden sm:inline-flex gh-ctrl-btn gap-2" title="GitHub Repository">
+           class="hidden sm:inline-flex gh-ctrl-btn gap-2" title="GitHub">
           <svg class="w-4 h-4 fill-current text-zinc-400" viewBox="0 0 24 24" aria-hidden="true">
             <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
           </svg>
@@ -430,7 +469,7 @@
         </a>
 
         <!-- Mobile Hamburger -->
-        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn" title="Open menu" aria-label="Open navigation menu" aria-expanded="false">
+        <button type="button" id="gh-mobile-open" class="gh-mobile-toggle gh-ctrl-btn" title="${T('common.nav.openMenu', 'Open navigation menu')}" aria-label="${T('common.nav.openMenu', 'Open navigation menu')}" aria-expanded="false">
           <i data-lucide="menu" stroke-width="1.5" class="w-4 h-4"></i>
         </button>
 
@@ -452,13 +491,13 @@
 
   <!-- Drawer Header -->
   <div class="flex items-center justify-between p-5 border-b border-white/5 flex-shrink-0">
-    <a href="${ROOT}index.html" class="flex items-center gap-2.5">
+    <a href="${HOME_HREF}" class="flex items-center gap-2.5">
       <div class="w-8 h-8 rounded-xl gm-logo-icon flex items-center justify-center text-white flex-shrink-0">
         <i data-lucide="layers" class="w-4 h-4"></i>
       </div>
       <span class="font-bold text-white text-base">MultiTools Hub</span>
     </a>
-    <button type="button" id="gm-close" class="p-2 rounded-xl text-slate-400 hover:text-white hover:bg-white/5 transition-colors" title="Close menu" aria-label="Close navigation">
+    <button type="button" id="gm-close" class="p-2 rounded-xl text-slate-400 hover:text-white hover:bg-white/5 transition-colors" title="${T('common.nav.closeMenu', 'Close navigation')}" aria-label="${T('common.nav.closeMenu', 'Close navigation')}">
       <i data-lucide="x" class="w-5 h-5"></i>
     </button>
   </div>
@@ -472,9 +511,9 @@
   <div class="flex-shrink-0 p-4 border-t border-white/5">
     <div class="flex items-center gap-2 justify-center">
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-      <span class="text-xs text-slate-500">All 363 tools operational</span>
+      <span class="text-xs text-slate-500">${T('common.brand.allToolsOperationalLower', 'All 363 tools operational')}</span>
       <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 ml-1"></span>
-      <span class="text-xs text-slate-500">Zero-upload</span>
+      <span class="text-xs text-slate-500">${T('common.brand.zeroUpload', 'Zero-upload')}</span>
     </div>
   </div>
 
@@ -485,6 +524,10 @@
      4. FOOTER HTML BUILDER
   ───────────────────────────────────────────────────────────── */
   function buildFooter() {
+    const fTool = (slug, fallback) => {
+      const lt = window.MTH_I18N && window.MTH_I18N.getCatalogTool ? window.MTH_I18N.getCatalogTool(slug) : null;
+      return (lt && lt.name) ? lt.name : T(fallback, fallback);
+    };
     return `
 <!-- ═══════════════════════════════════════════════════════
      GLOBAL FOOTER — MultiTools Hub
@@ -497,19 +540,19 @@
       <div class="flex flex-wrap items-center justify-center gap-2.5 md:gap-4">
         <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
           <i data-lucide="check-circle-2" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-          <span class="tabular-nums">363 Browser Tools</span>
+          <span class="tabular-nums">${T('common.brand.browserToolsPill', '363 Browser Tools')}</span>
         </div>
         <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
           <i data-lucide="shield-check" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-          <span>Zero Server Uploads</span>
+          <span>${T('common.brand.zeroServerUploadsPill', 'Zero Server Uploads')}</span>
         </div>
         <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
           <i data-lucide="lock" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-          <span>Local Storage Only</span>
+          <span>${T('common.brand.localStorageOnlyPill', 'Local Storage Only')}</span>
         </div>
         <div class="gf-trust-pill flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs text-zinc-300 font-medium">
           <i data-lucide="cpu" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-          <span>Client-Side Processing</span>
+          <span>${T('common.brand.clientSideProcessingPill', 'Client-Side Processing')}</span>
         </div>
       </div>
     </div>
@@ -523,7 +566,7 @@
 
       <!-- Brand Column -->
       <div class="flex-shrink-0 max-w-xs">
-        <a href="${ROOT}index.html" class="inline-flex items-center gap-2.5 mb-3.5 group">
+        <a href="${HOME_HREF}" class="inline-flex items-center gap-2.5 mb-3.5 group">
           <div class="gf-logo-icon w-8 h-8 rounded-lg flex items-center justify-center text-white flex-shrink-0">
             <i data-lucide="layers" class="w-4 h-4" stroke-width="1.75"></i>
           </div>
@@ -533,7 +576,7 @@
           </div>
         </a>
         <p class="text-xs text-zinc-400 leading-relaxed">
-          363 free, in-browser utilities for files, code, math, and media. Processing runs locally on your device without uploads or accounts.
+          ${T('common.brand.tagline', '363 free, in-browser utilities for files, code, math, and media. Processing runs locally on your device without uploads or accounts.')}
         </p>
         <div class="mt-4 flex items-center gap-2.5">
           <a href="https://github.com/Roni4050" target="_blank" rel="noopener noreferrer"
@@ -543,10 +586,10 @@
             </svg>
             <span>GitHub</span>
           </a>
-          <a href="${ROOT}contact"
+          <a href="${LURL('contact')}"
              class="gf-social-btn flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors duration-150">
             <i data-lucide="mail" class="w-3.5 h-3.5" stroke-width="1.5"></i>
-            <span>Contact</span>
+            <span>${T('common.nav.contact', 'Contact')}</span>
           </a>
         </div>
       </div>
@@ -558,19 +601,19 @@
         <div class="space-y-3">
           <div class="flex items-center gap-2">
             <i data-lucide="file-text" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-            <p class="text-xs font-semibold text-zinc-200">PDF Suite</p>
+            <p class="text-xs font-semibold text-zinc-200">${T('common.nav.pdfSuite', 'PDF Suite')}</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/jpg-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JPG to PDF</a></li>
-            <li><a href="${ROOT}tools/pdf-to-jpg" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PDF to JPG</a></li>
-            <li><a href="${ROOT}tools/png-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PNG to PDF</a></li>
-            <li><a href="${ROOT}tools/pdf-to-png" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">PDF to PNG</a></li>
-            <li><a href="${ROOT}tools/svg-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">SVG to PDF</a></li>
-            <li><a href="${ROOT}tools/html-to-pdf" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">HTML to PDF</a></li>
+            <li><a href="${LURL('tools/jpg-to-pdf')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('jpg-to-pdf', 'JPG to PDF')}</a></li>
+            <li><a href="${LURL('tools/pdf-to-jpg')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('pdf-to-jpg', 'PDF to JPG')}</a></li>
+            <li><a href="${LURL('tools/png-to-pdf')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('png-to-pdf', 'PNG to PDF')}</a></li>
+            <li><a href="${LURL('tools/pdf-to-png')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('pdf-to-png', 'PDF to PNG')}</a></li>
+            <li><a href="${LURL('tools/svg-to-pdf')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('svg-to-pdf', 'SVG to PDF')}</a></li>
+            <li><a href="${LURL('tools/html-to-pdf')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('html-to-pdf', 'HTML to PDF')}</a></li>
             <li>
-              <a href="${ROOT}categories/pdf"
+              <a href="${LURL('categories/pdf')}"
                  class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
-                <span>All 32 PDF tools</span>
+                <span>${T('common.nav.allPdfTools', 'All 32 PDF tools')}</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
             </li>
@@ -581,19 +624,19 @@
         <div class="space-y-3">
           <div class="flex items-center gap-2">
             <i data-lucide="refresh-cw" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-            <p class="text-xs font-semibold text-zinc-200">Converters</p>
+            <p class="text-xs font-semibold text-zinc-200">${T('common.nav.converters', 'Converters')}</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/csv-to-json" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">CSV to JSON</a></li>
-            <li><a href="${ROOT}tools/json-yaml-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JSON to YAML</a></li>
-            <li><a href="${ROOT}tools/base64-text-encoder-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Base64 Encoder</a></li>
-            <li><a href="${ROOT}tools/url-encoder-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">URL Encoder</a></li>
-            <li><a href="${ROOT}tools/live-currency-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Currency Converter</a></li>
-            <li><a href="${ROOT}tools/temperature-converter" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Temperature</a></li>
+            <li><a href="${LURL('tools/csv-to-json')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('csv-to-json', 'CSV to JSON')}</a></li>
+            <li><a href="${LURL('tools/json-yaml-converter')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('json-yaml-converter', 'JSON to YAML')}</a></li>
+            <li><a href="${LURL('tools/base64-text-encoder-decoder')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('base64-text-encoder-decoder', 'Base64 Encoder')}</a></li>
+            <li><a href="${LURL('tools/url-encoder-decoder')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('url-encoder-decoder', 'URL Encoder')}</a></li>
+            <li><a href="${LURL('tools/live-currency-converter')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('live-currency-converter', 'Currency Converter')}</a></li>
+            <li><a href="${LURL('tools/temperature-converter')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('temperature-converter', 'Temperature')}</a></li>
             <li>
-              <a href="${ROOT}categories/converters"
+              <a href="${LURL('categories/converters')}"
                  class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
-                <span>All 84 converters</span>
+                <span>${T('common.nav.allConverters', 'All 84 converters')}</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
             </li>
@@ -604,19 +647,19 @@
         <div class="space-y-3">
           <div class="flex items-center gap-2">
             <i data-lucide="code-2" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-            <p class="text-xs font-semibold text-zinc-200">Developer</p>
+            <p class="text-xs font-semibold text-zinc-200">${T('common.nav.developer', 'Developer')}</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/json-formatter-validator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JSON Formatter</a></li>
-            <li><a href="${ROOT}tools/jwt-payload-decoder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">JWT Debugger</a></li>
-            <li><a href="${ROOT}tools/regex-tester" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Regex Tester</a></li>
-            <li><a href="${ROOT}tools/uuid-nanoid-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">UUID Generator</a></li>
-            <li><a href="${ROOT}tools/password-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Password Generator</a></li>
-            <li><a href="${ROOT}tools/cron-expression-builder" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Cron Builder</a></li>
+            <li><a href="${LURL('tools/json-formatter-validator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('json-formatter-validator', 'JSON Formatter')}</a></li>
+            <li><a href="${LURL('tools/jwt-payload-decoder')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('jwt-payload-decoder', 'JWT Debugger')}</a></li>
+            <li><a href="${LURL('tools/regex-tester')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('regex-tester', 'Regex Tester')}</a></li>
+            <li><a href="${LURL('tools/uuid-nanoid-generator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('uuid-nanoid-generator', 'UUID Generator')}</a></li>
+            <li><a href="${LURL('tools/password-generator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('password-generator', 'Password Generator')}</a></li>
+            <li><a href="${LURL('tools/cron-expression-builder')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('cron-expression-builder', 'Cron Builder')}</a></li>
             <li>
-              <a href="${ROOT}categories/developer"
+              <a href="${LURL('categories/developer')}"
                  class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
-                <span>All 30 dev tools</span>
+                <span>${T('common.nav.allDevTools', 'All 30 dev tools')}</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
             </li>
@@ -627,19 +670,19 @@
         <div class="space-y-3">
           <div class="flex items-center gap-2">
             <i data-lucide="calculator" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-            <p class="text-xs font-semibold text-zinc-200">Finance</p>
+            <p class="text-xs font-semibold text-zinc-200">${T('categories.items.finance.shortName', 'Finance')}</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}tools/vat-reverse-charge-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">VAT Calculator</a></li>
-            <li><a href="${ROOT}tools/compound-interest-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Compound Interest</a></li>
-            <li><a href="${ROOT}tools/mortgage-loan-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Mortgage Calculator</a></li>
-            <li><a href="${ROOT}tools/invoice-receipt-generator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Invoice Generator</a></li>
-            <li><a href="${ROOT}tools/stripe-paypal-fee-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Stripe Fee Calc</a></li>
-            <li><a href="${ROOT}tools/freelance-rate-calculator" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Freelance Rate</a></li>
+            <li><a href="${LURL('tools/vat-reverse-charge-calculator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('vat-reverse-charge-calculator', 'VAT Calculator')}</a></li>
+            <li><a href="${LURL('tools/compound-interest-calculator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('compound-interest-calculator', 'Compound Interest')}</a></li>
+            <li><a href="${LURL('tools/mortgage-loan-calculator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('mortgage-loan-calculator', 'Mortgage Calculator')}</a></li>
+            <li><a href="${LURL('tools/invoice-receipt-generator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('invoice-receipt-generator', 'Invoice Generator')}</a></li>
+            <li><a href="${LURL('tools/stripe-paypal-fee-calculator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('stripe-paypal-fee-calculator', 'Stripe Fee Calc')}</a></li>
+            <li><a href="${LURL('tools/freelance-rate-calculator')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${fTool('freelance-rate-calculator', 'Freelance Rate')}</a></li>
             <li>
-              <a href="${ROOT}categories/finance"
+              <a href="${LURL('categories/finance')}"
                  class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1 transition-colors">
-                <span>All 33 finance tools</span>
+                <span>${T('common.nav.allFinanceTools', 'All 33 finance tools')}</span>
                 <i data-lucide="arrow-right" class="w-3 h-3"></i>
               </a>
             </li>
@@ -650,15 +693,15 @@
         <div class="space-y-3">
           <div class="flex items-center gap-2">
             <i data-lucide="shield" class="w-4 h-4 text-zinc-400 flex-shrink-0" stroke-width="1.5"></i>
-            <p class="text-xs font-semibold text-zinc-200">Legal &amp; Info</p>
+            <p class="text-xs font-semibold text-zinc-200">${T('common.nav.legalAndInfo', 'Legal & Info')}</p>
           </div>
           <ul class="space-y-2">
-            <li><a href="${ROOT}about" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">About Us</a></li>
-            <li><a href="${BLOG_HREF}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Guides &amp; Blog</a></li>
-            <li><a href="${ROOT}privacy-policy" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Privacy Policy</a></li>
-            <li><a href="${ROOT}terms" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Terms of Service</a></li>
-            <li><a href="${ROOT}disclaimer" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Disclaimer</a></li>
-            <li><a href="${ROOT}contact" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">Contact Support</a></li>
+            <li><a href="${LURL('about')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.aboutUs', 'About Us')}</a></li>
+            <li><a href="${BLOG_HREF}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.guidesAndBlog', 'Guides & Blog')}</a></li>
+            <li><a href="${LURL('privacy-policy')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.privacyPolicy', 'Privacy Policy')}</a></li>
+            <li><a href="${LURL('terms')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.termsOfService', 'Terms of Service')}</a></li>
+            <li><a href="${LURL('disclaimer')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.disclaimer', 'Disclaimer')}</a></li>
+            <li><a href="${LURL('contact')}" class="gf-link text-xs text-zinc-400 hover:text-zinc-100 transition-colors">${T('common.nav.contactSupport', 'Contact Support')}</a></li>
           </ul>
         </div>
 
@@ -668,15 +711,15 @@
     <!-- Bottom Copyright Bar -->
     <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
       <p class="text-[11px] text-zinc-500 font-mono">
-        © 2026 MultiTools Hub
+        ${T('common.brand.copyright', '© 2026 MultiTools Hub')}
         <span class="hidden sm:inline mx-2 text-zinc-700">·</span>
-        <span class="block sm:inline">Client-side processing · Local device execution.</span>
+        <span class="block sm:inline">${T('common.brand.copyrightSub', 'Client-side processing · Local device execution.')}</span>
       </p>
       <div class="flex items-center gap-5 text-[11px] text-zinc-500">
-        <a href="${ROOT}privacy-policy" class="hover:text-zinc-300 transition-colors">Privacy</a>
-        <a href="${ROOT}terms" class="hover:text-zinc-300 transition-colors">Terms</a>
-        <a href="${ROOT}disclaimer" class="hover:text-zinc-300 transition-colors">Disclaimer</a>
-        <a href="${ROOT}sitemap.xml" target="_blank" class="hover:text-zinc-300 transition-colors">Sitemap</a>
+        <a href="${LURL('privacy-policy')}" class="hover:text-zinc-300 transition-colors">${T('common.nav.privacy', 'Privacy')}</a>
+        <a href="${LURL('terms')}" class="hover:text-zinc-300 transition-colors">${T('common.nav.terms', 'Terms')}</a>
+        <a href="${LURL('disclaimer')}" class="hover:text-zinc-300 transition-colors">${T('common.nav.disclaimer', 'Disclaimer')}</a>
+        <a href="${ROOT}sitemap.xml" target="_blank" class="hover:text-zinc-300 transition-colors">${T('common.nav.sitemap', 'Sitemap')}</a>
       </div>
     </div>
 
@@ -697,6 +740,9 @@
     }
     if (footerEl) {
       footerEl.outerHTML = buildFooter();
+    }
+    if (window.MTH_I18N && typeof window.MTH_I18N.initUI === 'function') {
+      window.MTH_I18N.initUI();
     }
   }
 

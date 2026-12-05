@@ -36,7 +36,7 @@
           if (!val) return;
           output.value = beautify(val);
           status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-          status.textContent = 'JavaScript beautified successfully.';
+          status.textContent = (window.MTH_T?window.MTH_T("JavaScript beautified successfully."):'JavaScript beautified successfully.');
         });
 
         btnM.addEventListener('click', () => {
@@ -46,7 +46,7 @@
           output.value = res;
           const saved = val.length - res.length;
           status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-          status.textContent = 'Minified! Saved ' + Math.max(0, saved) + ' bytes (' + ((Math.max(0, saved)/val.length)*100).toFixed(1) + '% reduction).';
+          status.textContent = (window.MTH_T?window.MTH_T("Minified! Saved")+" ":'Minified! Saved ') + Math.max(0, saved) + ' bytes (' + ((Math.max(0, saved)/val.length)*100).toFixed(1) + '% reduction).';
         });
 
         btnCopy.addEventListener('click', () => {

@@ -27,7 +27,7 @@
             infoBar.classList.remove('hidden');
             window.showToast('Found ' + fields.length + ' interactive form fields!', 'success');
           } catch (e) {
-            fieldCountEl.textContent = 'Document Loaded (No standard form detected)';
+            fieldCountEl.textContent = (window.MTH_T?window.MTH_T("Document Loaded (No standard form detected)"):'Document Loaded (No standard form detected)');
             infoBar.classList.remove('hidden');
           }
         });

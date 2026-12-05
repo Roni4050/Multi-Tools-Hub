@@ -17,13 +17,13 @@
           if (m === 'j2y') {
             modeJ2Y.className = 'px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold';
             modeY2J.className = 'px-3.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800';
-            lblSrc.textContent = 'Source JSON';
-            lblDst.textContent = 'Target YAML';
+            lblSrc.textContent = (window.MTH_T?window.MTH_T("Source JSON"):'Source JSON');
+            lblDst.textContent = (window.MTH_T?window.MTH_T("Target YAML"):'Target YAML');
           } else {
             modeY2J.className = 'px-3.5 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold';
             modeJ2Y.className = 'px-3.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800';
-            lblSrc.textContent = 'Source YAML';
-            lblDst.textContent = 'Target JSON';
+            lblSrc.textContent = (window.MTH_T?window.MTH_T("Source YAML"):'Source YAML');
+            lblDst.textContent = (window.MTH_T?window.MTH_T("Target JSON"):'Target JSON');
           }
           inArea.value = '';
           outArea.value = '';
@@ -90,17 +90,17 @@
               const parsed = JSON.parse(raw);
               outArea.value = jsonToYaml(parsed);
               status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-              status.textContent = 'JSON converted to YAML.';
+              status.textContent = (window.MTH_T?window.MTH_T("JSON converted to YAML."):'JSON converted to YAML.');
             } else {
               const parsed = simpleYamlToJson(raw);
               outArea.value = JSON.stringify(parsed, null, 2);
               status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-              status.textContent = 'YAML converted to JSON.';
+              status.textContent = (window.MTH_T?window.MTH_T("YAML converted to JSON."):'YAML converted to JSON.');
             }
             if (window.showToast) window.showToast('Converted successfully!', 'success');
           } catch (e) {
             status.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800';
-            status.textContent = 'Conversion error: ' + e.message;
+            status.textContent = (window.MTH_T?window.MTH_T("Conversion error:")+" ":'Conversion error: ') + e.message;
           }
         }
 

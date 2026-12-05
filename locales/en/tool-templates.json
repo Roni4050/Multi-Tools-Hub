@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Free Online Tool | MultiTools Hub",
+  "tool.welcomeTpl": "Welcome to the free online {name}. Built for speed and privacy, all processing runs 100% locally in your browser—no files or sensitive parameters are ever uploaded to a server. Easily handle {name} tasks with instant, reliable output.",
+  "tool.metaEnjoyTpl": "Free online {name}. Fast, secure browser processing with zero server uploads and instant downloads.",
+  "tool.uploadDragTitleTpl": "Upload or Drag & Drop {name} Files",
+  "tool.supportedInputsTpl": "Supported inputs: {inputs} • Output: {output} • Multiple files supported",
+  "tool.processConvertBtnTpl": "Process & Convert with {name}",
+  "tool.howWorksTpl": "How {name} Works",
+  "tool.faqKeepPrivateQ": "How does {name} conversion keep my files private?",
+  "tool.faqKeepPrivateA": "All decoding and encoding run 100% locally inside your web browser using JavaScript and WebAssembly. Your files are never uploaded to external servers or stored in the cloud.",
+  "tool.faqBatchQ": "Can I batch convert multiple {fmt} files?",
+  "tool.faqBatchA": "Yes. You can queue multiple {fmt} files at once, download each converted file individually, or click \"Download All as ZIP\" for batch export.",
+  "tool.faqDetailsQ": "What are the format details and limitations for {name}?",
+  "tool.viewAll300": "View All 300 Tools",
+  "tool.relatedUtilities": "Related Utilities"
+}

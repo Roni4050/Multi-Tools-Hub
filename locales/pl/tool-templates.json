@@ -1,0 +1,16 @@
+{
+  "tool.titleSuffix": "{name} - Darmowe narzędzie online | MultiTools Hub",
+  "tool.welcomeTpl": "Witamy w darmowym narzędziu online {name}. Zaprojektowane z myślą o szybkości i prywatności — całe przetwarzanie odbywa się w 100% lokalnie w Twojej przeglądarce, bez wysyłania plików ani wrażliwych parametrów na serwer. Z łatwością wykonuj zadania {name} z natychmiastowym, niezawodnym rezultatem.",
+  "tool.metaEnjoyTpl": "Darmowe narzędzie online {name}. Szybkie i bezpieczne przetwarzanie w przeglądarce z zerowym przesyłaniem na serwer i natychmiastowym pobieraniem.",
+  "tool.uploadDragTitleTpl": "Wczytaj lub przeciągnij i upuść pliki {name}",
+  "tool.supportedInputsTpl": "Obsługiwane formaty wejściowe: {inputs} • Wyjście: {output} • Obsługa wielu plików",
+  "tool.processConvertBtnTpl": "Przetwarzaj i konwertuj za pomocą {name}",
+  "tool.howWorksTpl": "Jak działa {name}",
+  "tool.faqKeepPrivateQ": "Jak konwersja {name} chroni prywatność moich plików?",
+  "tool.faqKeepPrivateA": "Całe dekodowanie i kodowanie działa w 100% lokalnie w Twojej przeglądarce internetowej za pomocą JavaScript i WebAssembly. Twoje pliki nigdy nie są wysyłane na zewnętrzne serwery ani przechowywane w chmurze.",
+  "tool.faqBatchQ": "Czy mogę konwertować wsadowo wiele plików {fmt} naraz?",
+  "tool.faqBatchA": "Tak. Możesz dodać do kolejki wiele plików {fmt} jednocześnie, pobierać każdy przekonwertowany plik osobno lub kliknąć „Pobierz wszystko jako ZIP”, aby wyeksportować paczkę.",
+  "tool.faqDetailsQ": "Jakie są szczegóły formatu i ograniczenia dla {name}?",
+  "tool.viewAll300": "Zobacz wszystkie 300 narzędzi",
+  "tool.relatedUtilities": "Powiązane narzędzia"
+}

@@ -19,11 +19,11 @@
             const saved = Math.max(0, orig - min);
             const pct = orig > 0 ? ((saved / orig) * 100).toFixed(1) : 0;
             stats.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800';
-            stats.textContent = 'Saved ' + saved + ' bytes (' + pct + '% reduction) | New size: ' + min + ' B';
+            stats.textContent = (window.MTH_T?window.MTH_T("Saved")+" ":'Saved ') + saved + ' bytes (' + pct + '% reduction) | New size: ' + min + ' B';
             if (window.showToast) window.showToast('JSON minified successfully!', 'success');
           } catch (e) {
             stats.className = 'text-xs font-medium px-3 py-2 rounded-lg bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800';
-            stats.textContent = 'JSON Error: ' + e.message;
+            stats.textContent = (window.MTH_T?window.MTH_T("JSON Error:")+" ":'JSON Error: ') + e.message;
           }
         }
 

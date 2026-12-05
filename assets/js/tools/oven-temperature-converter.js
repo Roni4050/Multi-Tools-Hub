@@ -23,7 +23,7 @@
 
         resC.textContent = Math.round(c) + '°C';
         resFan.textContent = Math.round(fanC) + '°C';
-        resGas.textContent = 'Gas ' + gas;
+        resGas.textContent = (window.MTH_T?window.MTH_T("Gas")+" ":'Gas ') + gas;
       }
 
       document.querySelectorAll('.btn-ov').forEach(btn => {

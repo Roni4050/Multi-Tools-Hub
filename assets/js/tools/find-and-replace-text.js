@@ -15,7 +15,7 @@
           const r = repIn.value;
           if (!f) {
             output.value = text;
-            countEl.textContent = '0 Replacements';
+            countEl.textContent = (window.MTH_T?window.MTH_T("0 Replacements"):'0 Replacements');
             return;
           }
 
@@ -35,7 +35,7 @@
             countEl.textContent = matches.length + ' Replacement' + (matches.length === 1 ? '' : 's');
             output.value = text.replace(re, r);
           } catch (e) {
-            countEl.textContent = 'Regex Error';
+            countEl.textContent = (window.MTH_T?window.MTH_T("Regex Error"):'Regex Error');
           }
         }
 

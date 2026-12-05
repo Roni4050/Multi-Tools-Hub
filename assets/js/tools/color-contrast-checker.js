@@ -49,10 +49,10 @@
           const txt = el.querySelector('.status-text');
           if (pass) {
             el.className = 'p-3 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-800 dark:bg-emerald-950/60 dark:border-emerald-800 dark:text-emerald-300 text-center';
-            txt.textContent = 'Pass ✓';
+            txt.textContent = (window.MTH_T?window.MTH_T("Pass ✓"):'Pass ✓');
           } else {
             el.className = 'p-3 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 dark:bg-rose-950/60 dark:border-rose-800 dark:text-rose-300 text-center';
-            txt.textContent = 'Fail ✕';
+            txt.textContent = (window.MTH_T?window.MTH_T("Fail ✕"):'Fail ✕');
           }
         }
 

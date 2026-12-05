@@ -16,16 +16,16 @@
         if (!token) {
           headOut.textContent = '{}';
           payloadOut.textContent = '{}';
-          expiryTime.textContent = 'Paste a token above';
-          badge.textContent = 'Awaiting Input';
+          expiryTime.textContent = (window.MTH_T?window.MTH_T("Paste a token above"):'Paste a token above');
+          badge.textContent = (window.MTH_T?window.MTH_T("Awaiting Input"):'Awaiting Input');
           badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-700';
           return;
         }
 
         const parts = token.split('.');
         if (parts.length < 2) {
-          expiryTime.textContent = 'Invalid JWT structure (requires 3 dot-separated parts)';
-          badge.textContent = 'Invalid Format';
+          expiryTime.textContent = (window.MTH_T?window.MTH_T("Invalid JWT structure (requires 3 dot-separated parts)"):'Invalid JWT structure (requires 3 dot-separated parts)');
+          badge.textContent = (window.MTH_T?window.MTH_T("Invalid Format"):'Invalid Format');
           badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800';
           return;
         }
@@ -45,21 +45,21 @@
             if (diffSec > 0) {
               const diffMin = Math.round(diffSec / 60);
               expiryTime.textContent = `Expires in ${diffMin} minutes (${expDate.toLocaleTimeString()})`;
-              badge.textContent = 'Active (Valid)';
+              badge.textContent = (window.MTH_T?window.MTH_T("Active (Valid)"):'Active (Valid)');
               badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-900/60 dark:text-emerald-300';
             } else {
               expiryTime.textContent = `Expired on ${expDate.toLocaleString()}`;
-              badge.textContent = 'Expired Token';
+              badge.textContent = (window.MTH_T?window.MTH_T("Expired Token"):'Expired Token');
               badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 dark:bg-rose-900/60 dark:text-rose-300';
             }
           } else {
-            expiryTime.textContent = 'Token does not contain an "exp" timestamp claim';
-            badge.textContent = 'No Expiration';
+            expiryTime.textContent = (window.MTH_T?window.MTH_T("Token does not contain an \"exp\" timestamp claim"):'Token does not contain an "exp" timestamp claim');
+            badge.textContent = (window.MTH_T?window.MTH_T("No Expiration"):'No Expiration');
             badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800';
           }
         } catch (err) {
-          expiryTime.textContent = 'Failed to decode base64 payload: ' + err.message;
-          badge.textContent = 'Decode Error';
+          expiryTime.textContent = (window.MTH_T?window.MTH_T("Failed to decode base64 payload:")+" ":'Failed to decode base64 payload: ') + err.message;
+          badge.textContent = (window.MTH_T?window.MTH_T("Decode Error"):'Decode Error');
           badge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800';
         }
       }

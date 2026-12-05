@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const weight = parseFloat(finalWeightInput?.value) || 20;
 
     if (weight <= 0 || weight > 100) {
-      if (outRequiredScore) outRequiredScore.textContent = 'Invalid Weight';
+      if (outRequiredScore) outRequiredScore.textContent = (window.MTH_T?window.MTH_T("Invalid Weight"):'Invalid Weight');
       return;
     }
 
@@ -70,16 +70,16 @@ document.addEventListener('DOMContentLoaded', () => {
     if (outScoreStatusBadge) {
       if (required <= 0) {
         outScoreStatusBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300';
-        outScoreStatusBadge.textContent = 'Guaranteed! You already secured this grade even with 0% on the final.';
+        outScoreStatusBadge.textContent = (window.MTH_T?window.MTH_T("Guaranteed! You already secured this grade even with 0% on the final."):'Guaranteed! You already secured this grade even with 0% on the final.');
       } else if (required <= 65) {
         outScoreStatusBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/80 dark:text-emerald-300';
-        outScoreStatusBadge.textContent = 'A Breeze! Very easily achievable with basic preparation.';
+        outScoreStatusBadge.textContent = (window.MTH_T?window.MTH_T("A Breeze! Very easily achievable with basic preparation."):'A Breeze! Very easily achievable with basic preparation.');
       } else if (required <= 85) {
         outScoreStatusBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-800 dark:bg-indigo-950/80 dark:text-indigo-300';
-        outScoreStatusBadge.textContent = 'Realistic & Within Reach: Solid standard study routine will get you there.';
+        outScoreStatusBadge.textContent = (window.MTH_T?window.MTH_T("Realistic & Within Reach: Solid standard study routine will get you there."):'Realistic & Within Reach: Solid standard study routine will get you there.');
       } else if (required <= 100) {
         outScoreStatusBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-950/80 dark:text-amber-300';
-        outScoreStatusBadge.textContent = 'High Stakes: Focus heavily and review past exam papers to hit this mark.';
+        outScoreStatusBadge.textContent = (window.MTH_T?window.MTH_T("High Stakes: Focus heavily and review past exam papers to hit this mark."):'High Stakes: Focus heavily and review past exam papers to hit this mark.');
       } else {
         outScoreStatusBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 dark:bg-rose-950/80 dark:text-rose-300';
         outScoreStatusBadge.textContent = `Over 100% Needed (${required.toFixed(1)}%): Mathematically impossible unless extra credit or grade curves are awarded.`;

@@ -26,18 +26,18 @@
           tPx.textContent = px;
 
           if (px > 580) {
-            tStatus.textContent = 'Too Long (Will Truncate)';
+            tStatus.textContent = (window.MTH_T?window.MTH_T("Too Long (Will Truncate)"):'Too Long (Will Truncate)');
             tStatus.className = 'text-rose-600 font-bold';
           } else {
-            tStatus.textContent = 'Optimal Length';
+            tStatus.textContent = (window.MTH_T?window.MTH_T("Optimal Length"):'Optimal Length');
             tStatus.className = 'text-emerald-600 font-bold';
           }
 
           if (desc.length > 160) {
-            dStatus.textContent = 'Too Long (> 160 chars)';
+            dStatus.textContent = (window.MTH_T?window.MTH_T("Too Long (> 160 chars)"):'Too Long (> 160 chars)');
             dStatus.className = 'text-rose-600 font-bold';
           } else {
-            dStatus.textContent = 'Optimal Length';
+            dStatus.textContent = (window.MTH_T?window.MTH_T("Optimal Length"):'Optimal Length');
             dStatus.className = 'text-emerald-600 font-bold';
           }
 

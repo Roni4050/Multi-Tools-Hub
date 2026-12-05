@@ -21,7 +21,7 @@
           const result = ml / toMl[uTo];
 
           toVal.value = parseFloat(result.toFixed(2));
-          formulaEl.textContent = 'Result: ' + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
+          formulaEl.textContent = (window.MTH_T?window.MTH_T("Result:")+" ":'Result: ') + v + ' ' + uFrom + ' = ' + toVal.value + ' ' + uTo;
         }
 
         [fromVal, fromUnit, toUnit].forEach(el => el.addEventListener('input', convert));

@@ -30,8 +30,9 @@ window.toggleTheme = function () {
   } catch (e) {}
 };
 
-// Toast Notification System
+// Toast Notification System (auto-translates literal phrases via MTH_T when available)
 window.showToast = function (message, type = 'success') {
+  const displayMessage = typeof window.MTH_T === 'function' ? window.MTH_T(message, null, message) : message;
   let container = document.getElementById('toast-container');
   if (!container) {
     container = document.createElement('div');
@@ -59,7 +60,7 @@ window.showToast = function (message, type = 'success') {
   const iconSvg = type === 'error' ? TOAST_ICONS.error : type === 'info' ? TOAST_ICONS.info : TOAST_ICONS.success;
   toast.innerHTML = `
     ${iconSvg}
-    <span class="flex-1">${message}</span>
+    <span class="flex-1">${displayMessage}</span>
     <button type="button" class="text-current opacity-60 hover:opacity-100 transition-opacity ml-2" onclick="this.parentElement.remove()">
       ${TOAST_CLOSE_ICON}
     </button>
@@ -79,6 +80,7 @@ window.showToast = function (message, type = 'success') {
 
 // Copy to Clipboard Utility
 window.copyToClipboard = async function (text, message = 'Copied to clipboard!') {
+  const _t = (k, f) => (typeof window.MTH_T === 'function' ? window.MTH_T(k, null, f) : f);
   try {
     if (navigator.clipboard && window.isSecureContext) {
       await navigator.clipboard.writeText(text);
@@ -92,11 +94,11 @@ window.copyToClipboard = async function (text, message = 'Copied to clipboard!')
       document.execCommand('copy');
       document.body.removeChild(textarea);
     }
-    window.showToast(message, 'success');
+    window.showToast(_t('common.ui.copiedToClipboard', message), 'success');
     return true;
   } catch (err) {
     console.error('Copy failed:', err);
-    window.showToast('Failed to copy to clipboard', 'error');
+    window.showToast(_t('common.ui.copyFailed', 'Failed to copy to clipboard'), 'error');
     return false;
   }
 };
@@ -179,6 +181,9 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     renderSavedToolsList();
   }
 
+  const _t = (k, f, v) => (typeof window.MTH_T === 'function' ? window.MTH_T(k, v, f) : f);
+  const _lurl = (u) => (window.MTH_I18N && typeof window.MTH_I18N.localizeUrl === 'function' ? window.MTH_I18N.localizeUrl(u) : u);
+
   function updateAllBadges() {
     const count = getStoredTools().length;
     document.querySelectorAll('.saved-tools-count-badge, #saved-tools-count-badge').forEach(badge => {
@@ -187,7 +192,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     });
     const drawerCounter = document.getElementById('saved-drawer-counter');
     if (drawerCounter) {
-      drawerCounter.textContent = `${count} tool${count === 1 ? '' : 's'} bookmarked`;
+      drawerCounter.textContent = _t('common.bookmarks.bookmarkedCount', `${count} tool${count === 1 ? '' : 's'} bookmarked`, { count });
     }
   }
 
@@ -237,12 +242,12 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       if (saved) {
         btn.classList.add('bg-amber-500/10', 'border-amber-500/40', 'text-amber-500');
         btn.classList.remove('bg-white/80', 'dark:bg-slate-900/80', 'text-slate-700', 'dark:text-slate-300');
-        if (labelSpan && labelSpan !== btn) labelSpan.textContent = 'Saved in Bookmarks';
+        if (labelSpan && labelSpan !== btn) labelSpan.textContent = _t('common.bookmarks.savedInBookmarks', 'Saved in Bookmarks');
         if (icon) icon.classList.add('fill-amber-500');
       } else {
         btn.classList.remove('bg-amber-500/10', 'border-amber-500/40', 'text-amber-500');
         btn.classList.add('bg-white/80', 'dark:bg-slate-900/80', 'text-slate-700', 'dark:text-slate-300');
-        if (labelSpan && labelSpan !== btn) labelSpan.textContent = 'Save Tool';
+        if (labelSpan && labelSpan !== btn) labelSpan.textContent = _t('common.bookmarks.saveTool', 'Save Tool');
         if (icon) icon.classList.remove('fill-amber-500');
       }
     });
@@ -264,13 +269,13 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       if (saved) {
         btn.classList.add('text-amber-500', 'bg-amber-500/10');
         btn.classList.remove('text-slate-400');
-        btn.setAttribute('title', 'Saved in Bookmarks (Click to remove)');
+        btn.setAttribute('title', _t('common.bookmarks.savedRemoveHint', 'Saved in Bookmarks (Click to remove)'));
         if (icon) icon.classList.add('fill-amber-500');
       } else {
         btn.classList.remove('text-amber-500', 'bg-amber-500/10');
         btn.classList.add('text-slate-400');
         const name = btn.getAttribute('data-name') || 'tool';
-        btn.setAttribute('title', `Save ${name}`);
+        btn.setAttribute('title', _t('common.bookmarks.saveNamed', `Save ${name}`, { name }));
         if (icon) icon.classList.remove('fill-amber-500');
       }
     });
@@ -289,11 +294,11 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     if (index >= 0) {
       tools.splice(index, 1);
       setStoredTools(tools);
-      window.showToast(`Removed "${toolData.name}" from Saved Tools`, 'info');
+      window.showToast(_t('common.bookmarks.removedToast', `Removed "${toolData.name}" from Saved Tools`, { name: toolData.name }), 'info');
     } else {
       tools.unshift(toolData);
       setStoredTools(tools);
-      window.showToast(`Saved "${toolData.name}" for instant access!`, 'success');
+      window.showToast(_t('common.bookmarks.savedToast', `Saved "${toolData.name}" for instant access!`, { name: toolData.name }), 'success');
     }
   }
 
@@ -301,13 +306,13 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     const tools = getStoredTools();
     const filtered = tools.filter(t => t.slug !== slug);
     setStoredTools(filtered);
-    window.showToast('Removed from Saved Tools', 'info');
+    window.showToast(_t('common.bookmarks.removedGenericToast', 'Removed from Saved Tools'), 'info');
   }
 
   function clearAllTools() {
-    if (confirm('Are you sure you want to remove all saved tools?')) {
+    if (confirm(_t('common.bookmarks.confirmClearAll', 'Are you sure you want to remove all saved tools?'))) {
       setStoredTools([]);
-      window.showToast('All saved tools cleared', 'info');
+      window.showToast(_t('common.bookmarks.clearedToast', 'All saved tools cleared'), 'info');
     }
   }
 
@@ -328,10 +333,10 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
           </div>
           <h4 class="text-sm font-semibold text-slate-800 dark:text-slate-200 mb-1">
-            ${searchQuery ? 'No matching saved tools' : 'No Saved Tools Yet'}
+            ${searchQuery ? _t('common.bookmarks.noMatching', 'No matching saved tools') : _t('common.bookmarks.noSavedYet', 'No Saved Tools Yet')}
           </h4>
           <p class="text-xs text-slate-500 dark:text-slate-400 max-w-xs mx-auto">
-            ${searchQuery ? 'Try a different search keyword.' : 'Click the "Save" button on any tool page or card to bookmark your most used tools here.'}
+            ${searchQuery ? _t('common.bookmarks.tryDifferentKeyword', 'Try a different search keyword.') : _t('common.bookmarks.emptyHint', 'Click the "Save" button on any tool page or card to bookmark your most used tools here.')}
           </p>
         </div>
       `;
@@ -350,6 +355,11 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       } else if (!isToolsDir && !targetUrl.includes('tools/') && !targetUrl.startsWith('http')) {
         targetUrl = 'tools/' + targetUrl;
       }
+      if (window.location.protocol !== 'file:') {
+        targetUrl = _lurl('/tools/' + t.slug);
+      }
+      const locTool = window.MTH_I18N && window.MTH_I18N.getCatalogTool ? window.MTH_I18N.getCatalogTool(t.slug) : null;
+      const displayName = (locTool && locTool.name) ? locTool.name : t.name;
 
       return `
         <div class="group flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-indigo-50/50 dark:hover:bg-indigo-950/40 border border-slate-200/80 dark:border-slate-800 transition-colors">
@@ -358,15 +368,15 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
               ${SVG_WRENCH}
             </div>
             <div class="min-w-0">
-              <div class="text-xs font-bold text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${t.name}</div>
+              <div class="text-xs font-bold text-slate-900 dark:text-white truncate group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${displayName}</div>
               <div class="text-[10px] text-slate-400 dark:text-slate-500 truncate">${t.slug}</div>
             </div>
           </a>
           <div class="flex items-center gap-1">
-            <a href="${targetUrl}" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" title="Open Tool">
+            <a href="${targetUrl}" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" title="${_t('common.bookmarks.openTool', 'Open Tool')}">
               ${SVG_OPEN}
             </a>
-            <button type="button" class="remove-saved-btn p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" data-slug="${t.slug}" title="Remove">
+            <button type="button" class="remove-saved-btn p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-slate-200 dark:hover:bg-slate-700/60 transition-colors" data-slug="${t.slug}" title="${_t('common.bookmarks.remove', 'Remove')}">
               ${SVG_TRASH}
             </button>
           </div>
@@ -386,7 +396,8 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
     if (document.getElementById('saved-tools-drawer')) return;
 
     const isToolsDir = window.location.pathname.includes('/tools/');
-    const homeUrl = isToolsDir ? '../index.html' : 'index.html';
+    const homeUrl = window.location.protocol === 'file:' ? (isToolsDir ? '../index.html' : 'index.html') : _lurl('/');
+    const initialCount = getStoredTools().length;
 
     const markup = `
       <div id="saved-tools-backdrop" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden transition-opacity"></div>
@@ -399,11 +410,11 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg>
               </div>
               <div>
-                <h3 class="font-bold text-slate-900 dark:text-white text-base">Saved Tools</h3>
-                <span id="saved-drawer-counter" class="text-xs text-slate-500 dark:text-slate-400">0 tools bookmarked</span>
+                <h3 class="font-bold text-slate-900 dark:text-white text-base">${_t('common.bookmarks.savedToolsTitle', 'Saved Tools')}</h3>
+                <span id="saved-drawer-counter" class="text-xs text-slate-500 dark:text-slate-400">${_t('common.bookmarks.bookmarkedCount', `${initialCount} tool${initialCount === 1 ? '' : 's'} bookmarked`, { count: initialCount })}</span>
               </div>
             </div>
-            <button type="button" id="saved-tools-close" class="p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" aria-label="Close saved tools">
+            <button type="button" id="saved-tools-close" class="p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors" aria-label="${_t('common.bookmarks.closeSavedTools', 'Close saved tools')}">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
             </button>
           </div>
@@ -412,7 +423,7 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
           <div class="mt-4">
             <div class="relative">
               <svg class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
-              <input type="text" id="saved-tools-search" placeholder="Search your saved tools..." class="w-full pl-9 pr-3 py-2 text-xs rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500/40">
+              <input type="text" id="saved-tools-search" placeholder="${_t('common.bookmarks.searchPlaceholder', 'Search your saved tools...')}" class="w-full pl-9 pr-3 py-2 text-xs rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500/40">
             </div>
           </div>
         </div>
@@ -423,10 +434,10 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
         <!-- Drawer Footer -->
         <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
           <button type="button" id="saved-tools-clear-btn" class="px-3 py-2 rounded-xl text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
-            Clear All
+            ${_t('common.bookmarks.clearAll', 'Clear All')}
           </button>
           <a href="${homeUrl}#tools-grid" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold shadow-sm transition-colors flex items-center gap-1.5">
-            <span>Browse All 363 Tools</span>
+            <span>${_t('common.nav.browseAll363Tools', 'Browse All 363 Tools')}</span>
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </a>
         </div>
@@ -569,8 +580,10 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
       searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
     } else {
       const isNested = window.location.pathname.includes('/tools/') || window.location.pathname.includes('/blog/') || window.location.pathname.includes('/categories/');
-      const targetUrl = (isNested ? '../' : './') + 'index.html#tool-search-input';
-      window.location.href = targetUrl;
+      const homeBase = window.MTH_I18N && typeof window.MTH_I18N.localizeUrl === 'function'
+        ? window.MTH_I18N.localizeUrl('/')
+        : ((isNested ? '../' : './') + 'index.html');
+      window.location.href = homeBase + '#tool-search-input';
     }
   }
 
@@ -607,39 +620,12 @@ window.setupDropZone = function (dropZoneEl, fileInputEl, onFilesSelected) {
   });
 })();
 
-// International Language Selector Interactivity
-(function initLanguageSelector() {
+// Language selector is handled by assets/js/i18n-runtime.js
+(function ensureI18nSelectorInit() {
   document.addEventListener('DOMContentLoaded', () => {
-    const savedLang = localStorage.getItem('mth_preferred_lang') || 'EN';
-    const codeSpan = document.getElementById('lang-selector-code');
-    if (codeSpan) {
-      codeSpan.textContent = savedLang;
+    if (window.MTH_I18N && typeof window.MTH_I18N.initUI === 'function') {
+      window.MTH_I18N.initUI();
     }
-
-    document.querySelectorAll('.lang-select-option').forEach(option => {
-      option.addEventListener('click', (e) => {
-        e.preventDefault();
-        const langName = option.getAttribute('data-lang-name') || 'English (Global)';
-        const langCode = option.getAttribute('data-lang-code') || 'EN';
-        
-        localStorage.setItem('mth_preferred_lang', langCode);
-        if (codeSpan) {
-          codeSpan.textContent = langCode;
-        }
-
-        // Highlight active checkmark
-        document.querySelectorAll('.lang-select-option').forEach(btn => {
-          const checkIcon = btn.querySelector('.lang-check-icon');
-          if (checkIcon) {
-            checkIcon.classList.toggle('hidden', btn.getAttribute('data-lang-code') !== langCode);
-          }
-        });
-
-        if (typeof window.showToast === 'function') {
-          window.showToast(`Language preference set to ${langName} (${langCode})`, 'info');
-        }
-      });
-    });
   });
 })();
 

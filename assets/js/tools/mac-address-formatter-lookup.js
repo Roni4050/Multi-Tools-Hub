@@ -8,10 +8,10 @@
       function update() {
         const raw = macIn.value.replace(/[^0-9A-Fa-f]/g, '').toUpperCase();
         if (raw.length < 12) {
-          resCol.textContent = 'Incomplete MAC (need 12 hex digits)';
+          resCol.textContent = (window.MTH_T?window.MTH_T("Incomplete MAC (need 12 hex digits)"):'Incomplete MAC (need 12 hex digits)');
           resHyp.textContent = '---';
           resCis.textContent = '---';
-          resVen.textContent = 'Awaiting input';
+          resVen.textContent = (window.MTH_T?window.MTH_T("Awaiting input"):'Awaiting input');
           return;
         }
 

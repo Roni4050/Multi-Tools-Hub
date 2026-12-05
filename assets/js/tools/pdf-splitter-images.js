@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
         copiedPages.forEach(p => newDoc.addPage(p));
 
         splitProgressBar.style.width = '80%';
-        splitProgressText.textContent = 'Saving PDF...';
+        splitProgressText.textContent = (window.MTH_T?window.MTH_T("Saving PDF..."):'Saving PDF...');
 
         const pdfBytes = await newDoc.save();
         const blob = new Blob([pdfBytes], { type: 'application/pdf' });
@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => URL.revokeObjectURL(url), 5000);
 
         splitProgressBar.style.width = '100%';
-        splitProgressText.textContent = 'Extracted successfully!';
+        splitProgressText.textContent = (window.MTH_T?window.MTH_T("Extracted successfully!"):'Extracted successfully!');
         window.showToast(`Extracted ${pageIndices.length} page(s) successfully!`, 'success');
       } catch (err) {
         console.error('Split error:', err);
@@ -236,7 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
           zip.file(`${baseName}-page-${pageNum}.pdf`, bytes);
         }
 
-        splitProgressText.textContent = 'Compressing into ZIP archive...';
+        splitProgressText.textContent = (window.MTH_T?window.MTH_T("Compressing into ZIP archive..."):'Compressing into ZIP archive...');
         splitProgressBar.style.width = '90%';
 
         const zipBlob = await zip.generateAsync({ type: 'blob' });
@@ -250,7 +250,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => URL.revokeObjectURL(url), 5000);
 
         splitProgressBar.style.width = '100%';
-        splitProgressText.textContent = 'ZIP download started!';
+        splitProgressText.textContent = (window.MTH_T?window.MTH_T("ZIP download started!"):'ZIP download started!');
         window.showToast(`All ${total} pages exported to ZIP!`, 'success');
       } catch (err) {
         console.error('ZIP split error:', err);

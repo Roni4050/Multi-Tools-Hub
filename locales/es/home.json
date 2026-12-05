@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "title": "MultiTools Hub – 363 herramientas online gratuitas para tareas diarias",
+    "description": "Explore 363 herramientas en línea gratuitas para conversión de PDF, edición de imágenes, calculadoras y utilidades de texto. No se requieren descargas ni registro. Rápido, fácil y gratuito.",
+    "ogAlt": "Suite de utilidades online MultiTools Hub"
+  },
+  "hero": {
+    "eyebrow": "363 utilidades en el navegador · Ejecución del lado del cliente · Cero subidas",
+    "h1": "Herramientas online gratuitas para tareas diarias",
+    "searchAriaLabel": "Buscar entre las 363 herramientas online gratuitas",
+    "searchPlaceholder": "Buscar 363 herramientas...",
+    "clearSearch": "Limpiar búsqueda",
+    "matchingTools": "Herramientas coincidentes",
+    "dismiss": "Descartar",
+    "allMatchingShown": "Se muestran todas las herramientas coincidentes",
+    "kbdNavigate": "navegar",
+    "kbdOpen": "abrir",
+    "kbdClose": "cerrar",
+    "tryLabel": "Prueba:",
+    "subtext": "Explore 363 herramientas en línea gratuitas para conversión de PDF, edición de imágenes, calculadoras y utilidades de texto. No se requieren descargas ni registro. Rápido, fácil y gratuito."
+  },
+  "recents": {
+    "title": "Herramientas usadas recientemente",
+    "clearHistory": "Borrar historial",
+    "clearedToast": "Historial de herramientas recientes borrado"
+  },
+  "popular": {
+    "eyebrow": "Selección destacada",
+    "heading": "Herramientas diarias populares"
+  },
+  "categories": {
+    "eyebrow": "13 suites especializadas",
+    "heading": "Explorar por categoría",
+    "subtext": "Las 363 herramientas organizadas en 13 suites dedicadas con páginas estáticas indexables.",
+    "toolsBadge": "{count} herramientas",
+    "exploreSuite": "Explorar suite"
+  },
+  "featured": {
+    "eyebrow": "Utilidades especializadas",
+    "heading": "Herramientas especializadas destacadas",
+    "subtext": "Utilidades dedicadas para editores digitales, editores multimedia e ingenieros de sistemas."
+  },
+  "directory": {
+    "eyebrow": "Explorar y filtrar",
+    "heading": "Directorio completo de herramientas",
+    "showingInitial": "Mostrando 24 de 363 herramientas",
+    "showingRange": "Mostrando {shown} de {total} herramientas",
+    "showingRangeInCat": "Mostrando {shown} de {total} herramientas en {category}",
+    "zeroToolsFound": "No se encontraron herramientas que coincidan con tu criterio",
+    "sortBy": "Ordenar por:",
+    "sortRecommended": "Recomendadas",
+    "sortNameAsc": "Nombre (A–Z)",
+    "sortNameDesc": "Nombre (Z–A)",
+    "sortCategory": "Categoría",
+    "resetFilters": "Restablecer filtros",
+    "scrollLeft": "Desplazar categorías a la izquierda",
+    "scrollRight": "Desplazar categorías a la derecha",
+    "noResultsTitle": "No se encontraron herramientas coincidentes",
+    "noResultsDesc": "Revisa si hay errores tipográficos o restablece el filtro de categoría actual.",
+    "resetFilterAndSearch": "Restablecer filtro y búsqueda",
+    "loadMore": "Cargar más herramientas (+24)",
+    "favorites": "Favoritas",
+    "allTools": "Todas las herramientas"
+  },
+  "searchDropdown": {
+    "recentSearches": "Búsquedas recientes",
+    "clearAll": "Borrar todo",
+    "removeQuery": "Eliminar {query}",
+    "quickCategoryFilters": "Filtros rápidos de categoría",
+    "tipPrefix": "Consejo: Escribe",
+    "tipMiddle": "o",
+    "tipSuffix": "para filtrar por categoría",
+    "escToClose": "para cerrar",
+    "searchOrSelect": "Buscar o seleccionar categoría",
+    "totalAvailable": "363 herramientas disponibles en total",
+    "oneToolFound": "1 herramienta encontrada",
+    "toolsFoundFor": "{count} herramientas encontradas para \"{query}\"",
+    "matchingRanked": "{count} herramientas coincidentes ordenadas por relevancia",
+    "noToolsMatching": "No se encontraron herramientas para \"{query}\"",
+    "noToolsHint": "Prueba buscar por formato general (p. ej., PDF, JPG, PNG, JSON, QR, impuestos) o explora nuestras 13 categorías.",
+    "clearSearch": "Limpiar búsqueda"
+  },
+  "architecture": {
+    "eyebrow": "Arquitectura del lado del cliente",
+    "heading": "Herramientas en el navegador. Control total sobre tus archivos.",
+    "subtext": "MultiTools Hub ejecuta utilidades directamente en tu navegador. Realiza conversiones de archivos, ediciones de documentos y cálculos localmente en tu propio equipo.",
+    "card1Title": "WebAssembly y Web Workers",
+    "card1Desc": "Ejecuta cálculos y conversiones exigentes directamente en tu navegador mediante WebAssembly moderno y procesos en segundo plano asíncronos.",
+    "card2Title": "Cero subidas de archivos al servidor",
+    "card2Desc": "Las herramientas compatibles procesan documentos, imágenes y datos localmente en tu dispositivo. Tus archivos nunca se suben a servidores remotos.",
+    "card3Title": "Sin necesidad de instalación",
+    "card3Desc": "Acceso instantáneo en navegadores de escritorio y móviles. No requiere instalación de software, suscripciones ni creación de cuentas.",
+    "card4Title": "Privacidad por defecto",
+    "card4Desc": "Tus marcadores e historial permanecen estrictamente dentro del almacenamiento local de tu navegador y nunca se transmiten a servicios de telemetría externos."
+  }
+}
